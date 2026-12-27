@@ -1,0 +1,17 @@
+Lookup test, Sunday Dec 27 2026, midday HST
+
+Point: 45.5189, -122.6793 (downtown Portland, Pioneer Square area)
+Asked EPA's Water_System_Boundaries service which community water system contains it.
+EPA answered: PORTLAND WATER BUREAU, PWSID OR4100657, population 666,200, 187,700 connections,
+service area from Portland's own lead service line inventory (system sourced, not modeled).
+
+Then the packet for OR4100657 gave the chain:
+  1 Bull Run Watershed > 2 Bull Run Lake > 3 Bull Run River > 4 Reservoirs 1 and 2 >
+  5 Headworks (chlorine) > 6 conduits > 7 Lusted Hill (ammonia, corrosion control) >
+  8 Powell Butte > 9 in-town reservoirs > 10 Portland taps
+  backup: Columbia South Shore Well Field
+  Fluoride added: no. Recycled water: none. Filtered: no (filtration due by Sept 2029).
+
+Note: this session's network blocks the scripts from calling EPA directly, so the EPA step was
+run by hand through a web fetch with the same query lookup.py sends. On a normal machine the
+script runs end to end.

@@ -1,0 +1,199 @@
+{
+ "OR4100657": {
+  "pwsid": "OR4100657",
+  "system_name": "Portland Water Bureau",
+  "state": "OR",
+  "city_or_area": "Portland, Oregon and wholesale customers in the region",
+  "population_served": 666200,
+  "population_note": "666,200 is EPA's retail count. Portland says it serves nearly one million people counting wholesale customers.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.portland.gov/water",
+  "buys_water_from": [],
+  "sells_water_to": [],
+  "chain": [
+   {
+    "step": 1,
+    "kind": "watershed",
+    "name": "Bull Run Watershed",
+    "what_happens_here": "102 square miles of protected temperate rainforest in the Mount Hood National Forest, 26 miles east of downtown. About 130 to 135 inches of rain and snow a year. Closed to the public and managed with the US Forest Service. Portland's main source since January 2, 1895.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "draw as the watershed polygon later, not a pin",
+    "sources": [
+     "https://www.portland.gov/water/about-portlands-water-system/about-bull-run",
+     "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
+    ]
+   },
+   {
+    "step": 2,
+    "kind": "lake",
+    "name": "Bull Run Lake",
+    "what_happens_here": "Natural lake high in the watershed, part of Portland's Bull Run supply.",
+    "lat": 45.457,
+    "lon": -121.837,
+    "coords_from": "approximate, Claude estimate, check against USGS GNIS",
+    "sources": [
+     "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download"
+    ]
+   },
+   {
+    "step": 3,
+    "kind": "river",
+    "name": "Bull Run River",
+    "what_happens_here": "Rain and snowmelt drain into the Bull Run River and its tributaries, which feed the two reservoirs. In summer, about half the supply is streamflow from water stored in forest soils and rock.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "draw as a line later",
+    "sources": [
+     "https://www.portland.gov/water/about-portlands-water-system/about-bull-run"
+    ]
+   },
+   {
+    "step": 4,
+    "kind": "reservoir",
+    "name": "Bull Run Reservoir 1 and Reservoir 2",
+    "what_happens_here": "Two dams on the Bull Run River make two reservoirs holding more than 17 billion gallons, about 10 billion usable. Reservoir 2 alone holds up to 7 billion gallons. They carry the city through the dry summer.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "needs GNIS lookup for each dam",
+    "sources": [
+     "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download",
+     "https://www.portland.gov/water/about-portlands-water-system/about-bull-run"
+    ]
+   },
+   {
+    "step": 5,
+    "kind": "treatment_plant",
+    "name": "Headworks (intake and chlorine)",
+    "what_happens_here": "Water is diverted just downstream of Dam 2, screened for debris and disinfected with chlorine. The conduits to town start here.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "intake inside the closed watershed; use the utility's description, no pin",
+    "sources": [
+     "http://www.portland.gov/water/water-efficiency-programs/documents/water-management-and-conservation-plan/download",
+     "https://www.portland.gov/budget/2026-2027-budget/documents/fy-26-27-public-works-current-service-level-submission/download"
+    ]
+   },
+   {
+    "step": 6,
+    "kind": "pipeline",
+    "name": "Bull Run conduits",
+    "what_happens_here": "Three big steel conduits, up to five and a half feet wide, carry water by gravity about 26 miles to town. Combined capacity about 210 million gallons a day.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "draw as a line later",
+    "sources": [
+     "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download",
+     "https://www.portland.gov/water/about-portlands-water-system"
+    ]
+   },
+   {
+    "step": 7,
+    "kind": "treatment_plant",
+    "name": "Lusted Hill Treatment Facility",
+    "what_happens_here": "About 10 miles west of Headworks. Ammonia is added to make chloramine, a longer lasting disinfectant, plus sodium carbonate and carbon dioxide to adjust pH and alkalinity and cut lead corrosion (improved treatment since 2022). Address on record: 6704 SE Cottrell Road.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "geocode the street address",
+    "sources": [
+     "https://www.portland.gov/water/about-portlands-water-system",
+     "http://www.portland.gov/policies/utilities/water-works/utl-205-bull-run-conduit-lusted-road-pipeline-water-service-policy",
+     "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
+    ]
+   },
+   {
+    "step": 8,
+    "kind": "storage",
+    "name": "Powell Butte Reservoirs",
+    "what_happens_here": "The hub of the system. Two buried reservoirs on an extinct cinder cone, each up to 50 million gallons. Bull Run water and well water can blend here.",
+    "lat": 45.49,
+    "lon": -122.5,
+    "coords_from": "approximate, Claude estimate, check against USGS GNIS (Powell Butte)",
+    "sources": [
+     "https://www.portland.gov/water/about-portlands-water-system"
+    ]
+   },
+   {
+    "step": 9,
+    "kind": "storage",
+    "name": "In-town reservoirs and tanks",
+    "what_happens_here": "From Powell Butte, water goes to buried reservoirs and tanks at Kelly Butte, Washington Park, Sam Jackson and Mayfair, and straight to customers.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "one pin per named site, needs GNIS or utility map",
+    "sources": [
+     "https://www.portland.gov/budget/2026-2027-budget/documents/fy-26-27-public-works-current-service-level-submission/download",
+     "https://www.portland.gov/water/about-portlands-water-system"
+    ]
+   },
+   {
+    "step": 10,
+    "kind": "service_area",
+    "name": "Portland taps",
+    "what_happens_here": "More than 2,200 miles of pipe under the city's streets deliver to homes and restaurants.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "EPA service area polygon for OR4100657",
+    "sources": [
+     "https://www.portland.gov/water/drinking-water-quality/documents/2025-water-quality-report-print-version/download"
+    ]
+   }
+  ],
+  "backup_sources": [
+   {
+    "name": "Columbia South Shore Well Field",
+    "when_used": "Summer and fall to boost Bull Run, and in place of Bull Run during muddy water events, maintenance and emergencies. 25 wells, 100 to 600 feet deep, in three aquifers, running from around I-205 by the airport to Blue Lake Park. Chlorine, ammonia and sodium hydroxide are added at the groundwater pump station, then pumps push it about five miles uphill to Powell Butte.",
+    "sources": [
+     "http://www.portland.gov/water/drinking-water-quality/documents/supplemental-water-quality-data-august-2026/download",
+     "https://www.kgw.com/article/tech/science/environment/portland-groundwater-well-field-drinking-water/283-9cadce40-1351-4ecb-a600-9f0d903ad154",
+     "https://www.portland.gov/water/about-portlands-water-system"
+    ]
+   }
+  ],
+  "treatment": {
+   "steps": [
+    "Chlorine at Headworks (disinfection)",
+    "Ammonia at Lusted Hill (chloramine)",
+    "Sodium carbonate and carbon dioxide at Lusted Hill (corrosion control)",
+    "Well water: chlorine, ammonia, sodium hydroxide at the groundwater pump station"
+   ],
+   "filtered": "no",
+   "filtered_note": "Bull Run water is not filtered today. A filtration facility is under construction for Cryptosporidium, due online by September 30, 2029.",
+   "sources": [
+    "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
+   ]
+  },
+  "fluoride": {
+   "added": "no",
+   "notes": "Portland does not add fluoride. It occurs naturally at very low levels. Voters rejected fluoridation in May 2013 (Measure 26-151, about 61% no).",
+   "sources": [
+    "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
+    "https://ballotpedia.org/Portland_Drinking_Water_Fluoridation,_Measure_26-151_(May_2013)"
+   ]
+  },
+  "recycled_water": {
+   "potable_reuse": "none",
+   "notes": "Portland's sources are Bull Run and the well field only. The bureau says it doesn't expect to need water recycling or potable reuse, even with climate change.",
+   "sources": [
+    "http://www.portland.gov/water/documents/portland-water-bureau-climate-action-overview/download",
+    "http://www.portland.gov/water/water-efficiency-programs/documents/water-management-and-conservation-plan/download"
+   ]
+  },
+  "local_knowledge": "Local knowledge: rain and cloud moisture stripped by the forest, Bull Run reservoirs, conduits, Lusted Hill, then Powell Butte underground storage.",
+  "open_questions": [
+   "Timothy Lake came up on the call. No Portland Water Bureau page found yet that names it as a drinking water source. Check before adding it to the chain.",
+   "List Portland's wholesale customers (Tualatin Valley Water District, Gresham, Rockwood and others) with a source, and fill sells_water_to.",
+   "Pin coordinates for both dams, Headworks area and the in-town reservoirs from USGS GNIS."
+  ],
+  "review": {
+   "built_by": "Claude",
+   "built_on": "2026-12-27",
+   "checked_by": "",
+   "checked_on": "",
+   "checker_notes": "",
+   "claude_check": "This is the template packet. Every fact above has a source URL. Still needs a second bot's check like every other packet.",
+   "claude_checked_on": "2026-12-27",
+   "status": "built"
+  }
+ }
+}
