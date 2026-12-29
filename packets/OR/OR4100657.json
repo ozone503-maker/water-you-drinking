@@ -7,8 +7,8 @@
   "population_note": "666,200 is EPA's retail count. Portland says it serves nearly one million people counting wholesale customers.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.portland.gov/water",
+  "special": "",
   "buys_water_from": [],
-  "sells_water_to": [],
   "chain": [
     {
       "step": 1,
@@ -31,7 +31,10 @@
       "lat": 45.457,
       "lon": -121.837,
       "coords_from": "approximate, Claude estimate, check against USGS GNIS",
-      "sources": ["https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download"]
+      "sources": [
+        "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download"
+      ],
+      "coords_quality": "estimate"
     },
     {
       "step": 3,
@@ -41,7 +44,9 @@
       "lat": null,
       "lon": null,
       "coords_from": "draw as a line later",
-      "sources": ["https://www.portland.gov/water/about-portlands-water-system/about-bull-run"]
+      "sources": [
+        "https://www.portland.gov/water/about-portlands-water-system/about-bull-run"
+      ]
     },
     {
       "step": 4,
@@ -102,9 +107,12 @@
       "name": "Powell Butte Reservoirs",
       "what_happens_here": "The hub of the system. Two buried reservoirs on an extinct cinder cone, each up to 50 million gallons. Bull Run water and well water can blend here.",
       "lat": 45.49,
-      "lon": -122.50,
+      "lon": -122.5,
       "coords_from": "approximate, Claude estimate, check against USGS GNIS (Powell Butte)",
-      "sources": ["https://www.portland.gov/water/about-portlands-water-system"]
+      "sources": [
+        "https://www.portland.gov/water/about-portlands-water-system"
+      ],
+      "coords_quality": "estimate"
     },
     {
       "step": 9,
@@ -127,7 +135,9 @@
       "lat": null,
       "lon": null,
       "coords_from": "EPA service area polygon for OR4100657",
-      "sources": ["https://www.portland.gov/water/drinking-water-quality/documents/2025-water-quality-report-print-version/download"]
+      "sources": [
+        "https://www.portland.gov/water/drinking-water-quality/documents/2025-water-quality-report-print-version/download"
+      ]
     }
   ],
   "backup_sources": [
@@ -141,7 +151,7 @@
       ]
     }
   ],
-  "treatment": {
+  "treatment_local": {
     "steps": [
       "Chlorine at Headworks (disinfection)",
       "Ammonia at Lusted Hill (chloramine)",
@@ -150,9 +160,11 @@
     ],
     "filtered": "no",
     "filtered_note": "Bull Run water is not filtered today. A filtration facility is under construction for Cryptosporidium, due online by September 30, 2029.",
-    "sources": ["https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"]
+    "sources": [
+      "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
+    ]
   },
-  "fluoride": {
+  "fluoride_local": {
     "added": "no",
     "notes": "Portland does not add fluoride. It occurs naturally at very low levels. Voters rejected fluoridation in May 2013 (Measure 26-151, about 61% no).",
     "sources": [
@@ -160,7 +172,7 @@
       "https://ballotpedia.org/Portland_Drinking_Water_Fluoridation,_Measure_26-151_(May_2013)"
     ]
   },
-  "recycled_water": {
+  "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "Portland's sources are Bull Run and the well field only. The bureau says it doesn't expect to need water recycling or potable reuse, even with climate change.",
     "sources": [
@@ -171,8 +183,8 @@
   "local_knowledge": "Local knowledge: rain and cloud moisture stripped by the forest, Bull Run reservoirs, conduits, Lusted Hill, then Powell Butte underground storage.",
   "open_questions": [
     "Timothy Lake came up on the call. No Portland Water Bureau page found yet that names it as a drinking water source. Check before adding it to the chain.",
-    "List Portland's wholesale customers (Tualatin Valley Water District, Gresham, Rockwood and others) with a source, and fill sells_water_to.",
-    "Pin coordinates for both dams, Headworks area and the in-town reservoirs from USGS GNIS."
+    "Which cities buy Portland water (Tualatin Valley Water District, Gresham, Rockwood and others) will show up automatically once their packets list Portland in buys_water_from. Each buyer packet needs its own source for that.",
+    "Pin coordinates for both dams and the in-town reservoirs from USGS GNIS, and swap the two estimated pins for GNIS values."
   ],
   "review": {
     "built_by": "Claude",

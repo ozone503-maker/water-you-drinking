@@ -4,12 +4,22 @@
   "state": "",
   "city_or_area": "",
   "population_served": null,
+  "population_note": "Keep EPA's number above as is. If the utility gives a different or regional count, write it here with its source.",
   "epa_source_type": "",
   "utility_website": "",
+  "special": "",
   "buys_water_from": [
-    { "pwsid": "", "name": "", "share": "", "source_url": "" }
+    {
+      "pwsid": "",
+      "name": "",
+      "share_type": "all | blend | seasonal | emergency",
+      "share_percent": null,
+      "notes": "all = every glass is bought water. blend = mixed with this system's own sources. seasonal = part of the year. emergency = backup only, not the usual glass. share_percent if the utility publishes it, otherwise null.",
+      "sources": [
+        ""
+      ]
+    }
   ],
-  "sells_water_to": [],
   "chain": [
     {
       "step": 1,
@@ -18,30 +28,50 @@
       "what_happens_here": "",
       "lat": null,
       "lon": null,
-      "coords_from": "public named place, e.g. USGS GNIS or the utility's own map; leave null for intakes and wells the utility doesn't publish",
-      "sources": [""]
+      "coords_quality": "published | gnis | geocoded | estimate",
+      "coords_from": "where the numbers came from. Leave lat/lon null for intakes and wells the utility doesn't publish.",
+      "sources": [
+        ""
+      ]
     }
   ],
   "backup_sources": [
-    { "name": "", "when_used": "", "sources": [""] }
+    {
+      "name": "",
+      "when_used": "",
+      "sources": [
+        ""
+      ]
+    }
   ],
-  "treatment": {
-    "steps": [""],
-    "filtered": "yes | no | unknown",
-    "sources": [""]
+  "treatment_local": {
+    "steps": [
+      ""
+    ],
+    "filtered": "yes | no | unknown | n/a",
+    "notes": "What THIS system does to the water. n/a if it only passes bought water straight through.",
+    "sources": [
+      ""
+    ]
   },
-  "fluoride": {
+  "fluoride_local": {
     "added": "yes | no | unknown",
-    "notes": "",
-    "sources": [""]
+    "notes": "Does THIS system add fluoride? A seller's fluoride is picked up automatically from the seller's packet.",
+    "sources": [
+      ""
+    ]
   },
-  "recycled_water": {
-    "potable_reuse": "none | indirect | direct | planned | unknown",
-    "notes": "indirect = treated wastewater goes back into a river, lake or aquifer that feeds the supply. direct = treated wastewater piped straight into the drinking water system.",
-    "sources": [""]
+  "recycled_water_local": {
+    "potable_reuse": "none | planned | indirect | direct | unknown",
+    "notes": "THIS system's own sources. indirect = treated wastewater goes back into a river, lake or aquifer that feeds the supply. direct = piped straight into the drinking system.",
+    "sources": [
+      ""
+    ]
   },
   "local_knowledge": "",
-  "open_questions": [""],
+  "open_questions": [
+    ""
+  ],
   "review": {
     "built_by": "",
     "built_on": "",
@@ -50,6 +80,6 @@
     "checker_notes": "",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "todo | built | checked | final"
+    "status": "todo | built | checked | final | inactive"
   }
 }

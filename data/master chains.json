@@ -8,8 +8,8 @@
   "population_note": "666,200 is EPA's retail count. Portland says it serves nearly one million people counting wholesale customers.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.portland.gov/water",
+  "special": "",
   "buys_water_from": [],
-  "sells_water_to": [],
   "chain": [
    {
     "step": 1,
@@ -34,7 +34,8 @@
     "coords_from": "approximate, Claude estimate, check against USGS GNIS",
     "sources": [
      "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download"
-    ]
+    ],
+    "coords_quality": "estimate"
    },
    {
     "step": 3,
@@ -111,7 +112,8 @@
     "coords_from": "approximate, Claude estimate, check against USGS GNIS (Powell Butte)",
     "sources": [
      "https://www.portland.gov/water/about-portlands-water-system"
-    ]
+    ],
+    "coords_quality": "estimate"
    },
    {
     "step": 9,
@@ -150,7 +152,7 @@
     ]
    }
   ],
-  "treatment": {
+  "treatment_local": {
    "steps": [
     "Chlorine at Headworks (disinfection)",
     "Ammonia at Lusted Hill (chloramine)",
@@ -163,7 +165,7 @@
     "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
    ]
   },
-  "fluoride": {
+  "fluoride_local": {
    "added": "no",
    "notes": "Portland does not add fluoride. It occurs naturally at very low levels. Voters rejected fluoridation in May 2013 (Measure 26-151, about 61% no).",
    "sources": [
@@ -171,7 +173,7 @@
     "https://ballotpedia.org/Portland_Drinking_Water_Fluoridation,_Measure_26-151_(May_2013)"
    ]
   },
-  "recycled_water": {
+  "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "Portland's sources are Bull Run and the well field only. The bureau says it doesn't expect to need water recycling or potable reuse, even with climate change.",
    "sources": [
@@ -182,8 +184,8 @@
   "local_knowledge": "Local knowledge: rain and cloud moisture stripped by the forest, Bull Run reservoirs, conduits, Lusted Hill, then Powell Butte underground storage.",
   "open_questions": [
    "Timothy Lake came up on the call. No Portland Water Bureau page found yet that names it as a drinking water source. Check before adding it to the chain.",
-   "List Portland's wholesale customers (Tualatin Valley Water District, Gresham, Rockwood and others) with a source, and fill sells_water_to.",
-   "Pin coordinates for both dams, Headworks area and the in-town reservoirs from USGS GNIS."
+   "Which cities buy Portland water (Tualatin Valley Water District, Gresham, Rockwood and others) will show up automatically once their packets list Portland in buys_water_from. Each buyer packet needs its own source for that.",
+   "Pin coordinates for both dams and the in-town reservoirs from USGS GNIS, and swap the two estimated pins for GNIS values."
   ],
   "review": {
    "built_by": "Claude",
@@ -194,6 +196,26 @@
    "claude_check": "This is the template packet. Every fact above has a source URL. Still needs a second bot's check like every other packet.",
    "claude_checked_on": "2026-12-27",
    "status": "built"
+  },
+  "sells_water_to": [],
+  "at_the_tap": {
+   "fluoride": "no",
+   "potable_reuse": "none",
+   "filtered": "no",
+   "notes": [],
+   "treatment": [
+    "Portland Water Bureau: Chlorine at Headworks (disinfection)",
+    "Portland Water Bureau: Ammonia at Lusted Hill (chloramine)",
+    "Portland Water Bureau: Sodium carbonate and carbon dioxide at Lusted Hill (corrosion control)",
+    "Portland Water Bureau: Well water: chlorine, ammonia, sodium hydroxide at the groundwater pump station"
+   ],
+   "all_sources_final": false,
+   "from": [
+    {
+     "pwsid": "OR4100657",
+     "status": "built"
+    }
+   ]
   }
  }
 }
