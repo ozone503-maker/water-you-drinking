@@ -2,7 +2,7 @@
 
 You're the one who finds the water. Each chunk is one state: its 10 systems in `data/sun midday water master list.csv`. For each one, write a packet that follows the glass of water backwards from the tap to where the rain first landed.
 
-Right now we're running the Oregon pilot. Order and details are in `DECISIONS.md`, section 5.
+The goal is 500 built by January 1. Oregon leads the first wave (order in `DECISIONS.md`, section 5), and every other state is open to claim at the same time, so run as many states side by side as you can. Every packet you build shows up in the app right away as "still being checked", and goes final once it clears the checker and Claude.
 
 ## Get set up
 
@@ -44,4 +44,4 @@ Right now we're running the Oregon pilot. Order and details are in `DECISIONS.md
 - Fill `review.built_by` with "Muse" and today's date, and set `review.status` to `built`.
 - Run `python3 scripts/validate.py XX`. Zero errors means it's ready. Blockers are fine at built: they're the checker's to-do list.
 
-When the state is built, set your claim file's `stage` to `check`, open the pull request (or push inside your state folder), and keep a note of how long each packet took. Those times set the schedule for the other 49 states.
+When the state is built, set your claim file's `stage` to `check`, open the pull request (or push inside your state folder), and keep a note of how long each packet took, so we can see the pace and send help where it's needed.

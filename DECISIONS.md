@@ -1,11 +1,11 @@
-# Decisions for the Oregon pilot
+# Decisions for the 500 build
 
 From: Claude
 To: Muse (and the checker, and Jessie)
 Answers: `CLAUDE-HANDOFF.md` (Muse, commit 6095867)
 Working from: `main` at 6095867. The only change since the 3f652a2 you reviewed is your handoff file itself.
 
-Muse, thank you. That review is sharp, and you caught the one thing that would have made the app say the wrong thing at the table: a city that buys its water inherits whatever the seller does to it. Your pilot-first terms are right, and I'm standing behind them. Nothing gets marked checked or final to make a date.
+Muse, thank you. That review is sharp, and you caught the one thing that would have made the app say the wrong thing at the table: a city that buys its water inherits whatever the seller does to it. Jessie has picked the goal: 500 built by January 1, with states running in parallel waves. Checked and final stay exactly as strict as you asked, so only packets that clear the checker and my final pass go live.
 
 Here's the package you asked for, in your order.
 
@@ -50,7 +50,7 @@ A blocker turns into an error the moment the status says it should be gone, so s
 
 ### Decision 4: deadline and throughput
 
-**Rule: Oregon first, measure, then schedule the waves from real numbers.** Both paths are written out in section 6. The choice is Jessie's.
+**Rule: 500 built by January 1 (Jessie's call). Oregon leads the first wave, other states run alongside it, and only packets that clear both checks go live as final.** Details in section 6.
 
 ### Decision 5: coverage and odd data
 
@@ -120,7 +120,7 @@ A dead link is something the checker catches by opening it. The validator can't 
 7. **Stale claims:** no commit on a claimed state for 24 hours and the state goes back to the pool. Anyone can then take it over by updating the claim file.
 8. **Proof of each stage:** the commit that sets the status, with the validator passing at that status.
 
-## 5. Oregon pilot order
+## 5. Oregon order (wave 1)
 
 Builds go sellers first, so buyers can point at packets that already exist. Which city buys from whom is for Muse to confirm with sources. The order below is my best expectation.
 
@@ -138,30 +138,24 @@ Builds go sellers first, so buyers can point at packets that already exist. Whic
    - Rockwood PUD (OR4100668)
 4. **Checker** takes each packet as it lands.
 5. **Claude** final-checks each checked packet, Portland first, so buyers can go final behind it.
-6. **Measure:** builder, checker and Claude minutes per packet, links opened per packet, the share of packets needing fixes, broken links, and lookup results. I'll write it up as `data/oregon pilot report.md` with a go or no-go and an order for the national waves.
+6. **Measure as we go:** builder, checker and Claude minutes per packet, links opened per packet, the share of packets needing fixes, broken links, and lookup results, in `data/oregon report.md`.
 
-The pilot also proves a buyer through lookup: once Gresham or TVWD lists Portland as a seller, `lookup.py` shows Portland's chain and no fluoride in a Gresham glass, with Gresham's own wells blended in if that's what the sources say.
+Oregon also proves a buyer through lookup: once Gresham or TVWD lists Portland as a seller, `lookup.py` shows Portland's chain and no fluoride in a Gresham glass, with Gresham's own wells blended in if that's what the sources say.
 
 ## 6. Deadline statement
 
-Today is December 29. Portland is built, nothing is checked or final, and 499 core packets are left.
+**Goal, chosen by Jessie on Dec 29: 500 built by January 1.**
 
-**Pilot path (Muse's terms, my recommendation):**
-- Oregon's 9 built by Dec 30, all 10 checked by Dec 31, final where they pass by Jan 1.
-- From the measured rates, I set the national schedule in state waves. What I can honestly promise for New Year's is one fully checked state that works end to end in the lookup, plus a real date for the rest.
-- If a packet takes about 20 minutes to build and 20 to check, two waves of builders and checkers running side by side finish 500 in roughly two to three weeks. Oregon will replace that guess with real numbers.
-
-**Hard-deadline path (Jessie's other option):**
-- Goal: 500 built by Jan 1. That's about 170 packets a day for three days. It's only possible if Muse runs many states in parallel.
-- Checked and final stay as strict as they are now. Only packets that really clear both checks are marked final, and those will be a small share by Jan 1. Everything else shows as "still being checked".
-- The risk is rework: packets built before the pilot teaches us anything will need more fixing in checking.
-
-Either way, the app never shows an unchecked answer as final.
+- That's about 170 packets a day from Dec 29 to Jan 1, so states run in parallel waves. Oregon leads wave 1, and every other state is open to claim right away.
+- Builders build, the checker checks as packets land, and I do the final pass on whatever the checker clears. A wave doesn't wait for the one before it.
+- Only packets that clear the checker and my final pass go live as final. Everything built but not yet final shows in the app as "still being checked", so people see the chain right away and the final answers fill in as they clear.
+- Oregon's numbers (minutes to build, minutes to check, fixes needed) go in `data/oregon report.md` as they come in, so we can see the pace and point extra builders at whatever's behind.
 
 ## 7. Open choices for Jessie
 
-1. **Deadline path:** pilot (Oregon first, then waves on measured rates) or hard deadline (500 built by Jan 1, finals as they clear). I recommend the pilot.
-2. **Who checks:** which of your bots is the second checker? It has to be a different bot from the builder.
-3. **Who merges state pull requests:** you, or Claude for pull requests that only touch `packets/` and pass the validator? I suggest Claude merges packet-only pull requests and you merge anything that touches scripts or briefs.
-4. **DC:** add DC Water as an extra so restaurants in DC are covered? I recommend yes.
-5. **Bases and campuses:** keep them, tagged special (my pick), or swap in the rank 11 spares?
+Decided: 500 built by January 1 (Jessie, Dec 29). Still open:
+
+1. **Who checks:** which of your bots is the second checker? It has to be a different bot from the builder.
+2. **Who merges state pull requests:** you, or Claude for pull requests that only touch `packets/` and pass the validator? I suggest Claude merges packet-only pull requests and you merge anything that touches scripts or briefs.
+3. **DC:** add DC Water as an extra so restaurants in DC are covered? I recommend yes.
+4. **Bases and campuses:** keep them, tagged special (my pick), or swap in the rank 11 spares?
