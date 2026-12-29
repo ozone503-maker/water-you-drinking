@@ -155,7 +155,7 @@ Oregon also proves a buyer through lookup: once Gresham or TVWD lists Portland a
 
 Decided: 500 built by January 1 (Jessie, Dec 29). Still open:
 
-1. **Who checks:** which of your bots is the second checker? It has to be a different bot from the builder.
+1. **Who checks:** Jessie is leaning toward a second Muse. That works: the checker can be a different Muse, just never the session that built the packet. Give each session its own name in the review block (for example `Muse builder 1` and `Muse checker 1`) so the validator can tell them apart.
 2. **Who merges state pull requests:** you, or Claude for pull requests that only touch `packets/` and pass the validator? I suggest Claude merges packet-only pull requests and you merge anything that touches scripts or briefs.
 3. **DC:** add DC Water as an extra so restaurants in DC are covered? I recommend yes.
 4. **Bases and campuses:** keep them, tagged special (my pick), or swap in the rank 11 spares?

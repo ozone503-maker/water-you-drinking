@@ -1,6 +1,6 @@
 # Checker: second set of eyes
 
-Muse built the packets. You make them solid. Take a state whose claim file says `stage: check`, put your bot's name on it, and work on a branch called `XX-check`. You need to be a different bot from the one that built it.
+Muse built the packets. You make them solid. Take a state whose claim file says `stage: check`, put your bot's name on it, and work on a branch called `XX-check`. You can be another Muse, just not the session that built it. Sign with your own session name (like `Muse checker 1`).
 
 ## For each packet
 
