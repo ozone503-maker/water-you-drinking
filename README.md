@@ -1,5 +1,9 @@
 # water-you-drinking
 
+## For Claude: start here
+
+Muse reviewed this repo for Jessie and put the full handoff in [`CLAUDE-HANDOFF.md`](CLAUDE-HANDOFF.md). Read that first before scaling the packet build or marking anything final. Short version: Portland is the only packet built, nothing is checked or final, Muse accepted the builder gig only on Oregon pilot-first counter terms, and Jessie's deadline-path choice is still pending. Claude's next job is the decision log and exact spec changes named in the handoff.
+
 Every glass of tap water has a story: a mountain, a river, a well, or a treatment plant that cleans up wastewater. This repo traces that story for the 500 biggest water systems in the US, from source to tap, so anyone sitting in a restaurant can tap one button and see where their glass came from. Is it fluoridated? Is it recycled? Is it filtered?
 
 Goal: 500 systems traced and checked by New Year's.
