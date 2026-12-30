@@ -51955,10 +51955,11 @@
     "name": "Town of Minden",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Regional intertie water delivered through the Douglas County and Minden system is blended with Carson City groundwater. City utility updates list a 5 MGD source from the Town of Minden, also serving Douglas County and Indian Hills GID. No current percentage published in sources used.",
+    "notes": "Regional intertie water delivered through the Douglas County and Minden system is blended with Carson City groundwater. City utility updates list a 5 MGD source from the Town of Minden, also serving Douglas County and Indian Hills GID. No current percentage published in sources used. Checker 2026-12-30: seller NV0000168 Town of Minden confirmed active community system, Douglas County, groundwater, in state NDWIS; Heybourne Booster delivers high volumes north to East Valley, Indian Hills GID, North County and Carson City. No packet exists for NV0000168 yet; missing seller packet is the final blocker for Carson City. No direct normal flow evidence found for Douglas County East Valley NV0002216 or North County NV0000977 selling to Carson City, so no extra sellers added and no loop created.",
     "sources": [
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
-     "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf"
+     "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf",
+     "https://ndwis.ndep.nv.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=295969&tinwsys_st_code=NV&tinwsf_is_number=1220274&tinwsf_st_code=NV&wsf_id=PF02&wsf_name=HEYBOURNE%20BOOSTER%20STN"
     ]
    }
   ],
@@ -51970,36 +51971,39 @@
     "what_happens_here": "Creek, lake and river sources on the Sierra east slope plus valley aquifers supply the capital city.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: watershed area, not a single public point.",
     "sources": [
      "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf",
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
     "kind": "lake",
     "name": "Marlette Lake and Hobart Reservoir",
     "what_happens_here": "The historic Marlette Lake Water System, with Hobart Reservoir and east slope spring catchments, sells water to Carson City and Storey County.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 39.17369,
+    "lon": -119.90164,
+    "coords_from": "USGS GNIS pin for Marlette Lake reservoir via TopoQuest place names, checked 2026-12-30. Pin lands on Marlette Lake; Hobart Reservoir is grouped in this step.",
     "sources": [
      "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf"
-    ]
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 3,
     "kind": "river",
     "name": "Ash Creek, Kings Creek and Carson River induction wells",
-    "what_happens_here": "Ash and Kings Canyon creek water and two Carson River induction wells make up the surface share, about 25 percent with Marlette-Hobart in city utility updates.",
+    "what_happens_here": "Ash and Kings Canyon creek water and two Carson River induction wells make up the surface share, about 25 percent with Marlette-Hobart in city utility updates. Checker note 2026-12-30: while Quill is offline this surface share is not being treated for delivery; the city relies on wells and intertie water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: river reach, not a single public point.",
     "sources": [
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
      "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -52008,11 +52012,12 @@
     "what_happens_here": "About 75 percent of supply is groundwater from city wells in Eagle, Carson and Dayton valleys, blended at many sites for arsenic, manganese and uranium.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
      "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -52021,24 +52026,26 @@
     "what_happens_here": "City reports list 21 active and 9 inactive production wells. No pins for individual wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000",
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 6,
     "kind": "treatment_plant",
     "name": "Quill Water Treatment Plant",
-    "what_happens_here": "Quill treats Kings Creek, Ash Creek and Marlette-Hobart surface water. It was out of service during a rebuild that began in January 2025, moving to packaged clarification, mixed media filtration and ultraviolet disinfection at 4 MGD expandable to 6 MGD.",
+    "what_happens_here": "Quill treats Kings Creek, Ash Creek and Marlette-Hobart surface water. It was out of service during a rebuild that began in January 2025, moving to packaged clarification, mixed media filtration and ultraviolet disinfection at 4 MGD expandable to 6 MGD. Checker update 2026-12-30: city page says Quill is currently not treating any water; return date not confirmed in official sources opened.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped treatment plants in one step.",
     "sources": [
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
      "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 7,
@@ -52047,11 +52054,12 @@
     "what_happens_here": "Groundwater imports through regional interties blend with city wells. Emergency intertie with Lyon County at Highway 50 is kept in backup sources to avoid reciprocal seller loops.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf",
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 8,
@@ -52060,10 +52068,11 @@
     "what_happens_here": "Treated and blended water moves through 16 pressure zones, 13 booster stations and 16 storage tanks.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 9,
@@ -52072,10 +52081,11 @@
     "what_happens_here": "Homes and businesses across Carson City.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -52102,8 +52112,8 @@
     "Groundwater blending for arsenic, manganese and uranium",
     "Storage and booster pumping"
    ],
-   "filtered": "yes",
-   "notes": "Surface water is filtered at Quill, though the plant was offline for rebuild in 2025. Most supply is groundwater that is disinfected and blended rather than filtered, so checker should confirm whether filtered should stay yes for the usual glass once Quill returns.",
+   "filtered": "no",
+   "notes": "Surface water is filtered at Quill, though the plant was offline for rebuild in 2025. Most supply is groundwater that is disinfected and blended rather than filtered, so checker should confirm whether filtered should stay yes for the usual glass once Quill returns. Checker correction 2026-12-30: filtered changed from yes to no for today. Quill was not used in 2025 and the city upgrades page says the plant is currently not treating any water during rebuild; current supply is disinfected and blended groundwater plus Minden intertie water. When Quill returns with packaged clarification and mixed media filtration, filtered becomes partly, since most supply is unfiltered groundwater.",
    "sources": [
     "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
     "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
@@ -52111,7 +52121,7 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "No fluoride addition found. The city report lists fluoride near 0.11 ppm from natural deposits, well below fluoridated systems.",
+   "notes": "No fluoride addition found. The city report lists fluoride near 0.11 ppm from natural deposits, well below fluoridated systems. Checker 2026-12-30: city 2026 water quality report fluoride 0.11 ppm average, range 0.05 to 0.42, typical source natural deposits. Added stays no.",
    "sources": [
     "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
    ]
@@ -52126,24 +52136,25 @@
   },
   "local_knowledge": "A capital city blend: Sierra creeks and Marlette Lake on the west side, valley wells and Minden intertie water on the east, blended to manage arsenic and uranium.",
   "open_questions": [
-   "Checker: confirm Quill return to service date and final treatment train, and whether filtered yes fits while it is offline.",
-   "Checker: confirm current Minden intertie share and whether Douglas County Carson Valley NV0002216 or North County NV0000977 should also be listed without creating a reciprocal loop. Carson City also sells water back into the regional system, so normal seller links need care."
+   "Final blocker: seller packet NV0000168 Town of Minden does not exist yet; build and check it before Carson City can go final.",
+   "Final pass: Quill Water Treatment Plant return to service date; filtered is no while offline, partly when surface filtration resumes.",
+   "Final pass: published Minden share percent not found; share_percent stays null until published."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against Carson City 2026 water quality report (population 60,266, fluoride 0.11 ppm natural), April 2026 utility update and state NDWIS. Marlette Lake GNIS pin added. Filtered corrected yes to no while Quill is offline and not treating; partly when Quill returns. Seller NV0000168 Town of Minden is real and current but has no packet; that missing seller packet blocks final, named here and in open questions. Checker did not build the Minden packet, independence rule. Reuse none stands: city reuse is non-potable irrigation. Final blockers: missing seller packet NV0000168, Quill return date unconfirmed.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "unknown",
    "potable_reuse": "unknown",
-   "filtered": "partly",
+   "filtered": "unknown",
    "notes": [
     "NV0000168 hasn't been traced yet"
    ],
@@ -52157,7 +52168,7 @@
    "from": [
     {
      "pwsid": "NV0000015",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "NV0000168",
@@ -52172,7 +52183,7 @@
   "state": "NV",
   "city_or_area": "Fernley, Nevada",
   "population_served": 23064,
-  "population_note": "23,064 is the EPA master list number, kept as is.",
+  "population_note": "23,064 is the EPA master list number. Fernley 2025 CCR lists about 25,500 people served.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://cityoffernley.org/1161/Water-Distribution",
   "special": "",
@@ -52185,11 +52196,12 @@
     "what_happens_here": "All drinking water is groundwater from the local aquifer in the Fernley Area Hydrographic Basin, recharged in part by the Truckee River Canal system.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId",
      "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -52198,11 +52210,12 @@
     "what_happens_here": "Six municipal drinking water wells plus one construction water well feed the treatment plant through raw water storage and booster infrastructure. No pins for wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://cityoffernley.org/1161/Water-Distribution",
      "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -52211,10 +52224,11 @@
     "what_happens_here": "Plant processes are coagulation, flocculation, sedimentation, microfiltration and chlorine disinfection through sodium hypochlorite, with no fluoride or softening processes.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped treatment plants in one step.",
     "sources": [
      "https://cityoffernley.org/1161/Water-Distribution"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -52223,11 +52237,12 @@
     "what_happens_here": "Treated groundwater is stored and distributed across Fernley.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://cityoffernley.org/1161/Water-Distribution",
      "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -52236,19 +52251,21 @@
     "what_happens_here": "Homes, businesses and industrial customers in Fernley.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
    {
     "name": "Truckee River Canal surface water, planned",
-    "when_used": "The city holds surface water rights and is designing treatment plant expansion to integrate Truckee River Canal water and supplement groundwater. It does not currently use surface water or reclaimed water for drinking water, so this is backup and future supply, not the usual glass.",
+    "when_used": "The city holds surface water rights and is designing treatment plant expansion to integrate Truckee River Canal water and supplement groundwater. It does not currently use surface water or reclaimed water for drinking water, so this is backup and future supply, not the usual glass. Checker update 2026-12-30: city Active Grants page shows 2026 EPA Community Project Funding for design of treatment improvements to integrate Truckee Canal surface water; design stage only, canal water is not delivering drinking water.",
     "sources": [
      "https://cityoffernley.org/1161/Water-Distribution",
-     "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
+     "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775",
+     "https://cityoffernley.org/1310/Active-Grants"
     ]
    }
   ],
@@ -52284,17 +52301,17 @@
   },
   "local_knowledge": "All well water, microfiltered for arsenic, with Truckee Canal surface water as the planned next source as industry and housing grow.",
   "open_questions": [
-   "Checker: confirm surface water treatment status and first delivery date; if canal water is delivering, add it to the chain as a normal source."
+   "Final pass: Truckee Canal surface water integration is at design funding stage in 2026; add as normal source only when it delivers drinking water."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against Fernley 2025 CCR and city Water Distribution page: entirely groundwater from municipal wells, arsenic removal plant with coagulation, flocculation, sedimentation, microfiltration and sodium hypochlorite, no fluoride or softening process. Filtered yes, fluoride no, reuse none stand; city states it does not currently use surface or reclaimed water for drinking. Population note updated with CCR count about 25,500, EPA number kept. Final blocker: none in this packet.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -52314,7 +52331,7 @@
    "from": [
     {
      "pwsid": "NV0000062",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -52337,7 +52354,7 @@
     "share_percent": null,
     "notes": "Henderson drinking water is supplied by SNWA from either the Alfred Merritt Smith or River Mountains facility and delivered by the city. All city water comes from the Colorado River in the city report.",
     "sources": [
-     "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000",
+     "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000",
      "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source"
     ]
    }
@@ -52350,11 +52367,12 @@
     "what_happens_here": "Finished Lake Mead water arrives from the Southern Nevada Water System seller packet. The city does not trace a separate local raw water source in current sources.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source",
-     "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
-    ]
+     "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000"
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -52363,10 +52381,11 @@
     "what_happens_here": "The city stores and delivers SNWA water through its own distribution system to homes and businesses.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -52375,19 +52394,21 @@
     "what_happens_here": "Henderson homes, restaurants and businesses, including industrial customers served through city arrangements.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
-     "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
-    ]
+     "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000"
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
    {
     "name": "Regional groundwater and return flow credits",
-    "when_used": "Southern Nevada regional backup is valley groundwater for peak demand plus return flow credits from reclaimed water sent back to Lake Mead. Henderson reuses about 30 percent of reclaimed water locally for irrigation and returns the rest to the Colorado River system.",
+    "when_used": "Southern Nevada regional backup is valley groundwater for peak demand plus return flow credits from reclaimed water sent back to Lake Mead. Henderson reuses about 30 percent of reclaimed water locally for irrigation and returns the rest to the Colorado River system. Checker update 2026-12-30: the old Basic Water Company Lake Mead intake is inactive in state NDWIS records since 2022-06-01, reason Basic Water Co bankrupt; it is not an emergency backup source. Henderson supply is SNWA wholesale only.",
     "sources": [
      "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source",
-     "https://www.cityofhenderson.com/government/departments/utility-services/services/wastewater-treatment"
+     "https://www.cityofhenderson.com/government/departments/utility-services/services/wastewater-treatment",
+     "https://ndwis.ndep.nv.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=295880&tinwsys_st_code=NV&tinwsf_is_number=1216785&tinwsf_st_code=NV&wsf_id=IN01&wsf_name=LAKE%20MEAD%20INTAKE"
     ]
    }
   ],
@@ -52399,14 +52420,14 @@
    "notes": "No local drinking water filtration in current sources: Henderson passes through finished water supplied by SNWA and delivers it. Filtration is inherited from the seller.",
    "sources": [
     "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source",
-    "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
+    "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Henderson does not add fluoride locally in sources used. Its report lists fluoride as a water additive required by state law, added by the SNWA seller to Lake Mead water.",
+   "notes": "Henderson does not add fluoride locally in sources used. Its report lists fluoride as a water additive required by state law, added by the SNWA seller to Lake Mead water. Checker 2026-12-30: Henderson 2026 report (2025 data) fluoride distribution average about 0.70 ppm, plant averages 0.69 to 0.71 ppm, typical source natural deposits plus water additive at the SNWA plants. Local added stays no.",
    "sources": [
-    "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000",
+    "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000",
     "https://www.lvvwd.com/water-quality/facts/index.html"
    ]
   },
@@ -52419,18 +52440,16 @@
    ]
   },
   "local_knowledge": "All Colorado River water, treated regionally, delivered by the city. Henderson sends most of its reclaimed water back to Lake Mead for return flow credits.",
-  "open_questions": [
-   "Checker: confirm whether the former Henderson water treatment plant and Basic Water intake are permanently retired or held as emergency backup, and add them here if they can still deliver potable water."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Builder 2024 water quality report replaced everywhere with Henderson 2026 Water Quality Report, revised June 2026, 2025 data: supplied by SNWA from Alfred Merritt Smith or River Mountains, both facilities, delivered by the city; all Henderson water from the Colorado River. Seller NV0000289 share_type all stands. Former Basic Water intake question resolved: inactive since 2022 in NDWIS, not emergency backup. Reuse none local stands, about 30 percent reclaimed reused for irrigation and the rest returned for return flow credits, indirect inherited from SNWA. Final blocker: seller NV0000289 not yet final.",
+   "claude_check": "Claude final pass: validator clean. Buys all its water from Southern Nevada Water System (now final). Henderson's 2026 report says SNWA and the city fluoridate by state law. Local answer no, at the tap fluoride yes.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -52446,15 +52465,15 @@
     "Southern Nevada Water System (Southern Nevada Water Authority): Chlorine disinfection",
     "Southern Nevada Water System (Southern Nevada Water Authority): Fluoridation of the Lake Mead supply"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0000076",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "NV0000289",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -52490,11 +52509,12 @@
     "what_happens_here": "District wells tap a deep aquifer under the valley for about 10 percent of supply, more in hot summer months.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
      "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -52503,11 +52523,12 @@
     "what_happens_here": "Well water is naturally filtered underground and is treated with chlorine as it enters distribution. No pins: individual well locations are not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://www.lvvwd.com/water-quality/testing-treatment/index.html",
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -52516,11 +52537,12 @@
     "what_happens_here": "About 90 percent arrives as treated Lake Mead water from the Southern Nevada Water System seller packet.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
      "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -52529,10 +52551,11 @@
     "what_happens_here": "Treated surface water and well water blend in district storage and distribution across metropolitan Las Vegas.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -52541,10 +52564,11 @@
     "what_happens_here": "Homes, restaurants and resorts in Las Vegas and parts of unincorporated Clark County served by the district.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -52560,10 +52584,11 @@
   "treatment_local": {
    "steps": [
     "Chlorine disinfection of district well water",
-    "Distribution storage and pumping"
+    "Distribution storage and pumping",
+    "Ultraviolet disinfection at wells as needed"
    ],
    "filtered": "no",
-   "notes": "Local field only: district well water is chlorinated, not filtered, because it is naturally filtered underground. The Lake Mead portion is ozonated and filtered by the SNWA seller, so the glass is partly filtered.",
+   "notes": "Local field only: district well water is chlorinated, not filtered, because it is naturally filtered underground. The Lake Mead portion is ozonated and filtered by the SNWA seller, so the glass is partly filtered. Checker 2026-12-30: UV step added from LVVWD 2026 water quality report (2025 data), groundwater gets chlorine and UV as needed.",
    "sources": [
     "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
    ]
@@ -52586,17 +52611,17 @@
   },
   "local_knowledge": "Ninety percent Lake Mead, ten percent deep valley wells, and the indoor water loops back to the lake. Very hard water is the local tell.",
   "open_questions": [
-   "Checker: confirm current well count and whether any wells now use ultraviolet treatment that should be listed."
+   "Final pass: current LVVWD supply well count; the 66 well figure found is from a 2003 source assessment and is dated."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against LVVWD 2026 water quality report (2025 data): about 90 percent Lake Mead through SNWA seller NV0000289, about 10 percent deep aquifer wells mainly April to October peak, up to about 25 percent daily in summer. Share percent 90 is published, kept. Fluoride no local stands: mandate covers SNWA surface supply, not wells; distribution averaged about 0.65 ppm in 2025 from the seller blend. Reuse none local, indirect inherited from SNWA. Well count: reports index cites 66 supply wells from a 2003 source assessment, dated, not presented as current count. Final blocker: seller NV0000289 not yet final.",
+   "claude_check": "Claude final pass: validator clean. Blends its own groundwater with water from Southern Nevada Water System (now final). LVVWD's 2026 report says the fluoridation law doesn't apply to groundwater, so local is no and the tap answer is partly.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -52607,21 +52632,22 @@
    "treatment": [
     "Las Vegas Valley Water District: Chlorine disinfection of district well water",
     "Las Vegas Valley Water District: Distribution storage and pumping",
+    "Las Vegas Valley Water District: Ultraviolet disinfection at wells as needed",
     "Southern Nevada Water System (Southern Nevada Water Authority): Ozonation",
     "Southern Nevada Water System (Southern Nevada Water Authority): Flocculation",
     "Southern Nevada Water System (Southern Nevada Water Authority): Multi-layer filtration (anthracite coal, silica sand, garnet sand)",
     "Southern Nevada Water System (Southern Nevada Water Authority): Chlorine disinfection",
     "Southern Nevada Water System (Southern Nevada Water Authority): Fluoridation of the Lake Mead supply"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0000090",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "NV0000289",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -52645,10 +52671,11 @@
     "what_happens_here": "All supply is groundwater from the lower Virgin River basin, not Lake Mead surface water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -52657,10 +52684,11 @@
     "what_happens_here": "Nine deep wells 640 to 2,020 feet deep, with two more under construction in the 2025 report. Water comes out warm, about 80 to 90 degrees Fahrenheit. No pins for wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -52669,11 +52697,12 @@
     "what_happens_here": "Natural arsenic in the groundwater is removed at six arsenic treatment plants around the network before disinfection. A seventh plant is being engineered for new wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped treatment plants in one step.",
     "sources": [
      "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf",
      "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -52682,11 +52711,12 @@
     "what_happens_here": "Treated water is stored and distributed to Mesquite, Bunkerville and unincorporated eastern Clark County.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf",
      "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -52695,10 +52725,11 @@
     "what_happens_here": "Homes and businesses in Mesquite and Bunkerville.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -52716,10 +52747,11 @@
     "Sodium hypochlorite disinfection"
    ],
    "filtered": "yes",
-   "notes": "Arsenic treatment plants use coagulation filtration style treatment for well water before disinfection, per district and EPA project sources. Checker to confirm the exact process name at each plant.",
+   "notes": "Arsenic treatment plants use coagulation filtration style treatment for well water before disinfection, per district and EPA project sources. Checker to confirm the exact process name at each plant. Checker 2026-12-30: NDEP fact sheet for Arsenic Removal Plant 31 confirms coagulation and filtration removal with chemical addition, pressurized filtration vessels and granular iron media backwash; treated water pumped to distribution or storage. Filtered yes stands.",
    "sources": [
     "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf",
-    "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461"
+    "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461",
+    "https://ndep.nv.gov/uploads/documents/FactSheet_PermitNumNS2004509_Draft2.pdf"
    ]
   },
   "fluoride_local": {
@@ -52738,17 +52770,17 @@
   },
   "local_knowledge": "Warm deep well water in the Virgin Valley, treated for natural arsenic. A completely different glass from Las Vegas, an hour away.",
   "open_questions": [
-   "Checker: confirm arsenic plant process wording and whether filtered yes is the right table answer for all wells or only treated wells."
+   "Final pass: confirm seventh arsenic plant and Wells 35 and 36 plant online status; 2025 report had it scheduled, current count not confirmed in newer official source."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against Virgin Valley 2025 Annual Water Quality Report (25,241 people served) and NDEP arsenic plant fact sheet. Nine deep wells, six arsenic plants, seventh engineered for new wells. Fluoride no stands: 0.42 to 1.2 ppm natural, Nevada limit 2.0. Reuse none stands, groundwater only source. Final blocker: none in this packet.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -52764,7 +52796,7 @@
    "from": [
     {
      "pwsid": "NV0000167",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -52800,11 +52832,12 @@
     "what_happens_here": "North Las Vegas holds permanent groundwater rights and operates production wells in the valley aquifer.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en",
      "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -52813,10 +52846,11 @@
     "what_happens_here": "State permit records list 5 production wells, more than 1,100 miles of pipeline, 20 reservoirs and tanks storing over 80 million gallons, and 10 pumping stations. No pins for wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -52825,11 +52859,12 @@
     "what_happens_here": "Treated Lake Mead water arrives from the Southern Nevada Water System seller packet and blends with city well water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
      "https://www.snwa.com/water-quality/reports/index.html"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -52838,10 +52873,11 @@
     "what_happens_here": "Blended water is stored in city reservoirs and tanks before distribution, including the Apex Industrial Park system.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -52850,11 +52886,12 @@
     "what_happens_here": "Homes and businesses in North Las Vegas, including Apex Industrial Park.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
      "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -52896,18 +52933,18 @@
   },
   "local_knowledge": "Same Lake Mead glass as Las Vegas, blended with the city own wells and run by the city own utility.",
   "open_questions": [
-   "Checker: find a current published SNWA versus city well percentage for North Las Vegas and add share_percent if the city publishes it.",
-   "Checker: confirm the current production well count; state permit fact sheet lists 5."
+   "Final pass: reconcile city production well count, 5 in NDEP permit fact sheet versus 4 in NDEP 2025 compliance list.",
+   "Final pass: published SNWA versus city well share percent not found; share_percent stays null until published."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. City water quality page (2025 standards met or exceeded) confirms SNWA partnership for treatment and delivery; no direct official 2026 CCR PDF surfaced, so fluoride and source facts rest on the city page, NDEP fact sheet and state NDWIS samples. NDWIS 2025 samples: city well fluoride 0.14 to 0.15 mg/L, SNWA entry point about 0.70 mg/L, supporting fluoride no local and seller fluoridation. Well count conflict classified: NDEP permit fact sheet lists 5 production wells, the NDEP 2025 compliance list shows 4; chain keeps production wells without a hard current count. No published SNWA versus well share percent found, share_percent stays null. Filtered no local stands: no city filtration plant in sources, SNWA treats the surface leg. Website kept as the verified city water quality URL including its locale parameter. Final blocker: seller NV0000289 not yet final.",
+   "claude_check": "Claude final pass: validator clean. Blends its own wells with water from Southern Nevada Water System (now final). North Las Vegas's report says the fluoridation law doesn't apply to groundwater (wells about 0.15 mg/L), so local is no.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -52924,15 +52961,15 @@
     "Southern Nevada Water System (Southern Nevada Water Authority): Chlorine disinfection",
     "Southern Nevada Water System (Southern Nevada Water Authority): Fluoridation of the Lake Mead supply"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0000175",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "NV0000289",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -52943,7 +52980,7 @@
   "state": "NV",
   "city_or_area": "Reno and Sparks, Nevada",
   "population_served": 442000,
-  "population_note": "442,000 is the EPA master list number. TMWA says it serves more than 465,000 residents in the Reno-Sparks area in its 2025 report announcement.",
+  "population_note": "442,000 is the EPA master list number. TMWA 2026 water quality report (2025 data) says more than 475,000 residents in Reno-Sparks.",
   "epa_source_type": "Surface water",
   "utility_website": "https://tmwa.com/your-water/topics-facts/water-quality/",
   "special": "",
@@ -52956,36 +52993,40 @@
     "what_happens_here": "Snowmelt and rain in the Tahoe and Truckee River basins feed the river supply.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: no sourced public point for this step.",
     "sources": [
      "https://tmwa.com/your-water/topics-facts/water-quality/"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
     "kind": "lake",
     "name": "Lake Tahoe",
     "what_happens_here": "The Truckee River originates at Lake Tahoe, the headwater storage for Reno and Sparks drinking water.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 39.096,
+    "lon": -120.03343,
+    "coords_from": "USGS GNIS pin for Lake Tahoe reservoir via TopoQuest place names, checked 2026-12-30.",
     "sources": [
      "https://tmwa.com/your-water/topics-facts/water-quality/",
      "https://tmwa.com/article/2025wqr/"
-    ]
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 3,
     "kind": "river",
     "name": "Truckee River",
-    "what_happens_here": "The river provides about 80 to 85 percent of TMWA deliveries in a typical year, a small share of total river flow.",
+    "what_happens_here": "The river provides about 80 to 85 percent of TMWA deliveries in a typical year, a small share of total river flow. Checker update 2026-12-30: TMWA 2026 report (2025 data) puts the river at more than 80 percent of annual demand, remainder groundwater.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: river reach, not a single public point.",
     "sources": [
      "https://tmwa.com/article/2025wqr/",
-     "https://tmwa.com/your-water/topics-facts/water-quality/"
-    ]
+     "https://tmwa.com/your-water/topics-facts/water-quality/",
+     "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -52994,24 +53035,27 @@
     "what_happens_here": "More than 90 wells in deep aquifers inside the service area supplement river water, especially for peak season and drought.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://tmwa.com/your-water/topics-facts/water-quality/",
      "https://tmwa.com/article/2025wqr/"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
     "kind": "treatment_plant",
     "name": "Chalk Bluff and Glendale Water Treatment Plants",
-    "what_happens_here": "Truckee River water is coagulated, flocculated, settled, rapid sand filtered with sand and anthracite, chlorinated and pH adjusted with soda ash. Chalk Bluff is the main plant; Glendale supplements summer peak demand. Well water is disinfected and blended in distribution.",
+    "what_happens_here": "Truckee River water is coagulated, flocculated, settled, rapid sand filtered with sand and anthracite, chlorinated and pH adjusted with soda ash. Chalk Bluff is the main plant; Glendale supplements summer peak demand. Well water is disinfected and blended in distribution. Checker update 2026-12-30: TMWA also runs the small Mt. Rose surface plant on Whites Creek, 4 MGD since 2022; three surface facilities total per the 2026 report.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped treatment plants in one step.",
     "sources": [
      "https://tmwa.com/article/treatment/",
-     "https://tmwa.com/your-water/topics-facts/water-quality/"
-    ]
+     "https://tmwa.com/your-water/topics-facts/water-quality/",
+     "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
+    ],
+    "coords_quality": ""
    },
    {
     "step": 6,
@@ -53020,10 +53064,11 @@
     "what_happens_here": "Treated water is held in finished water reservoirs for chlorine contact and daily demand, then distributed across Reno and Sparks.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://tmwa.com/article/treatment/"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 7,
@@ -53032,10 +53077,11 @@
     "what_happens_here": "TMWA retail customers in the Truckee Meadows, plus wholesale delivery to systems such as Sun Valley GID.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://tmwa.com/article/2025wqr/"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -53065,41 +53111,43 @@
     "Soda ash pH adjustment",
     "Well disinfection and blending"
    ],
-   "filtered": "yes",
-   "notes": "Surface water is conventionally filtered at Chalk Bluff and Glendale. Groundwater wells supplement the filtered river supply.",
+   "filtered": "partly",
+   "notes": "Surface water is conventionally filtered at Chalk Bluff and Glendale. Groundwater wells supplement the filtered river supply. Checker correction 2026-12-30: filtered changed from yes to partly. Truckee River and Whites Creek surface water is filtered at Chalk Bluff, Glendale and the small Mt. Rose plant (4 MGD, operating since 2022, per TMWA 2025-2045 Water Resource Plan); well water is disinfected and blended, with PCE removal at five well sites, not general filtration.",
    "sources": [
-    "https://tmwa.com/article/treatment/"
+    "https://tmwa.com/article/treatment/",
+    "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "TMWA states plainly that fluoride is not added to drinking water.",
+   "notes": "TMWA states plainly that fluoride is not added to drinking water. Checker 2026-12-30: TMWA plainly states it does not add fluoride; the 2026 report (2025 data) table lists no fluoride result. Added stays no.",
    "sources": [
-    "https://tmwa.com/your-water/topics-facts/water-quality/"
+    "https://tmwa.com/your-water/topics-facts/water-quality/",
+    "https://quality.tmwa.com/content/wqr/english/TMWAENG.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "No potable reuse delivering today in sources used. TMWA resource planning is developing Advanced Purified Water to turn reclaimed water into drinking water through advanced treatment and natural filtration, so this is planned, not current.",
+   "notes": "No potable reuse delivering today in sources used. TMWA resource planning is developing Advanced Purified Water to turn reclaimed water into drinking water through advanced treatment and natural filtration, so this is planned, not current. Checker update 2026-12-30: Advanced Purified Water Facility at American Flat broke ground 2026-08-31, construction expected through fall 2029, designed as Nevada first indirect potable reuse facility replenishing groundwater. Not delivering drinking water on 2026-12-30, so reuse stays planned.",
    "sources": [
     "https://tmwa.com/wp-content/uploads/2025/09/TMWA-WRP-August-2025_v8.pdf",
-    "https://tmwa.com/your-water/topics-facts/water-quality/"
+    "https://tmwa.com/your-water/topics-facts/water-quality/",
+    "https://onewaternevada.com/2026/09/24/1361/"
    ]
   },
   "local_knowledge": "Lake Tahoe snowmelt down the Truckee, no fluoride, wells for summer and drought. The next chapter is advanced purified water.",
   "open_questions": [
-   "Checker: confirm Advanced Purified Water status and first delivery date before final; if it is delivering, change planned to indirect or direct as the design requires.",
-   "Checker: confirm whether any production wells are filtered beyond disinfection and PCE treatment at five well sites."
+   "Final pass: confirm American Flat APWF first potable delivery date; reuse stays planned until purified water reaches the drinking supply, then indirect."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against TMWA 2026 water quality report (2025 data), treatment pages and 2025-2045 Water Resource Plan. Lake Tahoe GNIS pin added. Filtered corrected yes to partly (surface leg filtered, well leg disinfected and blended). Mt. Rose plant added to treatment step. Fluoride no confirmed by TMWA plain statement. Reuse planned confirmed: American Flat APWF under construction since 2026-08-31, indirect design, no potable delivery yet. Final blocker: none in this packet; Sun Valley waits on this packet reaching final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed on TMWA's water quality page ('We do not add fluoride'). Reuse planned: the American Flat purification facility is under construction and not delivering yet (checker's evidence). Filtered partly from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -53111,7 +53159,7 @@
   "at_the_tap": {
    "fluoride": "no",
    "potable_reuse": "planned",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "Truckee Meadows Water Authority: Coagulation and rapid mixing",
@@ -53122,11 +53170,11 @@
     "Truckee Meadows Water Authority: Soda ash pH adjustment",
     "Truckee Meadows Water Authority: Well disinfection and blending"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0000190",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -53161,10 +53209,11 @@
     "what_happens_here": "Finished Truckee River and well water arrives from the Truckee Meadows Water Authority seller packet.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -53173,10 +53222,11 @@
     "what_happens_here": "The district checks storage tanks daily, monitors levels and pumping with SCADA, and flushes and maintains its distribution system.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -53185,10 +53235,11 @@
     "what_happens_here": "Homes and businesses in Sun Valley, north of Reno.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -53230,24 +53281,22 @@
    ]
   },
   "local_knowledge": "Sun Valley drinks TMWA water: Lake Tahoe and Truckee River snowmelt, stored in district tanks above Reno.",
-  "open_questions": [
-   "Checker: confirm current tank count and combined storage; older district reports listed nine tanks holding 9.4 million gallons."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against Sun Valley 2026 CCR (2025 data): all water pre-treated by TMWA seller NV0000190, wholesale points at 5000 Sun Valley Blvd booster and Boundary Tank, 9 storage tanks holding 9.4 million gallons confirmed current, resolving the builder question. District CCR says TMWA wells supply about 25 percent; TMWA 2026 report says river more than 80 percent of annual demand, seller packet governs the mix. Local filtered n/a, fluoride no and reuse none stand; planned reuse is inherited from TMWA, not copied as local. Final blocker: seller NV0000190 not yet final.",
+   "claude_check": "Claude final pass: validator clean. Buys all its water from Truckee Meadows Water Authority (now final, no added fluoride).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "no",
    "potable_reuse": "planned",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "Sun Valley General Improvement District: Storage tank monitoring",
@@ -53261,15 +53310,15 @@
     "Truckee Meadows Water Authority: Soda ash pH adjustment",
     "Truckee Meadows Water Authority: Well disinfection and blending"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0000211",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "NV0000190",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -53293,10 +53342,11 @@
     "what_happens_here": "City water comes from wells pumping the underground aquifer called the Elko Segment of the Humboldt River Basin.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -53305,11 +53355,12 @@
     "what_happens_here": "Seventeen wells pump directly to the distribution system and tanks. The city reports no water treatment facilities and about 185 miles of distribution lines. No pins for wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf",
      "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -53318,10 +53369,11 @@
     "what_happens_here": "Wells pump to the distribution system and then to tanks, with one pumping station and a booster station coming online in city project records.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -53330,10 +53382,11 @@
     "what_happens_here": "Homes and businesses in Elko.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -53360,7 +53413,7 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "No fluoride addition found. The 2025 report lists fluoride at 0.225 ppm, non-detect to 0.225, far below fluoridated systems; the typical source column is boilerplate. Checker to confirm an explicit city statement.",
+   "notes": "No fluoride addition found. The 2025 report lists fluoride at 0.225 ppm, non-detect to 0.225, far below fluoridated systems; the typical source column is boilerplate. Checker to confirm an explicit city statement. Checker 2026-12-30: no explicit no-fluoride statement found in the 2025 CCR or city addendum; 2025 fluoride 0.225 ppm, not detected to 0.225, far below the 0.7 fluoridation target, and the city lists no water treatment facilities beyond well chlorination, so added stays no on that evidence.",
    "sources": [
     "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
    ]
@@ -53374,17 +53427,17 @@
   },
   "local_knowledge": "Seventeen wells into the Humboldt River Basin aquifer, chlorinated and pumped to tanks. No treatment plant, no river intake.",
   "open_questions": [
-   "Checker: confirm an explicit current city statement that no fluoride is added, and confirm well chlorination is the only treatment step."
+   "Final pass: explicit city statement on fluoride addition not found; added no rests on 0.225 ppm level and chlorination-only treatment in sources opened."
   ],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against Elko 2025 CCR and city system addendum: 17 wells in the Elko Segment Humboldt River Basin, no water treatment facilities, wells pump to distribution and tanks, chlorination only. Filtered no and reuse none stand. Fluoride no classified as above, explicit statement not found. Final blocker: none in this packet.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -53400,7 +53453,7 @@
    "from": [
     {
      "pwsid": "NV0000272",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -53424,11 +53477,12 @@
     "what_happens_here": "Nearly all Lake Mead water starts as Rocky Mountain snowmelt that flows down the Colorado River.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: no sourced public point for this step.",
     "sources": [
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
      "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -53437,24 +53491,26 @@
     "what_happens_here": "Snowmelt travels down the Colorado River through the Grand Canyon toward Lake Mead. Nevada draws its Colorado River allocation at Lake Mead.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: river reach, not a single public point.",
     "sources": [
      "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000",
      "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
     "kind": "lake",
     "name": "Lake Mead",
     "what_happens_here": "The reservoir behind Hoover Dam is the source of about 90 percent of Southern Nevada drinking water. The Las Vegas Wash also carries stormwater, urban runoff, shallow groundwater and highly treated wastewater into Las Vegas Bay, under 2 percent of lake inflow.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 36.17246,
+    "lon": -114.42987,
+    "coords_from": "USGS GNIS pin for Lake Mead reservoir via TopoQuest place names, checked 2026-12-30.",
     "sources": [
      "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html",
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
-    ]
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 4,
@@ -53463,11 +53519,12 @@
     "what_happens_here": "SNWA draws deep lake water through its intakes, including the third intake and low lake level pumping station built for falling lake levels. No pin: intake coordinates are not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: intake location not published here.",
     "sources": [
      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
      "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -53476,11 +53533,12 @@
     "what_happens_here": "Lake water is disinfected with ozone, flocculated, passed through multi-layer anthracite, silica and garnet filtration, then given chlorine for the trip to customers. Fluoride is added to the Lake Mead supply under state law.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped treatment plants in one step.",
     "sources": [
      "https://www.lvvwd.com/water-quality/testing-treatment/index.html",
      "https://www.lvvwd.com/water-quality/facts/index.html"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 6,
@@ -53489,11 +53547,12 @@
     "what_happens_here": "Treated water moves through the regional transmission system to member agency delivery points across the Las Vegas Valley, including a dedicated River Mountains feed to Henderson in state facility records.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en",
      "https://ndwis.ndep.nv.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=296083&tinwsys_st_code=NV&tinwsf_is_number=1217738&tinwsf_st_code=NV&wsf_id=PF37&wsf_name=RIVER%20MOUNTAINS%202530A"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 7,
@@ -53502,11 +53561,12 @@
     "what_happens_here": "SNWA is the wholesale provider, not the retail water provider. Las Vegas Valley Water District, North Las Vegas, Henderson, Boulder City, Big Bend and Nellis Air Force Base distribute the water through their own systems.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.snwa.com/water-quality/reports/index.html",
      "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -53560,19 +53620,16 @@
    ]
   },
   "local_knowledge": "The wholesale heart of Las Vegas water: Rocky Mountain snow, Lake Mead, two ozone plants, then each city runs its own taps. Indoor water makes the loop back through the Wash.",
-  "open_questions": [
-   "Checker: confirm the current EPA SDWIS population for NV0000289 and whether Claude wants the wholesale population note worded differently.",
-   "Checker: pin Lake Mead and the two treatment plants from GNIS or published coordinates; intakes stay unpinned."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Identity NV0000289 Southern Nevada Water System confirmed in state NDWIS record (NTNC, Clark County, surface water, active). Population 200 is the EPA wholesale count; retail customers are counted in buyer packets. Lake Mead GNIS pin added; intakes and the two grouped treatment plants stay unpinned. Fluoride yes and filtered yes verified against LVVWD 2026 water quality report (2025 data), Henderson 2026 report (2025 data) and Nellis CY2025 CCR: ozone, filtration, chlorine, fluoride added to about 0.7 mg/L. Reuse indirect stands: return flow credits through Las Vegas Wash to Lake Mead per SNWA 2026 Water Resource Plan chapter 3, a permitted return flow project, not mere de facto upstream discharge. Final blocker: none in this packet; buyers wait on this packet reaching final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed on SNWA's water quality FAQ (adds about 0.4 mg/L to reach 0.7, under 1999 and 2000 state and county mandates). Reuse indirect: treated wastewater returned to Lake Mead through the Las Vegas Wash for return-flow credits, a permitted return flow under DECISIONS.md (checker's evidence for the credits). Filtered yes (Alfred Merritt Smith and River Mountains plants).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -53608,11 +53665,11 @@
     "Southern Nevada Water System (Southern Nevada Water Authority): Chlorine disinfection",
     "Southern Nevada Water System (Southern Nevada Water Authority): Fluoridation of the Lake Mead supply"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0000289",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -53647,10 +53704,11 @@
     "what_happens_here": "Base well water originates from the Las Vegas Valley aquifer.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: aquifer area, not a single public point.",
     "sources": [
      "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 2,
@@ -53659,10 +53717,11 @@
     "what_happens_here": "Two base wells supply about 5 percent of drinking water and are chlorinated by the 99th Civil Engineer Squadron before mixing with SNWA water. No pins for wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: individual well locations are not published here.",
     "sources": [
      "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 3,
@@ -53671,10 +53730,11 @@
     "what_happens_here": "About 95 percent arrives as treated Lake Mead water from the Southern Nevada Water System seller packet.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: pipeline route, not a single public point.",
     "sources": [
      "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 4,
@@ -53683,10 +53743,11 @@
     "what_happens_here": "SNWA water and chlorinated well water mix in base reservoirs and distribution, with additional chlorination during distribution.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped tanks and distribution network.",
     "sources": [
      "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-    ]
+    ],
+    "coords_quality": ""
    },
    {
     "step": 5,
@@ -53695,10 +53756,11 @@
     "what_happens_here": "Homes, workplaces and facilities on Nellis Air Force Base.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: service area, not a single public point.",
     "sources": [
      "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-    ]
+    ],
+    "coords_quality": ""
    }
   ],
   "backup_sources": [
@@ -53737,18 +53799,16 @@
    ]
   },
   "local_knowledge": "A military glass of Lake Mead water, topped up with two base wells and extra chlorine in distribution.",
-  "open_questions": [
-   "Checker: confirm the 2025 TTHM violation and copper or lead exceedances do not change source, treatment or seller facts in this packet."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder NV",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker NV 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 against Nellis CY2025 CCR dated 2026-06-15: about 95 percent SNWA Colorado River water, about 5 percent two Air Force wells chlorinated by 99th CES, share_percent 95 published and kept. Builder question resolved: 2025 TTHM violation 2026-143114 and copper action level exceedance do not change source, treatment or seller facts. Fluoride no local stands: state law fluoridation applies to SNWA supply, not base wells; finished water about 0.70 mg/L. Final blocker: seller NV0000289 not yet final.",
+   "claude_check": "Claude final pass: validator clean. Buys about 95 percent of its water from Southern Nevada Water System (now final) and adds none itself (checker's evidence).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -53765,15 +53825,15 @@
     "Southern Nevada Water System (Southern Nevada Water Authority): Chlorine disinfection",
     "Southern Nevada Water System (Southern Nevada Water Authority): Fluoridation of the Lake Mead supply"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NV0003028",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "NV0000289",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
