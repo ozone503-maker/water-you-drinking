@@ -1,0 +1,127 @@
+{
+  "pwsid": "NJ0327001",
+  "system_name": "NJ American Water - Western",
+  "state": "NJ",
+  "city_or_area": "Burlington and Camden county communities along the Delaware River",
+  "population_served": 274291,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.amwater.com/njaw",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Delaware River",
+      "what_happens_here": "One surface water intake draws Delaware River water for treatment at the Delaware River Regional Water Treatment Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf",
+        "https://amwater.com/ccr/delaware.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Potomac-Raritan-Magothy, Mount Laurel-Wenonah and Englishtown aquifers",
+      "what_happens_here": "Groundwater comes from the upper, middle and lower Potomac-Raritan-Magothy aquifer system, the Mount Laurel-Wenonah aquifer and the Englishtown aquifer system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Western system wells",
+      "what_happens_here": "42 active wells, including 5 seasonal wells, supply groundwater areas.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Delaware River Regional Water Treatment Plant and well treatment",
+      "what_happens_here": "Surface water is treated at the Delaware River plant; groundwater and surface supplies are disinfected with chlorine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://amwater.com/ccr/delaware.pdf",
+        "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Western system taps",
+      "what_happens_here": "Blended Delaware River and well water serves Burlington and Camden county communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Seasonal wells",
+      "when_used": "Five of the 42 active wells are seasonal, brought on for higher demand periods.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface water treatment and filtration at the Delaware River plant",
+      "Chlorine disinfection of groundwater and surface supplies"
+    ],
+    "filtered": "yes",
+    "notes": "The Delaware River Regional plant treats the surface supply; all supplies are chlorine disinfected. Checker to confirm detailed plant steps from the full report.",
+    "sources": [
+      "https://amwater.com/ccr/delaware.pdf",
+      "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The report describes naturally occurring fluoride in the groundwater, with no fluoride addition described for the Western system.",
+    "sources": [
+      "https://amwater.com/ccr/delaware.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "sources": [
+      "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf",
+      "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
+    ]
+  },
+  "local_knowledge": "Delaware River water blended with coastal plain aquifer wells, chlorine disinfected, no fluoride added.",
+  "open_questions": [
+    "An older typical quality sheet mentions purchased Maple Shade groundwater; the 2024 report does not, so no seller is recorded pending checker confirmation.",
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder NJ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

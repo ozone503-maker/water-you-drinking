@@ -1,0 +1,117 @@
+{
+  "pwsid": "NJ0514001",
+  "system_name": "Wildwood City Water Department",
+  "state": "NJ",
+  "city_or_area": "Wildwood, North Wildwood, West Wildwood and Wildwood Crest",
+  "population_served": 218472,
+  "population_note": "EPA master list count retained exactly as listed; master list flags it as likely a summer peak for a shore town, far above year-round island population.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://wildwoodnj.gov",
+  "special": "seasonal_population",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Holly Beach, Estuarine, Cohansey and Kirkwood aquifers",
+      "what_happens_here": "Wells draw from these shallow to confined Cape May coastal plain aquifers, where saltwater intrusion is a long-standing constraint.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+        "http://www.state.nj.us/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Rio Grande pumping station wells, Middle Township",
+      "what_happens_here": "Seventeen wells at the Rio Grande pumping station on Route 47 on the mainland supply the barrier island Wildwoods.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+        "http://www.state.nj.us/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Mainland to barrier island transmission",
+      "what_happens_here": "Pumped well water travels from Rio Grande to the Wildwoods distribution system; seven point of entry locations are monitored.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Wildwoods taps",
+      "what_happens_here": "Groundwater serves the four Wildwood municipalities, with demand swelling in the summer season.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+        "http://www.state.nj.us/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Multiple aquifer well sources",
+      "when_used": "Wells across four aquifers give the utility source flexibility; no purchased backup supply was found in the report checked.",
+      "sources": [
+        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "The 2023 report checked names the well sources but does not describe a filtration process; EPA disinfectant records list chlorine. Filtered is unknown pending a utility treatment description.",
+    "sources": [
+      "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+      "https://checktapwater.com/zip/08242"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "The 2023 report checked does not state whether fluoride is added, and Wildwood does not appear among the fluoride-adjusted systems summarized from NJDEP's list. Unknown pending utility confirmation.",
+    "sources": [
+      "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+      "https://www.nj.gov/dep/watersupply/pdf/fluoride_pws.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "sources": [
+      "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+      "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
+    ]
+  },
+  "local_knowledge": "The Wildwoods drink mainland well water pumped from Rio Grande, a summer-peak system where the EPA population is many times the winter town.",
+  "open_questions": [
+    "Fluoride addition and any filtration beyond disinfection are unknown from the 2023 report checked; checker to pull the latest Wildwood CCR and treatment description.",
+    "Latest CCR located was reporting year 2023; checker to replace with the current report.",
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder NJ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
