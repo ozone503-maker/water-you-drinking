@@ -135,5 +135,8 @@ p = packet("ZZ0000034", fl="partly"); w = world(p)
 check("local fluoride partly is allowed", "bad_enum" in codes(p, w), False)
 check("own water partly fluoridated shows partly at the tap", wyd.effective("ZZ0000034", w)["fluoride"], "partly")
 
+p = packet("ZZ0000035", filt="unknown"); w = world(p)
+check("unknown filtered blocks final", "filtered_unknown" in codes(p, w), True)
+
 print(f"\n{fails} failed")
 sys.exit(1 if fails else 0)
