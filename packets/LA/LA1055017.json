@@ -20,7 +20,8 @@
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+        "https://lus.org/water/"
       ]
     },
     {
@@ -33,20 +34,22 @@
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+        "https://lus.org/water/"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "LUS north and south water treatment plants",
-      "what_happens_here": "Three stage process: softening, filtering and disinfecting with chlorine before distribution.",
+      "what_happens_here": "Three stage process in LUS 2025 report search-indexed text: softening, filtering and disinfecting with chlorine. LUS water page says four water production facilities and 24 MGD average, which needs reconciliation with north and south plant naming.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+        "https://lus.org/water/"
       ]
     },
     {
@@ -60,7 +63,8 @@
       "sources": [
         "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
         "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
-        "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/"
+        "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/",
+        "https://lus.org/water/"
       ]
     }
   ],
@@ -81,15 +85,16 @@
       "Chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "What this system itself does, per sources cited.",
+    "notes": "Softening, filtering and chlorine disinfection from LUS 2025 report search-indexed text; chlorine highest RAA 1.55 ppm range 0.76 to 2.17. Exact LUS PDF was not opened in this checker session, see checker notes.",
     "sources": [
       "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+      "https://lus.org/water/"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "LUS does not add fluoride, per its director and CDC non-adjusted status; about 0.2 ppm naturally occurring fluoride is reported.",
+    "notes": "LUS does not add fluoride, per LUS director quoted in opened article, with minute naturally occurring fluoride and wholesale buyers Youngsville, Broussard, Scott, Water District North, Water District South and Milton also not adding. LUS and LDH 2025 report search-indexed text reports source fluoride about 0.2 ppm.",
     "sources": [
       "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
       "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
@@ -98,22 +103,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in this system's own supply found in utility, state CCR, or EPA sources read. Upstream wastewater discharge into a river source is not counted as a reuse project.",
+    "notes": "Groundwater system. No deliberate potable reuse project found in LUS water page, director article, or search-indexed LUS and LDH 2025 report text read.",
     "sources": [
       "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+      "https://lus.org/water/"
     ]
   },
   "local_knowledge": "Lafayette drinks Chicot Aquifer groundwater, softened and filtered at two city plants, with no fluoride added.",
   "open_questions": [
-    "Coordinates left null. Checker confirm wholesale customer list current."
+    "BLOCKED for checked: exact official LUS 2025 Water Quality Report PDF and LDH 2025 CCR docx links in this packet were attempted once, hit browser rate limit, and were not repeated under session instruction. Search-indexed official text was read and LUS water page plus director article were opened, but checker gate requires opening every source link. Claude or a later checker must open those two exact links before marking checked.",
+    "Reconcile LUS water page four water production facilities with north and south plant and well-field naming in CCR search-indexed text. Coordinates left null."
   ],
   "review": {
     "built_by": "Muse builder LA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker LA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "BLOCKED, stays built 2026-12-30. Identity, EPA population 169389 and groundwater type match master list. Facts appear consistent: Chicot Aquifer, softening filtering chlorine, filtered yes, fluoride no by LUS director sentence and about 0.2 ppm natural source fluoride in search-indexed 2025 reports, reuse none, wholesale list in director article. Not marked checked because exact LUS 2025 PDF and LDH 2025 CCR links were rate-limited on first attempt and not repeated, so every-link-opened gate is not met. Opened LUS water page and fluoride director article instead. Claude should open the two exact report links, reconcile four production facilities versus north/south plants, then mark checked if confirmed.",
     "claude_check": "",
     "claude_checked_on": "",
     "status": "built"

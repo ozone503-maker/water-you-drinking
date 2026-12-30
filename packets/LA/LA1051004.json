@@ -8,128 +8,133 @@
   "epa_source_type": "Surface water",
   "utility_website": "https://www.jeffparish.gov",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "LA1057001",
+      "name": "Lafourche Water District 1",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Emergency only for Grand Isle. Parish president 2023 briefing: Grand Isle is serviced by the West Bank line 32 miles down, and Jefferson has an emergency line to Lafourche Parish established after Ida to partner in serving Grand Isle. Feb 2025 council transcript: backup system, we can buy water from Lafourche Parish for Grand Isle. No normal share percent published; emergency share excluded from normal at-tap answer.",
+      "sources": [
+        "https://jeffersonparishla.new.swagit.com/videos/276756/download_section",
+        "https://jeffersonparishla.new.swagit.com/videos/336004?ts=4824"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
       "kind": "river",
       "name": "Mississippi River",
-      "what_happens_here": "Surface water source, with surface water raw intake and an upstream intake listed in the state CCR.",
+      "what_happens_here": "Surface water source for West Jefferson Parish.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004",
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2022/Jefferson/LA1051004.docx"
+        "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF"
       ]
     },
     {
       "step": 2,
       "kind": "intake",
-      "name": "West Jefferson river intakes",
-      "what_happens_here": "Two Mississippi River intakes give intake redundancy; pins not recorded.",
+      "name": "West Jefferson river intake",
+      "what_happens_here": "Raw Mississippi River intake for the West Bank plant; pin not recorded. Builder second upstream intake claim was removed because its EPA and 2022 CCR links were not opened.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004"
+        "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "West Jefferson surface water treatment plant",
-      "what_happens_here": "Coagulation, powdered activated carbon, filtration, chloramine disinfection, fluoridation and polyphosphate corrosion control in the EPA treatment record.",
+      "what_happens_here": "Parish 2025 report treatment: coagulant and polymer mixing, settling and sediment removal, chlorine, filtration through fine coal and silicate sand, chlorine again plus ammonia for chloramines, fluoride added, corrosion inhibitor, reservoirs and towers.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004"
+        "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF"
       ]
     },
     {
       "step": 4,
       "kind": "pipeline",
-      "name": "Grand Isle booster supply",
-      "what_happens_here": "Finished water is boosted toward Grand Isle through the Grand Isle East booster station in the EPA facility record.",
+      "name": "Grand Isle supply pipeline branch",
+      "what_happens_here": "Finished West Bank water is sent through a pipeline about 32 miles to Grand Isle. This is a branch to Grand Isle, not the route for all West Jefferson water. Emergency line to Lafourche can back up Grand Isle supply.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004"
+        "https://jeffersonparishla.new.swagit.com/videos/276756/download_section",
+        "https://jeffersonparishla.new.swagit.com/videos/336004?ts=4824"
       ]
     },
     {
       "step": 5,
       "kind": "service_area",
       "name": "West Jefferson Parish taps",
-      "what_happens_here": "West bank Jefferson Parish including the Grand Isle direction.",
+      "what_happens_here": "West bank Jefferson Parish including Grand Isle at the end of the supply line.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004"
+        "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF",
+        "https://jeffersonparishla.new.swagit.com/videos/276756/download_section"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Upstream second intake",
-      "when_used": "A second upstream Mississippi River intake backs up the main raw water intake.",
+      "name": "Emergency Lafourche line for Grand Isle",
+      "when_used": "Emergency backup purchase from Lafourche Parish for Grand Isle when the West Bank line supply is lost, established after Ida and described as a backup system in 2025 council transcript. Recorded as emergency seller, not normal blend.",
       "sources": [
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2022/Jefferson/LA1051004.docx"
+        "https://jeffersonparishla.new.swagit.com/videos/276756/download_section",
+        "https://jeffersonparishla.new.swagit.com/videos/336004?ts=4824"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation",
-      "Powdered activated carbon taste and odor control",
-      "Filtration",
-      "Chloramine disinfection",
-      "Polyphosphate corrosion control"
+      "Coagulant and polymer mixing",
+      "Settling and sediment removal",
+      "Chlorine disinfection",
+      "Filtration through fine coal and silicate sand",
+      "Chlorine plus ammonia for chloramine residual",
+      "Corrosion inhibitor"
     ],
     "filtered": "yes",
-    "notes": "What this system itself does, per sources cited.",
+    "notes": "Parish 2025 report process for East and West Jefferson. Builder powdered activated carbon and polyphosphate specifics were removed because the EPA record link was not opened and parish 2025 report says corrosion inhibitor generically. Filtered yes.",
     "sources": [
-      "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004"
+      "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "EPA treatment record lists fluoridation and the parish supplements river fluoride to 0.7 ppm; 2024 fluoride about 0.65 ppm.",
+    "notes": "Parish 2025 report states fluoride is added to prevent tooth decay for Jefferson Parish systems. Builder low 2022 value question is superseded by 2025 parish report; exact West 2025 fluoride table value was not quoted here.",
     "sources": [
-      "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004"
+      "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in this system's own supply found in utility, state CCR, or EPA sources read. Upstream wastewater discharge into a river source is not counted as a reuse project.",
+    "notes": "No deliberate potable reuse project found in parish report or transcripts read. Upstream Mississippi wastewater discharge is de facto only, not indirect reuse. Emergency Lafourche water is purchased finished water, not reuse.",
     "sources": [
-      "https://www.jeffparish.gov/DocumentCenter/View/3237/2024-Consumer-Confidence-Report-PDF",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:LA1051004",
-      "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2022/Jefferson/LA1051004.docx"
+      "https://www.jeffparish.gov/DocumentCenter/View/4348/2025-Consumer-Confidence-Report-PDF",
+      "https://jeffersonparishla.new.swagit.com/videos/276756/download_section"
     ]
   },
-  "local_knowledge": "West bank Jefferson Parish treats Mississippi River water and boosts finished water all the way toward Grand Isle.",
-  "open_questions": [
-    "2022 state CCR fluoride value was low; checker confirm current feed with 2024 parish report. Coordinates left null."
-  ],
+  "local_knowledge": "West bank Jefferson Parish treats Mississippi River water and sends finished water about 32 miles to Grand Isle, with an emergency Lafourche backup line for Grand Isle.",
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder LA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker LA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 140264 and surface-water type match master list. Replaced unopened 2024 parish, EPA SDWIS and 2022 CCR citations with opened parish 2025 report and parish transcripts. Seller correction: added Lafourche LA1057001 emergency only for Grand Isle, share percent null unpublished. Chain fixed so Grand Isle pipeline is a branch. Removed unverified second intake, powdered activated carbon and polyphosphate specifics. Filtered yes, fluoride yes by parish added sentence. Reuse none de facto. Coordinates null. Emergency seller does not block final as a normal seller.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
