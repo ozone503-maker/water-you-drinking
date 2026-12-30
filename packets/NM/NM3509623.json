@@ -14,7 +14,7 @@
       "name": "Albuquerque Water System",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Rio Rancho occasionally purchases water from Albuquerque to augment supply during system maintenance, per its 2025 Consumer Confidence Report.",
+      "notes": "Rio Rancho occasionally purchases water from Albuquerque to augment supply during system maintenance, per its 2025 Consumer Confidence Report. Checker: emergency purchase confirmed; 2025 CCR reports about 2 million gallons per day purchased from ABCWUA for about a month May to June 2025, so emergency backup, not normal blend.",
       "sources": [
         "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475"
       ]
@@ -28,11 +28,12 @@
       "what_happens_here": "Rio Rancho drinking water comes entirely from the Santa Fe Group Aquifer, in volcanic rocks that carry naturally occurring arsenic.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475",
         "https://rrnm.gov/5097/Our-Water-Supply"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -41,11 +42,12 @@
       "what_happens_here": "City operates 11 to 15 wells, many over 1,000 feet deep, pumping groundwater to treatment and distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin: intake or well location not published by the utility.",
       "sources": [
         "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475",
         "https://rrnm.gov/5097/Our-Water-Supply"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
@@ -54,11 +56,12 @@
       "what_happens_here": "Water is disinfected with chlorine and treated to remove naturally occurring arsenic at well sites before distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475",
         "https://rrnm.gov/5097/Our-Water-Supply"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -67,10 +70,11 @@
       "what_happens_here": "Treated water is stored in city storage tanks (19 tanks per the city water supply page).",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://rrnm.gov/5097/Our-Water-Supply"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 5,
@@ -79,10 +83,11 @@
       "what_happens_here": "Homes and businesses in Rio Rancho.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
@@ -106,8 +111,8 @@
       "Chlorine disinfection",
       "Arsenic removal at well treatment facilities"
     ],
-    "filtered": "yes",
-    "notes": "Arsenic treatment facilities filter or adsorb arsenic at wells; the CCR describes treatment as disinfection, with arsenic removal detailed on the city supply page.",
+    "filtered": "partly",
+    "notes": "2025 CCR describes treatment by disinfection with chlorine; city supply page says wells are treated including arsenic removal. Arsenic treatment at well facilities means some own water passes arsenic treatment media or filtration and some is disinfection only, so filtered is partly, not yes for every glass. Arsenic treatment facilities filter or adsorb arsenic at wells; the CCR describes treatment as disinfection, with arsenic removal detailed on the city supply page.",
     "sources": [
       "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475",
       "https://rrnm.gov/5097/Our-Water-Supply"
@@ -115,7 +120,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride addition step is listed; treatment is disinfection plus arsenic removal, and fluoride present is from the aquifer rocks. Checker to confirm against the CCR table.",
+    "notes": "No fluoride addition step in 2025 CCR treatment description, which is disinfection, or city supply page arsenic removal; fluoride present is natural aquifer fluoride. CCR year 2025.",
     "sources": [
       "https://rrnm.gov/ArchiveCenter/ViewFile/Item/4475"
     ]
@@ -130,17 +135,16 @@
   },
   "local_knowledge": "Deep desert wells, arsenic in the volcanic rock, and the state's first recycled water aquifer injection.",
   "open_questions": [
-    "EPA master list says surface water but the city CCR says entirely Santa Fe Group Aquifer groundwater; checker to note the EPA coding mismatch.",
-    "Confirm well and tank counts, CCR says 11 wells, supply page says 15 wells and 19 tanks."
+    "Final blocker: emergency seller NM3510701 not final yet."
   ],
   "review": {
     "built_by": "Muse builder NM",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NM 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Identity verified; EPA Surface water label kept from master list, city 2025 CCR says drinking water entirely Santa Fe Group Aquifer groundwater with occasional Albuquerque purchase, which explains purchased surface coding. CCR year 2025. Well counts classified: 2025 CCR 11 operating wells, current city supply page 15 wells and 19 tanks, dated source difference. Filtered changed yes to partly. Fluoride no, no addition step. Reuse indirect confirmed: Rio Rancho Pure injects highly treated recycled water into the aquifer since 2017. Seller NM3510701 emergency confirmed with May to June 2025 purchase. Final blocker: seller not final yet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

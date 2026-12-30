@@ -17,10 +17,11 @@
       "what_happens_here": "All water for EPCOR's Clovis district currently comes from the Ogallala Aquifer, on its southwestern receding edge; saturated thickness has been declining for decades.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://docslib.org/download/12437175/planning-for-clovis-water-future"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -29,11 +30,12 @@
       "what_happens_here": "About 80 active wells across southern Curry County and northern Roosevelt County, owned and leased, pumping to entry points in the distribution system.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin: intake or well location not published by the utility.",
       "sources": [
         "https://docslib.org/download/12437175/planning-for-clovis-water-future",
         "https://www.env.nm.gov/wp-content/uploads/2020/02/2020-02-10-Clovis-PR-final.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
@@ -42,10 +44,11 @@
       "what_happens_here": "Groundwater is disinfected with chlorine before distribution; affected PFAS wells were taken out of service in 2020.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://www.env.nm.gov/wp-content/uploads/2020/02/2020-02-10-Clovis-PR-final.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -54,10 +57,11 @@
       "what_happens_here": "Entry point tanks and booster pump stations move water through the Clovis district.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://docslib.org/download/12437175/planning-for-clovis-water-future"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 5,
@@ -66,16 +70,17 @@
       "what_happens_here": "About 16,000 service connections in a 21 square mile district.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://docslib.org/download/12437175/planning-for-clovis-water-future"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
     {
       "name": "Eastern New Mexico Rural Water System (Ute Reservoir pipeline)",
-      "when_used": "Planned future surface supply for eastern New Mexico communities including Clovis; not the current source. Checker to confirm status.",
+      "when_used": "Planned future surface supply for eastern New Mexico communities including Clovis; not the current source. Checker: Ute Reservoir pipeline is planned future supply, not a current backup source.",
       "sources": [
         "https://docslib.org/download/12437175/planning-for-clovis-water-future"
       ]
@@ -86,15 +91,14 @@
       "Chlorine disinfection"
     ],
     "filtered": "no",
-    "notes": "Well water is chlorinated at entry points, not filtered, per EPCOR planning and state PFAS notices.",
+    "notes": "New Mexico Drinking Water Watch treatment plant record for NM3527305 lists disinfection by gaseous chlorination, post, with no filtration unit. Filtered no. NMED 2020 PFAS release supports affected wells out of service only, not treatment, and was removed as a treatment source. Well water is chlorinated at entry points, not filtered, per EPCOR planning and state PFAS notices.",
     "sources": [
-      "https://docslib.org/download/12437175/planning-for-clovis-water-future",
-      "https://www.env.nm.gov/wp-content/uploads/2020/02/2020-02-10-Clovis-PR-final.pdf"
+      "https://dww.water.env.nm.gov/JSP/WaterSystemFacility.jsp?tinwsys_is_number=1114&tinwsys_st_code=NM&tinwsf_is_number=13836&tinwsf_st_code=NM"
     ]
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "No explicit fluoride addition statement found in EPCOR Clovis planning documents or state notices searched; checker to read the current EPCOR CCR.",
+    "notes": "No EPCOR Clovis CCR text was found in QC searches of EPCOR and state sources, and no official fluoride addition statement was found. Fluoride stays unknown. No explicit fluoride addition statement found in EPCOR Clovis planning documents or state notices searched.",
     "sources": [
       "https://docslib.org/download/12437175/planning-for-clovis-water-future"
     ]
@@ -108,17 +112,17 @@
   },
   "local_knowledge": "High Plains city mining the thinning edge of the Ogallala, well field spreading as levels fall.",
   "open_questions": [
-    "Find the current EPCOR Clovis CCR for fluoride and treatment wording.",
-    "Confirm Ute Reservoir pipeline status for Clovis."
+    "Final blocker: fluoride addition unknown; EPCOR Clovis CCR or official statement needed.",
+    "Chain facts rely on docslib mirror of EPCOR plan; official EPCOR PDF still to source."
   ],
   "review": {
     "built_by": "Muse builder NM",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NM 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Identity verified NM3527305 groundwater. Treatment source fixed to NM Drinking Water Watch gaseous chlorination record; filtered no. Fluoride unknown retained, no EPCOR Clovis CCR found in QC, final blocker. Reuse none, Ogallala only today, Ute Reservoir is future surface supply not reuse and not current backup. Chain source is an EPCOR 40-year plan mirror on docslib, kept only because no official EPCOR PDF was found; flagged weak. No seller.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
