@@ -26,20 +26,21 @@
       "step": 2,
       "kind": "well_field",
       "name": "Belgrade municipal wells",
-      "what_happens_here": "Seven wells in the 2024 source list: Broadway, Lewis and Clark, Stiles, Shop, Yukon Lane, Airport, and Well 7, serving three pressure zones.",
+      "what_happens_here": "Eight wells in the 2025 source list: Broadway, Lewis and Clark, Stiles, Shop, Yukon Lane, Airport, Well 7, and Well 8, serving three pressure zones. Well 9 was being brought online in 2026 and Well 8 failed in June 2026, so the operating count moves with repairs.",
       "lat": null,
       "lon": null,
       "coords_from": "Wells, no pins.",
       "sources": [
         "https://www.belgrademt.gov/DocumentCenter/View/2678",
-        "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
+        "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report",
+        "https://www.belgrademt.gov/AgendaCenter/ViewFile/Minutes/_06012026-468"
       ]
     },
     {
       "step": 3,
       "kind": "storage",
       "name": "Elevated storage tanks",
-      "what_happens_here": "Two elevated tanks of 0.5 million gallons each in the central pressure zone, 1.0 million gallons total, with a larger tank and new well in planning in 2025.",
+      "what_happens_here": "Two elevated tanks of 0.5 million gallons each in the central pressure zone, 1.0 million gallons total. A larger storage expansion was still in design and planning in 2026, not shown in service.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
@@ -63,10 +64,11 @@
   ],
   "backup_sources": [
     {
-      "name": "Seven wells across three pressure zones",
-      "when_used": "Multiple wells and two storage tanks give redundancy. Two additional wells were under construction in January 2025 city material.",
+      "name": "Multiple wells across three pressure zones",
+      "when_used": "Multiple wells and two storage tanks give redundancy, exercised in June 2026 when Well 8 failed, Well 5 dropped below its pump, and Well 3 failed, with Well 9 helping cover lost volume.",
       "sources": [
-        "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId"
+        "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId",
+        "https://www.belgrademt.gov/AgendaCenter/ViewFile/Minutes/_06012026-468"
       ]
     }
   ],
@@ -75,7 +77,7 @@
       "No treatment. The city states its water system is currently untreated."
     ],
     "filtered": "no",
-    "notes": "Groundwater with no disinfection or filtration described. City engineering material in 2025 says the system is currently untreated.",
+    "notes": "Groundwater with no disinfection or filtration described. City engineering material in 2025 says the system is currently untreated. Checker update 2026-12-30: 2025 CCR lists no disinfectant result and June 2026 well failure reporting describes well sand filtration equipment only, no city disinfection or filtration plant added. Filtered stays no.",
     "sources": [
       "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId",
       "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
@@ -83,33 +85,32 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Belgrade is listed as non-fluoridated, CCR fluoride is about 0.10 ppm, and the untreated system adds nothing.",
+    "notes": "Belgrade is listed as non-fluoridated, CCR fluoride is about 0.10 ppm, and the untreated system adds nothing. Checker update 2026-12-30: FluorideAlert source removed. No utility does-not-add sentence was found; no rests on the city untreated statement plus 2025 CCR fluoride highest 0.10 ppm, range ND to 0.10.",
     "sources": [
-      "https://fluoridealert.org/researchers/states/montana/",
       "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report",
       "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are groundwater wells. No potable reuse source is listed.",
+    "notes": "Sources listed are groundwater wells. No potable reuse source is listed. Checker update 2026-12-30: Groundwater wells only, no planned potable reuse project listed, reuse none.",
     "sources": [
       "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
     ]
   },
   "local_knowledge": "Belgrade is the plainest glass in the set: Gallatin Valley groundwater, untreated, straight from city wells through storage tanks.",
   "open_questions": [
-    "Confirm whether the two wells under construction in 2025 and the planned 3.0 million gallon tank have entered service.",
-    "Confirm no disinfection has been added since the January 2025 city statement that the system is untreated."
+    "Future status only: confirm Well 8 replacement, Well 9 commissioning, and larger storage tank entry into service in later reporting. Not a checked or final blocker.",
+    "Coordinates intentionally null: no unpublished well pins. Optional public storage pin only from a published or GNIS source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 10460, groundwater source, chain, storage, untreated treatment, fluoride no, reuse none. CCR year used: 2025 data. Fixed well count from seven to eight per 2025 CCR, added Well 9 and June 2026 Well 8, Well 5, and Well 3 failures to chain and backup, removed FluorideAlert source. No seller, no share, no loop. Coordinates left null, no well pins, null does not block final. Remaining final blockers: none known; seller not applicable. Open items are future status only.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

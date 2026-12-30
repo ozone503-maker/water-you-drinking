@@ -4,7 +4,7 @@
   "state": "MT",
   "city_or_area": "Kalispell",
   "population_served": 25000,
-  "population_note": "EPA master list number kept as population_served.",
+  "population_note": "EPA master list number 25000 kept as population_served. City planning material describes about 30,000 people served, recorded here only as a differing count.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.kalispell.com",
   "special": "",
@@ -26,12 +26,14 @@
       "step": 2,
       "kind": "well_field",
       "name": "Kalispell municipal wells",
-      "what_happens_here": "Twelve groundwater wells were used in 2025, including Grandview, Depot, Armory, Buffalo Hill, North Main, Section 36, Silverbrook, Westview, 4 Mile, and Old School wells. Water is chlorinated at each source.",
+      "what_happens_here": "Twelve groundwater sources were utilized in 2025: Grandview 1 and 2, Depot, Armory, Buffalo Hill, North Main, Section 36, Silverbrook, Westview, 4 Mile, and Old School 1 and 2. Water is chlorinated at each source. Grandview water also passes ion exchange PFAS treatment put into service September 25, 2024.",
       "lat": null,
       "lon": null,
       "coords_from": "Wells, no pins.",
       "sources": [
-        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF",
+        "https://www.kalispell.com/DocumentCenter/View/7838/July-2025-PFAS-Sampling-Results-PDF?bidId=",
+        "https://www.kalispell.com/850/Consumer-Drinking-Water-Notice---Emergin"
       ]
     },
     {
@@ -63,8 +65,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Multiple wells and storage reservoirs",
-      "when_used": "Thirteen municipal wells and a spring in city planning material, twelve wells used in 2025, plus four storage reservoirs give redundancy across two pressure zones.",
+      "name": "Multiple wells, storage, and emergency spring",
+      "when_used": "Twelve wells utilized in 2025, four finished storage reservoirs, and two pressure zones give redundancy. Planning inventory also lists Tower Well and Noffsinger Spring, with Noffsinger emergency only and neither in the 2025 utilized list.",
       "sources": [
         "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL",
         "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
@@ -73,43 +75,44 @@
   ],
   "treatment_local": {
     "steps": [
-      "Chlorination at each well source"
+      "Chlorination at each well source",
+      "Grandview Wells: ion exchange PFAS filter media treatment since September 25, 2024"
     ],
-    "filtered": "no",
-    "notes": "Groundwater wells with chlorination at each source before storage and distribution. No filtration plant is described.",
+    "filtered": "partly",
+    "notes": "Groundwater wells with chlorination at each source before storage and distribution. No filtration plant is described. Checker update 2026-12-30: Filtered changed from no to partly. Grandview leg has ion exchange PFAS treatment with filter media since September 25, 2024; other wells are chlorination only. This media treatment call is flagged for Claude at final.",
     "sources": [
       "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF",
-      "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL"
+      "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL",
+      "https://www.kalispell.com/DocumentCenter/View/7838/July-2025-PFAS-Sampling-Results-PDF?bidId=",
+      "https://www.kalispell.com/850/Consumer-Drinking-Water-Notice---Emergin"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Kalispell voters rejected fluoridation on November 5, 2002, the city is listed as non-fluoridated, and CCR fluoride is about 0.2 ppm naturally occurring.",
+    "notes": "Kalispell voters rejected fluoridation on November 5, 2002, the city is listed as non-fluoridated, and CCR fluoride is about 0.2 ppm naturally occurring. Checker update 2026-12-30: FluorideAlert source removed and level corrected. No utility does-not-add sentence was found; no rests on no fluoride step in source treatment descriptions and 2025 CCR fluoride highest 0.13 ppm, range 0.08 to 0.13.",
     "sources": [
-      "https://fluoridealert.org/researchers/states/montana/",
       "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are groundwater wells. No potable reuse source is listed.",
+    "notes": "Sources listed are groundwater wells. No potable reuse source is listed. Checker update 2026-12-30: Groundwater wells and emergency spring only, no planned potable reuse project listed, reuse none.",
     "sources": [
       "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
     ]
   },
   "local_knowledge": "Kalispell sits near Flathead Lake but drinks groundwater from wells under the city, chlorinated at the wellhead.",
   "open_questions": [
-    "Reconcile well count: 12 wells used in the 2025 CCR versus 13 wells and one spring, Noffsinger Spring, in city planning material. Confirm if the spring is still a source.",
-    "Pin public storage reservoirs from published or GNIS coordinates."
+    "Coordinates intentionally null: no well pins. Optional public storage pin only from a published or GNIS source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 25000 kept with about 30,000 planning count in population_note, groundwater chain, storage, treatment, fluoride no, reuse none. CCR year used: 2025 data. Fixed filtered from no to partly for Grandview ion exchange PFAS media treatment, reconciled 12 utilized wells against Tower Well and emergency only Noffsinger Spring, corrected fluoride to 0.13 ppm, removed FluorideAlert source. No seller, no loop. Coordinates left null, no well pins, null does not block final. Remaining final blockers: none known, with the ion exchange partly call flagged for Claude.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

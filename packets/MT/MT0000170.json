@@ -62,7 +62,7 @@
       "step": 5,
       "kind": "treatment_plant",
       "name": "Moulton Water Treatment Plant",
-      "what_happens_here": "Direct filtration plant, 2.5 million gallons a day, serving Walkerville and the upper northwest side. It was shut down in February 2025 for a filter replacement project, with return to service planned in 2026.",
+      "what_happens_here": "Filtration plant north of Walkerville, 2.5 million gallons a day, serving Walkerville and the upper northwest side. It was shut down in February 2025 for a filter replacement project, with return to service planned in 2026 and exact restart not confirmed in official sources checked.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
@@ -110,7 +110,7 @@
   "backup_sources": [
     {
       "name": "Three plant redundancy",
-      "when_used": "Big Hole, Moulton, and Basin Creek plants each serve set areas and back the system when one plant is down, as Moulton was in 2025 for filter replacement.",
+      "when_used": "Big Hole and Basin Creek plants carried supply while Moulton was shut down from February 2025 for filter replacement. The three plants serve set areas and back the system when one is down.",
       "sources": [
         "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
       ]
@@ -119,12 +119,12 @@
   "treatment_local": {
     "steps": [
       "Big Hole: conventional filtration",
-      "Moulton: direct filtration",
+      "Moulton: filtration, filter replacement from February 2025, planned 2026 return",
       "Basin Creek: ceramic membrane filtration",
       "Chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "All three supplies are filtered, by three different filtration types.",
+    "notes": "All three supplies are filtered, by three different filtration types. Checker update 2026-12-30: Moulton direct filtration wording updated to filtration with filter replacement; membrane conversion was not confirmed in an opened official source, so it is not claimed. Filtered stays yes because operating supply is filtered and Moulton is a filtration plant when in service.",
     "sources": [
       "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report",
       "https://co.silverbow.mt.us/DocumentCenter/View/18877/2021-Butte-Silver-Bow-Annual-Drinking-Water-Consumer-Quality-Report"
@@ -132,32 +132,32 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Butte is listed as non-fluoridated in Montana DEQ derived listings, and CCR fluoride results are non-detect to about 0.08 mg/L, far below a fluoridation target. No fluoride addition is described.",
+    "notes": "Butte is listed as non-fluoridated in Montana DEQ derived listings, and CCR fluoride results are non-detect to about 0.08 mg/L, far below a fluoridation target. No fluoride addition is described. Checker update 2026-12-30: FluorideAlert source removed. No utility does-not-add sentence was found; no rests on non-detect 2020 Big Hole fluoride, reduced monitoring waiver 2020 to 2028 with no fluoride result in the 2025 report, and no addition in treatment descriptions.",
     "sources": [
-      "https://fluoridealert.org/researchers/states/montana/",
+      "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report",
       "https://co.silverbow.mt.us/DocumentCenter/View/18877/2021-Butte-Silver-Bow-Annual-Drinking-Water-Consumer-Quality-Report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are Big Hole River and South Fork Reservoir, Moulton Reservoir, and Basin Creek Reservoir. No potable reuse source is listed.",
+    "notes": "Sources listed are Big Hole River and South Fork Reservoir, Moulton Reservoir, and Basin Creek Reservoir. No potable reuse source is listed. Checker update 2026-12-30: Reservoir and river sources only. Upstream discharge, if any, is de facto and coded none; no planned potable reuse project listed.",
     "sources": [
       "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
     ]
   },
   "local_knowledge": "Butte runs three mountain reservoirs through three different kinds of filters. Which plant made your glass depends on which side of town you are on.",
   "open_questions": [
-    "Confirm Moulton plant return to service date in 2026 reporting.",
-    "Pin the three reservoirs and plants from published or GNIS coordinates."
+    "Future status only: confirm Moulton return to service date and final filter type in later official reporting. Not a checked or final blocker.",
+    "Coordinates intentionally null. Optional reservoir pins only from published or GNIS sources."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 33000, Butte and Walkerville area, three parallel reservoir and plant legs, filtered yes, fluoride no, reuse none. CCR year used: 2025 data. Fixed Moulton status wording, removed FluorideAlert source, and did not claim an unconfirmed membrane conversion or restart date. No seller, no loop. Coordinates left null, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

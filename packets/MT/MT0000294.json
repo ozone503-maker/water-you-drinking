@@ -13,14 +13,13 @@
     {
       "step": 1,
       "kind": "watershed",
-      "name": "Missoula Valley and Clark Fork River recharge",
-      "what_happens_here": "Precipitation, snowmelt runoff, and leakage from the Clark Fork River recharge the valley aquifer.",
+      "name": "Missoula Valley precipitation and snowmelt recharge",
+      "what_happens_here": "Precipitation and snowmelt runoff recharge the valley aquifer, per the utility report.",
       "lat": null,
       "lon": null,
       "coords_from": "Draw as a watershed or aquifer polygon later, no pin.",
       "sources": [
-        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR",
-        "https://www.deq.mt.gov/files/Water/WPB/NRISReports/MT0003623.pdf"
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
       ]
     },
     {
@@ -39,12 +38,13 @@
       "step": 3,
       "kind": "well_field",
       "name": "Missoula Water groundwater wells",
-      "what_happens_here": "Thirty seven groundwater wells draw from the aquifer. Chlorine is added at each well before water enters the mains.",
+      "what_happens_here": "Thirty seven groundwater wells in the 2025 report covering 2024 draw from the aquifer. Chlorine is added at each well before water enters the mains. The city water quality page states a 2026 CCR has been released.",
       "lat": null,
       "lon": null,
       "coords_from": "Wells, no pins.",
       "sources": [
-        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR",
+        "https://www.ci.missoula.mt.us/2242/Water-Quality"
       ]
     },
     {
@@ -60,44 +60,52 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Thirty seven wells",
+      "when_used": "Many wells across the valley aquifer give redundancy. No backup only well set or second source is published in the sources checked.",
+      "sources": [
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Chlorine disinfection at each well"
     ],
     "filtered": "no",
-    "notes": "Groundwater system. The CCR describes disinfection at each well and no filtration plant.",
+    "notes": "Groundwater system. The CCR describes disinfection at each well and no filtration plant. Checker update 2026-12-30: Filtered no: chlorine at each well, no filtration plant described.",
     "sources": [
       "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Missoula Water states plainly in its CCR: it does not add fluoride to the water. Reported fluoride is low and naturally occurring.",
+    "notes": "Missoula Water states plainly in its CCR: it does not add fluoride to the water. Reported fluoride is low and naturally occurring. Checker update 2026-12-30: Utility sentence verified: Missoula Water does not add fluoride to the water. Fluoride 2024 average about 0.13 ppm, range 0.1 to 0.2.",
     "sources": [
       "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are groundwater wells in the valley aquifer. No potable reuse source is listed.",
+    "notes": "Sources listed are groundwater wells in the valley aquifer. No potable reuse source is listed. Checker update 2026-12-30: Groundwater aquifer only. River recharge language was removed with the wrong system source; no planned potable reuse project listed, reuse none.",
     "sources": [
       "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
     ]
   },
-  "local_knowledge": "Missoula drinks from under its own valley floor. The Clark Fork runs through town, but the glass is aquifer water, recharged in part by the river leaking down.",
+  "local_knowledge": "Missoula drinks from under its own valley floor. The Clark Fork runs through town, but the glass is aquifer water.",
   "open_questions": [
-    "Confirm current well count on the newest CCR, 37 in the 2025 report covering 2024, and whether any wells are held as backup only.",
-    "Name public storage reservoirs if the utility publishes them, with GNIS pins."
+    "Future status only: confirm well count and any backup only wells in the 2026 CCR covering 2025. Not a checked or final blocker.",
+    "Coordinates intentionally null: no well pins. Optional public storage pin only if the utility publishes a named reservoir with a published or GNIS coordinate."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 68200, valley aquifer, wells, chlorine treatment, filtered no, fluoride no by utility sentence, reuse none. CCR year used: 2025 report covering 2024 data; city page states a 2026 CCR is released. Fixed wrong system DEQ source MT0003623 by removing it and the Clark Fork leakage claim it supported, and added many well redundancy as backup. No seller, no loop. Coordinates left null, no well pins, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

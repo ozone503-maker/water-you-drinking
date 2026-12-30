@@ -4,7 +4,7 @@
   "state": "MT",
   "city_or_area": "Billings",
   "population_served": 114000,
-  "population_note": "EPA master list number kept as population_served.",
+  "population_note": "EPA master list number 114000 kept as population_served. City material describes Billings at about 120,000 people with a wider regional service draw, not used as the served count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.billingsmt.gov",
   "special": "",
@@ -14,38 +14,38 @@
       "step": 1,
       "kind": "river",
       "name": "Yellowstone River",
-      "what_happens_here": "The Yellowstone River supplies 100 percent of the raw water for Billings through intakes adjacent to the treatment plant site, per the Montana DEQ source water report.",
+      "what_happens_here": "All water provided comes from the Yellowstone River, per the 2025 CCR. Upstream treated wastewater in the river is de facto only, with no planned potable reuse project aimed at this supply.",
       "lat": null,
       "lon": null,
       "coords_from": "Draw as a line later, no pin.",
       "sources": [
-        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf"
+        "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392"
       ]
     },
     {
       "step": 2,
       "kind": "intake",
       "name": "Yellowstone River intakes",
-      "what_happens_here": "Two intakes next to the plant pull river water in. A second, emergency intake is also listed in the city report data.",
+      "what_happens_here": "Intake 1 on the Yellowstone River is the normal intake. Intake 2 is listed as emergency in the 2025 CCR source list.",
       "lat": null,
       "lon": null,
       "coords_from": "Intake, no pin.",
       "sources": [
-        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
-        "https://www.billingsmtpublicworks.gov/Archive/ViewFile/Item/142"
+        "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "Billings Water Treatment Plant (Belknap facility)",
-      "what_happens_here": "Conventional treatment: coagulation, settling, disinfection, and filtration through dual media filters. The plant dates to 1915 and is the city's one operating plant while the West End plant is built.",
+      "name": "Gerald D. Underwood Water Treatment Plant (Belknap facility)",
+      "what_happens_here": "Conventional treatment at the existing plant, also called the Belknap facility, dating to 1915: sedimentation and filtration, with chlorine disinfection. It remained the operating plant in the 2025 CCR while the West End plant was under construction for spring 2027 startup.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
       "sources": [
         "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
-        "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story"
+        "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story",
+        "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392"
       ]
     },
     {
@@ -57,16 +57,17 @@
       "lon": null,
       "coords_from": "EPA service area polygon for MT0000153.",
       "sources": [
-        "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story",
+        "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392",
         "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "West End Water Treatment Plant and reservoirs (under construction)",
-      "when_used": "Not yet in service at build time. A second Yellowstone River intake about 20 miles upstream, a membrane plant, and two raw water reservoirs are being built for added capacity and redundancy if river flow at the existing intake is disrupted.",
+      "name": "Emergency Intake 2 and West End plant under construction",
+      "when_used": "Intake 2 is the listed emergency intake. The West End membrane plant and two raw water reservoirs were still under construction at check time, with startup expected spring 2027 and reservoirs later, so they are future redundancy, not current supply.",
       "sources": [
+        "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392",
         "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story",
         "https://www.burnsmcd.com/projects/west-end-water-treatment-plant"
       ]
@@ -74,48 +75,46 @@
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation",
-      "Settling",
-      "Dual media filtration",
+      "Sedimentation",
+      "Filtration",
       "Chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Existing plant is conventional filtration with chlorine. The West End plant under construction will use membrane filtration and chlorine.",
+    "notes": "Existing plant is conventional filtration with chlorine. The West End plant under construction will use membrane filtration and chlorine. Checker update 2026-12-30: Dual media wording removed because opened official sources prove sedimentation and filtration, not the media type. Filtered yes. West End membrane plant not yet in service.",
     "sources": [
       "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
-      "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story"
+      "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story",
+      "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Billings voters rejected adding fluoride in 1967, 1982, and again on November 5, 2002. Fluoride in finished water is naturally occurring from the Yellowstone River, around 0.4 to 0.5 ppm in reported samples.",
+    "notes": "Billings voters rejected adding fluoride in 1967, 1982, and again on November 5, 2002. Fluoride in finished water is naturally occurring from the Yellowstone River, around 0.4 to 0.5 ppm in reported samples. Checker update 2026-12-30: FluorideAlert source removed. No utility does-not-add sentence was found; no rests on voter rejection history in builder note plus no fluoridation step in the treatment description and 2025 CCR fluoride highest 0.59 ppm, range 0.12 to 0.59, which does not prove addition. The CCR boilerplate likely source line was not used as proof.",
     "sources": [
-      "https://fluoridealert.org/news/billings-voters-say-no-to-fluoride-for-3rd-time-in-35-years/",
-      "https://www.billingsmtpublicworks.gov/Archive/ViewFile/Item/142"
+      "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The listed source is the Yellowstone River only. No potable reuse source is listed in the city or DEQ source material.",
+    "notes": "The listed source is the Yellowstone River only. No potable reuse source is listed in the city or DEQ source material. Checker update 2026-12-30: Yellowstone River only. Upstream wastewater discharge is de facto reuse and coded none; no planned indirect or direct potable reuse project listed.",
     "sources": [
-      "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
+      "https://billingsmtpublicworks.gov/ArchiveCenter/ViewFile/Item/392",
       "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story"
     ]
   },
   "local_knowledge": "One river, one operating plant for a century. The West End project is the redundancy story: a second intake upstream plus raw water storage.",
   "open_questions": [
-    "Confirm the current plant name on the latest CCR: sources use Belknap facility and Gerald D. Underwood Water Treatment Plant.",
-    "Get the latest CCR direct link from the city water quality reports page and confirm West End startup status at check time.",
-    "Pin the treatment plant and any public reservoir sites from published or GNIS coordinates."
+    "Future status only: confirm West End plant and reservoir startup in 2027 reporting. Not a checked or final blocker.",
+    "Coordinates intentionally null: no unpublished intake pin. Optional public plant or reservoir pin only from a published or GNIS source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified seller packet first: identity, EPA population 114000, Yellowstone River source, intake order, plant, treatment, fluoride no, reuse none, sale to Billings Heights. CCR year used: 2025 data. Fixed plant name to Gerald D. Underwood Water Treatment Plant, also called Belknap facility, split Intake 1 normal from Intake 2 emergency, removed unproven dual media wording and FluorideAlert source, updated West End as under construction for spring 2027 startup. No buys, no share, no loop. Coordinates left null, no intake pin, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
