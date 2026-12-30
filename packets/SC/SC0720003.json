@@ -1,0 +1,137 @@
+{
+  "pwsid": "SC0720003",
+  "system_name": "Beaufort-Jasper Water & Sewer Authority",
+  "state": "SC",
+  "city_or_area": "Beaufort and Jasper counties",
+  "population_served": 164829,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId=",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Savannah River",
+      "what_happens_here": "The Savannah River supplies both BJWSA treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Chelsea Water Treatment Plant",
+      "what_happens_here": "Supplies northern Beaufort County and supplements Purrysburg when necessary.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Purrysburg Water Treatment Plant",
+      "what_happens_here": "Supplies southern Beaufort and Jasper counties and supplements Chelsea when needed; combined plant capacity up to 39 MGD.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "well_field",
+      "name": "Upper Floridan Aquifer wells",
+      "what_happens_here": "Groundwater wells, including in the Levy and Bluffton areas, add to the supply, especially in high demand periods.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://bjwsa.org/DocumentCenter/View/1028/2024-Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "BJWSA taps",
+      "what_happens_here": "Treated river water and well water serve Beaufort and Jasper county customers and wholesale buyers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Floridan Aquifer wells and aquifer storage and recovery",
+      "when_used": "Wells supplement river supply in peak demand; treated water is also stored in the Upper Floridan Aquifer at storage and recovery areas.",
+      "sources": [
+        "https://bjwsa.org/DocumentCenter/View/1028/2024-Consumer-Confidence-Report-PDF",
+        "https://www.tpomag.com/editorial/2013/03/time_to_think_wso"
+      ]
+    },
+    {
+      "name": "Chelsea and Purrysburg plants",
+      "when_used": "Each plant supplements the other when needed.",
+      "sources": [
+        "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Lime pH adjustment",
+      "Alum flocculation",
+      "Sedimentation",
+      "Inclined plate settlers",
+      "Dual-media sand and anthracite filtration",
+      "Chlorine and chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Similar conventional treatment trains at Chelsea and Purrysburg: lime, alum, sedimentation, plate settlers, dual-media filtration, disinfection.",
+    "sources": [
+      "https://www.tpomag.com/editorial/2013/03/time_to_think_wso",
+      "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is listed as a water additive which promotes strong teeth, about 0.82 to 0.87 ppm at Purrysburg in the 2023 report.",
+    "sources": [
+      "https://bjwsa.org/DocumentCenter/View/1028/2024-Consumer-Confidence-Report-PDF"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
+    "sources": [
+      "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId=",
+      "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
+    ]
+  },
+  "local_knowledge": "Beaufort and Jasper counties drink Savannah River water, with Floridan wells helping in peak season.",
+  "open_questions": [
+    "Checker: confirm current well count, ASR status and Purrysburg expansion capacity before final.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder SC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

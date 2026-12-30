@@ -1,0 +1,129 @@
+{
+  "pwsid": "SC1010001",
+  "system_name": "Charleston Water System",
+  "state": "SC",
+  "city_or_area": "Charleston and parts of Berkeley and Dorchester counties",
+  "population_served": 278771,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.charlestonwater.com/149/Water-Treatment",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Bushy Park Reservoir",
+      "what_happens_here": "Primary surface source in Berkeley County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Edisto River",
+      "what_happens_here": "Second surface source, in Dorchester County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Deep tunnels to Hanahan",
+      "what_happens_here": "Water from both sources flows through deep tunnels to the Hanahan plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlestonwater.com/149/Water-Treatment"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Hanahan Water Treatment Plant",
+      "what_happens_here": "pH adjustment, alum coagulation, sedimentation, filtration, chlorine dioxide and chloramine disinfection, fluoride addition.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlestonwater.com/149/Water-Treatment"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Charleston Water System taps",
+      "what_happens_here": "Treated water serves Charleston area customers and wholesale buyers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlestonwater.com/149/Water-Treatment"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Bushy Park Reservoir and Edisto River",
+      "when_used": "Two surface sources feed one plant through deep tunnels, so either source can carry more of the load.",
+      "sources": [
+        "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "pH adjustment",
+      "Alum coagulation",
+      "Sedimentation",
+      "Filtration",
+      "Chlorine dioxide disinfection",
+      "Chloramine residual",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional treatment at Hanahan with alum, sedimentation basins and filters, then chlorine dioxide and chloramines.",
+    "sources": [
+      "https://www.charlestonwater.com/149/Water-Treatment"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at Hanahan to support dental health.",
+    "sources": [
+      "https://www.charlestonwater.com/149/Water-Treatment"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
+    "sources": [
+      "https://www.charlestonwater.com/149/Water-Treatment",
+      "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
+    ]
+  },
+  "local_knowledge": "Charleston's glass travels through deep tunnels from Bushy Park Reservoir and the blackwater Edisto River.",
+  "open_questions": [
+    "Checker: confirm the current Bushy Park versus Edisto share before final.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder SC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
