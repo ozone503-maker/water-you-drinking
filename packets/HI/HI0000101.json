@@ -1,0 +1,143 @@
+{
+  "pwsid": "HI0000101",
+  "system_name": "HILO (County of Hawaii Department of Water Supply)",
+  "state": "HI",
+  "city_or_area": "Hilo, Hawaii Island",
+  "population_served": 39477,
+  "population_note": "EPA/master list population 39477 kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Mauna Loa / Mauna Kea slopes above Hilo",
+      "what_happens_here": "Rain recharge to groundwater; CCR source assessment flags roads, septic/cesspools, sewer, agriculture near sources. Watershed name detail beyond that not in CCR excerpt.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Hilo groundwater aquifer",
+      "what_happens_here": "All listed sources are groundwater wells.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Panaewa Wells 1-3, Piihonua Wells A-C, Saddle Road Well A, UH Hilo Well",
+      "what_happens_here": "Eight named groundwater sources; sources may change depending on supply and demand.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Disinfection (chlorine residual in DWS systems)",
+      "what_happens_here": "Treatment detail for Hilo specifically not stated in CCR excerpt checked; county DWS notices reference chlorine residual in its systems. Marked unknown in open questions rather than asserted as plant process.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "DWS tanks, Hilo",
+      "what_happens_here": "Storage list not enumerated in CCR excerpt checked.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Hilo taps",
+      "what_happens_here": "County of Hawaii DWS Hilo Water System.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf",
+        "http://health.hawaii.gov/sdwb/files/2017/10/RegulatedPWS.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Alternate wells among the eight named sources",
+      "when_used": "Sources may change depending on supply and demand, per CCR.",
+      "sources": [
+        "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Unknown in sources checked: CCR excerpt lists sources and contaminant tables, not treatment steps"
+    ],
+    "filtered": "unknown",
+    "notes": "Unknown: no filtration/treatment process confirmed for Hilo in CCR excerpt checked. Tried Hilo CCR and county sources. Checker confirm chlorination at wells from full CCR/DWS.",
+    "sources": [
+      "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No added fluoride: Hawaii public water systems have no added fluoride except military bases; CCR lists fluoride from erosion of natural deposits.",
+    "sources": [
+      "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB727_.HTM",
+      "https://www.hawaiidws.org/wp-content/uploads/2024/06/CCRSHilo2023.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown: no potable reuse found in CCR/utility sources checked; recycled water use on Hawaii Island is non-potable in general sources, but system-specific potable reuse not confirmed. Tried CCR and county sources.",
+    "sources": [
+      "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB727_.HTM"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Hilo is one of wettest US cities yet drinks deep well water, not its two rivers; many rural Hawaii Island homes outside county systems use rain catchment.",
+  "open_questions": [
+    "Hilo treatment steps/filtered status and chlorine dose: not in CCR excerpt; get full current CCR treatment section. Tried 2023 CCR PDF text.",
+    "Tank list, well shares, coordinates: not published in sources checked.",
+    "Recycled potable reuse unknown, see recycled block."
+  ],
+  "review": {
+    "built_by": "Muse builder HI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
