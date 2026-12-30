@@ -4,7 +4,7 @@
   "state": "MO",
   "city_or_area": "St. Charles, Missouri",
   "population_served": 78961,
-  "population_note": "78,961 is the EPA master list number.",
+  "population_note": "78,961 is the EPA master list number. The city 2024 report and Missouri DNR permit use a population equivalent of 73,040.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.stcharlescitymo.gov",
   "special": "",
@@ -44,7 +44,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf"
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf",
+        "https://stcharlescitymo.gov/ArchiveCenter/ViewFile/Item/199"
       ]
     },
     {
@@ -88,9 +89,10 @@
   "backup_sources": [
     {
       "name": "Increased St. Louis City purchases",
-      "when_used": "When Elm Point wells are shut down, as several were in 2022 over solvent contamination concerns, the city leans harder on purchased St. Louis City water while carbon filtration is brought online.",
+      "when_used": "When Elm Point wells are shut down, as several were in 2022 over solvent contamination concerns, the city leans harder on purchased St. Louis City water. City publication later reported activated carbon filtration tanks operating and local production rising, reducing supplemental St. Louis need.",
       "sources": [
-        "https://www.ameren.com/-/media/missouri-site/files/saint-charles-protecting-groundwater/public-comment-submission.ashx"
+        "https://www.ameren.com/-/media/missouri-site/files/saint-charles-protecting-groundwater/public-comment-submission.ashx",
+        "https://stcharlescitymo.gov/ArchiveCenter/ViewFile/Item/199"
       ]
     }
   ],
@@ -105,9 +107,10 @@
       "Corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Missouri DNR permit lists rapid sand filtration and fluoridation among Elm Point treatment processes.",
+    "notes": "Missouri DNR permit lists aeration, lime and soda ash softening, rapid sand filtration, chloramines and fluoridation at Elm Point. City publication says the granular activated carbon system is live and operating at the water treatment facility and activated carbon filtration tanks raised local production over 3 million gallons a day.",
     "sources": [
-      "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf"
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf",
+      "https://stcharlescitymo.gov/ArchiveCenter/ViewFile/Item/199"
     ]
   },
   "fluoride_local": {
@@ -127,17 +130,17 @@
   },
   "local_knowledge": "Half well water, half St. Louis river water, with a solvent cleanup story at the well field that pushed the city toward carbon filtration and more purchased water.",
   "open_questions": [
-    "Checker: confirm the current purchased share and which Elm Point wells are in service after the carbon filtration startup.",
-    "Checker: confirm current fluoride target at Elm Point."
+    "Honest unknown after official sources checked: current purchased share and exact Elm Point wells in service after carbon startup are not settled by the 2024 report, 2023 DNR permit, 2022 filing or city newsletter opened. Purchased share range 40 to 60 percent is dated 2022, so share_percent stays null.",
+    "Honest unknown after official sources checked: current fluoride target at Elm Point was not found. Fluoridation is listed in the DNR permit, own water fluoride was 0.44 ppm in the 2024 report, seller water was higher."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources plus city publication on activated carbon. Identity, EPA population 78,961 kept with 73,040 equivalent in population_note, EPA surface water label kept while chain explains own groundwater wells plus purchased St. Louis river water, seller blend, treatment, fluoride yes and reuse none verified against the 2024 report, 2023 DNR permit, 2022 Ameren filing and city newsletter. Fixes: population note updated, GAC step now sourced to city publication saying the system is live, backup note updated for carbon startup. Coordinates remain null, no well pins beyond published road names in text. Remaining final blockers: seller St. Louis City not final yet. CCR year used: 2024.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -72,15 +72,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Emergency interconnection with neighboring Boone County systems",
-      "when_used": "EPA-derived records list one emergency supply connection to a neighboring system (Boone County PWSD 9), which also buys from Columbia. Not part of the usual glass and not listed as a normal seller, to avoid a seller loop.",
-      "sources": [
-        "https://taprecordatlas.com/missouri/city-of-columbia-utilities-mo3010181/"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Aeration",
@@ -105,8 +97,8 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "indirect",
-    "notes": "Not a reuse program, but USGS documented treated wastewater effluent from the Eagle Bluffs treatment wetlands mixing into the McBaine Bottoms alluvial aquifer that the city well field pumps, with effluent fractions of 6 to 88 percent in affected monitoring wells. Built as indirect so the checker and Claude can rule on whether this counts as indirect potable reuse or none.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse project aimed at the drinking supply was found. USGS documented treated wastewater effluent from the Eagle Bluffs treatment wetlands and conservation area mixing into McBaine Bottoms groundwater, with effluent fractions of 6 to 88 percent in affected monitoring wells, by leakage and pool filling for migratory waterfowl management. Under DECISIONS de facto rule that is none, with the USGS finding kept here, because the wetlands were not a project to put reclaimed water into the drinking source on purpose.",
     "sources": [
       "https://pubs.usgs.gov/publication/sir20085182",
       "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
@@ -114,17 +106,17 @@
   },
   "local_knowledge": "The glass is Missouri River water filtered through river-bottom sand and gravel, then softened and filtered again at McBaine.",
   "open_questions": [
-    "Claude to rule: does documented treated-effluent mixing into the McBaine aquifer count as indirect potable reuse, or should this be none with the USGS finding kept as a note?",
-    "Checker: confirm the emergency interconnection partner and its PWSID, and current well count."
+    "Resolved by DECISIONS de facto rule: Eagle Bluffs effluent mixing is documented by USGS, but it is wastewater treatment and waterfowl wetland use with leakage into the aquifer, not a planned indirect potable reuse project for drinking supply. Reuse changed from indirect to none, finding kept in notes for Claude final review.",
+    "Honest unknown after official sources checked: emergency interconnection partner and PWSID were not confirmed in an official source opened. The weak EPA-derived backup claim was removed rather than kept as fact. Current exact well count also not confirmed beyond about 18 wells in the 2022 report."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources including USGS SIR 2008-5182. Identity, EPA population 126,254, groundwater type, McBaine Bottoms wells, treatment with multimedia filtration, fluoride yes and reuse verified against the 2022 city report, 2025 report page and USGS. Major fix: recycled potable reuse changed from indirect to none under the DECISIONS de facto rule, with the Eagle Bluffs effluent mixing finding preserved in notes. Removed the TapRecordAtlas backup interconnection claim because it is not an official source and did not prove emergency status or PWSID. Coordinates remain null, no well pins. Remaining final blockers: none known, Claude to confirm reuse classification at final. CCR years used: 2022 for treatment and fluoride addition sentence, 2025 page for current fluoride level.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

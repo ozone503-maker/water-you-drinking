@@ -43,7 +43,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://amwater-web.matrix.squiz.cloud/resources/ccr/stewartsville.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/stewartsville.pdf",
+        "https://www.epa.gov/sites/default/files/2015-11/documents/dw-treatment-residuals-mgmt-tech-report-sept-2011.pdf"
       ]
     },
     {
@@ -80,37 +81,38 @@
       "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "Groundwater treatment with lime softening and filtration before distribution.",
+    "notes": "Groundwater treatment with precipitative lime softening, filter backwash recycling and chloramine disinfection in EPA treatment records, with lime softening and chloramines also shown for St. Joseph water in the 2025 Stewartsville report tables. Fluoridation is listed as a local step.",
     "sources": [
-      "https://amwater-web.matrix.squiz.cloud/resources/ccr/stewartsville.pdf"
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/stewartsville.pdf",
+      "https://www.epa.gov/sites/default/files/2015-11/documents/dw-treatment-residuals-mgmt-tech-report-sept-2011.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added to meet the St. Joseph city ordinance, adjusted to an optimal 0.7 ppm with a 0.6 to 0.8 ppm control range.",
+    "notes": "Missouri American says St. Joseph source water has naturally occurring fluoride and adds fluoride to meet the St. Joseph city ordinance, adjusted to an optimal 0.7 ppm with a 0.6 to 0.8 ppm control range. The 2025 report tables for water from MO1010714 list fluoride highest 0.8 ppm, range 0.6 to 0.8.",
     "sources": [
       "https://amwater-web.matrix.squiz.cloud/resources/ccr/stewartsville.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Source named is Missouri River alluvial groundwater only. No potable reuse.",
+    "notes": "Source named is Missouri River alluvial groundwater only. River recharge and any upstream wastewater are de facto mixing, not a planned potable reuse project, so reuse is none under DECISIONS.",
     "sources": [
       "http://amwater.com/resources/ccr/stjoseph2019.pdf"
     ]
   },
   "local_knowledge": "River-bottom well water again, but this one is fluoridated by ordinance and still very hard after softening.",
   "open_questions": [
-    "Checker: confirm current well count and a utility-published filtration description."
+    "Honest unknown after official sources checked: current exact well count is not stated in the sources opened. Chain keeps numerous vertical wells and a horizontal collector well from the 2019 St. Joseph report. Filtration is supported by EPA treatment records showing filter backwash recycling at the St. Joseph plant, not by a current utility treatment page."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources. Identity, EPA population 89,171, groundwater type, alluvial wells, wholesale districts, treatment, fluoride yes and reuse none verified against the 2019 St. Joseph report, the 2025 Stewartsville report tables explicitly for water from MO1010714, and EPA treatment residuals records. Fixes: added EPA source for filtration, fluoride note now uses the utility ordinance sentence and 2025 range, reuse note classifies alluvial recharge as de facto none. The Stewartsville report is a retail buyer report, used only where its tables name MO1010714 water. Coordinates remain null, no well pins. Remaining final blockers: none known. CCR years used: 2019 St. Joseph and 2025 Stewartsville tables for St. Joseph water.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

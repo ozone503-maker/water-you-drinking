@@ -14,9 +14,11 @@
       "name": "Jackson County PWSD 2",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "A very small amount of Kansas City drinking water is supplied through a consecutive connection with Jackson County PWSD 2, which in turn buys from Independence. No share percent published. Loop warning: Jackson County PWSD 2 also buys from Kansas City, so building it as an extra seller packet would create a seller cycle under the current rules. Listed here as a missing seller on purpose, not built.",
+      "notes": "A very small amount of Kansas City drinking water is supplied through a consecutive connection with Jackson County PWSD 2. The 2025 Kansas City report still lists Kansas City as buyer and Jackson County PWSD 2 as seller, with Jackson County PWSD 2 buying from Independence. Jackson County PWSD 2 own 2025 report says its two sources are Kansas City Water and Independence Water, confirming the loop if Jackson were built as a normal seller packet. No share percent published. Missing seller MO1024276 is a final blocker and needs a Claude ruling on loop representation, not built in this PR.",
       "sources": [
-        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf",
+        "http://dnrservices.mo.gov/ccr/MO1010415.pdf",
+        "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf"
       ]
     }
   ],
@@ -31,7 +33,8 @@
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf",
-        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf",
+        "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
       ]
     },
     {
@@ -43,7 +46,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf",
+        "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
       ]
     },
     {
@@ -101,31 +105,33 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Kansas City voters approved water fluoridation in 1980. Fluoride is added to the CDC optimal target level.",
+    "notes": "Kansas City voters approved water fluoridation in 1980 and the utility says fluoride meets the CDC optimal target. The 2025 report lists fluoride at 0.75 ppm.",
     "sources": [
-      "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf"
+      "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf",
+      "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named are the Missouri River, the well field, and a very small consecutive connection. No potable reuse.",
+    "notes": "Sources named are the Missouri River, wells 1 to 14, and a very small consecutive connection. Upstream wastewater in the Missouri River is de facto mixing with no planned potable reuse project, so reuse is none under DECISIONS.",
     "sources": [
-      "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+      "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf",
+      "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
     ]
   },
   "local_knowledge": "One big plant on the Missouri River does almost everything, with riverbank wells blended in and a tiny consecutive connection at the edge of the system.",
   "open_questions": [
-    "Jackson County PWSD 2 seller loop: it buys from Kansas City and Independence while selling a very small amount back to Kansas City. Claude to rule how to represent this without a seller cycle or a missing-seller final blocker.",
-    "Checker: confirm current well count and whether the Jackson County connection is normal blend or emergency only."
+    "Missing seller packet and needs Claude decision: Jackson County PWSD 2 MO1024276 buys from Kansas City and Independence while selling a very small amount back to Kansas City. Building it as a normal seller creates a seller loop. Final blocker until Claude rules how to represent it.",
+    "Honest unknown after official sources checked: no published share percent or emergency-only label for the Jackson County connection was found. The 2025 report lists it as a consecutive connection, so blend is kept with percent null. Well count confirmed as wells 1 to 14 in the 2025 report."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources plus the 2025 Kansas City CCR through Missouri DNR and Jackson County PWSD 2 2025 report. Identity, EPA population 553,295, surface water type, Missouri River and wells 1 to 14, treatment, fluoride yes and reuse none verified. Fixes: added 2025 CCR sources, confirmed Jackson County PWSD 2 PWSID MO1024276 and the loop from its own 2025 report, fluoride note updated with 2025 level, reuse note classifies upstream river wastewater as de facto none. Coordinates remain null. Remaining final blockers: missing seller MO1024276 and seller loop ruling, seller not final for Lee's Summit. CCR years used: 2025 for sources, seller and fluoride level, 2020 for the utility fluoridation sentence and treatment description.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
