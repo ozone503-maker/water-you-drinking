@@ -1,0 +1,101 @@
+{
+  "pwsid": "AK2211423",
+  "system_name": "JBER-Elmendorf",
+  "state": "AK",
+  "city_or_area": "Joint Base Elmendorf-Richardson, Elmendorf side, Alaska",
+  "population_served": 30003,
+  "population_note": "EPA/master list population 30003 kept exact as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064",
+  "special": "military",
+  "buys_water_from": [
+    {
+      "pwsid": "AK2212039",
+      "name": "Doyon Utilities JBER - Richardson",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "All normal supply. Doyon provides water to the point of demarcation between Richardson and Elmendorf, where 673d CES takes over. The two systems are connected and operate as one continuous system from the treatment plant to the consumer. EPA lists this system as purchased surface water.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Point of demarcation from JBER-Richardson",
+      "what_happens_here": "Finished water made on the Richardson side crosses to the Elmendorf side. The seller packet traces Ship Creek Reservoir, the three Richardson wells and the treatment plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Elmendorf distribution storage and mains",
+      "what_happens_here": "673d Civil Engineer Squadron provides distribution oversight on the Elmendorf side while Bioenvironmental Engineering monitors quality.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "JBER-Elmendorf taps",
+      "what_happens_here": "Homes, dorms and facilities on the Elmendorf side drink Richardson-treated water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution oversight and water quality monitoring on the Elmendorf side"
+    ],
+    "filtered": "n/a",
+    "notes": "This system passes bought finished water through its distribution system. Filtration happens at the seller's plant and is inherited from the seller packet.",
+    "sources": [
+      "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride is added on the Elmendorf side. Fluoride in the glass is the seller's and is inherited from the JBER-Richardson packet.",
+    "sources": [
+      "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "This system has no local source of its own in sources checked. Its only normal supply is finished water from JBER-Richardson, so reuse is inherited from the seller packet.",
+    "sources": [
+      "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+    ]
+  },
+  "local_knowledge": "Elmendorf does not make its own water. Every glass is treated on the Richardson side from Ship Creek and Richardson wells.",
+  "open_questions": [
+    "Confirm no booster chlorination or fluoride feed exists on the Elmendorf side.",
+    "Confirm whether any emergency intertie to Anchorage water exists and, if so, add it as an emergency seller with a source."
+  ],
+  "review": {
+    "built_by": "Muse builder AK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

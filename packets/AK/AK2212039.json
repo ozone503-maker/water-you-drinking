@@ -1,0 +1,139 @@
+{
+  "pwsid": "AK2212039",
+  "system_name": "Doyon Utilities JBER - Richardson",
+  "state": "AK",
+  "city_or_area": "Joint Base Elmendorf-Richardson, Richardson side, Alaska",
+  "population_served": 20284,
+  "population_note": "EPA/master list population 20284 kept exact as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064",
+  "special": "military",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Upper Ship Creek drainage",
+      "what_happens_here": "Upper Ship Creek provides the surface drinking water for the JBER system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Ship Creek Surface Water Reservoir",
+      "what_happens_here": "Raw surface water is held in the Ship Creek reservoir behind its dam before piping to the plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Three local groundwater wells on JBER-Richardson",
+      "what_happens_here": "Three wells supplement the reservoir. Each well has its own in-line chlorination. Exact well pins are not published in sources checked.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Arctic Valley water treatment plant, JBER-Richardson",
+      "what_happens_here": "Surface water undergoes several conventional water treatment processes. Finished water is tested several times a day for pH, chlorine residual and fluoride. Doyon produced over 1 billion gallons in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Treated water storage tanks and clearwells",
+      "what_happens_here": "Storage tanks hold finished water before distribution across the joint base, including the Elmendorf side.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "JBER-Richardson taps",
+      "what_happens_here": "Richardson homes and facilities, plus the Elmendorf side through the connected system, drink this water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Three Richardson groundwater wells",
+      "when_used": "Blended supplement to Ship Creek Reservoir water in normal supply, each chlorinated in line.",
+      "sources": [
+        "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface water treatment",
+      "In-line chlorination of well water",
+      "Chlorine disinfection",
+      "Fluoride level control"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional treatment of Ship Creek surface water includes filtration. Well water is chlorinated in line and blended in.",
+    "sources": [
+      "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is a chemical additive in this system and finished water is tested several times a day to keep fluoride at appropriate levels.",
+    "sources": [
+      "https://doyonutilities.com/wp-content/uploads/JBER-8.5x11-v4.pdf",
+      "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The report lists Ship Creek Reservoir and three Richardson wells only, no reclaimed or potable reuse source.",
+    "sources": [
+      "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
+    ]
+  },
+  "local_knowledge": "Ship Creek reservoir water plus three base wells, treated by Doyon, feeds both sides of JBER.",
+  "open_questions": [
+    "Pin Ship Creek Reservoir from USGS GNIS for the checker.",
+    "Confirm the current plant name and status after the Arctic Valley upgrade and new plant work.",
+    "Confirm the surface to groundwater share if Doyon publishes one."
+  ],
+  "review": {
+    "built_by": "Muse builder AK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

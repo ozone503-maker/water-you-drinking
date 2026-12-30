@@ -1,0 +1,103 @@
+{
+  "pwsid": "AK2310900",
+  "system_name": "College Utilities Corporation",
+  "state": "AK",
+  "city_or_area": "Fairbanks, Alaska, around the University of Alaska Fairbanks",
+  "population_served": 27000,
+  "population_note": "EPA/master list population 27000 kept exact as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AK2310730",
+      "name": "Golden Heart Utilities",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "All normal supply. College Utilities calls the Golden Heart Utilities water plant and distribution system the source of its drinking water. EPA lists this system as purchased groundwater.",
+      "sources": [
+        "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf",
+        "https://www.ewg.org/tapwater/system.php?pws=AK2310900"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Finished water connection from Golden Heart Utilities",
+      "what_happens_here": "Treated Tanana Valley groundwater arrives from the Golden Heart plant. The seller packet traces the four wells and the softening plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "College Utilities distribution system",
+      "what_happens_here": "College Utilities distributes the bought water through its own mains. Its report repeats the seller's four well source description.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "College Utilities taps in Fairbanks",
+      "what_happens_here": "Customers around the University of Alaska Fairbanks drink Golden Heart treated groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of bought finished water"
+    ],
+    "filtered": "n/a",
+    "notes": "This system passes bought finished water through. Treatment and any filtration happen at the Golden Heart plant and are inherited from the seller packet.",
+    "sources": [
+      "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride is added by College Utilities. Fluoride in the glass is whatever the Golden Heart supply carries, natural only since Fairbanks ended fluoridation in 2011.",
+    "sources": [
+      "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf",
+      "https://fluoridealert.org/news/fairbanks-fluoride-gone/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source in sources checked. The only normal supply is finished groundwater from Golden Heart Utilities, so reuse is inherited from the seller packet.",
+    "sources": [
+      "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf"
+    ]
+  },
+  "local_knowledge": "College Utilities is a distribution system, not a source. Its water is Golden Heart water.",
+  "open_questions": [
+    "Confirm no local wells, booster chlorination or fluoride feed exist in this system.",
+    "College Utilities also sells on to smaller systems including the University of Alaska Fairbanks. Those buyers belong in their own packets if built as extras."
+  ],
+  "review": {
+    "built_by": "Muse builder AK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

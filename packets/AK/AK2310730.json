@@ -1,0 +1,123 @@
+{
+  "pwsid": "AK2310730",
+  "system_name": "Golden Heart Utilities",
+  "state": "AK",
+  "city_or_area": "Fairbanks, Alaska",
+  "population_served": 78324,
+  "population_note": "EPA/master list population 78324 kept exact as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Tanana Valley aquifer",
+      "what_happens_here": "Four wells 80 to 90 feet deep tap the aquifer beneath the Tanana Valley and pump an average of 3.2 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Golden Heart Utilities wells along the Chena River",
+      "what_happens_here": "Groundwater wells supply the Fairbanks water treatment plant. Exact well pins are not published in sources checked.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf",
+        "https://eponline.com/articles/2003/09/01/a-clean-river-runs-through-it.aspx?admgarea=ht.sustainability"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Golden Heart Utilities water treatment plant",
+      "what_happens_here": "Lime softening and iron and manganese removal: lime raises pH, chlorine oxidizes iron and manganese, ferric sulfate and polymer aid coagulation and settling in solids contact clarifiers, then chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://eponline.com/articles/2003/09/01/a-clean-river-runs-through-it.aspx?admgarea=ht.sustainability",
+        "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Indoor treated water storage",
+      "what_happens_here": "Treatment and storage are contained indoors because of arctic cold.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://eponline.com/articles/2003/09/01/a-clean-river-runs-through-it.aspx?admgarea=ht.sustainability"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fairbanks taps",
+      "what_happens_here": "Treated groundwater is distributed to Fairbanks customers and sold on to College Utilities Corporation, whose packet lists this system as its seller.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf",
+        "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening",
+      "Chlorine oxidation of iron and manganese",
+      "Ferric sulfate coagulation with polymer",
+      "Solids contact clarifier settling",
+      "Chlorine disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Sources checked name clarifier settling and call the train treatment and filtration, but do not name a media filter step. Filtered is left unknown for the checker to settle from the plant record, not guessed.",
+    "sources": [
+      "https://eponline.com/articles/2003/09/01/a-clean-river-runs-through-it.aspx?admgarea=ht.sustainability",
+      "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Fairbanks ended added fluoride in 2011 and the utility emptied its fluoride hopper. Raw groundwater carries about 0.3 ppm natural fluoride. The 2026 report lists no fluoride additive.",
+    "sources": [
+      "https://fluoridealert.org/news/fairbanks-fluoride-gone/",
+      "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The report lists four Tanana Valley wells as the source, with no reclaimed or potable reuse source.",
+    "sources": [
+      "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
+    ]
+  },
+  "local_knowledge": "Fairbanks drinks Tanana Valley groundwater, softened to pull iron and manganese out, with natural fluoride only since 2011.",
+  "open_questions": [
+    "Settle filtered yes or no from a current plant process record: clarifiers are sourced, a media filter is not named in sources checked.",
+    "Pin the Chena River well field area only if the utility publishes it."
+  ],
+  "review": {
+    "built_by": "Muse builder AK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
