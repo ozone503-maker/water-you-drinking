@@ -1,0 +1,99 @@
+{
+  "pwsid": "UTAH18023",
+  "system_name": "South Jordan City",
+  "state": "UT",
+  "city_or_area": "South Jordan",
+  "population_served": 89704,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://sjc.utah.gov/331/Water-Quality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "UTAH18027",
+      "name": "Jordan Valley Water Conservancy District",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "South Jordan purchases all drinking water from Jordan Valley, whose sources include Deer Creek and Jordanelle reservoirs, Provo River watershed and groundwater.",
+      "sources": [
+        "https://sjc.utah.gov/325"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "storage",
+      "name": "South Jordan storage tanks and distribution",
+      "what_happens_here": "City stores and distributes bought Jordan Valley water throughout South Jordan.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://sjc.utah.gov/325",
+        "https://sjc.utah.gov/331/Water-Quality"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "South Jordan taps",
+      "what_happens_here": "City water division delivers Jordan Valley treated water to South Jordan homes and businesses and samples distribution monthly.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://sjc.utah.gov/331/Water-Quality"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Jordan Valley multiple sources",
+      "when_used": "Backup is at the wholesaler level: reservoirs, Provo River watershed and groundwater behind the Jordan Valley supply.",
+      "sources": [
+        "https://sjc.utah.gov/325"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Storage and distribution of bought treated water",
+      "Monthly distribution sampling"
+    ],
+    "filtered": "n/a",
+    "notes": "City only passes bought Jordan Valley treated water through its storage and distribution system; no local source treatment.",
+    "sources": [
+      "https://sjc.utah.gov/325",
+      "https://sjc.utah.gov/331/Water-Quality"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "sources": [
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "City has no local drinking source in sources found and buys all water from Jordan Valley; no local potable reuse.",
+    "sources": [
+      "https://sjc.utah.gov/325"
+    ]
+  },
+  "local_knowledge": "Local knowledge: South Jordan is a pure buyer city, every culinary glass starts as Jordan Valley wholesale water.",
+  "open_questions": [
+    "Checker: confirm no city drinking wells have entered service; builder found all purchased supply on city pages."
+  ],
+  "review": {
+    "built_by": "Muse builder UT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

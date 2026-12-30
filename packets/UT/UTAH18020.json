@@ -1,0 +1,121 @@
+{
+  "pwsid": "UTAH18020",
+  "system_name": "West Jordan City Water System",
+  "state": "UT",
+  "city_or_area": "West Jordan",
+  "population_served": 117025,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "UTAH18027",
+      "name": "Jordan Valley Water Conservancy District",
+      "share_type": "blend",
+      "share_percent": 93,
+      "notes": "2026 report: 93 percent from Jordan Valley treated sources including mountain reservoirs, springs and wells; 7 percent city groundwater wells.",
+      "sources": [
+        "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Salt Lake Valley groundwater aquifer",
+      "what_happens_here": "City owned groundwater wells supply 7 percent in the 2026 report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "West Jordan city wells",
+      "what_happens_here": "City wells supplement bought Jordan Valley water; earlier reports say wells are used in summer to help meet high demand.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "City storage reservoirs and distribution",
+      "what_happens_here": "City samples wells, storage reservoirs and transmission and distribution lines; bought and well water blend before taps.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "West Jordan taps",
+      "what_happens_here": "City distribution delivers mostly Jordan Valley treated water with a small city well blend.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "City groundwater wells",
+      "when_used": "Used to supplement bought supply, historically in summer high demand.",
+      "sources": [
+        "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Blending bought treated water with city well water",
+      "Water quality sampling across wells, storage and distribution"
+    ],
+    "filtered": "no",
+    "notes": "City does not filter its own well water in the sources found; the 93 percent bought share is treated and filtered by Jordan Valley before delivery.",
+    "sources": [
+      "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "sources": [
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Listed sources are Jordan Valley treated mountain reservoir, spring and well water plus city wells. No potable wastewater reuse is listed.",
+    "sources": [
+      "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
+    ]
+  },
+  "local_knowledge": "Local knowledge: West Jordan is almost all Jordan Valley water, with city wells as the small summer leg.",
+  "open_questions": [
+    "Checker: confirm city well disinfection and whether any local filtration exists; builder found source split only in the 2026 report."
+  ],
+  "review": {
+    "built_by": "Muse builder UT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
