@@ -1,0 +1,137 @@
+{
+  "pwsid": "WY5600047",
+  "system_name": "City of Riverton",
+  "state": "WY",
+  "city_or_area": "Riverton",
+  "population_served": 10330,
+  "population_note": "10,330 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "kind": "river",
+      "name": "Big Wind River",
+      "what_happens_here": "Surface water is diverted from the Wind River via the LeClair irrigation canal. The treatment plant operates on Big Wind River water during peak times, May through September.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf",
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "City of Riverton Water Treatment Plant",
+      "what_happens_here": "Conventional plant, 4 million gallons per day design: sedimentation, coagulation and dual-media filtration with air-scour backwash, activated carbon for taste and odor, potassium permanganate for algae, sodium hypochlorite disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
+        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "aquifer",
+      "name": "Wind River aquifer",
+      "what_happens_here": "Groundwater is drawn from wells tapping the Wind River aquifer, 400 to 1,300 feet deep.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf",
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "well_field",
+      "name": "Fourteen wells",
+      "what_happens_here": "Fourteen wells in the city and at the airport, averaging about 230 gallons per minute each, used primarily in the off-peak season October through April. This leg runs in parallel/seasonally with the river plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf",
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+      ],
+      "step": 4
+    },
+    {
+      "kind": "storage",
+      "name": "Five reservoirs, five million gallons",
+      "what_happens_here": "Five reservoirs store up to five million gallons for reserves, with a booster station maintaining pressure when wells are not running.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+      ],
+      "step": 5
+    },
+    {
+      "kind": "service_area",
+      "name": "Riverton taps",
+      "what_happens_here": "Seasonal blend of treated river water in summer and well water in winter is distributed across Riverton.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+      ],
+      "step": 6
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation (liquid aluminum sulfate/polymer)",
+      "Flocculation",
+      "Sedimentation",
+      "Dual-media filtration",
+      "Activated carbon taste and odor control",
+      "Sodium hypochlorite disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "The river share is filtered at the plant in peak season; the well share is disinfected only, so filtered yes describes the plant leg, not every glass.",
+    "sources": [
+      "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
+      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Fluoride measured 2.7 ppm in 2017 reporting, well above the 0.7 ppm fluoridation target, suggesting high natural fluoride in well water rather than addition. No explicit added/not-added statement was found, so unknown.",
+    "sources": [
+      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2018%20CCR%20Word%20Document.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are the Wind River and Wind River aquifer wells. No potable reuse project feeds the supply by design.",
+    "sources": [
+      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf"
+    ]
+  },
+  "local_knowledge": "A seasonal glass: Wind River snowmelt through the plant all summer, deep aquifer wells all winter, with naturally high fluoride in the groundwater leg.",
+  "open_questions": [
+    "Checker: confirm with the city whether fluoride is added or purely natural, and current fluoride levels by source.",
+    "Checker: confirm well count (reports say 13 to 14) and seasonal operating split.",
+    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

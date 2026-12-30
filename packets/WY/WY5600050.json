@@ -1,0 +1,120 @@
+{
+  "pwsid": "WY5600050",
+  "system_name": "Rock Springs/Green River/Sweetwater County Joint Powers Water Board",
+  "state": "WY",
+  "city_or_area": "Green River and Rock Springs wholesale",
+  "population_served": 25,
+  "population_note": "25 is the EPA-listed population for this wholesaler system; it sells to Rock Springs (24,000) and Green River (10,500) on the master list, plus districts.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "kind": "river",
+      "name": "Green River",
+      "what_happens_here": "Raw water supply is the Green River, pumped from the river to the treatment facility on its northern bank in Green River, Wyoming. The river is regulated upstream by Flaming Gorge Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://wwdc.state.wy.us/legreport/1999/proj91.html",
+        "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "intake",
+      "name": "Green River intake",
+      "what_happens_here": "Water is pumped from the Green River intake to the Joint Powers treatment plant in Green River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://wwdc.state.wy.us/legreport/1999/proj91.html",
+        "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "Joint Powers Water Board treatment plant, Green River",
+      "what_happens_here": "The board's plant treats Green River surface water for both cities. Rock Springs reporting lists turbidity and total organic carbon removal, consistent with conventional surface treatment; checker to confirm the exact process train from the board.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+        "https://towncloud-core-prod.s3.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/2397/2021_Water_Quality_Report.pdf"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "pipeline",
+      "name": "Transmission pipeline to Rock Springs",
+      "what_happens_here": "Treated water travels about fourteen miles by pipeline from Green River to Rock Springs, plus local delivery in Green River and to nearby districts.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://wwdc.state.wy.us/legreport/1999/proj91.html"
+      ],
+      "step": 4
+    },
+    {
+      "kind": "service_area",
+      "name": "Wholesale delivery to Rock Springs, Green River and districts",
+      "what_happens_here": "EPA records six systems buying from the board, including the cities of Rock Springs and Green River. EPA lists 25 people served for this wholesaler system itself.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://plainenviro.com/water-system/WY5600050"
+      ],
+      "step": 5
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface water treatment (checker to confirm exact train)",
+      "Disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Surface water plant with turbidity/TOC removal reported; filtered yes for the plant leg. Exact steps (ozone, coagulation, rapid sand) to be confirmed by checker from board/EPA records before final.",
+    "sources": [
+      "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+      "https://towncloud-core-prod.s3.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/2397/2021_Water_Quality_Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Rock Springs is reported among Wyoming's large cities that do not fluoridate; fluoride measured about 0.2 ppm in city reporting, consistent with natural levels.",
+    "sources": [
+      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/",
+      "https://towncloud-core-prod.s3.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/2397/2021_Water_Quality_Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is Green River surface water. No potable reuse project feeds the supply by design.",
+    "sources": [
+      "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+    ]
+  },
+  "local_knowledge": "Two rival cities, one river, one board: Green River water treated in Green River, then piped fourteen miles to Rock Springs. Neither city treats its own water.",
+  "open_questions": [
+    "Checker: confirm JPWB plant process train, intake description and EPA population 25 / wholesaler_only tagging for this extra seller packet.",
+    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

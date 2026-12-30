@@ -1,0 +1,91 @@
+{
+  "pwsid": "WY5601182",
+  "system_name": "City of Rock Springs",
+  "state": "WY",
+  "city_or_area": "Rock Springs",
+  "population_served": 24000,
+  "population_note": "24,000 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WY5600050",
+      "name": "Rock Springs/Green River/Sweetwater County Joint Powers Water Board",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "All Rock Springs water is purchased from the Joint Powers Water Board. Extra seller packet built in this folder.",
+      "sources": [
+        "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+        "https://plainenviro.com/water-system/WY5600050"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "kind": "pipeline",
+      "name": "Purchased water pipeline from Green River",
+      "what_happens_here": "Rock Springs water is purchased from the Joint Powers Water Board; the board's treatment plant is in Green River and treated water is piped about fourteen miles to Rock Springs. Follow seller packet WY5600050 for the Green River chain.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+        "https://wwdc.state.wy.us/legreport/1999/proj91.html"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "service_area",
+      "name": "Rock Springs taps",
+      "what_happens_here": "The municipal utility distributes purchased finished water across Rock Springs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+      ],
+      "step": 2
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "No local treatment; finished water purchased from Joint Powers Water Board"
+    ],
+    "filtered": "n/a",
+    "notes": "Filtering happens at the seller's Green River plant. See seller packet WY5600050.",
+    "sources": [
+      "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Rock Springs adds no fluoride locally and is reported among Wyoming's large cities that do not fluoridate. Seller fluoride is picked up from WY5600050.",
+    "sources": [
+      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/",
+      "https://towncloud-core-prod.s3.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/2397/2021_Water_Quality_Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source; finished water purchased. No local potable reuse. Seller reuse is picked up from WY5600050.",
+    "sources": [
+      "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+    ]
+  },
+  "local_knowledge": "Desert city drinking a mountain river it does not treat: Green River water, treated in the neighboring city, piped fourteen miles east.",
+  "open_questions": [
+    "Checker: confirm no local booster treatment or fluoride addition in distribution."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

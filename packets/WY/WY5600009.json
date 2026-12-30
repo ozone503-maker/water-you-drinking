@@ -1,0 +1,123 @@
+{
+  "pwsid": "WY5600009",
+  "system_name": "Central Wyoming Regional Water System Joint Powers Board",
+  "state": "WY",
+  "city_or_area": "Casper area wholesale",
+  "population_served": 25,
+  "population_note": "25 is the EPA-listed population for this wholesaler system; it sells to Casper (59,000 on the master list) and other members.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.casperwy.gov/services/central_wyoming_regional_water_system/rates.php",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "kind": "snowpack",
+      "name": "Upper North Platte River basin snowmelt",
+      "what_happens_here": "Surface water originates as snowmelt from the upper North Platte River basin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "river",
+      "name": "North Platte River",
+      "what_happens_here": "About 34 percent of supply is surface water drawn directly from the North Platte River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "Regional Water Treatment Plant, 1500 SW Wyoming Blvd",
+      "what_happens_here": "River water is clarified, disinfected with ozone, filtered, disinfected with chloramines and treated with a corrosion inhibitor before release to member systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570",
+        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "well_field",
+      "name": "29 wells in the North Platte alluvial aquifer",
+      "what_happens_here": "About 66 percent is groundwater pumped via 29 wells, including vertical wells and horizontal collectors/caissons along the river (groundwater under the direct influence of surface water). Well water is ozonated, chloraminated and given corrosion inhibitor; riverbank filtration occurs through the collectors, not a filtration plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570",
+        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+      ],
+      "step": 4
+    },
+    {
+      "kind": "service_area",
+      "name": "Wholesale delivery to Casper and member systems",
+      "what_happens_here": "The Joint Powers Board is a wholesale provider to the City of Casper and other member entities. EPA lists 25 people served for this wholesaler system itself.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.casperwy.gov/services/central_wyoming_regional_water_system/rates.php",
+        "https://www.usbr.gov/WaterSMART/aquatic/docs/2023/Applications/CityofCasper_508.pdf"
+      ],
+      "step": 5
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Clarification of river water",
+      "Ozone disinfection",
+      "Filtration of river water",
+      "Chloramine disinfection",
+      "Corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "The river share (about 34 percent) is filtered at the plant. The well share (about 66 percent) is ozonated and chloraminated with riverbank filtration through collectors, so filtered yes describes the plant leg, not every glass.",
+    "sources": [
+      "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570",
+      "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Casper is reported among Wyoming's large cities that do not fluoridate. Fluoride measured about 0.3 ppm in surface water and 0.4 ppm in groundwater, consistent with natural levels.",
+    "sources": [
+      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/",
+      "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are the North Platte River and its alluvial wells. No potable reuse project feeds the supply by design.",
+    "sources": [
+      "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570"
+    ]
+  },
+  "local_knowledge": "One river taken two ways: a third straight from the North Platte through ozone and filters, two thirds through riverbank wells. It sells wholesale to Casper and neighbors; the city itself does not treat.",
+  "open_questions": [
+    "Checker: confirm EPA population served 25 and wholesaler_only tagging for this extra seller packet.",
+    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

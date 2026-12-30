@@ -1,0 +1,146 @@
+{
+  "pwsid": "WY5600029",
+  "system_name": "City of Laramie",
+  "state": "WY",
+  "city_or_area": "Laramie",
+  "population_served": 32395,
+  "population_note": "32,395 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityoflaramie.org/284/About-Our-Water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "kind": "river",
+      "name": "Big Laramie River",
+      "what_happens_here": "About 50 percent of drinking water is provided by the Big Laramie River, diverted through a pipeline into the treatment plant. It is the largest single source, about 6.5 million gallons per day capacity.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
+        "https://www.cityoflaramie.org/284/About-Our-Water"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "Laramie water treatment plant",
+      "what_happens_here": "River water is treated through coagulation, flocculation, clarification, ozonation, filtration, disinfection and fluoridation, with dual-media filters.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cityoflaramie.org/284/About-Our-Water"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "aquifer",
+      "name": "Casper Aquifer",
+      "what_happens_here": "Well fields draw from the Casper Aquifer, protected by a city/county aquifer protection plan since 2002. The aquifer provides roughly half or more of city supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "well_field",
+      "name": "Three Casper Aquifer well fields",
+      "what_happens_here": "Groundwater comes from three well fields north, east and south of the city, each capable of 4 to 5 million gallons per day. Well water is disinfected with a weak chlorine bleach solution generated at disinfection facilities. This leg runs in parallel with the river leg.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
+        "https://www.cityoflaramie.org/284/About-Our-Water"
+      ],
+      "step": 4
+    },
+    {
+      "kind": "storage",
+      "name": "Five finished water storage tanks",
+      "what_happens_here": "Total finished storage is 14.2 million gallons.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cityoflaramie.org/284/About-Our-Water"
+      ],
+      "step": 5
+    },
+    {
+      "kind": "service_area",
+      "name": "Laramie taps",
+      "what_happens_here": "River water and aquifer water are blended into distribution. All sources are treated with fluoride and chlorine before entering the system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
+      ],
+      "step": 6
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Monolith Ranch water rights (Dowlin rights, Big Laramie River)",
+      "when_used": "Held as Laramie's future water supply; first-priority river rights equal to 12.9 million gallons per day, not the current normal source.",
+      "sources": [
+        "https://www.cityoflaramie.org/284/About-Our-Water"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Clarification",
+      "Ozonation",
+      "Dual-media filtration",
+      "Chlorine disinfection",
+      "Fluoridation"
+    ],
+    "filtered": "yes",
+    "notes": "The river share is filtered at the plant; the well share is disinfected only, so filtered yes describes the plant leg, not every glass.",
+    "sources": [
+      "https://www.cityoflaramie.org/284/About-Our-Water",
+      "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "All sources are treated with fluoride and chlorine before distribution, per the city report. Laramie and Cheyenne are reported as the two of Wyoming's six largest cities that fluoridate.",
+    "sources": [
+      "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
+      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are the Big Laramie River and Casper Aquifer wells. Treated wastewater is UV-disinfected and discharged to the Laramie River downstream; no potable reuse project feeds the supply by design.",
+    "sources": [
+      "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
+      "https://www.cityoflaramie.org/284/About-Our-Water"
+    ]
+  },
+  "local_knowledge": "Half mountain river, half limestone aquifer, and one of only two big Wyoming cities that add fluoride. The Casper Aquifer under the city is protected like a reservoir because it is one.",
+  "open_questions": [
+    "Checker: confirm current river/aquifer split (reports say about 50/50, aquifer page says 60 percent aquifer).",
+    "Checker: confirm Monolith Ranch/Dowlin rights are future supply only, not current normal supply.",
+    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

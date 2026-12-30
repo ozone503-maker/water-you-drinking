@@ -1,0 +1,132 @@
+{
+  "pwsid": "WY5600052",
+  "system_name": "City of Sheridan",
+  "state": "WY",
+  "city_or_area": "Sheridan",
+  "population_served": 22700,
+  "population_note": "22,700 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.sheridanwy.gov/government/utilities/water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "kind": "watershed",
+      "name": "Big Goose Creek drainage, Bighorn National Forest",
+      "what_happens_here": "All water comes from creeks, streams, lakes and reservoirs in the Big Horn National Forest's Big Goose drainage, above the intake at the mouth of Big Goose Canyon.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cdnsm5-hosted.civiclive.com/Userfiles/DBFiles/server_14895975/202305/19566966/2022_city_of_sheridan_ccr.pdf",
+        "https://www.sheridanwy.gov/government/utilities/water/source_water_protection"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "reservoir",
+      "name": "Twin Lakes, Dome Lake and Park Reservoirs",
+      "what_happens_here": "Treatment plants supplement Big Goose Creek supply from Twin Lakes Reservoir during peak use, and from Dome Lake and Park Reservoir. The city holds all Twin Lakes storage plus interests in Park, Dome and Sawmill reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.sheridanwy.gov/government/utilities/water",
+        "https://www.sheridanwy.gov/government/utilities/water/source_water_protection"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "intake",
+      "name": "Big Goose Canyon intake facility",
+      "what_happens_here": "The diversion dam and intake facility at the mouth of Big Goose Canyon divert creek water upstream of many contaminants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cdnsm5-hosted.civiclive.com/Userfiles/DBFiles/server_14895975/202305/19566966/2022_city_of_sheridan_ccr.pdf"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "Sheridan and Big Goose Water Treatment Plants",
+      "what_happens_here": "Two plants draw from Big Goose Creek. Treatment is coagulation, flocculation, sedimentation, filtration through sand, gravel and anthracite, then chlorine disinfection before storage and distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cdnsm5-hosted.civiclive.com/Userfiles/DBFiles/server_14895975/202305/19566966/2022_city_of_sheridan_ccr.pdf",
+        "https://www.sheridanwy.gov/government/utilities/water"
+      ],
+      "step": 4
+    },
+    {
+      "kind": "service_area",
+      "name": "Sheridan taps",
+      "what_happens_here": "Treated water serves Sheridan and is also supplied to the Sheridan Area Water Supply Joint Powers Board and nearby districts.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cdnsm5-hosted.civiclive.com/Userfiles/DBFiles/server_14895975/202305/19566966/2022_city_of_sheridan_ccr.pdf",
+        "https://www.sheridanwy.gov/government/utilities/water/source_water_protection"
+      ],
+      "step": 5
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Twin Lakes, Dome Lake and Park Reservoir storage",
+      "when_used": "Supplemental supply during peak use times when creek flow alone is not enough.",
+      "sources": [
+        "https://www.sheridanwy.gov/government/utilities/water",
+        "https://www.sheridanwy.gov/government/utilities/water/source_water_protection"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Sand, gravel and anthracite filtration",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional surface treatment at two plants, per the city report.",
+    "sources": [
+      "https://cdnsm5-hosted.civiclive.com/Userfiles/DBFiles/server_14895975/202305/19566966/2022_city_of_sheridan_ccr.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Sheridan added fluoride from 2015, then the city council voted in May 2019 to end fluoridation after a customer survey. No added fluoride since.",
+    "sources": [
+      "https://fluoridealert.org/news/sheridan-city-council-votes-to-remove-fluoride-from-water-supply/",
+      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are Big Goose drainage creeks and reservoirs. No potable reuse project feeds the supply by design.",
+    "sources": [
+      "https://cdnsm5-hosted.civiclive.com/Userfiles/DBFiles/server_14895975/202305/19566966/2022_city_of_sheridan_ccr.pdf"
+    ]
+  },
+  "local_knowledge": "Bighorn snowmelt straight down Big Goose Canyon, filtered at two plants. Fluoridation was voted in, then voted back out in 2019.",
+  "open_questions": [
+    "Checker: confirm Twin Lakes/Dome/Park supplement is peak-season only and current plant capacities.",
+    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
