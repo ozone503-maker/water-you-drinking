@@ -4,7 +4,7 @@
   "state": "WY",
   "city_or_area": "Green River",
   "population_served": 10500,
-  "population_note": "10,500 is the EPA master list number.",
+  "population_note": "10,500 is the EPA master list number, kept as is. The city 2023 report says water is delivered to more than 12,000 residential and commercial consumers; that utility count is recorded here only.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.grwyo.org/131/Water-Sewer",
   "special": "",
@@ -13,11 +13,12 @@
       "pwsid": "WY5600050",
       "name": "Rock Springs/Green River/Sweetwater County Joint Powers Water Board",
       "share_type": "all",
-      "share_percent": 100,
-      "notes": "All Green River water is purchased from the Joint Powers Water Board. Extra seller packet built in this folder.",
+      "share_percent": null,
+      "notes": "All normal Green River water is purchased finished water from the Joint Powers Water Board, which provides potable water to Green River and Rock Springs and nearby districts. Share percent is null because no official source checked publishes a percent; share_type all carries the answer. Extra seller packet WY5600050 is checked in this folder.",
       "sources": [
-        "https://www.ewg.org/tapwater/system.php?pws=WY5601181",
-        "https://plainenviro.com/water-system/WY5600050"
+        "https://jpwb.org/",
+        "https://www.grwyo.org/DocumentCenter/View/8067/Water-2024-Update?bidId",
+        "https://www.ewg.org/tapwater/system.php?pws=WY5601181"
       ]
     }
   ],
@@ -30,20 +31,21 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.ewg.org/tapwater/system.php?pws=WY5601181",
-        "https://plainenviro.com/water-system/WY5600050"
+        "https://jpwb.org/",
+        "https://www.grwyo.org/DocumentCenter/View/8067/Water-2024-Update?bidId"
       ],
       "step": 1
     },
     {
       "kind": "service_area",
       "name": "Green River taps",
-      "what_happens_here": "The city distributes purchased finished water and sells on to three smaller systems.",
+      "what_happens_here": "The city distributes purchased finished water across Green River. Builder evidence that it sells on to three smaller systems is preserved in checker_notes; the city report and board site checked do not name those sub-buyers, so they are not carried as verified fact here.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.ewg.org/tapwater/system.php?pws=WY5601181"
+        "https://www.grwyo.org/DocumentCenter/View/8067/Water-2024-Update?bidId",
+        "https://jpwb.org/"
       ],
       "step": 2
     }
@@ -51,42 +53,44 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "No local treatment; finished water purchased from Joint Powers Water Board"
+      "No local filtration; finished water purchased from Joint Powers Water Board"
     ],
     "filtered": "n/a",
-    "notes": "Filtering happens at the seller's plant. See seller packet WY5600050.",
+    "notes": "Filtering happens at the seller plant. See seller packet WY5600050. Whether Green River adds booster disinfectant in distribution is not stated in the city 2023 report checked, so no absolute no-local-treatment claim is made.",
     "sources": [
-      "https://www.ewg.org/tapwater/system.php?pws=WY5601181",
-      "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+      "https://jpwb.org/",
+      "https://www.grwyo.org/DocumentCenter/View/8067/Water-2024-Update?bidId"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Green River adds no fluoride locally; the seller does not fluoridate. Seller fluoride is picked up from WY5600050.",
+    "notes": "Green River adds no fluoride locally on the sources checked: the city 2023 report lists fluoride at 0.2 ppm from erosion of natural deposits, and finished water is purchased from the board. Seller fluoride is picked up from WY5600050, not copied into this local answer.",
     "sources": [
-      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/",
-      "https://towncloud-core-prod.s3.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/2397/2021_Water_Quality_Report.pdf"
+      "https://www.grwyo.org/DocumentCenter/View/8067/Water-2024-Update?bidId",
+      "https://jpwb.org/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No local source; finished water purchased. No local potable reuse. Seller reuse is picked up from WY5600050.",
     "sources": [
-      "https://www.ewg.org/tapwater/system.php?pws=WY5601181"
+      "https://jpwb.org/",
+      "https://www.grwyo.org/DocumentCenter/View/8067/Water-2024-Update?bidId"
     ]
   },
   "local_knowledge": "The city named for the river drinks the river, but through a joint board it co-owns with Rock Springs. Treatment is local, ownership is shared.",
   "open_questions": [
-    "Checker: confirm no local booster treatment or fluoride addition, and current city utility webpage."
+    "Honest unknown: whether Green River adds booster disinfectant in distribution; not stated in the city 2023 report or board site checked. Filtered local remains n/a either way.",
+    "Claude final pass: packet utility webpage was attempted in the checker browser and rate-limited; the city 2023 report on the same city domain was opened. Please confirm the water-sewer page loads."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity and EPA population 10,500 verified against master row; city report more-than-12,000 consumers count recorded in population_note only. Latest city report found and opened: 2023 CCR issued May 2024, for PWS, fluoride 0.2 ppm natural deposits and distribution; board site opened for seller identity. Fixes dated 2026-12-30: share_percent 100 changed to null because no official percent is published, EWG and PlainEnviro replaced as primary seller proof with board site and city report, FluorideAlert and 2021 Rock Springs report replaced with the city 2023 report, local treatment softened to no local filtration with booster unknown, three-smaller-systems sale claim preserved here as builder evidence. Local fluoride no and reuse none stand without copying seller answers. Remaining final blockers: seller WY5600050 not final yet, booster unknown for Claude or city confirmation, utility page load confirmation, plus final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

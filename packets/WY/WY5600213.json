@@ -4,7 +4,7 @@
   "state": "WY",
   "city_or_area": "Jackson",
   "population_served": 24760,
-  "population_note": "24,760 is the EPA master list number.",
+  "population_note": "24,760 is the EPA master list number, kept as is. No official resident-versus-visitor split was verified in the sources checked.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.jacksonwy.gov/174/water-division",
   "special": "",
@@ -13,7 +13,7 @@
     {
       "kind": "aquifer",
       "name": "Alluvial aquifers of Jackson Hole",
-      "what_happens_here": "Water is drawn from alluvial aquifers beneath the valley floor. Teton County drinking water is almost exclusively groundwater from this shallow alluvial system.",
+      "what_happens_here": "Water is drawn from alluvial aquifers. The 2025 report says the source consists of seven groundwater wells drawn from alluvial aquifers. Builder context about Teton County groundwater is not carried as a town-specific fact.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -36,8 +36,8 @@
     },
     {
       "kind": "treatment_plant",
-      "name": "Disinfection",
-      "what_happens_here": "Water is treated by disinfection, addition of chlorine or other disinfectant to kill bacteria and microorganisms. No filtration plant is described.",
+      "name": "Chlorine disinfection",
+      "what_happens_here": "Water is treated by disinfection, addition of chlorine or other disinfectant to kill bacteria and microorganisms, per the 2025 report. No filtration plant is described.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -49,7 +49,7 @@
     {
       "kind": "service_area",
       "name": "Jackson taps",
-      "what_happens_here": "Well water is distributed across town, with a large seasonal visitor load on top of resident population.",
+      "what_happens_here": "Well water is distributed across Jackson. EPA population served is kept at the master number 24,760; no official seasonal visitor count was verified in the sources checked, so none is stated here.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -72,31 +72,31 @@
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "Fluoride measured 0.1 to 0.4 ppm (2022), below the 0.7 ppm recommended fluoridation level, and the report's treatment description lists disinfection only with no fluoride addition. No explicit does-not-fluoridate statement was found, so unknown rather than a clean no.",
+    "notes": "Fluoride measured 0.1 to 0.4 ppm in 2022 samples reported in the 2025 report, below the 0.7 ppm recommended fluoridation level, and the report treatment description lists disinfection only with no fluoride addition. No explicit does-not-fluoridate statement was found in the official report checked, so unknown rather than a clean no.",
     "sources": [
       "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Source named is seven alluvial wells. No potable reuse project feeds the supply by design.",
+    "notes": "Source named is seven alluvial wells in the 2025 report. No potable reuse project feeds the supply by design. Classified none for potable reuse: no intentional potable reuse project feeds this supply by design; incidental upstream treated wastewater discharges, where they exist, are not counted as indirect reuse here. Final pass may revisit that classification.",
     "sources": [
       "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
     ]
   },
   "local_knowledge": "Mountain-town well water: Teton snowmelt filtered by valley gravel, chlorinated, and served to far more visitors than residents in peak season.",
   "open_questions": [
-    "Checker: confirm with the town whether fluoride is added. Levels and treatment description suggest no, but no explicit statement was found.",
-    "Checker: confirm well names/locations the town publishes and any emergency interconnects."
+    "Final blocker, honest unknown: confirm with the town whether fluoride is added. Levels and treatment description suggest no, but no explicit statement was found in the 2025 report checked.",
+    "Honest unknown: published well names or locations and any emergency interconnects were not found in the 2025 report checked. Wells are not pinned."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 with fluoride unknown as a named final blocker. Identity, PWS WY5600213 and EPA population 24,760 verified; population kept at the master number with no unverified visitor split. Latest report used: 2025 annual water quality report for seven alluvial wells, disinfection only, chlorine and fluoride 0.1 to 0.4 ppm from 2022 samples. Fixes dated 2026-12-30: treatment step renamed chlorine disinfection so it does not imply a filtration plant, seasonal visitor load claim removed from the chain for lack of an official count in sources checked, well locations and interconnects classified honest unknown with no well pins. The packet utility website URL is printed in the 2025 report itself; fetching that exact URL in the checker browser failed, so Claude should confirm it loads at final pass. Fluoride remains unknown. Reuse none stands. Remaining final blockers: fluoride unknown, utility website load confirmation, plus Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

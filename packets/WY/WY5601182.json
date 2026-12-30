@@ -13,11 +13,11 @@
       "pwsid": "WY5600050",
       "name": "Rock Springs/Green River/Sweetwater County Joint Powers Water Board",
       "share_type": "all",
-      "share_percent": 100,
-      "notes": "All Rock Springs water is purchased from the Joint Powers Water Board. Extra seller packet built in this folder.",
+      "share_percent": null,
+      "notes": "All normal Rock Springs water is purchased from the Joint Powers Water Board; the 2025 report says water is purchased from the board and its plant is in Green River. Share percent is null because no official source checked publishes a percent; share_type all carries the answer. Extra seller packet WY5600050 is checked in this folder.",
       "sources": [
-        "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
-        "https://plainenviro.com/water-system/WY5600050"
+        "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf",
+        "https://jpwb.org/"
       ]
     }
   ],
@@ -25,67 +25,83 @@
     {
       "kind": "pipeline",
       "name": "Purchased water pipeline from Green River",
-      "what_happens_here": "Rock Springs water is purchased from the Joint Powers Water Board; the board's treatment plant is in Green River and treated water is piped about fourteen miles to Rock Springs. Follow seller packet WY5600050 for the Green River chain.",
+      "what_happens_here": "Rock Springs water is purchased from the Joint Powers Water Board; treated water from the board plant in Green River is pumped to Rock Springs through 30-inch and 20-inch mains, about fourteen miles. Follow seller packet WY5600050 for the Green River chain.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "coords_from": "no pin: pipeline, coordinates not published in sources used",
       "sources": [
-        "https://cms3.revize.com/revize/rocksprings/CCR.pdf",
+        "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf",
         "https://wwdc.state.wy.us/legreport/1999/proj91.html"
       ],
       "step": 1
     },
     {
-      "kind": "service_area",
-      "name": "Rock Springs taps",
-      "what_happens_here": "The municipal utility distributes purchased finished water across Rock Springs.",
+      "kind": "storage",
+      "name": "Eight storage tanks",
+      "what_happens_here": "The City of Rock Springs water system includes eight storage tanks providing 12,000,000 gallons total capacity, with over 330 miles of distribution lines, per the 2025 report.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "coords_from": "no pin: grouped storage, coordinates not published in sources used",
       "sources": [
-        "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+        "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf"
       ],
       "step": 2
+    },
+    {
+      "kind": "service_area",
+      "name": "Rock Springs taps",
+      "what_happens_here": "The municipal utility distributes purchased finished water across Rock Springs. EPA in 2014 described city boost-chlorination before water entered a consecutive system; see treatment_local.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: service area",
+      "sources": [
+        "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf",
+        "https://yosemite.epa.gov/oa/rhc/epaadmin.nsf/Filings/77275016980B43A485257D7F001BC1BF/$File/SDWA-08-2014-0053.pdf"
+      ],
+      "step": 3
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "No local treatment; finished water purchased from Joint Powers Water Board"
+      "Booster chlorination in distribution, per EPA 2014 order",
+      "No local filtration; finished water purchased from Joint Powers Water Board"
     ],
     "filtered": "n/a",
-    "notes": "Filtering happens at the seller's Green River plant. See seller packet WY5600050.",
+    "notes": "Filtering happens at the seller Green River plant, see WY5600050, so local filtered is n/a. Corrected 2026-12-30: local treatment is not none. EPA in 2014 stated JPWB water is ozonated, filtered and chlorinated and is also boost-chlorinated by the City of Rock Springs before entering the Skyline Village consecutive system. Current booster practice is not restated in the 2025 report, which reports chlorine residual 0.07 to 1.20 ppm.",
     "sources": [
-      "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+      "https://yosemite.epa.gov/oa/rhc/epaadmin.nsf/Filings/77275016980B43A485257D7F001BC1BF/$File/SDWA-08-2014-0053.pdf",
+      "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Rock Springs adds no fluoride locally and is reported among Wyoming's large cities that do not fluoridate. Seller fluoride is picked up from WY5600050.",
+    "notes": "Rock Springs adds no fluoride locally on the sources checked: fluoride measured 0.2 ppm in the 2025 report and finished water is purchased from the board. Builder note preserved: Rock Springs was reported among Wyoming large cities that do not fluoridate. Seller fluoride is picked up from WY5600050, not copied into this local answer.",
     "sources": [
-      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/",
-      "https://towncloud-core-prod.s3.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/2397/2021_Water_Quality_Report.pdf"
+      "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf",
+      "https://jpwb.org/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local source; finished water purchased. No local potable reuse. Seller reuse is picked up from WY5600050.",
+    "notes": "No local source; finished water purchased from the board, sourced from the Green River. No local potable reuse. Seller reuse is picked up from WY5600050.",
     "sources": [
-      "https://cms3.revize.com/revize/rocksprings/CCR.pdf"
+      "https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/rock-springs-wy/meetings/item_attachment/attachment/6386/CCR_May_2026.pdf"
     ]
   },
   "local_knowledge": "Desert city drinking a mountain river it does not treat: Green River water, treated in the neighboring city, piped fourteen miles east.",
   "open_questions": [
-    "Checker: confirm no local booster treatment or fluoride addition in distribution."
+    "Honest unknown: whether city booster chlorination described by EPA in 2014 remains current practice; the 2025 report reports chlorine residual but does not name a booster step.",
+    "Claude final pass: packet utility website is the city CCR PDF; fetching it in the checker browser was rate-limited and the same May 2026 report was opened via its towncloud copy. Please confirm the city link loads or swap in a working city water page."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity and EPA population 24,000 verified against master row. Latest report used: 2025 CCR issued May 2026 for purchased water, Green River source, 30-inch and 20-inch mains, eight tanks at 12 million gallons, fluoride 0.2 ppm and chlorine residual. Fixes dated 2026-12-30: share_percent 100 changed to null, storage step added, local treatment corrected from none to booster chlorination per EPA 2014 with current-practice unknown named, FluorideAlert and 2021 report replaced with the 2025 report, PlainEnviro replaced as primary seller proof with the 2025 report and board site. Local fluoride no and reuse none stand without copying seller answers. Remaining final blockers: seller WY5600050 not final yet, booster currency and utility link load for Claude, plus final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

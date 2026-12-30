@@ -18,10 +18,36 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf",
+        "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf",
         "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
       ],
       "step": 1
+    },
+    {
+      "kind": "aquifer",
+      "name": "Wind River aquifer",
+      "what_happens_here": "Groundwater is drawn from wells tapping the Wind River aquifer, 400 to 1,300 feet deep.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf",
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "well_field",
+      "name": "Fourteen wells",
+      "what_happens_here": "Fourteen wells in the city and at the airport, averaging about 230 gallons per minute each, used primarily in the off-peak season October through April. The 2024 CCR and current plant page both say 14 wells, resolving the older 13 to 14 range. This leg runs seasonally in parallel with the river plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
+        "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf"
+      ],
+      "step": 3
     },
     {
       "kind": "treatment_plant",
@@ -32,33 +58,7 @@
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
-        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf"
-      ],
-      "step": 2
-    },
-    {
-      "kind": "aquifer",
-      "name": "Wind River aquifer",
-      "what_happens_here": "Groundwater is drawn from wells tapping the Wind River aquifer, 400 to 1,300 feet deep.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
-      "sources": [
-        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf",
-        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
-      ],
-      "step": 3
-    },
-    {
-      "kind": "well_field",
-      "name": "Fourteen wells",
-      "what_happens_here": "Fourteen wells in the city and at the airport, averaging about 230 gallons per minute each, used primarily in the off-peak season October through April. This leg runs in parallel/seasonally with the river plant.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
-      "sources": [
-        "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf",
-        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+        "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf"
       ],
       "step": 4
     },
@@ -82,7 +82,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
+        "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
+        "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf"
       ],
       "step": 6
     }
@@ -97,41 +98,42 @@
       "Activated carbon taste and odor control",
       "Sodium hypochlorite disinfection"
     ],
-    "filtered": "yes",
-    "notes": "The river share is filtered at the plant in peak season; the well share is disinfected only, so filtered yes describes the plant leg, not every glass.",
+    "filtered": "partly",
+    "notes": "Corrected 2026-12-30: filtered is partly, not yes. The river share is filtered at the plant in peak season, May through September; the well share used primarily October through April is not described as filtered.",
     "sources": [
       "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php",
-      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf"
+      "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf"
     ]
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "Fluoride measured 2.7 ppm in 2017 reporting, well above the 0.7 ppm fluoridation target, suggesting high natural fluoride in well water rather than addition. No explicit added/not-added statement was found, so unknown.",
+    "notes": "Fluoride measured 2.7 ppm in 2017 reporting in the 2018 CCR, well above the 0.7 ppm fluoridation target, suggesting high natural fluoride rather than addition. The 2024 CCR, the latest report linked from the current plant page and opened by the checker, contains no fluoride row and no added or not-added statement, and the plant page treatment list names no fluoride step. No explicit statement was found in the official sources checked, so unknown rather than a guessed no.",
     "sources": [
-      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2018%20CCR%20Word%20Document.pdf"
+      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2018%20CCR%20Word%20Document.pdf",
+      "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf",
+      "https://cms2.revize.com/revize/rivertonwy/departments/public_works/water_treatment_plant.php"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named are the Wind River and Wind River aquifer wells. No potable reuse project feeds the supply by design.",
+    "notes": "Sources named are the Wind River via the LeClair canal and Wind River aquifer wells in the 2024 CCR. No potable reuse project feeds the supply by design. Classified none for potable reuse: no intentional potable reuse project feeds this supply by design; incidental upstream treated wastewater discharges, where they exist, are not counted as indirect reuse here. Final pass may revisit that classification.",
     "sources": [
-      "https://www.rivertonwy.gov/document_center/Reports%20and%20Financials/2023%20Riverton%20CCR.pdf"
+      "https://cms2.revize.com/revize/rivertonwy/document_center/2024%20Annual%20Water%20Quality%20Report%20City%20of%20Riverton%20PWS%20WY5600047.pdf"
     ]
   },
   "local_knowledge": "A seasonal glass: Wind River snowmelt through the plant all summer, deep aquifer wells all winter, with naturally high fluoride in the groundwater leg.",
   "open_questions": [
-    "Checker: confirm with the city whether fluoride is added or purely natural, and current fluoride levels by source.",
-    "Checker: confirm well count (reports say 13 to 14) and seasonal operating split.",
-    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+    "Final blocker, honest unknown: confirm with the city whether fluoride is added or purely natural, and current fluoride levels by source. Official sources checked 2026-12-30: current plant page, 2024 CCR and 2018 CCR, none states added or not added.",
+    "Claude final pass: confirm the incidental upstream wastewater classification recorded in checker_notes."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 with fluoride unknown as a named final blocker. Identity and EPA population 10,330 verified against master row. Latest report used: 2024 CCR linked as current from the plant page, for Wind River and 14 wells and treatment train; plant page opened for seasonal operation, 4 MGD design, dual-media air-scour filters, carbon, permanganate and sodium hypochlorite. Fixes dated 2026-12-30: filtered yes changed to partly, chain reordered with seasonal aquifer legs before the plant, well count resolved to 14, dead 2023 CCR link replaced with the opened 2024 CCR, that 2023 link was attempted and failed to resolve in the checker browser. Fluoride remains unknown for the reasons in fluoride_local. Reuse none stands. Remaining final blockers: fluoride unknown, plus Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
