@@ -1,0 +1,114 @@
+{
+  "pwsid": "MS0410015",
+  "system_name": "City of Tupelo",
+  "state": "MS",
+  "city_or_area": "Tupelo",
+  "population_served": 37000,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.tupeloms.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MS0290019",
+      "name": "Northeast Mississippi Regional Water Supply District (N. E. MS. Regional W/S)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "City purchases its drinking water from the district; treated water is pumped about 18 miles to Tupelo. Seller packet not in the MS core 10; missing seller blocks final.",
+      "sources": [
+        "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf",
+        "https://taprecordatlas.com/mississippi/city-of-tupelo-ms0410015/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Tombigbee River and Tennessee-Tombigbee Waterway",
+      "what_happens_here": "Source water is the Tombigbee River basin; the district intake and weir draw from the Tenn-Tom Waterway at Fulton.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf",
+        "https://www.penetron.com/news-media/media-releases/view/Penetron-Waterproofs-Weir-in-Northeast-Mississippi-to-Upgrade-and-Expand-Regional-Water-Supply/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Northeast Mississippi Regional Water Supply District treatment plant, Fulton",
+      "what_happens_here": "Seller treats the river water, with chlorine disinfection and other treatment chemicals, before wholesale delivery.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Wholesale pipeline to Tupelo",
+      "what_happens_here": "Treated water is pumped through water mains approximately 18 miles to the City of Tupelo.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Tupelo taps",
+      "what_happens_here": "Homes and businesses in Tupelo receive purchased treated Tombigbee River water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Storage and distribution of purchased treated water"
+    ],
+    "filtered": "n/a",
+    "notes": "Tupelo buys treated water; treatment happens at the seller plant. No local treatment step named in the report used.",
+    "sources": [
+      "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition named; fluoride in the glass, reported 0.73 ppm in 2024, comes with the purchased treated water and is inherited from the seller packet.",
+    "sources": [
+      "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Local source is purchased treated river water only. No local potable reuse source is named; seller reuse answer comes from the seller packet.",
+    "sources": [
+      "https://www.tupeloms.gov/wp-content/uploads/2025/06/2024-Consumer-Confidence-Report.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Tombigbee River water treated at Fulton and piped 18 miles to Tupelo.",
+  "open_questions": [
+    "Checker: seller packet MS0290019 needed before final, including its filtration and fluoridation. Confirm any Tupelo booster chlorination or storage."
+  ],
+  "review": {
+    "built_by": "Muse builder MS",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
