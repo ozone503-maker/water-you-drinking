@@ -1,0 +1,119 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY2902835",
+  "system_name": "Liberty Utilities New York - Lynbrook",
+  "state": "NY",
+  "city_or_area": "Lynbrook Operations District, Nassau County, Long Island",
+  "population_served": 220000,
+  "population_note": "EPA master-list number kept. Liberty 2023 report says approximately 225,000 people through 75,000 connections.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://new-york-water.libertyutilities.com/all/residential/safety/water-quality-reports-new-york-water.html",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Long Island aquifer system",
+      "what_happens_here": "Aquifers are sand and clay deposits that absorb and store rain and snow falling on Long Island.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Lynbrook groundwater wells",
+      "what_happens_here": "Wells draw from Upper Glacial, Magothy, Jameco and Lloyd aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: individual well pins not sourced.",
+      "sources": [
+        "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Well treatment locations",
+      "what_happens_here": "Water is treated before distribution with disinfection, pH adjustment, iron filtration at many locations, sodium silicate sequestration and corrosion control, and air stripping at one location.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Storage and distribution system",
+      "what_happens_here": "Treated groundwater moves through Liberty distribution to Lynbrook district communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Lynbrook district taps",
+      "what_happens_here": "Approximately 225,000 people through 75,000 connections in the 2023 report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Sodium hypochlorite disinfection",
+      "Caustic soda or lime pH adjustment",
+      "Iron filtration at 13 of 20 well treatment locations in 2023 report",
+      "Sodium silicate iron sequestration and corrosion control",
+      "Air strippers for volatile organics at one location"
+    ],
+    "filtered": "yes",
+    "notes": "Iron filtration is at many but not all well treatment locations; checker should confirm filtered enum for partial filtration.",
+    "sources": [
+      "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Liberty CCR lists six treatment methods and fluoride addition is not one of them. Checker should confirm an explicit no-fluoridation statement.",
+    "sources": [
+      "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Liberty Lynbrook source listed is groundwater wells in Long Island aquifers; no potable reuse source is listed.",
+    "sources": [
+      "https://new-york-water.libertyutilities.com/uploads/NY2902835_AWQR2023%20Lynbrook.pdf"
+    ]
+  },
+  "open_questions": [
+    "Confirm explicit fluoride statement; this build inferred no addition from the CCR treatment list.",
+    "Update from 2023 CCR to latest Lynbrook CCR and confirm treatment counts.",
+    "Confirm emergency interconnections with neighboring Nassau systems."
+  ]
+}

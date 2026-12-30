@@ -1,0 +1,128 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [
+    {
+      "name": "ECWA interconnections",
+      "when_used": "Interconnections exist between Buffalo and ECWA systems; ECWA study describes supplemental and emergency supply, mainly Buffalo supplying ECWA, so checker should confirm direction and terms for Buffalo backup.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/staff_operations_item_3_hancock_tank_study_staff_memo_-_city_of_buffalo.pdf"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY1400422",
+  "system_name": "Buffalo Water Authority",
+  "state": "NY",
+  "city_or_area": "City of Buffalo",
+  "population_served": 276000,
+  "population_note": "EPA master-list number kept. Buffalo 2025 report says approximately 278,349 people over 46 square miles.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://buffalowater.org/Quality/WaterQualityReports/",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Erie, Emerald Channel",
+      "what_happens_here": "Buffalo intake is in northeastern Lake Erie just upstream of the Niagara River, in the Emerald Channel.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Lake Erie intake and mile-long tunnel",
+      "what_happens_here": "Raw water enters through 12 sluice gates and travels by gravity down a 12-foot diameter, mile-long tunnel under the lake bed; chlorine is injected seasonally for zebra and quagga mussel control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: intake pin not published in sources used.",
+      "sources": [
+        "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Colonel Francis G. Ward Pumping Station and treatment plant",
+      "what_happens_here": "Screening, chlorine disinfection, poly-aluminum chloride coagulation, flocculation, sedimentation and 40 rapid sand and anthracite filter beds treat the water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "28 million gallon clear well and distribution storage",
+      "what_happens_here": "Filtered water enters a 28 million gallon clear well before high-lift pumps at Colonel Ward and Massachusetts Pumping Stations deliver it.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Buffalo taps",
+      "what_happens_here": "About 825 miles of water main and 80,000 service connections deliver treated Lake Erie water across Buffalo.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Seasonal chlorine at intake for mussel control",
+      "Screening",
+      "Chlorine disinfection",
+      "Poly-aluminum chloride coagulation",
+      "Flocculation and sedimentation",
+      "Rapid sand and anthracite filtration",
+      "Phosphate corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Buffalo uses conventional coagulation, settling and 40 rapid sand and anthracite filters.",
+    "sources": [
+      "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added with phosphate corrosion inhibitor before water is pumped into distribution.",
+    "sources": [
+      "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Buffalo source listed is Lake Erie surface water; no potable reuse source is listed. Filter backwash recycling inside the plant is not a potable reuse source.",
+    "sources": [
+      "https://buffalowater.org/wp-content/uploads/2026/06/2025-AWQR-Buffalo-Water-Final-5.29.2026.pdf"
+    ]
+  },
+  "open_questions": [
+    "Confirm emergency purchase terms with ECWA and whether Buffalo ever buys ECWA water in normal operations.",
+    "Pin Colonel Ward plant from published or GNIS coordinates; do not pin the intake unless Buffalo publishes it."
+  ]
+}

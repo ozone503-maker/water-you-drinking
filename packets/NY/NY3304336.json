@@ -1,0 +1,144 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NY3304334",
+      "name": "Syracuse City",
+      "share_type": "blend",
+      "share_percent": 3.2,
+      "notes": "OCWA purchases Skaneateles Lake water from the City of Syracuse; 3.2 percent of OCWA supply in 2024, up to 3 million gallons a day contracted.",
+      "sources": [
+        "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf",
+        "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "City of Syracuse Skaneateles Lake purchase",
+      "when_used": "Regular supplemental blend for part of the system, up to 3 million gallons a day; also listed in buys_water_from.",
+      "sources": [
+        "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf",
+        "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY3304336",
+  "system_name": "Onondaga County Water Authority (OCWA)",
+  "state": "NY",
+  "city_or_area": "Suburban Onondaga County and parts of Madison, Oneida, Oswego and Cayuga counties",
+  "population_served": 350000,
+  "population_note": "EPA master-list number kept. OCWA reports about 98,400 residential accounts in 2025 in a customer report summary.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.ocwa.org/water-quality/",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Otisco Lake",
+      "what_happens_here": "Easternmost and smallest Finger Lake; supplied 44.1 percent of OCWA water on average in 2025 in the Clay report summary, and 47.2 percent in 2024.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf",
+        "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Ontario",
+      "what_happens_here": "Lake Ontario supply provided 49.5 percent of OCWA water in 2024 through the Lake Ontario Water Treatment Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf",
+        "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Otisco Water Treatment Plant, Marcellus, and Lake Ontario Water Treatment Plant, Oswego",
+      "what_happens_here": "Otisco and Lake Ontario waters are filtered and disinfected by OCWA before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf",
+        "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "OCWA storage facilities",
+      "what_happens_here": "OCWA maintains 63 storage facilities with more than 170 million gallons for peak demand and maintenance.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "OCWA taps",
+      "what_happens_here": "Customers receive Otisco Lake, Lake Ontario or Skaneateles Lake water depending on location and seasonal demand.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.ocwa.org/wp-content/uploads/2024/04/2023-CCR.pdf",
+        "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration",
+      "Chlorine disinfection",
+      "Corrosion control: orthophosphate for Otisco and Skaneateles water, pH adjustment for Lake Ontario water"
+    ],
+    "filtered": "yes",
+    "notes": "OCWA filters Otisco and Lake Ontario water; Syracuse Skaneateles water is treated by Syracuse before purchase.",
+    "sources": [
+      "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf",
+      "https://www.ocwa.org/wp-content/uploads/2024/04/2023-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "OCWA provides drinking water with a controlled low level of fluoride, optimal dose 0.7 mg/L, monitored daily.",
+    "sources": [
+      "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "OCWA sources listed are Otisco Lake, Lake Ontario and purchased Skaneateles Lake water; no potable reuse source is listed.",
+    "sources": [
+      "https://www.ocwa.org/wp-content/uploads/2024/04/2023-CCR.pdf",
+      "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf"
+    ]
+  },
+  "open_questions": [
+    "Syracuse City is NY spare rank 11 and is outside the 10 core packets in this build; its seller packet is still needed before OCWA can be final.",
+    "Confirm current Otisco, Lake Ontario and Skaneateles percentages from the latest OCWA CCR.",
+    "Pin Otisco and Lake Ontario treatment plants from published or GNIS coordinates."
+  ]
+}

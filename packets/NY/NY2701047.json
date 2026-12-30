@@ -1,0 +1,155 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NY2704518",
+      "name": "Rochester City",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "MCWA purchases Rochester water sourced from Hemlock Lake for part of its supply area; boundaries between supply areas change daily as sources are managed.",
+      "sources": [
+        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "pwsid": "NY1400443",
+      "name": "Erie County Water Authority (ECWA Direct)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "MCWA purchases ECWA water sourced from Lake Erie and the Niagara River system for part of its supply area.",
+      "sources": [
+        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
+        "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Rochester and ECWA interconnections",
+      "when_used": "Purchased water supplements MCWA production and supply-area boundaries shift daily; also listed in buys_water_from as blend, not emergency-only.",
+      "sources": [
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
+        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY2701047",
+  "system_name": "Monroe County Water Authority (MCWA)",
+  "state": "NY",
+  "city_or_area": "Monroe County and parts of neighboring counties, including Genesee County supply areas",
+  "population_served": 525262,
+  "population_note": "EPA master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.mcwa.com/my-water/water-quality/water-quality-reports/",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Ontario",
+      "what_happens_here": "MCWA primary source is Lake Ontario, one of the Great Lakes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
+        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Shoremont Water Treatment Plant, Greece, and Webster Water Treatment Plant",
+      "what_happens_here": "Lake Ontario surface water is treated at Shoremont in Greece and Webster in Webster with pH adjustment, coagulation, filtration and disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Corfu Water Treatment Plant well field",
+      "what_happens_here": "MCWA also operates a small groundwater supply at Corfu; treatment is filtration, softening and chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: well field pin not sourced.",
+      "sources": [
+        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "MCWA storage and transmission system",
+      "what_happens_here": "Boundaries between Lake Ontario, Corfu, Rochester and ECWA supply areas change daily as MCWA manages sources to optimize delivery.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "MCWA taps",
+      "what_happens_here": "MCWA says it is the third largest water supplier in New York State, producing and delivering billions of gallons a year to retail and wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "pH adjustment",
+      "Coagulation",
+      "Filtration",
+      "Chlorine disinfection",
+      "Corfu: filtration, softening and chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Shoremont, Webster and purchased-water producers use similar coagulation, filtration and disinfection; Corfu groundwater uses filtration, softening and chlorine.",
+    "sources": [
+      "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
+      "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "MCWA adds fluoride to help prevent tooth decay at its treatment plants.",
+    "sources": [
+      "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "MCWA sources listed are Lake Ontario, Corfu groundwater and purchased Rochester and ECWA water; no potable reuse source is listed.",
+    "sources": [
+      "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
+      "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+    ]
+  },
+  "open_questions": [
+    "MCWA buys from Rochester and Rochester buys from MCWA in different supply zones. That is real, but it creates a seller loop in the packet model; checker and Claude need a zone or loop ruling.",
+    "Get purchased-water percentages for Rochester and ECWA if MCWA publishes them.",
+    "Pin Shoremont, Webster and Corfu plants from published or GNIS coordinates."
+  ]
+}

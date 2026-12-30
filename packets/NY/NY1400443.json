@@ -1,0 +1,125 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [
+    {
+      "name": "Buffalo Water interconnections",
+      "when_used": "Supplemental supply in high demand or emergencies; ECWA and Buffalo have several interconnections and studied a larger Hancock Tank interconnection for emergency supply during reduced Sturgeon Point output.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/staff_operations_item_3_hancock_tank_study_staff_memo_-_city_of_buffalo.pdf"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY1400443",
+  "system_name": "Erie County Water Authority (ECWA Direct)",
+  "state": "NY",
+  "city_or_area": "Erie County municipalities and some communities in Chautauqua, Cattaraugus and Genesee-area supply",
+  "population_served": 313380,
+  "population_note": "EPA master-list number kept. ECWA produced about 27.33 billion gallons in 2025 for thirty-six municipalities.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.ecwa.org/my-water/annual-water-quality-reports/",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Erie",
+      "what_happens_here": "Sturgeon Point Treatment Plant in Evans draws Lake Erie water for southern Erie County and some Chautauqua and Cattaraugus communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Niagara River",
+      "what_happens_here": "Van de Water Treatment Plant in Tonawanda draws Niagara River water for northern Erie County and some MCWA customers through a Genesee County border interconnection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Sturgeon Point and Van de Water treatment plants",
+      "what_happens_here": "Water is treated by conventional treatment and filtration with chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "ECWA tanks, pump stations and transmission mains",
+      "what_happens_here": "Treated water is stored and pumped through ECWA distribution to municipalities and wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/staff_operations_item_3_hancock_tank_study_staff_memo_-_city_of_buffalo.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "ECWA Direct taps",
+      "what_happens_here": "Residential, commercial and industrial customers in thirty-six municipalities receive ECWA treated water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional treatment",
+      "Filtration",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "ECWA report says water is treated by conventional treatment and filtration and chlorine disinfection.",
+    "sources": [
+      "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "ECWA adds a low level of fluoride to drinking water for consumer dental health protection.",
+    "sources": [
+      "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "ECWA source waters listed are Lake Erie and the Niagara River; no potable reuse source is listed.",
+    "sources": [
+      "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
+    ]
+  },
+  "open_questions": [
+    "Confirm whether Buffalo interconnection water is ever a normal purchase or emergency-only, and whether it belongs in buys_water_from as emergency.",
+    "Pin Sturgeon Point and Van de Water plants from published or GNIS coordinates.",
+    "Confirm current wholesale list, including MCWA share if published."
+  ]
+}
