@@ -1,0 +1,121 @@
+{
+  "pwsid": "LA1055017",
+  "system_name": "Lafayette Utilities Water System",
+  "state": "LA",
+  "city_or_area": "Lafayette",
+  "population_served": 169389,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://lus.org",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Chicot Aquifer",
+      "what_happens_here": "Large natural underground lake in southwest Louisiana, described by LUS as a stable and plentiful freshwater supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "LUS north and south well fields",
+      "what_happens_here": "Groundwater wells listed in the CCR feed the north and south water treatment plants; individual well pins not recorded.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "LUS north and south water treatment plants",
+      "what_happens_here": "Three stage process: softening, filtering and disinfecting with chlorine before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Lafayette taps",
+      "what_happens_here": "City customers, plus wholesale sales to Youngsville, Broussard, Scott and parish water districts.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+        "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Two treatment plants and many wells",
+      "when_used": "North and south plants with separate well fields give redundancy if a plant or well is down.",
+      "sources": [
+        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Softening",
+      "Filtering",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "What this system itself does, per sources cited.",
+    "sources": [
+      "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "LUS does not add fluoride, per its director and CDC non-adjusted status; about 0.2 ppm naturally occurring fluoride is reported.",
+    "sources": [
+      "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+      "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse project in this system's own supply found in utility, state CCR, or EPA sources read. Upstream wastewater discharge into a river source is not counted as a reuse project.",
+    "sources": [
+      "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+    ]
+  },
+  "local_knowledge": "Lafayette drinks Chicot Aquifer groundwater, softened and filtered at two city plants, with no fluoride added.",
+  "open_questions": [
+    "Coordinates left null. Checker confirm wholesale customer list current."
+  ],
+  "review": {
+    "built_by": "Muse builder LA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
