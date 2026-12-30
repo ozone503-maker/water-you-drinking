@@ -163,9 +163,10 @@ def validate_packet(path, p, packets, master=None):
             f.append(Finding("check_blocker", "seller_no_pwsid", f"{where} has no PWSID"))
         if sid == pid:
             f.append(Finding("error", "self_seller", f"{where} points at itself"))
-        if sid in seen:
+        if sid and sid in seen:
             f.append(Finding("error", "dupe_seller", f"{where} listed twice"))
-        seen.add(sid)
+        if sid:
+            seen.add(sid)
         if b.get("share_type") not in SHARE_TYPES:
             f.append(Finding("error", "bad_enum", f"{where} share_type '{b.get('share_type')}' not one of {sorted(SHARE_TYPES)}"))
         sp = b.get("share_percent")
@@ -250,8 +251,8 @@ def find_cycle(start, packets):
         p = (packets.get(node) or (None, None, None))[1]
         for b in (p or {}).get("buys_water_from") or []:
             sid = b.get("pwsid")
-            if not sid:
-                continue
+            if not sid or b.get("share_type") == "emergency":
+                continue  # emergency interconnections often run both ways
             if sid == start:
                 return trail + [sid]
             if sid not in seen:

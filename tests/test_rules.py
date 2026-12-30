@@ -81,6 +81,16 @@ adds = packet("ZZ0000012", fl="yes", own=False, filt="n/a", buys=[buy("ZZ0000004
 w = world(s2, adds)
 check("buyer that adds its own fluoride is yes", wyd.effective("ZZ0000012", w)["fluoride"], "yes")
 
+m1 = packet("ZZ0000013", buys=[buy("ZZ0000014", "emergency")])
+m2 = packet("ZZ0000014", buys=[buy("ZZ0000013", "emergency")])
+w = world(m1, m2)
+check("two-way emergency hookup is not a loop", "seller_cycle" in codes(m1, w), False)
+
+ns = packet("ZZ0000015", buys=[{"pwsid": "", "name": "A", "share_type": "blend", "share_percent": None, "sources": SRC},
+                               {"pwsid": "", "name": "B", "share_type": "blend", "share_percent": None, "sources": SRC}])
+w = world(ns)
+check("two sellers without IDs aren't duplicates", "dupe_seller" in codes(ns, w), False)
+
 # --- validator (Decision 2)
 p = packet("ZZ0000020"); p["fluoride_local"]["added"] = "maybe"
 w = world(p); check("bad enum is an error", "bad_enum" in codes(p, w), True)
