@@ -1,0 +1,89 @@
+{
+  "pwsid": "WI2410595",
+  "system_name": "West Allis Waterworks",
+  "state": "WI",
+  "city_or_area": "West Allis",
+  "population_served": 63240,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WI2410100",
+      "name": "Milwaukee Waterworks",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Purchases all water from Milwaukee Water Works through two metered supply points; share percent not published in the sources used, so null with share_type all.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Two metered Milwaukee supply points",
+      "what_happens_here": "West Allis purchases water from Milwaukee Water Works, supplied from Milwaukee treatment plants through two metered supply points in West Allis. The seller chain lives in the Milwaukee packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "West Allis taps",
+      "what_happens_here": "Purchased Lake Michigan water is pumped through the West Allis distribution system, averaging about 5 million gallons a day in the report year.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased treated water"
+    ],
+    "filtered": "n/a",
+    "notes": "West Allis buys finished treated water from Milwaukee and does not filter it locally in the sources used; filtration is inherited from the Milwaukee packet.",
+    "sources": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition is described in the sources used; fluoride in the glass is inherited from Milwaukee, which adds it. Checker to confirm against the current West Allis CCR.",
+    "sources": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Locally, West Allis runs no potable reuse source; it purchases treated Lake Michigan water from Milwaukee. Reuse classification of the purchased lake water follows the Milwaukee packet.",
+    "sources": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
+    ]
+  },
+  "local_knowledge": "A Milwaukee wholesale tap: Lake Michigan water treated in Milwaukee, metered into West Allis at two supply points.",
+  "open_questions": [
+    "Confirm from the current West Allis CCR whether any local chemical addition happens after purchase, and whether storage tanks or booster stations should be a chain step.",
+    "Backup or emergency supply beyond the two Milwaukee supply points was not found in the sources used; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder WI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

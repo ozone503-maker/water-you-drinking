@@ -1,0 +1,113 @@
+{
+  "pwsid": "WI2680238",
+  "system_name": "Waukesha Water Utility",
+  "state": "WI",
+  "city_or_area": "Waukesha",
+  "population_served": 70718,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.waukesha-water.com/water_quality/index.php",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WI2410100",
+      "name": "Milwaukee Waterworks",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "100 percent Lake Michigan water piped from Milwaukee Water Works since October 2023.",
+      "sources": [
+        "https://www.waukesha-water.com/water_quality/index.php"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Milwaukee to Waukesha supply pipeline",
+      "what_happens_here": "Treated Lake Michigan water is piped from Milwaukee Water Works to Waukesha through a roughly 13 mile supply pipeline built for the Great Lakes diversion. The seller chain lives in the Milwaukee packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.waukesha-water.com/water_quality/index.php",
+        "https://www.epa.gov/sites/default/files/2018-10/documents/city_of_waukesha_water_utility.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Waukesha ground storage reservoirs",
+      "what_happens_here": "Two large ground storage reservoirs and booster pumping receive Milwaukee water before distribution; chemical feed facilities were built with the project. Checker to confirm current reservoir volumes and any local chemical addition.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.epa.gov/sites/default/files/2018-10/documents/city_of_waukesha_water_utility.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Waukesha taps",
+      "what_happens_here": "Since October 2023 Waukesha has used 100 percent Lake Michigan water, replacing its former groundwater supply. After use, 100 percent of the water pumped is treated and returned to Lake Michigan through the Root River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.waukesha-water.com/water_quality/index.php"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Former deep groundwater wells",
+      "when_used": "Historical source only in this build. Waukesha transitioned from groundwater to 100 percent Lake Michigan water in October 2023 after aquifer depletion and radium problems; whether any wells remain as emergency backup was not confirmed in the sources used.",
+      "sources": [
+        "https://www.waukesha-water.com/water_quality/index.php"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Storage and booster pumping of purchased treated water",
+      "Chemical feed facilities built with the supply project, current use to confirm"
+    ],
+    "filtered": "n/a",
+    "notes": "Waukesha buys finished treated water from Milwaukee and does not filter it locally in the sources used; filtration is inherited from the Milwaukee packet.",
+    "sources": [
+      "https://www.waukesha-water.com/water_quality/index.php",
+      "https://www.epa.gov/sites/default/files/2018-10/documents/city_of_waukesha_water_utility.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition is described in the sources used; fluoride in the glass is inherited from Milwaukee, which adds it. Checker to confirm against the current Waukesha CCR.",
+    "sources": [
+      "https://www.waukesha-water.com/water_quality/index.php"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Locally, Waukesha does not run a potable reuse source; its return flow is treated wastewater sent back to Lake Michigan via the Root River to satisfy the diversion, not piped into its own drinking supply. Reuse classification of the purchased lake water follows the Milwaukee packet.",
+    "sources": [
+      "https://www.waukesha-water.com/water_quality/index.php"
+    ]
+  },
+  "local_knowledge": "The first community outside the Great Lakes basin allowed to tap Lake Michigan under the Compact: Milwaukee water in through one pipeline, every gallon returned to the lake through the Root River.",
+  "open_questions": [
+    "Confirm from the current Waukesha CCR whether any local chlorine, chloramine or fluoride is added after purchase.",
+    "Confirm whether former wells remain permitted as emergency backup.",
+    "Pin storage reservoirs from published coordinates; supply pipeline is a line, not a pin."
+  ],
+  "review": {
+    "built_by": "Muse builder WI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
