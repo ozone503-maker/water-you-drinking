@@ -1,0 +1,88 @@
+{
+  "pwsid": "MA3035000",
+  "system_name": "Boston Water and Sewer Commission",
+  "state": "MA",
+  "city_or_area": "Boston, Massachusetts",
+  "population_served": 675647,
+  "population_note": "EPA/master-list number kept. BWSC purchases water from MWRA for distribution to homes and businesses within the City of Boston.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.bwsc.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MA6000000",
+      "name": "Massachusetts Water Resources Authority (MWRA)",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "BWSC purchases water from MWRA for distribution in Boston; every glass is bought MWRA water.",
+      "sources": [
+        "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "MWRA wholesale delivery into Boston",
+      "what_happens_here": "Treated MWRA water enters the Boston Water and Sewer Commission distribution system; BWSC purchases water from MWRA for distribution to homes and businesses within Boston.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "Boston taps",
+      "what_happens_here": "BWSC distributes the bought MWRA water through Boston mains to homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "BWSC passes bought MWRA water through its distribution system; treatment, including ozone and UV disinfection without filtration, happens at MWRA and is inherited from the seller packet.",
+    "sources": [
+      "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf",
+      "https://www.mwra.com/your-water-system/water-treatment-facilities/john-j-carroll-water-treatment-plant"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "BWSC does not add fluoride locally. Fluoride in Boston water is added by MWRA at the Carroll plant and is inherited from the seller packet.",
+    "sources": [
+      "https://www.mwra.com/your-water-system/water-treatment-facilities/john-j-carroll-water-treatment-plant",
+      "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; Boston's supply is bought MWRA reservoir water.",
+    "sources": [
+      "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
+    ]
+  },
+  "local_knowledge": "Boston does not treat its own drinking water. It buys finished MWRA water wholesale and runs the city distribution pipes, lead service line work and sampling.",
+  "open_questions": [
+    "Checker to confirm any emergency interconnection or backup source beyond MWRA wholesale supply; none was found in the sources used."
+  ],
+  "review": {
+    "built_by": "Muse builder MA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

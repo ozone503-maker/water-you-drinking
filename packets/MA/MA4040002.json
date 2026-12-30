@@ -1,0 +1,131 @@
+{
+  "pwsid": "MA4040002",
+  "system_name": "Tri Town Water Board / Tri-Town Water District",
+  "state": "MA",
+  "city_or_area": "Wholesale supply to Braintree, Holbrook and Randolph, Massachusetts",
+  "population_served": 856000,
+  "population_note": "EPA/master-list number 856,000 kept as is, but it looks like an extra-zero error. The district serves only Braintree, Holbrook and Randolph. EPA-derived retail counts in the sources used are Braintree 39,143 and Randolph 35,114, with the Randolph/Holbrook Joint Water Board at 46,519, for a combined real population of roughly 85,700, about one tenth of the EPA figure. Sources: https://hub.tritownwaterdistrict.com/ and https://plainenviro.com/counties/norfolk-ma",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://hub.tritownwaterdistrict.com/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Great Pond watershed",
+      "what_happens_here": "Watershed around Great Pond in Braintree and Randolph, allocated to Braintree, Randolph and Holbrook since an 1885 act; managed by the Tri-Town board and its predecessors.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://hub.tritownwaterdistrict.com/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Upper and Lower Great Pond, Richardi Reservoir and Farm River",
+      "what_happens_here": "The Great Pond Reservoir System sources: Lower Great Pond, Upper Great Pond, Richardi Reservoir and Farm River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.randolph-ma.gov/DocumentCenter/View/1392/2022-Drinking-Water-Report-PDF?bidId=",
+        "https://hub.tritownwaterdistrict.com/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Great Pond intake pump stations",
+      "what_happens_here": "Braintree built an intake pump station on the Braintree side of the pond; Holbrook and Randolph built one on the Randolph side. No pin: intake locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://hub.tritownwaterdistrict.com/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Tri-Town Regional Water Treatment Plant at Great Pond, Braintree",
+      "what_happens_here": "New 12.5 million gallon per day surface water plant approved by MassDEP to begin operations in 2026, with blending into the existing system beginning July 6, 2026. Treatment: polymer and PACL coagulation, dissolved air flotation, granular activated carbon filtration for PFAS and finer solids, chlorine disinfection, and pH adjustment for corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mass.gov/doc/in-the-main-drinking-water-program-updates-06-30-2026/download",
+        "https://hub.tritownwaterdistrict.com/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Braintree, Holbrook and Randolph taps",
+      "what_happens_here": "Wholesale water to the three member towns, which distribute it through their own local systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://hub.tritownwaterdistrict.com/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Existing Braintree and Randolph/Holbrook treatment plants",
+      "when_used": "During the 2026 transition, new plant water is gradually blended with water from the existing treatment plant; the old Great Pond plants date to the 1930s.",
+      "sources": [
+        "https://hub.tritownwaterdistrict.com/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Polymer and PACL coagulation",
+      "Dissolved air flotation",
+      "Granular activated carbon filtration",
+      "Chlorine disinfection",
+      "pH adjustment for corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "MassDEP lists this treatment train for the new Tri-Town Regional Water Treatment Plant at Great Pond, including GAC filtration to remove PFAS.",
+    "sources": [
+      "https://www.mass.gov/doc/in-the-main-drinking-water-program-updates-06-30-2026/download"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride step is listed in the MassDEP treatment train for the new plant, and the Randolph/Holbrook report lists fluoride at 0.26 ppm from erosion of natural deposits, not as an additive. Braintree is also listed among non-fluoridated Massachusetts towns in the sources used.",
+    "sources": [
+      "https://www.mass.gov/doc/in-the-main-drinking-water-program-updates-06-30-2026/download",
+      "https://www.randolph-ma.gov/DocumentCenter/View/1392/2022-Drinking-Water-Report-PDF?bidId="
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is the Great Pond Reservoir System surface water. No potable reuse source is listed in the district, MassDEP or Randolph/Holbrook sources used.",
+    "sources": [
+      "https://hub.tritownwaterdistrict.com/",
+      "https://www.randolph-ma.gov/DocumentCenter/View/1392/2022-Drinking-Water-Report-PDF?bidId="
+    ]
+  },
+  "local_knowledge": "Three towns have shared Great Pond since 1885. In July 2026 they started blending in water from one new regional plant with carbon filtration for PFAS, replacing two 1930s-era plants on opposite shores.",
+  "open_questions": [
+    "Pin Great Pond and Richardi Reservoir from GNIS or published coordinates; intakes stay unpinned unless published.",
+    "Checker: confirm the EPA population anomaly handling and whether a corrected retail sum should replace the roughly 85,700 estimate in population_note, keeping 856,000 in population_served.",
+    "Confirm old plant retirement date once the 2026 blending transition completes."
+  ],
+  "review": {
+    "built_by": "Muse builder MA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

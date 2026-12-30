@@ -1,0 +1,113 @@
+{
+  "pwsid": "MA3160000",
+  "system_name": "Lowell Regional Water Utility",
+  "state": "MA",
+  "city_or_area": "Lowell, Dracut, Tewksbury, Tyngsboro and Chelmsford, Massachusetts",
+  "population_served": 120418,
+  "population_note": "EPA/master-list number kept. Lowell reports delivering water to approximately 115,000 residents and businesses in Lowell, Dracut, Tewksbury, Tyngsboro and Chelmsford in 2024. Source: https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId=",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.lowellma.gov/645/Water-Utility",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Merrimack River",
+      "what_happens_here": "The only water supply for Lowell's treatment plant is surface water from the Merrimack River, which rises in the White Mountains of New Hampshire. MassDEP assigned the source a high susceptibility ranking.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Merrimack River intake station",
+      "what_happens_here": "Intake station on the riverbank north of the city; water is pumped one half mile to the treatment plant. No pin: intake location not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Edmund F. Tarmey Water Utility treatment plant",
+      "what_happens_here": "Chlorine dioxide pre-disinfection, sodium hydroxide pH adjustment, polyaluminum chloride coagulation, settling, dual media filtration, carbon filters, sodium hypochlorite terminal disinfection, fluoride addition, sodium bicarbonate alkalinity and zinc orthophosphate corrosion inhibitor. Average about 11 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.ahperformance.com/media/case-study-lowell-ma/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Lowell and neighboring town taps",
+      "what_happens_here": "Finished water is delivered to Lowell and to Dracut, Tewksbury, Tyngsboro and Chelmsford through interconnections that supply those towns.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine dioxide pre-disinfection",
+      "pH adjustment with sodium hydroxide",
+      "Polyaluminum chloride coagulation and settling",
+      "Dual media filtration",
+      "Carbon filtration",
+      "Sodium hypochlorite disinfection",
+      "Fluoride addition",
+      "Sodium bicarbonate alkalinity adjustment",
+      "Zinc orthophosphate corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Treatment sequence from a 2022 plant tour case study with Lowell operations staff.",
+    "sources": [
+      "https://www.ahperformance.com/media/case-study-lowell-ma/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added after filtration at the Lowell plant; Lowell finished water fluoride is reported around 0.7 to 0.86 ppm in the reports used, as a water additive to promote strong teeth.",
+    "sources": [
+      "https://www.ahperformance.com/media/case-study-lowell-ma/",
+      "https://tyngsboroughwater.org/images/twd-CCR-2021.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Indirect: treated wastewater and combined sewer discharges enter the Merrimack River upstream of drinking water plants including Lowell. EPA describes Lowell-area sewage discharges to the Merrimack, a drinking water source for downstream communities, and the Merrimack River Watershed Council notes nearly all CSO sewage is discharged upstream of the Merrimack drinking water plants. Lowell itself runs no reuse program; the river it drinks from receives treated wastewater upstream.",
+    "sources": [
+      "https://www.epa.gov/newsreleases/united-states-and-commonwealth-massachusetts-announce-settlement-city-lowell-address",
+      "http://Merrimack.org/cso"
+    ]
+  },
+  "local_knowledge": "Lowell has one source and no fallback: the Merrimack River. Its interconnections run outward to neighboring towns, which cannot supply Lowell back.",
+  "open_questions": [
+    "Pin the treatment plant from a published or GNIS source; intake stays unpinned unless published.",
+    "Checker: confirm the indirect reuse call for a river source receiving upstream treated wastewater and CSO discharges.",
+    "No backup source found: Lowell reports interconnections cannot supply water back to Lowell. Confirm no emergency source exists."
+  ],
+  "review": {
+    "built_by": "Muse builder MA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

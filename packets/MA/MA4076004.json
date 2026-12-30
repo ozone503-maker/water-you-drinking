@@ -1,0 +1,132 @@
+{
+  "pwsid": "MA4076004",
+  "system_name": "INIMA USA / Aquaria LLC",
+  "state": "MA",
+  "city_or_area": "Wholesale desalinated water to Brockton, Massachusetts from Dighton",
+  "population_served": 105643,
+  "population_note": "EPA/master-list number kept. Aquaria is a wholesaler whose only customer is Brockton, so this population is effectively Brockton's, counted again in Brockton's own packet. Sources: https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf and https://digital.wpi.edu/downloads/0p096727h?locale=en",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.epa.gov/system/files/documents/2025-06/finalma0040193permit-2025.pdf",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Taunton River at Dighton",
+      "what_happens_here": "Brackish, tidally influenced river water withdrawn at river mile 11 in Dighton, about 14 miles from the river mouth.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mass.gov/doc/ibt-aquaria-decision-2003-8-14/download",
+        "https://www.wwdmag.com/case-studies/article/10977143/layne-christensen-co-embracing-desalination"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Taunton River intake",
+      "what_happens_here": "Intake pipes draw river water into the plant; extraction is timed to lower-salinity parts of the tide cycle. No pin: intake location not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.bostonmagazine.com/news/2013/05/28/brockton-desalination-plant/",
+        "https://www.halifax-ma.org/ArchiveCenter/ViewFile/Item/396"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "desalination",
+      "name": "Aquaria Taunton River Desalination Plant, North Dighton",
+      "what_happens_here": "GS Inima Environment owns and operates the plant. Conventional treatment and powder activated carbon, hollow-fiber ultrafiltration, then reverse osmosis desalination at about 75 percent recovery, hydrated lime remineralization and pH adjustment, then potable storage. Capacity about 5 million gallons per day, expandable to 10.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
+        "https://www.mass.gov/doc/ibt-aquaria-decision-2003-8-14/download",
+        "https://www.powderbulksolids.com/material-handling-transportation/bulk-handling-systems-aid-desalination-plant"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Pipeline to Brockton Pearl Street meter vault",
+      "what_happens_here": "Treated water is piped about 16 miles north to a meter vault on Pearl Street, where it connects to Brockton's distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
+        "https://www.bostonmagazine.com/news/2013/05/28/brockton-desalination-plant/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Brockton taps in summer",
+      "what_happens_here": "Wholesale delivery to Brockton, typically one to two million gallons per day in summer when demand is highest. Brockton is Aquaria's only customer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
+        "https://digital.wpi.edu/downloads/0p096727h?locale=en"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Powder activated carbon treatment",
+      "Hollow-fiber ultrafiltration",
+      "Reverse osmosis desalination",
+      "Hydrated lime remineralization and pH adjustment",
+      "Potable storage before pipeline delivery"
+    ],
+    "filtered": "yes",
+    "notes": "Ultrafiltration plus reverse osmosis membrane treatment; reverse osmosis reject water is discharged back to the Taunton River under EPA NPDES permit MA0040193.",
+    "sources": [
+      "https://www.mass.gov/doc/ibt-aquaria-decision-2003-8-14/download",
+      "https://www.epa.gov/system/files/documents/2025-06/finalma0040193permit-2025.pdf",
+      "https://www.powderbulksolids.com/material-handling-transportation/bulk-handling-systems-aid-desalination-plant"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown in this build. Treatment descriptions list carbon, ultrafiltration, reverse osmosis and lime remineralization with no fluoride step, and Brockton itself does not fluoridate, but no Aquaria or Brockton source explicitly states whether Aquaria adds fluoride. Tried Brockton 2025 CCR, MassDEP and EPA permit sources and plant treatment descriptions.",
+    "sources": [
+      "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
+      "https://www.epa.gov/system/files/documents/2025-06/finalma0040193permit-2025.pdf",
+      "https://www.mass.gov/doc/ibt-aquaria-decision-2003-8-14/download"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The source is brackish Taunton River water desalinated by reverse osmosis, not a reuse program, but whether upstream treated wastewater discharges to the Taunton River should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Tried Brockton CCR, MassDEP interbasin transfer decision and EPA permit.",
+    "sources": [
+      "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
+      "https://www.mass.gov/doc/ibt-aquaria-decision-2003-8-14/download",
+      "https://www.epa.gov/system/files/documents/2025-06/finalma0040193permit-2025.pdf"
+    ]
+  },
+  "local_knowledge": "New England's first large desalination plant turns brackish Taunton River water into drinking water for one customer, Brockton, mostly in summer, through ultrafiltration and reverse osmosis.",
+  "open_questions": [
+    "Settle fluoride_local: does Aquaria add fluoride after remineralization? No explicit source found.",
+    "Settle recycled_water_local: indirect for upstream Taunton River wastewater discharges, or none for a desalination source?",
+    "Pin the plant from a published source; intake stays unpinned unless published.",
+    "Replace utility_website with an official Aquaria or GS Inima page if checker finds one; EPA permit used here."
+  ],
+  "review": {
+    "built_by": "Muse builder MA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
