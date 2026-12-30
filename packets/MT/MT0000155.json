@@ -1,0 +1,89 @@
+{
+  "pwsid": "MT0000155",
+  "system_name": "Billings Heights Co Water Dist Of",
+  "state": "MT",
+  "city_or_area": "Billings Heights, Billings",
+  "population_served": 12000,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.heightswaterdistrict.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MT0000153",
+      "name": "Billings City Of",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Heights Water purchases water from the City of Billings. Its CCR states the source is surface water from the Yellowstone River and points readers to the City of Billings water quality report for treatment monitoring.",
+      "sources": [
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "City of Billings supply connection",
+      "what_happens_here": "Heights Water purchases treated water from the City of Billings. The source behind the connection is Yellowstone River surface water treated by Billings, traced in the Billings packet MT0000153.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Connection point not published here, no pin.",
+      "sources": [
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "Billings Heights taps",
+      "what_happens_here": "Purchased treated water is distributed by the County Water District of Billings Heights to homes and businesses in the Heights.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000155.",
+      "sources": [
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "No local treatment described. Treated water is purchased from the City of Billings."
+    ],
+    "filtered": "n/a",
+    "notes": "Buyer system. Filtration happens at the City of Billings plant and is inherited from the seller packet.",
+    "sources": [
+      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The district does not add fluoride locally. It buys treated City of Billings water, and Billings does not add fluoride either. The at-the-tap answer is inherited from the seller.",
+    "sources": [
+      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source or reuse. All water is purchased treated Yellowstone River water from the City of Billings.",
+    "sources": [
+      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+    ]
+  },
+  "local_knowledge": "Heights taps drink the same Yellowstone River water as Billings, bought wholesale and distributed by the county district.",
+  "open_questions": [
+    "Confirm on the newest district CCR that no local chemical addition, such as a chlorine booster, is used, and get its direct link.",
+    "Confirm whether the district keeps its own finished water storage tanks that belong in the chain."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

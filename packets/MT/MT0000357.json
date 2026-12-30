@@ -1,0 +1,134 @@
+{
+  "pwsid": "MT0000357",
+  "system_name": "Whitefish City Of",
+  "state": "MT",
+  "city_or_area": "Whitefish",
+  "population_served": 10418,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofwhitefish.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Haskill Basin watershed",
+      "what_happens_here": "The principal source is Second Creek and Third Creek diversions on tributaries to Haskill Creek on the lower slopes of Big Mountain, in a protected watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a watershed polygon later, no pin.",
+      "sources": [
+        "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
+        "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Haskill Creek Reservoir",
+      "what_happens_here": "Raw water reservoir above the treatment plant. Haskill Creek water is preferred: gravity delivered, power generating, and clean enough to need minimal treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516",
+        "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "lake",
+      "name": "Whitefish Lake",
+      "what_happens_here": "Second source. The lake pump station augments Haskill Creek when the creek cannot meet city needs, in excess demand or low water periods, typically peak summer use.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
+        "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf",
+        "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Whitefish Water Treatment Plant",
+      "what_happens_here": "Filtration plant north of the city on Reservoir Road, expanded in fall 2021. Screening, coagulation, contact adsorption clarification, filtration, and chlorination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
+        "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Whitefish taps",
+      "what_happens_here": "Treated Haskill Basin water, topped up with Whitefish Lake water at peak times, serves Whitefish taps.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000357.",
+      "sources": [
+        "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Whitefish Lake pumping station",
+      "when_used": "Used when Haskill Creek cannot meet needed flow, under excess demand or low primary source availability, typically late summer peak irrigation season.",
+      "sources": [
+        "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf",
+        "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Raw water screening",
+      "Coagulation",
+      "Contact adsorption clarification",
+      "Filtration",
+      "Chlorination"
+    ],
+    "filtered": "yes",
+    "notes": "Surface water filtration plant treating both Haskill Basin and Whitefish Lake water.",
+    "sources": [
+      "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf",
+      "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CCR fluoride is 0.02 ppm, a trace natural level far below a fluoridation target, and no fluoride addition is described in the treatment process.",
+    "sources": [
+      "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
+      "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources listed are Haskill Basin creeks and Whitefish Lake. No potable reuse source is listed.",
+    "sources": [
+      "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR"
+    ]
+  },
+  "local_knowledge": "Most of the year Whitefish drinks creek water off Big Mountain. The lake only joins the glass when summer demand outruns the creeks.",
+  "open_questions": [
+    "Get the newest CCR direct link and confirm treatment steps after the 2021 expansion, including whether UV disinfection was added.",
+    "Pin Whitefish Lake, Haskill Creek Reservoir, and the plant from published or GNIS coordinates."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "pwsid": "MT0000259",
+  "system_name": "Kalispell Public Works",
+  "state": "MT",
+  "city_or_area": "Kalispell",
+  "population_served": 25000,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.kalispell.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Flathead Valley groundwater",
+      "what_happens_here": "Kalispell water comes from multiple groundwater source wells inside the city, not from Flathead Lake or the river.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as an aquifer polygon later, no pin.",
+      "sources": [
+        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Kalispell municipal wells",
+      "what_happens_here": "Twelve groundwater wells were used in 2025, including Grandview, Depot, Armory, Buffalo Hill, North Main, Section 36, Silverbrook, Westview, 4 Mile, and Old School wells. Water is chlorinated at each source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells, no pins.",
+      "sources": [
+        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Finished water storage reservoirs",
+      "what_happens_here": "Four storage reservoirs, including the Buffalo Hill reservoirs, hold finished water for the upper and lower pressure zones, with booster stations between zones.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF",
+        "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Kalispell taps",
+      "what_happens_here": "Chlorinated well water moves from storage and wells through about 141 miles of water main to taps.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000259.",
+      "sources": [
+        "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL",
+        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Multiple wells and storage reservoirs",
+      "when_used": "Thirteen municipal wells and a spring in city planning material, twelve wells used in 2025, plus four storage reservoirs give redundancy across two pressure zones.",
+      "sources": [
+        "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL",
+        "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorination at each well source"
+    ],
+    "filtered": "no",
+    "notes": "Groundwater wells with chlorination at each source before storage and distribution. No filtration plant is described.",
+    "sources": [
+      "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF",
+      "https://time.ci.kalispell.mt.us/WebLink/DocView.aspx?id=181954&dbid=0&repo=KALISPELL"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Kalispell voters rejected fluoridation on November 5, 2002, the city is listed as non-fluoridated, and CCR fluoride is about 0.2 ppm naturally occurring.",
+    "sources": [
+      "https://fluoridealert.org/researchers/states/montana/",
+      "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources listed are groundwater wells. No potable reuse source is listed.",
+    "sources": [
+      "https://www.kalispell.com/DocumentCenter/View/561/Consumer-Confidence-Report-PDF"
+    ]
+  },
+  "local_knowledge": "Kalispell sits near Flathead Lake but drinks groundwater from wells under the city, chlorinated at the wellhead.",
+  "open_questions": [
+    "Reconcile well count: 12 wells used in the 2025 CCR versus 13 wells and one spring, Noffsinger Spring, in city planning material. Confirm if the spring is still a source.",
+    "Pin public storage reservoirs from published or GNIS coordinates."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

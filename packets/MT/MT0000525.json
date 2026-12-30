@@ -1,0 +1,108 @@
+{
+  "pwsid": "MT0000525",
+  "system_name": "Great Falls City Of",
+  "state": "MT",
+  "city_or_area": "Great Falls",
+  "population_served": 60000,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.greatfallsmt.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "Water is taken from the Missouri River just south of its confluence with the Sun River. It is classified as a surface water source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a line later, no pin.",
+      "sources": [
+        "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Missouri River intake",
+      "what_happens_here": "River water is pumped from the intake to the treatment plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Intake, no pin.",
+      "sources": [
+        "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Great Falls Water Treatment Plant",
+      "what_happens_here": "Conventional treatment: chlorine, alum, and polymer for coagulation and flocculation, sedimentation basins, 16 dual media anthracite and sand filters, UV disinfection, then ammonia to form chloramines for the trip through the pipes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Great Falls taps",
+      "what_happens_here": "Finished water serves Great Falls and is also supplied to Malmstrom Air Force Base and Black Eagle.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000525.",
+      "sources": [
+        "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report",
+        "https://www.malmstrom.af.mil/Portals/43/2025%20CCR%20Malmstrom.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation with alum and polymer",
+      "Sedimentation",
+      "Mixed media filtration",
+      "UV disinfection",
+      "Chlorine, then ammonia for chloramines"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional plant with dual media filters, UV, and chloramine residual.",
+    "sources": [
+      "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The CCR states all fluoride present is naturally occurring, about 0.7 mg/L. No fluoride is added.",
+    "sources": [
+      "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report",
+      "https://mt-greatfalls.civicplus.com/DocumentCenter/View/768/2024-Consumer-Confidence-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The listed source is the Missouri River. No potable reuse source is listed in the CCR.",
+    "sources": [
+      "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
+    ]
+  },
+  "local_knowledge": "The intake sits just above where the Sun River joins the Missouri, so the glass is Missouri River water, not Sun River water.",
+  "open_questions": [
+    "Find any backup source or emergency intertie the city publishes. None was found in the CCR.",
+    "Pin the treatment plant from a published or GNIS coordinate."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
