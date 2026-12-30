@@ -14,10 +14,11 @@
       "name": "Providence Water (City of Providence)",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Outside Potowomut, 100 percent of Warwick main-system water is purchased directly from Providence Water Supply Board and treated at the Philip J. Holton plant in Scituate, per the 2025 CCR, through two interconnections to the Providence transmission main. Potowomut is separate PWSID RI1900051 and buys from Kent County, so it is not double-counted here. Warwick also sells wholesale water to Kent County through Quaker Lane, supporting master wholesaler Y; it is a retail wholesaler, not wholesaler-only, so special stays empty.",
+      "notes": "Outside Potowomut, 100 percent of Warwick main-system water is purchased directly from Providence Water Supply Board and treated at the Philip J. Holton plant in Scituate, per the Warwick 2025 CCR, through two interconnections to the Providence transmission main. Potowomut is a separate system, RI1900051, and its water is purchased from Kent County Water Authority RI1559511, so Kent County is the seller for RI1900051, not a seller to this RI1615627 packet, and Potowomut is not double-counted here. Warwick also sells wholesale water to Kent County through Quaker Lane, supporting master wholesaler Y; it is a retail wholesaler, not wholesaler-only, so special stays empty.",
       "sources": [
         "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
-        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+        "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
       ]
     }
   ],
@@ -51,13 +52,14 @@
       "step": 3,
       "kind": "service_area",
       "name": "Warwick main-system taps outside Potowomut",
-      "what_happens_here": "The division serves the Warwick main system outside Potowomut and outside Kent County served sections including Cowesett, Apponaug, Natick and part of Greenwood. Potowomut RI1900051 is Kent County supplied and tracked separately.",
+      "what_happens_here": "The division serves the Warwick main system outside Potowomut and outside Kent County served sections including Cowesett, Apponaug, Natick and part of Greenwood. Potowomut RI1900051 is a separate system supplied by Kent County Water Authority RI1559511 wholesale, confirmed in the Warwick 2025 CCR, the Kent County 2025 CCR wholesale statement, and the Warwick water supply plan, which says the Potowomut section receives water from the Kent County East Greenwich well through Forge Road. That supply belongs to the RI1900051 packet scope, not this packet.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
-        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
+        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
+        "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
       ]
     }
   ],
@@ -103,14 +105,15 @@
   },
   "local_knowledge": "Warwick main-system taps are Providence Scituate water passed through city tanks and mains; Potowomut is the Kent County exception.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+    "Potowomut RI1900051 is a separate system outside this packet scope: its seller is Kent County Water Authority RI1559511, share all for Potowomut per Warwick 2025 CCR and Kent 2025 CCR wholesale statement, with the Warwick plan naming the Kent County East Greenwich well and Forge Road route. A separate RI1900051 packet, or Claude scope ruling, is needed before final so Potowomut taps are not left uncovered."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
     "checked_by": "Muse checker RI 1",
     "checked_on": "2026-12-29",
-    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links plus Warwick 2025 CCR and city website (4 links). CCR year used: 2025. Verified EPA population, seller Providence share all for RI1615627 scope, wholesaler status, no local treatment, filtered n/a, fluoride local no. Fixed: packet scoped outside Potowomut RI1900051, service area qualified against Kent County sections, backup corrected from Potowomut normal supply to Northampton Street and Quaker Lane emergency interconnections, fluoride sourced to 2025 CCR, utility website changed from plan PDF to city site, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links plus Warwick 2025 CCR and city website (4 links). CCR year used: 2025. Verified EPA population, seller Providence share all for RI1615627 scope, wholesaler status, no local treatment, filtered n/a, fluoride local no. Fixed: packet scoped outside Potowomut RI1900051, service area qualified against Kent County sections, backup corrected from Potowomut normal supply to Northampton Street and Quaker Lane emergency interconnections, fluoride sourced to 2025 CCR, utility website changed from plan PDF to city site, reuse sources. Follow-up 2026-12-29: Potowomut source verified in official sources opened this run. Warwick 2025 CCR says, with the exception of Potowomut, 100 percent of Warwick water is purchased from Providence, and the water supplying Potowomut is purchased from Kent County Water Authority, whose remainder supply is Mishnock and East Greenwich wells. Kent County 2025 CCR confirms KCWA wholesales water to the City of Warwick to supply the Potowomut section. The Warwick water supply plan in packet sources says Potowomut receives water from the Kent County East Greenwich well, and packet backup notes the Forge Road route. Finding: Potowomut RI1900051 is a separate system, seller Kent County RI1559511 share all for Potowomut, not a seller to RI1615627, so no seller was added to this packet and the finding is documented in buys notes, chain service area and open_questions instead. Status stays checked, not final. Remaining final blockers: coordinates null (honest unknown); seller Providence RI1592024 not final; separate RI1900051 packet or Claude scope ruling needed so Potowomut is covered.",
     "claude_check": "",
     "claude_checked_on": "",
     "status": "checked"

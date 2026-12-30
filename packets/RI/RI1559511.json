@@ -14,10 +14,11 @@
       "name": "Providence Water (City of Providence)",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter, stated in the 2023 Kent CCR and repeated in the Warwick 2025 CCR, so no single share_percent is recorded. The About page approximately 80 percent purchased figure is not used as a share because it conflicts with the seasonal CCR figures.",
+      "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter, stated in Kent County own 2025 CCR opened 2026-12-29 and repeated in the Warwick 2025 CCR, so no single share_percent is recorded. The About page approximately 80 percent purchased figure is not used as a share because it conflicts with the seasonal CCR figures.",
       "sources": [
         "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
-        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
+        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
+        "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
       ]
     }
   ],
@@ -50,13 +51,15 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Mishnock treatment plant and East Greenwich well treatment",
-      "what_happens_here": "Mishnock water gets aeration, iron and manganese removal by ultrafiltration, disinfection and pH adjustment. East Greenwich well treatment is separate and in redesign for manganese, disinfection, radon and PFAS accommodation, so identical treatment is not implied. Purchased Providence water needs no additional treatment.",
+      "what_happens_here": "Mishnock water gets aeration, iron and manganese removal by ultrafiltration, disinfection and pH adjustment. The East Greenwich well is separate and is not filtered yet: the existing facility is designed for pH, disinfection and sequestering of manganese, per the KCWA annual report to customers. Kent 2025 CCR describes a future new East Greenwich treatment plant with pressurized filtration for iron and manganese followed by granular activated carbon for PFAS, design completed December 2025, so that filtration is not current treatment. Purchased Providence water needs no additional treatment.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.kentcountywater.org/about-kcwa.aspx",
-        "https://kentcountywater.org/water-quality-reports.aspx"
+        "https://kentcountywater.org/water-quality-reports.aspx",
+        "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf",
+        "https://kentcountywater.org/config/rpts-reg/Chairmans%20Report%202024-Annual%20Report%20to%20Customers_FINAL.pdf"
       ]
     },
     {
@@ -81,7 +84,8 @@
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.kentcountywater.org/about-kcwa.aspx",
-        "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+        "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
+        "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
       ]
     }
   ],
@@ -113,20 +117,24 @@
       "Aeration at Mishnock",
       "Iron and manganese removal by ultrafiltration at Mishnock",
       "Disinfection",
-      "pH adjustment"
+      "pH adjustment",
+      "pH adjustment, disinfection and manganese sequestering at East Greenwich well, no filtration there yet"
     ],
-    "filtered": "yes",
-    "notes": "Local well water is treated at Mishnock, including membrane ultrafiltration, and at East Greenwich; wholesale Providence purchases arrive treated and require no additional treatment. Filtered yes applies to the Mishnock leg.",
+    "filtered": "partly",
+    "notes": "Partly. Mishnock well water is filtered by membrane ultrafiltration. The East Greenwich well leg is not filtered yet: existing treatment is pH, disinfection and manganese sequestering, and Kent 2025 CCR puts pressurized filtration and granular activated carbon in the future replacement plant, design completed December 2025. Wholesale Providence purchases arrive treated and require no additional treatment.",
     "sources": [
       "https://www.kentcountywater.org/about-kcwa.aspx",
-      "https://kentcountywater.org/water-quality-reports.aspx"
+      "https://kentcountywater.org/water-quality-reports.aspx",
+      "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf",
+      "https://kentcountywater.org/config/rpts-reg/Chairmans%20Report%202024-Annual%20Report%20to%20Customers_FINAL.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Kent County does not add fluoride to its own well water; fluoride in the blended glass comes from purchased Providence water, which is treated with fluoride.",
+    "notes": "Kent County does not add fluoride to its own well water; well water may contain natural fluoride, and fluoride in the blended glass comes in part from purchased Providence water, which is treated with fluoride. Kent 2025 CCR groundwater table, sampling at groundwater sources before blending, lists fluoride 0.46 ppm, range 0.26 to 0.46 ppm, 2023 period; the Providence Water table in the same CCR lists fluoride 0.77 ppm, range 0.58 to 0.77 ppm, 2025. The CCR table generic major-sources wording calls fluoride a water additive, which does not override the KCWA FAQ statement that its own wells are not treated with fluoride.",
     "sources": [
-      "https://www.kentcountywater.org/faqs.aspx"
+      "https://www.kentcountywater.org/faqs.aspx",
+      "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
     ]
   },
   "recycled_water_local": {
@@ -134,20 +142,20 @@
     "notes": "No potable reuse in the described source mix: sources are Providence purchases blended with Mishnock and Hunt River aquifer wells, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
       "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
-      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf",
+      "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
     ]
   },
   "local_knowledge": "Kent County is a blend: Providence reservoir water in summer-heavy proportion, mixed with its own Mishnock and Hunt River aquifer wells.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
-    "Direct Kent County 2025 CCR PDF not opened because the reports index did not expose its link in fetched text; seasonal share corroborated by Warwick 2025 CCR. Honest unknown until the Kent 2025 text is read."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
     "checked_by": "Muse checker RI 1",
     "checked_on": "2026-12-29",
-    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus Kent water quality reports index and Warwick 2025 CCR (7 links). CCR years used: Kent 2023 CCR in packet, seasonal share corroborated in Warwick 2025 CCR; Kent reports index lists a 2025 CCR as latest but its direct PDF link was not exposed in fetched text, so Kent 2025 CCR itself was not opened and is not cited. Verified identity, EPA population, blend seller with null share_percent, fluoride local no, filtered yes at Mishnock. Fixed: well locations and active count wording, ultrafiltration step and citation, full service area, wholesaler-only special decision (empty, retail wholesaler), Warwick backup reclassified as reciprocal wholesale and emergency interconnection, North Kingstown emergency interconnection sourced to North Kingstown plan, About 80 percent conflict flagged. Remaining final blockers: coordinates null (honest unknown); seller Providence not final; direct Kent 2025 CCR text not opened (honest unknown, share corroborated by Warwick 2025 CCR).",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus Kent water quality reports index and Warwick 2025 CCR (7 links). Verified identity, EPA population, blend seller with null share_percent, fluoride local no, wholesaler-only special decision (empty, retail wholesaler), Warwick backup reclassified as reciprocal wholesale and emergency interconnection, North Kingstown emergency interconnection sourced to North Kingstown plan, About 80 percent conflict flagged. Follow-up 2026-12-29: opened Kent County own 2025 CCR direct PDF, the KCWA annual report to customers, the About page and the FAQ. The 2025 CCR confirms sources: about 75 percent Providence purchase in summer and about 40 percent in winter from Scituate, Regulating, Moswansicut, Ponaganset, Barden and Westconnaug reservoirs, remainder from Mishnock well field in Coventry and East Greenwich well off Post Road at the Warwick and East Greenwich line, and wholesale to Warwick for Potowomut and to Quonset. East Greenwich well treatment confirmed not filtered yet: existing facility pH, disinfection and manganese sequestering, future plant pressurized filtration plus granular activated carbon with design completed December 2025. Treatment_local.filtered changed from yes to partly, Mishnock ultrafiltration only. Fluoride: KCWA wells not treated with fluoride per FAQ, natural fluoride may be present, 2025 CCR groundwater fluoride 0.46 ppm before blending and Providence table 0.77 ppm; no conflict with fluoride_local no once natural fluoride is noted. Status stays checked, not final, Claude does final. Remaining final blockers: coordinates null (honest unknown); seller Providence RI1592024 not final.",
     "claude_check": "",
     "claude_checked_on": "",
     "status": "checked"
