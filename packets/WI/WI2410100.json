@@ -1,0 +1,116 @@
+{
+  "pwsid": "WI2410100",
+  "system_name": "Milwaukee Waterworks",
+  "state": "WI",
+  "city_or_area": "Milwaukee and retail suburbs, plus wholesale customers including Waukesha and West Allis",
+  "population_served": 626000,
+  "population_note": "EPA/master-list number kept. Milwaukee Water Works says it provides water to approximately 923,000 people in Milwaukee and 16 suburban communities counting wholesale customers, wider than the EPA retail count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://city.milwaukee.gov/water/about/WaterTreatment",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Michigan",
+      "what_happens_here": "Sole source. Milwaukee drinking water comes from Lake Michigan and is treated at the Linnwood plant on the north side and the Howard Avenue plant on the south side.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://city.milwaukee.gov/water/about/WaterTreatment",
+        "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Linnwood and Howard Avenue intakes",
+      "what_happens_here": "Linnwood draws from an intake 6,565 feet from shore, five miles north of Milwaukee harbor, where the lake is 62 feet deep. Howard Avenue draws from an intake 11,767 feet from shore where the lake is 57 feet deep. Chlorine is added at the intakes. No pin: intake locations are described, not published as coordinates in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Linnwood and Howard Avenue Water Treatment Plants",
+      "what_happens_here": "Linnwood (completed 1939, 32 filters, 275 million gallons a day) and Howard Avenue (completed 1962, eight filters, 105 million gallons a day) treat lake water with ozone disinfection and biologically active dual-media filtration, with multiple-barrier protection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm",
+        "https://city.milwaukee.gov/water/about/WaterTreatment"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Milwaukee area taps",
+      "what_happens_here": "Treated water goes to Milwaukee retail customers and wholesale communities including Waukesha and West Allis, whose packets point back here as seller.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine at the intakes",
+      "Ozone primary disinfection",
+      "Coagulation and flocculation with alum and polymer",
+      "Biologically active dual-media filtration (anthracite over sand)",
+      "Chlorine secondary disinfection",
+      "Fluoride addition",
+      "Phosphorus compound corrosion control",
+      "Ammonia to form chloramine residual"
+    ],
+    "filtered": "yes",
+    "notes": "Ozone plus biological filtration at both plants per the utility treatment pages.",
+    "sources": [
+      "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm",
+      "https://city.milwaukee.gov/water/about/WaterTreatment"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to help prevent tooth decay; the 2025 report says Milwaukee maintains a fluoride level following public health recommendations.",
+    "sources": [
+      "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm",
+      "https://city.milwaukee.gov/water/about/WaterTreatment",
+      "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "sources": [
+      "https://city.milwaukee.gov/water/about/WaterTreatment",
+      "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
+    ]
+  },
+  "local_knowledge": "Two lakefront plants, Linnwood north and Howard Avenue south, ozone since the post-1993 rebuild of the process, and a wholesale ring that now reaches Waukesha.",
+  "open_questions": [
+    "Backup or emergency source beyond two-plant redundancy was not found on the utility pages used; checker to confirm.",
+    "Pin Lake Michigan and the two plants from GNIS or published coordinates; intakes stay unpinned.",
+    "Settle recycled_water_local classification for Lake Michigan at Milwaukee."
+  ],
+  "review": {
+    "built_by": "Muse builder WI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

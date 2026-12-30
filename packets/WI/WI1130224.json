@@ -1,0 +1,107 @@
+{
+  "pwsid": "WI1130224",
+  "system_name": "Madison Water Utility",
+  "state": "WI",
+  "city_or_area": "Madison and portions of adjacent communities",
+  "population_served": 272000,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Deep sandstone aquifer under Madison",
+      "what_happens_here": "Drinking water comes from a deep sandstone aquifer hundreds of feet below the city. The water originates as rain or snow that slowly soaks into the ground and is filtered through layers of soil and rock.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "21 active wells",
+      "what_happens_here": "The system consists of 21 active wells and over 920 miles of interconnected pipes. Wells are unit wells with a ground reservoir, booster pumps and chemical feed for chlorine and fluoride. No pin: well locations are not published as coordinates in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf",
+        "https://www.cityofmadison.com/water/documents/2020%20Water%20System%20Master%20Plan%20Vol_1_Chapters%204-5.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Unit-well reservoirs, distribution storage and pressure zones",
+      "what_happens_here": "Distribution storage facilities and well storage reservoirs maintain pressure across 10 pressure zones; storage tanks hold reserve water and set hydraulic grade.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofmadison.com/water/documents/2020%20Water%20System%20Master%20Plan%20Vol_1_Chapters%204-5.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Madison taps",
+      "what_happens_here": "Well water is disinfected, fluoridated and pumped into the distribution system to homes and businesses; which wells serve a given address varies.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection at each well",
+      "Fluoride addition at each well",
+      "Iron and manganese filtration at four wells",
+      "PFAS removal system at Well 15, online September 2025"
+    ],
+    "filtered": "unknown",
+    "notes": "Most wells need only disinfection because the deep aquifer requires little treatment; four wells have filters removing more than 95 percent of iron and manganese, and Well 15 has PFAS removal. Whether the filtered field should read yes, no or partly at the tap is for the checker to settle, so filtered is unknown in this build.",
+    "sources": [
+      "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to improve dental health, targeting an average of 0.7 mg/L; the 2025 system-wide average was 0.63 mg/L.",
+    "sources": [
+      "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed in the utility sources used; the supply described is the deep sandstone aquifer tapped by 21 wells.",
+    "sources": [
+      "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
+    ]
+  },
+  "local_knowledge": "No river and no lake in the glass: rain and snow over Dane County, down through rock into a deep sandstone aquifer, up through 21 unit wells scattered across the city.",
+  "open_questions": [
+    "Settle treatment_local.filtered for a mostly unfiltered well field with four iron and manganese filters and one PFAS system.",
+    "Backup or emergency interconnection beyond well and storage redundancy was not found in the sources used; checker to confirm.",
+    "Pin the aquifer service area and storage from GNIS or published coordinates; wells stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse builder WI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

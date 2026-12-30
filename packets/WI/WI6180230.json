@@ -1,0 +1,105 @@
+{
+  "pwsid": "WI6180230",
+  "system_name": "Eau Claire Waterworks",
+  "state": "WI",
+  "city_or_area": "Eau Claire",
+  "population_served": 70587,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Underground aquifers at the Riverview Drive well field",
+      "what_happens_here": "The utility obtains water from groundwater supplies, not surface water directly from the Chippewa River. Wells draw water directly from underground aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "16 wells, Riverview Drive well field",
+      "what_happens_here": "Sixteen wells in the city well field on Riverview Drive pump groundwater to the water treatment plant. No pin: well coordinates are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Eau Claire water treatment plant",
+      "what_happens_here": "The plant filters the water to remove iron and manganese, then chlorinates it and adds fluoride before pumping it into the distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Eau Claire taps",
+      "what_happens_here": "Treated groundwater is delivered through the city distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Iron and manganese filtration",
+      "Chlorination",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Plant filters remove iron and manganese before distribution per the 2025 report.",
+    "sources": [
+      "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added for dental health before the water is pumped into the distribution system.",
+    "sources": [
+      "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed in the utility sources used; the supply described is groundwater from 16 wells in underground aquifers.",
+    "sources": [
+      "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+    ]
+  },
+  "local_knowledge": "Chippewa River country, but the glass is groundwater: 16 wells on Riverview Drive, iron and manganese filtered out at the plant.",
+  "open_questions": [
+    "Name the aquifer or aquifers from a DNR or USGS source and confirm well depths.",
+    "Backup or emergency interconnection beyond 16-well redundancy was not found in the sources used; checker to confirm.",
+    "Pin the treatment plant and service area from GNIS or published coordinates; wells stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse builder WI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

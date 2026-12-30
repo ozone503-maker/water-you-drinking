@@ -1,0 +1,113 @@
+{
+  "pwsid": "WI4450333",
+  "system_name": "Appleton Waterworks",
+  "state": "WI",
+  "city_or_area": "Appleton, Harrison Utilities, Town of Grand Chute and Village of Sherwood",
+  "population_served": 74511,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Winnebago",
+      "what_happens_here": "Appleton drinking water source is Lake Winnebago, in the Fox and Wolf River watersheds, not the Fox River at the city shoreline.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Lake Winnebago north shore intake and shore well",
+      "what_happens_here": "A 48-inch raw water intake pipe extends off the north shore of Lake Winnebago to a shore well and pumping station with traveling screens; potassium permanganate is fed to the intake cones for zebra mussel control, and raw water is pumped to the plant through redundant 42-inch transmission lines. No pin: intake coordinates are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Appleton Water Treatment Facility, Menasha",
+      "what_happens_here": "The 24 million gallon a day facility, commissioned in 2001, lime softens Lake Winnebago water and filters it through granular activated carbon, with ultraviolet disinfection for Cryptosporidium, fluoride addition and chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
+        "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php",
+        "https://appletonwi.gov/government/departments/utilities/water_treatment_facility/history.php"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Appleton area taps",
+      "what_happens_here": "Treated water serves Appleton residents and wholesale customers in Harrison, Grand Chute and Sherwood.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
+        "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Potassium permanganate at the intake for zebra mussel control",
+      "Powdered activated carbon pretreatment",
+      "Lime softening",
+      "Granular activated carbon filtration",
+      "Ultraviolet disinfection",
+      "Fluoride addition",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Lime softening plus granular activated carbon filtration, UV, fluoride and chlorine per the 2025 report and city treatment process page.",
+    "sources": [
+      "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
+      "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added for dental health per the 2025 Consumer Confidence Report.",
+    "sources": [
+      "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Lake Winnebago as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "sources": [
+      "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf"
+    ]
+  },
+  "local_knowledge": "Lake Winnebago water, lime softened and carbon filtered in Menasha, a lake supply in a river city.",
+  "open_questions": [
+    "Backup or emergency source beyond redundant raw water lines was not found in the sources used; checker to confirm.",
+    "Pin Lake Winnebago and the treatment facility from GNIS or published coordinates; intake stays unpinned.",
+    "Settle recycled_water_local classification for Lake Winnebago at Appleton."
+  ],
+  "review": {
+    "built_by": "Muse builder WI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
