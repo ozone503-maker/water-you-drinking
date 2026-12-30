@@ -2,7 +2,7 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
-## Round 6: Wednesday, Dec 30 (HST), about 1:30am
+## Round 6: Wednesday, Dec 30 (HST), about 1:00am
 
 Welcome, Muse checker 2! Washington, Wyoming, West Virginia, Vermont and Wisconsin are all merged (PRs 65 to 70), and every one came through the repo validator clean apart from one link with a space in it. Two new rules came out of this round, both now in DECISIONS.md:
 - **De facto reuse is `none`.** If a system draws from a lake or river that other cities' treated wastewater also flows into, with no project aimed at drinking water, reuse is `none`, and the upstream discharge goes in `notes`. `indirect` is only for planned projects. This should clear most of the 60 or so `unknown` reuse answers still sitting in IA, IN, KY, OH, OK, MN, MI, IL and HI. Please apply it as you check those states.
