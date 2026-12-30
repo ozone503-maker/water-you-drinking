@@ -165,3 +165,7 @@ Decided: 500 built by January 1 (Jessie, Dec 29). Still open:
 `treatment_local.filtered` now also takes `partly`, for a system whose own water is filtered in part and not in part (San Antonio: Edwards wells get disinfection only, brackish wells get reverse osmosis). Say which parts in `notes`. Water bought from a seller is counted in the seller's packet, not the buyer's local answer.
 
 Suppliers with no PWSID (irrigation districts, private raw-water contracts) aren't sellers. Record them as source steps in the chain, with a note.
+
+## Dec 30 (HST), about 1:20am: de facto reuse is `none`
+
+When a system draws from a lake or river that other places' treated wastewater also flows into (Lake Michigan, the Ohio River, the Mississippi), and no project aims that water at a drinking supply, `recycled_water_local.potable_reuse` is `none`. Mention the upstream discharge in `notes`. `indirect` is only for a planned project that puts reclaimed or purified wastewater into a drinking source on purpose: barrier injection, recharge basins, permitted return-flow reuse, or wetlands that send treated effluent into a supply reservoir.

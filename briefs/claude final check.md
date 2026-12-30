@@ -10,3 +10,5 @@ For each `checked` packet, sellers first:
 6. Write what was checked in `review.claude_check`, the date in `review.claude_checked_on`, and set `review.status` to `final`. Anything that doesn't hold up goes back to the checker with a note, and the status stays `checked`.
 7. Run `python3 scripts/validate.py XX` (zero errors at final), then `python3 scripts/merge_packets.py`, and commit the rebuilt `data/` files. Only Claude commits those.
 8. Run `python3 scripts/lookup.py --pwsid PWSID` for every buyer and make sure the at-the-tap answer reads right.
+
+`review.claude_check` says what was actually opened. If an answer rests on the checker's cited evidence and not on a source you reopened yourself, say so. A packet goes final only after at least its fluoride and reuse answers have been checked against a source you opened in that pass.
