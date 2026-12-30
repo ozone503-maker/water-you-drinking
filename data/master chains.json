@@ -61909,7 +61909,7 @@
   "state": "RI",
   "city_or_area": "Coventry, East Greenwich, West Greenwich, West Warwick and parts of Warwick, Cranston, North Kingstown and Scituate",
   "population_served": 94107,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The Authority About page says over 87,780 inhabitants, a different count that does not replace the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.kentcountywater.org/about-kcwa.aspx",
   "special": "",
@@ -61919,9 +61919,10 @@
     "name": "Providence Water (City of Providence)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter per the 2023 report, so no single share_percent is recorded.",
+    "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter, stated in the 2023 Kent CCR and repeated in the Warwick 2025 CCR, so no single share_percent is recorded. The About page approximately 80 percent purchased figure is not used as a share because it conflicts with the seasonal CCR figures.",
     "sources": [
-     "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+     "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
     ]
    }
   ],
@@ -61930,7 +61931,7 @@
     "step": 1,
     "kind": "aquifer",
     "name": "Mishnock Aquifer and Hunt River Aquifer",
-    "what_happens_here": "The Authority own wells draw from the Mishnock Aquifer in Coventry and the Hunt River Aquifer at the East Greenwich well.",
+    "what_happens_here": "Four Coventry wells draw from the Mishnock Aquifer; one well at the Warwick and East Greenwich line draws from the Hunt River Aquifer.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -61942,7 +61943,7 @@
     "step": 2,
     "kind": "well_field",
     "name": "Mishnock well field and East Greenwich well",
-    "what_happens_here": "Five gravel-packed wells in three well fields produce the local share; exact well locations are not pinned.",
+    "what_happens_here": "Five gravel-packed wells in three well fields are listed, with the Spring Lake well offline and the About inventory listing four wells, so five is not presented as plainly active. Exact well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -61954,12 +61955,13 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Mishnock treatment plant and East Greenwich well treatment",
-    "what_happens_here": "Mishnock water gets aeration, iron and manganese removal, disinfection and pH adjustment; purchased Providence water needs no additional treatment.",
+    "what_happens_here": "Mishnock water gets aeration, iron and manganese removal by ultrafiltration, disinfection and pH adjustment. East Greenwich well treatment is separate and in redesign for manganese, disinfection, radon and PFAS accommodation, so identical treatment is not implied. Purchased Providence water needs no additional treatment.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.kentcountywater.org/about-kcwa.aspx"
+     "https://www.kentcountywater.org/about-kcwa.aspx",
+     "https://kentcountywater.org/water-quality-reports.aspx"
     ]
    },
    {
@@ -61978,11 +61980,12 @@
     "step": 5,
     "kind": "service_area",
     "name": "Kent County taps",
-    "what_happens_here": "Service covers central Rhode Island communities including Coventry, East Greenwich, West Greenwich, West Warwick and parts of Warwick; the Authority also wholesales to Warwick Potowomut and Quonset.",
+    "what_happens_here": "Service covers Coventry, East Greenwich, West Greenwich, West Warwick and parts of Warwick, Cranston, North Kingstown and Scituate. The Authority also wholesales to Warwick Potowomut and Quonset. Kent is a retail wholesaler, not wholesaler-only, so special stays empty.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://www.kentcountywater.org/about-kcwa.aspx",
      "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
     ]
    }
@@ -61996,25 +61999,32 @@
     ]
    },
    {
-    "name": "Warwick and North Kingstown interconnections",
-    "when_used": "Reciprocal wholesale interconnections exist with Warwick and North Kingstown; they are not the normal glass, which is Providence purchases blended with Authority wells, so they are recorded here rather than as normal-supply sellers to avoid a seller loop. Checker to confirm emergency terms.",
+    "name": "Warwick reciprocal wholesale and emergency interconnection",
+    "when_used": "Warwick sells wholesale Providence water to Kent through Quaker Lane and the Bald Hill route, Kent supplies Warwick Potowomut through Forge Road, and a separate emergency interconnection from Kent to Warwick exists. This is a supply route and reciprocal wholesale partner, not a distinct backup source, and normal Providence purchases stay in buys_water_from to avoid a seller loop.",
     "sources": [
-     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
-     "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+    ]
+   },
+   {
+    "name": "North Kingstown emergency interconnection",
+    "when_used": "Emergency connection with approved written agreement to supply water during emergencies, per the North Kingstown plan. Not normal supply.",
+    "sources": [
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
     "Aeration at Mishnock",
-    "Iron and manganese removal",
+    "Iron and manganese removal by ultrafiltration at Mishnock",
     "Disinfection",
     "pH adjustment"
    ],
    "filtered": "yes",
-   "notes": "Local well water is treated at Mishnock and East Greenwich; wholesale Providence purchases arrive treated and require no additional treatment.",
+   "notes": "Local well water is treated at Mishnock, including membrane ultrafiltration, and at East Greenwich; wholesale Providence purchases arrive treated and require no additional treatment. Filtered yes applies to the Mishnock leg.",
    "sources": [
-    "https://www.kentcountywater.org/about-kcwa.aspx"
+    "https://www.kentcountywater.org/about-kcwa.aspx",
+    "https://kentcountywater.org/water-quality-reports.aspx"
    ]
   },
   "fluoride_local": {
@@ -62026,25 +62036,26 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: sources are Providence purchases blended with Mishnock and Hunt River aquifer wells, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Kent County is a blend: Providence reservoir water in summer-heavy proportion, mixed with its own Mishnock and Hunt River aquifer wells.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded.",
-   "Seasonal purchased share varies (about 75 percent summer, 40 percent winter in 2023 report); checker to confirm current shares."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+   "Direct Kent County 2025 CCR PDF not opened because the reports index did not expose its link in fetched text; seasonal share corroborated by Warwick 2025 CCR. Honest unknown until the Kent 2025 text is read."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus Kent water quality reports index and Warwick 2025 CCR (7 links). CCR years used: Kent 2023 CCR in packet, seasonal share corroborated in Warwick 2025 CCR; Kent reports index lists a 2025 CCR as latest but its direct PDF link was not exposed in fetched text, so Kent 2025 CCR itself was not opened and is not cited. Verified identity, EPA population, blend seller with null share_percent, fluoride local no, filtered yes at Mishnock. Fixed: well locations and active count wording, ultrafiltration step and citation, full service area, wholesaler-only special decision (empty, retail wholesaler), Warwick backup reclassified as reciprocal wholesale and emergency interconnection, North Kingstown emergency interconnection sourced to North Kingstown plan, About 80 percent conflict flagged. Remaining final blockers: coordinates null (honest unknown); seller Providence not final; direct Kent 2025 CCR text not opened (honest unknown, share corroborated by Warwick 2025 CCR).",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62054,7 +62065,7 @@
    "notes": [],
    "treatment": [
     "Kent County Water Authority: Aeration at Mishnock",
-    "Kent County Water Authority: Iron and manganese removal",
+    "Kent County Water Authority: Iron and manganese removal by ultrafiltration at Mishnock",
     "Kent County Water Authority: Disinfection",
     "Kent County Water Authority: pH adjustment",
     "Providence Water (City of Providence): Aeration",
@@ -62062,7 +62073,7 @@
     "Providence Water (City of Providence): Lime addition for corrosion control and pH adjustment",
     "Providence Water (City of Providence): Sedimentation",
     "Providence Water (City of Providence): Disinfection",
-    "Providence Water (City of Providence): Filtration",
+    "Providence Water (City of Providence): Rapid sand filtration",
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
@@ -62070,11 +62081,11 @@
    "from": [
     {
      "pwsid": "RI1559511",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "RI1592024",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62087,15 +62098,15 @@
   "population_served": 35298,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://westerlyri.gov/ArchiveCenter/ViewFile/Item/95",
+  "utility_website": "https://westerlyri.gov/190/Billing",
   "special": "",
   "buys_water_from": [],
   "chain": [
    {
     "step": 1,
     "kind": "aquifer",
-    "name": "Pawcatuck River aquifer system: Ashaway, Westerly and Bradford aquifers",
-    "what_happens_here": "Groundwater is the sole source of raw water; the Lower Pawcatuck basin aquifers are treated as a single groundwater reservoir.",
+    "name": "Lower Pawcatuck subbasin groundwater: Westerly and Bradford reservoirs",
+    "what_happens_here": "Groundwater is the sole source of raw water. Town wells use the Westerly and Bradford reservoirs in the Lower Pawcatuck basin; Ashaway is part of the grouped basin aquifers in state analysis and is not stated as a current town supply reservoir.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -62107,11 +62118,12 @@
     "step": 2,
     "kind": "well_field",
     "name": "White Rock, Bradford and Aguntaug Swamp well fields",
-    "what_happens_here": "Eleven active groundwater wells and seven well stations, primarily in White Rock with additional capacity in Bradford and Aguntaug Swamp; exact well locations are not pinned.",
+    "what_happens_here": "Twelve gravel-packed wells at seven well fields in the Pawcatuck River Aquifer Region per the reporting year 2024 CCR, including White Rock, Bradford and Aguntaug Swamp areas. Active versus inactive split is not stated in that CCR, and exact well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId=",
      "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
     ]
    },
@@ -62119,19 +62131,20 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Well-station treatment",
-    "what_happens_here": "Well water receives pH adjustment, corrosion-control treatment and mixed-oxidant disinfection including chlorine before distribution.",
+    "what_happens_here": "Well water receives potassium hydroxide pH adjustment, blended polyphosphate corrosion inhibitor, and Miox mixed oxidant disinfection including chlorine before distribution.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
+     "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf",
+     "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId="
     ]
    },
    {
     "step": 4,
     "kind": "storage",
-    "name": "Six storage facilities",
-    "what_happens_here": "Six storage facilities hold a combined 5.0 million gallons.",
+    "name": "Storage tanks",
+    "what_happens_here": "Six storage facilities totaling 5.0 million gallons was the June 30, 2012 configuration in the plan. Ledward Avenue Tank was later removed and demolished in 2017, so current facility count and combined capacity are not confirmed in opened sources.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -62143,7 +62156,7 @@
     "step": 5,
     "kind": "service_area",
     "name": "Westerly and Pawcatuck taps",
-    "what_happens_here": "The system serves Westerly and the nearby Pawcatuck section of Stonington, Connecticut, through about 206 miles of water main.",
+    "what_happens_here": "The system serves Westerly and the Pawcatuck section of Stonington, Connecticut, including majority of Pawcatuck and part of Wequetequock. About 206 miles of main was the 2012 plan figure.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -62154,8 +62167,15 @@
   ],
   "backup_sources": [
    {
-    "name": "Inactive groundwater well",
-    "when_used": "One inactive well is held alongside eleven active wells in the plan inventory.",
+    "name": "No emergency interconnections; Richmond tanker mutual support",
+    "when_used": "The plan finds no emergency connections with neighboring utilities. An intermunicipal agreement with Richmond provides mutual support by tanker truck during water emergencies, with no physical connection. Currency of that agreement is an open question.",
+    "sources": [
+     "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
+    ]
+   },
+   {
+    "name": "Inactive groundwater well (2012 inventory)",
+    "when_used": "One inactive well was listed alongside eleven active wells in the June 30, 2012 plan inventory; current active split is not stated in the 2024 CCR.",
     "sources": [
      "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
     ]
@@ -62163,44 +62183,46 @@
   ],
   "treatment_local": {
    "steps": [
-    "pH adjustment",
-    "Corrosion-control treatment",
-    "Mixed-oxidant disinfection including chlorine"
+    "Potassium hydroxide pH adjustment",
+    "Blended polyphosphate corrosion inhibitor",
+    "Miox mixed oxidant disinfection including chlorine"
    ],
    "filtered": "no",
    "notes": "Groundwater well treatment is chemical adjustment and disinfection; no filtration plant is described for the well fields.",
    "sources": [
-    "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
+    "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf",
+    "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId="
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Fluoride in the town report is listed at 0.011 ppm from erosion of natural deposits, not a water additive, so Westerly does not add fluoride locally.",
+   "notes": "Fluoride sampled in 2023 at 0.17 ppm, range ND to 0.17, typical source erosion of natural deposits in the reporting year 2024 CCR, with no fluoride chemical in the treatment list, so added is no. Checker note: an advocacy listing calling Westerly fluoridated conflicts with the town CCR and does not control.",
    "sources": [
-    "https://westerlyri.gov/ArchiveCenter/ViewFile/Item/95"
+    "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId="
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: sole raw water source is Pawcatuck aquifer groundwater from twelve wells, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId=",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Westerly drinks Pawcatuck aquifer groundwater from White Rock and neighboring well fields, with no added fluoride.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded.",
-   "Checker to confirm current active well count and treatment chemicals from the latest CCR."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+   "Current active versus inactive well split, current storage facility count and capacity after Ledward demolition, and whether Richmond tanker agreement remains current are not confirmed in opened sources; honest unknowns."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus 2024 CCR and RI Health fluoridation page (5 links). CCR year used: reporting year 2024, latest found. Verified identity, EPA population, groundwater sole source, no seller, filtered no, fluoride no, Pawcatuck service. Fixed: Ashaway qualified out of current supply, well count updated to twelve wells at seven fields with active split unresolved, treatment chemicals named exactly, fluoride source replaced from 2018 CCR to 2024 CCR, storage and mileage dated to 2012 with Ledward demolition noted, Richmond tanker backup and no interconnections added, utility website changed from 2018 CCR archive to town billing page, reuse sources. Remaining final blockers: coordinates null (honest unknown); current active well split, current storage count and capacity, and Richmond agreement currency are honest unknowns.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62209,15 +62231,15 @@
    "filtered": "no",
    "notes": [],
    "treatment": [
-    "Westerly Water Department: pH adjustment",
-    "Westerly Water Department: Corrosion-control treatment",
-    "Westerly Water Department: Mixed-oxidant disinfection including chlorine"
+    "Westerly Water Department: Potassium hydroxide pH adjustment",
+    "Westerly Water Department: Blended polyphosphate corrosion inhibitor",
+    "Westerly Water Department: Miox mixed oxidant disinfection including chlorine"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "RI1559512",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62228,7 +62250,7 @@
   "state": "RI",
   "city_or_area": "North Kingstown",
   "population_served": 27732,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The town page gives approximately 24,000 people by town count, which does not replace the EPA number.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.northkingstownri.gov/476/Water",
   "special": "",
@@ -62243,32 +62265,35 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF"
+     "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId="
     ]
    },
    {
     "step": 2,
     "kind": "well_field",
     "name": "North Kingstown municipal wells",
-    "what_happens_here": "Eleven gravel-packed wells are in the system; six municipal wells operated in 2024. Exact well locations are not pinned.",
+    "what_happens_here": "Town page describes 11 gravel-packed groundwater wells in the aquifer; the 2025 CCR says six municipal wells were operated in 2025, so inventory count is not active count. Well 6 is permanently out of service per the 2024 CCR and Well 10 status is unconfirmed in opened sources. Exact well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://www.northkingstownri.gov/476/Water",
-     "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF"
+     "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId=",
+     "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF",
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Well-station chemical treatment",
-    "what_happens_here": "The department operates no central treatment facility; caustic pH adjustment, corrosion inhibitor and sodium hypochlorite disinfection are applied at well stations.",
+    "what_happens_here": "The department operates no central treatment facility and no filtration. Caustic pH adjustment and corrosion inhibitor are applied at well stations, with sodium hypochlorite disinfection; opened plan describes low service area pilot origin and the 2025 CCR shows chlorine residual, so current well-by-well disinfection scope is unconfirmed.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf",
+     "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId="
     ]
    },
    {
@@ -62280,7 +62305,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.northkingstownri.gov/476/Water"
+     "https://www.northkingstownri.gov/476/Water",
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
     ]
    },
    {
@@ -62298,10 +62324,30 @@
   ],
   "backup_sources": [
    {
-    "name": "Kent County Water Authority interconnection",
-    "when_used": "EPA wholesale records list a Kent County purchase relationship, and North Kingstown also sells to Kent County and others; the town report states all drinking water is groundwater from its own wells, so Kent County is recorded as interconnection/backup rather than a normal seller, avoiding a Kent-North Kingstown loop. Checker to confirm emergency terms.",
+    "name": "Kent County and Warwick emergency interconnections",
+    "when_used": "Emergency connections with approved written agreements to supply water during emergencies, per the 2021 plan.",
     "sources": [
-     "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF",
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    ]
+   },
+   {
+    "name": "Quonset Development Corporation emergency connection",
+    "when_used": "Emergency connection per the 2021 plan; department was unaware of any former Quonset agreement in that plan.",
+    "sources": [
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    ]
+   },
+   {
+    "name": "Jamestown emergency-only interconnection",
+    "when_used": "Emergency only, requiring a temporary line on the Jamestown Verrazano Bridge, with periodic written emergency agreements per the 2021 plan.",
+    "sources": [
+     "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    ]
+   },
+   {
+    "name": "Narragansett wholesale connection",
+    "when_used": "Wholesale connection where North Kingstown sells water toward Narragansett; not backup supply to North Kingstown. A new agreement attempt had failed to gain Town Council support in the 2021 plan.",
+    "sources": [
      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
     ]
    }
@@ -62313,40 +62359,43 @@
     "Sodium hypochlorite disinfection"
    ],
    "filtered": "no",
-   "notes": "No central treatment facility and no filtration; chemical treatment takes place at each well station.",
+   "notes": "No central treatment facility and no filtration; caustic pH adjustment, corrosion inhibitor and sodium hypochlorite disinfection at well stations, with current well-by-well disinfection scope unconfirmed in opened sources.",
    "sources": [
-    "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf",
+    "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId="
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "North Kingstown is listed among non-fluoridated Rhode Island communities and its well treatment adds no fluoride; any fluoride present is natural.",
+   "notes": "No fluoride chemical appears in the plan treatment list of caustic, corrosion inhibitor and sodium hypochlorite. The 2025 CCR fluoride results are ND at listed wells except one 0.2 ppm result dated March 29, 2023, consistent with natural fluoride and not 0.7 ppm added fluoridation. Checker correction 2026-12-29 replaces advocacy sourcing with official sources.",
    "sources": [
-    "https://fluoridealert.org/researchers/states/rhode-island/",
-    "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId=",
+    "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf",
+    "https://health.ri.gov/oral-health/water-fluoridation"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: all drinking water is supplied by groundwater from the Hunt-Annaquatucket-Pettaquamscutt aquifer, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId=",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "North Kingstown drinks its own Hunt-Annaquatucket-Pettaquamscutt aquifer wells, unfluoridated, with Kent County only as an interconnection.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded.",
-   "Checker to confirm how many of the eleven wells are currently active."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+   "Which six wells operated in 2025, Well 10 status, current interconnection agreement status, and sodium hypochlorite scope by well are not confirmed in opened sources; honest unknowns."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus 2025 CCR and RI Health fluoridation page (7 links). CCR year used: 2025. Verified identity, EPA population retained against town count, aquifer chain, no normal seller, filtered no, fluoride no on official sources, storage and service area. Fixed: well inventory versus operated count separated and updated to six operated in 2025, treatment scope qualified, fluoride advocacy source removed, backup replaced with five interconnections and agreement status from the plan, unsupported EPA wholesale and sells-to-Kent wording removed, reuse sources. Remaining final blockers: coordinates null (honest unknown); which six wells operated, Well 10 status, interconnection agreement currency, and disinfection scope by well are honest unknowns.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62363,7 +62412,7 @@
    "from": [
     {
      "pwsid": "RI1559517",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62396,7 +62445,7 @@
     "step": 2,
     "kind": "reservoir",
     "name": "Crookfall Brook supply and Harris Pond",
-    "what_happens_here": "Surface water is drawn from the Crookfall Brook and Harris Pond watersheds; Harris Pond, 33.3 square miles, is supplemental as needed.",
+    "what_happens_here": "Surface water is drawn from the Crookfall Brook and Harris Pond watersheds. The Harris Pond watershed is approximately 33.3 square miles and is supplemental as needed.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -62456,31 +62505,32 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Treatment includes fluoride addition to prevent tooth decay.",
+   "notes": "Treatment includes fluoride addition to prevent tooth decay. The 2025 CCR reports fluoride at 0.99 ppm, range 0.59 to 0.99 ppm.",
    "sources": [
     "https://www.woonsocketri.gov/550/Current-Water-Consumer-Confidence-Report"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: the 2025 CCR names Crookfall Brook and Harris Pond watersheds as the surface water sources, with no potable reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://www.woonsocketri.gov/550/Current-Water-Consumer-Confidence-Report",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Woonsocket treats its own Crookfall Brook water, with Harris Pond held as the supplemental watershed.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links; latest CCR is the cited 2025 report (2 links). CCR year used: 2025. Verified identity, PWSID in CCR, EPA population retained, chain, no seller, treatment sequence, filtered yes by carbon filtration, fluoride yes, Harris Pond supplemental backup. Fixed: Harris Pond area clarified as watershed area, fluoride result added, reuse sourced to CCR plus DEM context. Remaining final blockers: coordinates null (honest unknown); CCR does not enumerate possible wholesale service, so service area is not broadened beyond opened evidence.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62501,7 +62551,7 @@
    "from": [
     {
      "pwsid": "RI1559518",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62510,9 +62560,9 @@
   "pwsid": "RI1592010",
   "system_name": "Newport Water Division (City of Newport)",
   "state": "RI",
-  "city_or_area": "Newport, Middletown and Naval Station Newport, plus wholesale to Portsmouth",
+  "city_or_area": "Newport, Middletown and part of Portsmouth, plus U.S. Navy facilities at Naval Station Newport and Naval Undersea Warfare Center, and wholesale supply to Portsmouth Water and Fire District",
   "population_served": 42155,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The utility describes seasonal service from 40,000 to over 100,000 people, which does not replace the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://utilities.newportri.gov/drinking-water-system/",
   "special": "",
@@ -62521,7 +62571,7 @@
    {
     "step": 1,
     "kind": "reservoir",
-    "name": "North and South Easton Pond, Paradise Pond, Gardiner Pond, St. Marys Pond, Sisson Pond, Lawton Valley Reservoir, Nonquit Pond and Watson Reservoir",
+    "name": "North and South Easton Pond, Paradise Pond, Gardiner Pond, St. Mary's Pond, Sisson Pond, Lawton Valley Reservoir, Nonquit Pond and Watson Reservoir",
     "what_happens_here": "Nine surface reservoirs in Newport, Middletown, Portsmouth, Tiverton and Little Compton supply raw water through interconnected pipelines and pumping stations.",
     "lat": null,
     "lon": null,
@@ -62563,18 +62613,20 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/"
+     "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
+     "https://utilities.newportri.gov/drinking-water-system/"
     ]
    },
    {
     "step": 5,
     "kind": "service_area",
-    "name": "Newport and Middletown taps",
-    "what_happens_here": "Service covers Newport, Middletown and Navy facilities, with wholesale supply to Portsmouth Water and Fire District; seasonal population can exceed 100,000.",
+    "name": "Newport, Middletown, part of Portsmouth, Navy facilities and Portsmouth wholesale taps",
+    "what_happens_here": "Distribution covers Newport, Middletown and part of Portsmouth, plus Naval Station Newport and Naval Undersea Warfare Center, with wholesale supply to Portsmouth Water and Fire District. Seasonal population can exceed 100,000.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
      "https://utilities.newportri.gov/drinking-water-system/"
     ]
    }
@@ -62597,34 +62649,34 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Newport historically added fluoride and the 2025 report still carries that footnote, but the city currently states mechanical fluoride adjustment is suspended, so local addition is recorded as no at build date. Checker to recheck suspension status.",
+   "notes": "Mechanical fluoride feed at Station 1 and Lawton Valley was taken offline on August 3, 2026. As of the utility status update on November 17, 2026, adjustment remained suspended, resumption was not scheduled, and no restart date had been confirmed, so current added value is no. The 2025 CCR footnote stating Newport adds fluoride predates the suspension.",
    "sources": [
+    "https://utilities.newportri.gov/fluoride-suspension/",
     "https://utilities.newportri.gov/drinking-water-system/",
-    "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
-    "https://health.ri.gov/oral-health/water-fluoridation"
+    "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: the 2025 CCR names nine surface reservoirs as the raw water supply, with no potable reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Newport and Middletown drink nine small coastal reservoirs treated at Station 1 and Lawton Valley; fluoridation is currently suspended.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded.",
-   "Fluoride suspension: checker to confirm start date and whether adjustment has resumed."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 4 packet links plus fluoride suspension notice and treatment and quality page (6 links). CCR year used: 2025. Verified identity, EPA population, nine reservoirs, two plants, treatment, filtered yes, no seller, wholesale Portsmouth. Fixed: service area expanded to part of Portsmouth and Naval Undersea Warfare Center, fluoride suspension dated August 3, 2026 with not resumed status November 17, 2026 and suspension notice cited as controlling source, storage step sourced to utility pages, St. Marys spelling corrected, reuse sources, fluoride open question resolved and removed. Backup list stays empty: no distinct backup source named in opened sources, redundancy is nine reservoirs and two plants. Remaining final blockers: coordinates null (honest unknown).",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62644,7 +62696,7 @@
    "from": [
     {
      "pwsid": "RI1592010",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62653,11 +62705,11 @@
   "pwsid": "RI1592021",
   "system_name": "Pawtucket Water Supply Board",
   "state": "RI",
-  "city_or_area": "Pawtucket, Central Falls and Valley Falls section of Cumberland",
+  "city_or_area": "Pawtucket, Central Falls and Valley Falls section of Cumberland, plus wholesale water to the Town of Cumberland",
   "population_served": 98130,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed; the WSSMP executive summary gives the same direct service population, approximately 98,130.",
   "epa_source_type": "Surface water",
-  "utility_website": "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+  "utility_website": "https://www.pwsb.org/your-water/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -62689,63 +62741,76 @@
     "step": 3,
     "kind": "well_field",
     "name": "Abbott Run wells",
-    "what_happens_here": "Eight active groundwater wells in the watershed supplement the surface supply; exact well locations are not pinned.",
+    "what_happens_here": "Eight groundwater wells in the Abbott Run aquifer supplement the surface supply in parallel, feeding the raw water intake at Happy Hollow Pond. Exact well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+     "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf",
+     "https://www.pwsb.org/your-water/"
     ]
    },
    {
     "step": 4,
     "kind": "treatment_plant",
     "name": "Pawtucket water treatment facility, 87 Branch Street",
-    "what_happens_here": "Raw water pumped from Happy Hollow Pond is treated at the facility completed in 2008, designed for 25 million gallons per day.",
+    "what_happens_here": "Raw water is pumped from Happy Hollow Pond through a raw water pipeline to the treatment facility at 87 Branch Street, commissioned in 2008 and designed for 25 million gallons per day.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+     "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf",
+     "https://www.pwsb.org/source-water/"
     ]
    },
    {
     "step": 5,
     "kind": "storage",
     "name": "Finished-water storage tanks",
-    "what_happens_here": "Finished water is stored in tanks before high-lift pumping into distribution.",
+    "what_happens_here": "Finished water is stored in a clearwell and storage tank at the plant, with two distribution storage tanks on the west side of the system in Lincoln, before high-lift pumping into distribution.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/"
+     "https://www.pwsb.org/source-water/",
+     "https://www.pwsb.org/your-water/",
+     "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
     ]
    },
    {
     "step": 6,
     "kind": "service_area",
     "name": "Pawtucket area taps",
-    "what_happens_here": "Direct service covers Pawtucket, Central Falls and the Valley Falls section of Cumberland, about 98,130 people.",
+    "what_happens_here": "Direct service covers Pawtucket, Central Falls and the Valley Falls section of Cumberland, about 98,130 people, plus wholesale water to the Town of Cumberland.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+     "https://www.pwsb.org/your-water/",
      "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Emergency well pumping direct to distribution",
-    "when_used": "Emergency only; well water is normally treated at the purification facility.",
+    "name": "Emergency well pumping direct to distribution (2013 description)",
+    "when_used": "Emergency only as described in a 2013 Pawtucket bid document; well water is normally treated at the purification facility. Checker 2026-12-29: current practice not confirmed in newer opened official sources, so this is date-qualified, not stated as current fact.",
     "sources": [
      "https://purchasing.ri.gov/rivip/externalbids/municipalities/pawtucketbids/13-027a1.pdf"
+    ]
+   },
+   {
+    "name": "Emergency interconnections to neighboring systems",
+    "when_used": "Emergency use only per the WSSMP executive summary; neighbor names and capacities were not retrieved from opened pages and are not claimed here.",
+    "sources": [
+     "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Coagulation",
+    "Coagulation and flocculation",
     "Up-flow clarification",
     "Granular activated carbon filtration",
     "Ultraviolet disinfection",
@@ -62755,40 +62820,42 @@
     "Orthophosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "Up-flow clarifiers, deep-bed granular activated carbon filters and UV, then chlorine, lime, fluoride and orthophosphate in finished water.",
+   "notes": "Up-flow clarifiers, deep-bed granular activated carbon filters and UV, then hypochlorite, hydrated lime, fluoride and orthophosphate in finished water. Chemical list is not claimed as a strict addition sequence.",
    "sources": [
-    "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/"
+    "https://www.pwsb.org/source-water/",
+    "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "All finished water entering distribution gets fluoride; the 2025 report lists fluoride 0.51 to 0.79 ppm.",
+   "notes": "Pawtucket Water adds fluoride to its treated water to prevent tooth decay; the 2025 CCR lists fluoride 0.51 to 0.79 ppm.",
    "sources": [
-    "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/",
-    "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf"
+    "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+    "https://www.pwsb.org/source-water/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: the 2025 CCR describes surface water and groundwater from the Abbott Run watershed, four reservoirs and eight wells, with no reuse source. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Pawtucket drinks its own Abbott Run watershed, reservoirs plus wells, not Providence water.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded.",
-   "Checker to confirm current active well count."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown, well locations not pinned.",
+   "Emergency direct well pumping currency and emergency interconnection names and capacities not confirmed in opened official sources; honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus pwsb.org source-water and your-water pages (7 links). CCR year used: 2025. Verified identity, EPA population, no normal seller, treatment, filtered yes, fluoride yes. Fixed: utility website changed from CCR PDF to pwsb.org your-water page, replaced undated careers profile everywhere with utility pages, added wholesale Cumberland, wells reworded as parallel supplement feeding Happy Hollow intake, eight wells confirmed current, raw water pipeline and Lincoln tanks added, reuse sources. Backup decision: emergency well pumping date-qualified to its 2013 source and generic emergency interconnections added from WSSMP. Remaining final blockers: coordinates null (honest unknown); whether emergency direct well pumping is still current practice and interconnection names and capacities are honest unknowns.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62797,7 +62864,7 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Pawtucket Water Supply Board: Coagulation",
+    "Pawtucket Water Supply Board: Coagulation and flocculation",
     "Pawtucket Water Supply Board: Up-flow clarification",
     "Pawtucket Water Supply Board: Granular activated carbon filtration",
     "Pawtucket Water Supply Board: Ultraviolet disinfection",
@@ -62810,7 +62877,7 @@
    "from": [
     {
      "pwsid": "RI1592021",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62819,11 +62886,11 @@
   "pwsid": "RI1592024",
   "system_name": "Providence Water (City of Providence)",
   "state": "RI",
-  "city_or_area": "Providence, Cranston, Johnston and North Providence, plus wholesale customers",
+  "city_or_area": "Providence, Cranston, Johnston, North Providence and a portion of Smithfield, plus wholesale customers",
   "population_served": 333142,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The 2024 WSSMP update gives about 318,800 retail population in fiscal 2023, a different dated retail count excluding wholesale population, so it does not replace the EPA number.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.provwater.com/water-quality/water-supply/treatment-process",
+  "utility_website": "https://www.provwater.com/about-us/about-us-overview/policies-reports/water-quality-reports",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -62836,7 +62903,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
+     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
+     "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf"
     ]
    },
    {
@@ -62848,43 +62916,46 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
+     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
+     "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Philip J. Holton Water Purification Plant, Scituate",
-    "what_happens_here": "Providence Water operates one conventional treatment plant purifying water flowing from Scituate Reservoir.",
+    "what_happens_here": "Providence Water operates one conventional treatment plant, the Philip J. Holton Water Purification Plant in Scituate, processing 100 percent of the surface water supply from the Scituate Reservoir complex.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.provwater.com/water-quality/water-supply/treatment-process"
+     "https://www.provwater.com/water-quality/water-supply/treatment-process",
+     "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf",
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
     ]
    },
    {
     "step": 4,
     "kind": "pipeline",
     "name": "Providence Water transmission and distribution mains",
-    "what_happens_here": "Treated water is piped to retail communities and wholesale systems across the Providence metro area.",
+    "what_happens_here": "Treated water moves through transmission and distribution mains to retail communities and wholesale interconnections, with seven distribution storage reservoirs and tanks in the system.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.provwater.com/water-quality/water-supply/treatment-process"
+     "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "service_area",
-    "name": "Providence area taps",
-    "what_happens_here": "Retail service includes Providence, Cranston, Johnston and North Providence; other systems buy this water wholesale.",
+    "name": "Providence area and wholesale taps",
+    "what_happens_here": "Retail service covers Providence, Cranston, North Providence, Johnston and a portion of Smithfield. Wholesale customers are East Providence, Greenville, Lincoln, Kent County, Smithfield, Warwick and Bristol County water systems.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
+     "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf"
     ]
    }
   ],
@@ -62896,43 +62967,49 @@
     "Lime addition for corrosion control and pH adjustment",
     "Sedimentation",
     "Disinfection",
-    "Filtration",
+    "Rapid sand filtration",
     "Orthophosphate corrosion control",
     "Fluoridation"
    ],
    "filtered": "yes",
-   "notes": "Conventional surface-water treatment at the Holton plant, including filtration and fluoridation.",
+   "notes": "Conventional surface-water treatment at the Holton plant, including rapid sand filtration and fluoridation. Chlorine is the disinfectant per the WSSMP update.",
    "sources": [
-    "https://www.provwater.com/water-quality/water-supply/treatment-process"
+    "https://www.provwater.com/water-quality/water-supply/treatment-process",
+    "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "The treatment process includes fluoridation for dental hygiene.",
+   "notes": "The treatment process includes fluoridation for dental hygiene. Wholesale customer 2025 CCRs report Providence fluoride at 0.58 to 0.77 ppm as a water additive.",
    "sources": [
-    "https://www.provwater.com/water-quality/water-supply/treatment-process"
+    "https://www.provwater.com/water-quality/water-supply/treatment-process",
+    "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
+    "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: Providence drinking water comes entirely from surface water reservoirs in the Scituate watershed, and the Holton plant processes 100 percent of that surface supply. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
+    "http://www.water.ri.gov/work_programs_wssmp/04_Executive%20Summary%20-%20COMPLETE%20(August%202024%20Update)%20FINAL%2010-10-24.pdf",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Providence is the source system for much of Rhode Island: the Scituate Reservoir glass, treated once at Holton, is resold across the metro area.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown, no sourced public pin in opened official sources.",
+   "Backup or emergency interconnection supply for Providence itself not found in opened official sources; honest unknown, do not claim none exists."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus Providence reports page, 2024 WSSMP update, and Warwick 2025 CCR (6 links). CCR year used: 2025, verified through East Providence and Warwick wholesale customer CCRs carrying Providence data; direct Providence 2025 PDF link was not exposed on its reports page. Verified identity, EPA population, chain order, no seller, treatment, filtered yes, fluoride yes. Fixed: added portion of Smithfield and seven wholesale customers, sourced Holton plant name and pipeline step to WSSMP instead of treatment page alone, added storage to pipeline step, rapid sand filtration, fluoride 2025 range, reuse sources. Remaining final blockers: coordinates null with no sourced public pin (honest unknown); no emergency purchase interconnection for Providence itself found in opened official sources (honest unknown, backup list left empty, none invented).",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [
    {
@@ -62967,7 +63044,7 @@
     "Providence Water (City of Providence): Lime addition for corrosion control and pH adjustment",
     "Providence Water (City of Providence): Sedimentation",
     "Providence Water (City of Providence): Disinfection",
-    "Providence Water (City of Providence): Filtration",
+    "Providence Water (City of Providence): Rapid sand filtration",
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
@@ -62975,7 +63052,7 @@
    "from": [
     {
      "pwsid": "RI1592024",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -62986,9 +63063,9 @@
   "state": "RI",
   "city_or_area": "East Providence",
   "population_served": 47961,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The September 2025 CWIRP estimates 47,618 served, close to the EPA count, and does not replace it.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://eastprovidenceri.gov/node/6131",
+  "utility_website": "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
   "special": "",
   "buys_water_from": [
    {
@@ -63031,7 +63108,7 @@
     "step": 3,
     "kind": "service_area",
     "name": "East Providence taps",
-    "what_happens_here": "The system supplies the entirety of East Providence, plus three residences in Barrington.",
+    "what_happens_here": "The system supplies all of East Providence with minor exceptions, plus three residences in Barrington; fifteen northwest East Providence properties are served by Bristol County and a very small number use private wells.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -63042,11 +63119,11 @@
   ],
   "backup_sources": [
    {
-    "name": "Pawtucket and Bristol County interconnections",
-    "when_used": "EPA wholesale records list Pawtucket and Bristol County relationships and a Pawtucket Pipeline project was in design with Bristol County; the 2025 plan states all water is purchased from Providence, so these are recorded as interconnection/backup rather than normal sellers, avoiding reciprocal loops. Checker to confirm current status.",
+    "name": "Pawtucket and Bristol County emergency interconnections",
+    "when_used": "Three Pawtucket emergency interconnections, last used in 1995 during a Providence transmission break. Bristol County interconnections include a Pawtucket Avenue pump station that can pump into East Providence, unused since built, and a 2022 two-way 24-inch connection usable if a Providence transmission line is compromised. Pawtucket Pipeline was at 90 percent design in the 2025 CCR, not a normal seller.",
     "sources": [
      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf",
-     "https://eastprovidenceri.gov/node/6131"
+     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
     ]
    }
   ],
@@ -63062,31 +63139,33 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "East Providence adds no fluoride locally; the 2025 report fluoride 0.58 to 0.77 ppm is Providence Water additive carried through.",
+   "notes": "East Providence purchases all water and operates only Kent Heights chlorination locally, so it adds no fluoride; 2025 CCR fluoride 0.58 to 0.77 ppm is Providence Water additive carried through.",
    "sources": [
+    "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf",
     "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: drinking water comes entirely from Scituate surface water reservoirs purchased from Providence, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "East Providence is a pure Providence Water pass-through city, with local storage and chlorination only.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 4 packet links. CCR year used: 2025, plus September 2025 CWIRP. Verified identity, EPA population, seller Providence share all, filtered n/a with local chlorination only, fluoride local no. Fixed: utility website changed from stale 2023 report page with a mistyped PWSID to the 2025 CCR, fluoride citation added CWIRP, backup rewritten from CWIRP specifics and unsupported EPA records sentence removed, Pawtucket Pipeline updated to 90 percent design in 2025, service exceptions added, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -63101,7 +63180,7 @@
     "Providence Water (City of Providence): Lime addition for corrosion control and pH adjustment",
     "Providence Water (City of Providence): Sedimentation",
     "Providence Water (City of Providence): Disinfection",
-    "Providence Water (City of Providence): Filtration",
+    "Providence Water (City of Providence): Rapid sand filtration",
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
@@ -63109,11 +63188,11 @@
    "from": [
     {
      "pwsid": "RI1615610",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "RI1592024",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -63122,11 +63201,11 @@
   "pwsid": "RI1615627",
   "system_name": "City of Warwick Water Division",
   "state": "RI",
-  "city_or_area": "Warwick",
+  "city_or_area": "Warwick main system outside Potowomut and outside Kent County served sections west and south of Apponaug",
   "population_served": 73289,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The 2023 plan says about 73,190 customers, about 90 percent of city population, which does not replace the EPA count.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+  "utility_website": "https://www.warwickri.gov/",
   "special": "",
   "buys_water_from": [
    {
@@ -63134,8 +63213,9 @@
     "name": "Providence Water (City of Providence)",
     "share_type": "all",
     "share_percent": null,
-    "notes": "The vast majority, and for this main Warwick system the normal supply, is finished water from two interconnections to the Providence Water transmission main under agreements for Scituate Reservoir system water. The Kent County supply serves the separate Potowomut section and is recorded as a backup/interconnection note, not a normal seller for this packet.",
+    "notes": "Outside Potowomut, 100 percent of Warwick main-system water is purchased directly from Providence Water Supply Board and treated at the Philip J. Holton plant in Scituate, per the 2025 CCR, through two interconnections to the Providence transmission main. Potowomut is separate PWSID RI1900051 and buys from Kent County, so it is not double-counted here. Warwick also sells wholesale water to Kent County through Quaker Lane, supporting master wholesaler Y; it is a retail wholesaler, not wholesaler-only, so special stays empty.",
     "sources": [
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
     ]
    }
@@ -63145,19 +63225,20 @@
     "step": 1,
     "kind": "pipeline",
     "name": "Providence Water transmission main interconnections",
-    "what_happens_here": "Warwick obtains finished water from outside its boundaries and owns no treatment facilities; two interconnections to the Providence transmission main supply the city.",
+    "what_happens_here": "Warwick obtains finished water from outside its boundaries and owns no treatment facilities; two Providence transmission main interconnections, Natick Avenue and Pettaconsett Avenue, supply the main system outside Potowomut.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
     ]
    },
    {
     "step": 2,
     "kind": "storage",
     "name": "Bald Hill Tanks",
-    "what_happens_here": "The Bald Hill Tanks provide water to the Low Service area, the majority of the city.",
+    "what_happens_here": "The Bald Hill Tanks provide water to the Low Service area, the majority of the city. Warwick Neck Tank and the High Service Area are part of the system and are not detailed in this chain step.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -63168,20 +63249,28 @@
    {
     "step": 3,
     "kind": "service_area",
-    "name": "Warwick taps",
-    "what_happens_here": "The division provides water to approximately 73,190 customers, about 90 percent of Warwick population in the 2023 plan.",
+    "name": "Warwick main-system taps outside Potowomut",
+    "what_happens_here": "The division serves the Warwick main system outside Potowomut and outside Kent County served sections including Cowesett, Apponaug, Natick and part of Greenwood. Potowomut RI1900051 is Kent County supplied and tracked separately.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Kent County Water Authority interconnection, Forge Road / Potowomut",
-    "when_used": "Kent County supplies the Potowomut section through Forge Road Meter Station, a separate service arrangement; Warwick also sells wholesale water back to Kent County at Quaker Lane. Recorded as backup/interconnection rather than a normal seller to avoid a Kent-Warwick seller loop.",
+    "name": "Providence Northampton Street emergency interconnection",
+    "when_used": "Emergency interconnection for the Warwick main system, per the 2023 plan.",
+    "sources": [
+     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+    ]
+   },
+   {
+    "name": "Kent County Quaker Lane emergency delivery",
+    "when_used": "Emergency delivery from Kent County to Warwick at Quaker Lane Pump Station, per the 2023 plan. Kent County supply to Potowomut through Forge Road is normal supply to separate RI1900051, not backup to this packet.",
     "sources": [
      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
     ]
@@ -63190,39 +63279,40 @@
   "treatment_local": {
    "steps": [],
    "filtered": "n/a",
-   "notes": "Warwick does not own, operate or maintain water treatment facilities; it distributes finished purchased water.",
+   "notes": "Warwick does not own, operate or maintain water treatment facilities; it distributes finished purchased water through storage, pumping and mains. No local chlorination or fluoridation step was found in opened official sources.",
    "sources": [
-    "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+    "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+    "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Warwick adds no fluoride locally; fluoride in the glass comes from Providence Water treatment.",
+   "notes": "Warwick adds no fluoride locally; 2025 CCR fluoride 0.58 to 0.77 ppm is Providence Water additive in purchased treated water outside Potowomut.",
    "sources": [
-    "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+    "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: main-system water is 100 percent purchased Providence surface reservoir water outside Potowomut, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
   "local_knowledge": "Warwick main-system taps are Providence Scituate water passed through city tanks and mains; Potowomut is the Kent County exception.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded.",
-   "Checker to confirm Potowomut is tracked under its separate PWSID and not double-counted here."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links plus Warwick 2025 CCR and city website (4 links). CCR year used: 2025. Verified EPA population, seller Providence share all for RI1615627 scope, wholesaler status, no local treatment, filtered n/a, fluoride local no. Fixed: packet scoped outside Potowomut RI1900051, service area qualified against Kent County sections, backup corrected from Potowomut normal supply to Northampton Street and Quaker Lane emergency interconnections, fluoride sourced to 2025 CCR, utility website changed from plan PDF to city site, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -63236,7 +63326,7 @@
     "Providence Water (City of Providence): Lime addition for corrosion control and pH adjustment",
     "Providence Water (City of Providence): Sedimentation",
     "Providence Water (City of Providence): Disinfection",
-    "Providence Water (City of Providence): Filtration",
+    "Providence Water (City of Providence): Rapid sand filtration",
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
@@ -63244,11 +63334,11 @@
    "from": [
     {
      "pwsid": "RI1615627",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "RI1592024",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -63261,7 +63351,7 @@
   "population_served": 49000,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://bcwari.com/ccr2017.pdf",
+  "utility_website": "https://bcwari.com/about-us/",
   "special": "",
   "buys_water_from": [
    {
@@ -63269,9 +63359,11 @@
     "name": "Providence Water (City of Providence)",
     "share_type": "all",
     "share_percent": null,
-    "notes": "Since 2011 wholesale water purchased from Providence Water through the East Bay Pipeline has been the sole source of supply.",
+    "notes": "Since 2011 wholesale water purchased from Providence Water through the East Bay Pipeline has been the sole normal source, confirmed by the 2025 CCR. Pawtucket Pipeline Phase I is complete and Phase II was in design and permitting in the 2025 CCR, still design and permit work in August 2026 board minutes, so Pawtucket is not a current normal seller.",
     "sources": [
-     "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
+     "https://bcwari.com/ccr2025.pdf",
+     "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
+     "https://bcwari.com/wp-content/uploads/securepdfs/2026/09/09.24.26-BCWA-Board-Packet.pdf"
     ]
    }
   ],
@@ -63280,13 +63372,14 @@
     "step": 1,
     "kind": "pipeline",
     "name": "East Bay Pipeline",
-    "what_happens_here": "The pipeline built in 1998 connects Bristol County to Providence Water; all water arrives through it.",
+    "what_happens_here": "The East Bay Pipeline, put in service in December 1998, connects Bristol County to Providence Water; all normal water arrives through it.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
-     "https://bcwari.com/ccr2017.pdf"
+     "https://bcwari.com/ccr2025.pdf",
+     "https://bcwari.com/about-us/"
     ]
    },
    {
@@ -63298,7 +63391,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://bcwari.com/ccr2017.pdf"
+     "https://bcwari.com/ccr2025.pdf"
     ]
    },
    {
@@ -63310,62 +63403,65 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://bcwari.com/ccr2017.pdf"
+     "https://bcwari.com/ccr2025.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Kickemuit, Swansea, Shad Factory and Anawan reservoirs and Child Street Water Treatment Plant",
-    "when_used": "Maintained and available in an emergency, but not actively used; the Child Street plant was removed from service in June 2011.",
+    "name": "East Providence emergency interconnections",
+    "when_used": "Emergency interconnections with East Providence, about 5 million gallons per day total per the 2022 plan. A separate Pawtucket Avenue emergency pump station can supply East Providence from the East Bay Pipeline. East Providence water is also Providence sourced, so this is redundancy, not a separate normal seller.",
     "sources": [
-     "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
-     "https://bcwari.com/ccr2017.pdf"
+     "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
     ]
    },
    {
-    "name": "East Providence interconnection",
-    "when_used": "Reciprocal wholesale relationship with East Providence exists in EPA records; normal supply is solely Providence Water, so it is recorded here rather than as a seller to avoid a Bristol-East Providence loop. Checker to confirm emergency terms.",
+    "name": "Swansea emergency interconnection",
+    "when_used": "Emergency connection with Swansea, 1 million gallons per day per the 2022 plan.",
     "sources": [
      "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
     ]
    }
   ],
   "treatment_local": {
-   "steps": [],
+   "steps": [
+    "Chlorine monitoring and injection at East Bay Pipeline connection"
+   ],
    "filtered": "n/a",
-   "notes": "The Authority own treatment plant is out of service and reservoirs are emergency-only; normal water arrives finished from Providence.",
+   "notes": "Normal water arrives finished from Providence and the Child Street plant is out of service, so filtered is n/a locally. Bristol County does monitor and inject chlorine at the East Bay Pipeline connection to maintain disinfection residual; the 2025 CCR lists chlorine source as BCWA and fluoride source as Providence Water Supply Board. Former reservoirs Kickemuit, Swansea, Shad Factory and Anawan and the Child Street plant, removed from service in June 2011 per CCRs, are former sources slated for demolition or transfer, not available emergency backup. Checker correction 2026-12-29 replaces the builder emergency-only wording.",
    "sources": [
-    "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
+    "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
+    "https://bcwari.com/ccr2025.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Bristol County adds no fluoride locally; fluoride in the glass comes from Providence Water.",
+   "notes": "Bristol County adds no fluoride locally; the 2025 CCR lists fluoride source as Providence Water Supply Board and chlorine source as BCWA.",
    "sources": [
-    "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
+    "https://bcwari.com/ccr2025.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+   "notes": "No potable reuse in the described source mix: sole normal source is Providence Scituate Reservoir water through the East Bay Pipeline, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
+    "https://bcwari.com/ccr2025.pdf",
     "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
    ]
   },
-  "local_knowledge": "Bristol, Barrington and Warren drink Providence Scituate water across the East Bay Pipeline; the old Kickemuit reservoirs are emergency backup only.",
+  "local_knowledge": "Bristol, Barrington and Warren drink Providence Scituate water across the East Bay Pipeline; the old Kickemuit reservoirs and Child Street plant are former sources, not current backup.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker RI 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus 2025 CCR, August 2026 board packet, and authority about page (6 links). CCR year used: 2025, replacing 2017 CCR for current facts. Verified EPA population, seller Providence share all, service towns, fluoride local no. Fixed: 2017 CCR replaced, former reservoirs and Child Street plant removed as claimed emergency backup, East Providence backup rewritten with direction and capacity, Swansea emergency connection added, local chlorine injection step added with filtered n/a kept, fluoride sourced to 2025 CCR, utility website changed from old CCR PDF to authority page, Pawtucket Pipeline status noted, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -63374,12 +63470,13 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "Bristol County Water Authority: Chlorine monitoring and injection at East Bay Pipeline connection",
     "Providence Water (City of Providence): Aeration",
     "Providence Water (City of Providence): Coagulation-flocculation",
     "Providence Water (City of Providence): Lime addition for corrosion control and pH adjustment",
     "Providence Water (City of Providence): Sedimentation",
     "Providence Water (City of Providence): Disinfection",
-    "Providence Water (City of Providence): Filtration",
+    "Providence Water (City of Providence): Rapid sand filtration",
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
@@ -63387,11 +63484,11 @@
    "from": [
     {
      "pwsid": "RI1647515",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "RI1592024",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
