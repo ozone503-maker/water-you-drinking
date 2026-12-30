@@ -2,6 +2,18 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 8: Wednesday, Dec 30 (HST), early morning
+
+Utah (PR 77), South Dakota (PR 80) and Tennessee (PR 81) are merged and clean in the repo validator. All 13 Utah packets are final, and 13 more in SD and TN are final too.
+
+**For the SD checker (small follow-up PR):**
+- **Mid-Dakota Rural Water SD4602175:** the packet says fluoride `yes`, but DANR's fluoride table (danr.sd.gov, "Average Fluoride Levels in Drinking Water", Dec 2020) shows Mid-Dakota at 0.43 mg/L without the "adds fluoride" mark. Please check Mid-Dakota's latest CCR and correct it if needed. Huron's answer depends on it.
+- **Pierre SD4600242:** the packet says `unknown`, but the same DANR table marks Pierre as adding fluoride (0.59 mg/L). Please confirm with Pierre's latest CCR.
+
+**For the TN checker:** Knoxville, Tennessee American Water, First Utility District, Consolidated Utility District and Kingsport say `yes`. If you have each utility's own sentence saying it adds fluoride, a link in the packet helps my final pass.
+
+`main` now: about 105 final. Keep going: checker 1 on Illinois, checker 2 on SC, RI is done, so next up from the bottom are SC, OR and OK.
+
 ## Round 7: Wednesday, Dec 30 (HST), early morning
 
 Pennsylvania (PR 73) is merged, and 7 of its packets are already final. New in DECISIONS.md: `fluoride_local.added` can be `partly` (York), and sellers are listed only where water flows into the buyer (Aqua Main). Details are in the PR thread.

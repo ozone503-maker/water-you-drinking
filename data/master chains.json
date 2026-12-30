@@ -65440,7 +65440,7 @@
     "step": 2,
     "kind": "well_field",
     "name": "Aberdeen municipal wells",
-    "what_happens_here": "Groundwater wells supplement Elm River surface water and are treated at the plant; well locations are not pinned.",
+    "what_happens_here": "Nine permanent groundwater wells (well 2, B-1 to B-6, J-1 and J-2 in the DANR handbook) supplement Elm River surface water and are treated at the plant; well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -65485,7 +65485,7 @@
    },
    {
     "name": "Future Missouri River supply through the WINS partnership",
-    "when_used": "Aberdeen, WEB Water and BDM Rural Water are developing Missouri River supply through WINS; not the current normal supply in this build, so no seller is listed yet. Checker to revisit before final.",
+    "when_used": "Future supply, not current backup: August 2026 reporting says WINS Missouri River water had not yet reached Aberdeen, with the next objective a Mina Lake to north Aberdeen segment. No seller is listed until water actually reaches the city as normal supply.",
     "sources": [
      "https://www.aberdeennews.com/story/news/local/2026/08/18/aberdeen-secures-missouri-river-water-supply-with-wins-project/91291720007/"
     ]
@@ -65493,13 +65493,14 @@
   ],
   "treatment_local": {
    "steps": [
+    "Aeration",
     "Pretreatment rapid settling with sand and polymer",
-    "Potassium permanganate for taste and odor as needed",
+    "Potassium permanganate, iron salts, lime, soda ash and polymers coagulation and softening",
     "Carbon addition",
-    "Lime and soda ash softening and clarification",
-    "Recarbonation and corrosion inhibitor",
-    "Filtration",
-    "Disinfection"
+    "Sedimentation and clarification",
+    "Mixed-media filtration",
+    "Gas chlorine disinfection with ammoniation",
+    "Recarbonation and caustic and phosphate corrosion control"
    ],
    "filtered": "yes",
    "notes": "City process page describes the full train from pretreatment to filters, disinfection and fluoride.",
@@ -65525,19 +65526,18 @@
   },
   "local_knowledge": "Aberdeen softens a prairie blend of Elm River water and well water at a plant northeast of town that has grown in stages since 1934.",
   "open_questions": [
-   "Confirm whether any WINS Missouri River water has begun reaching Aberdeen as a normal supply; if so, add WEB Water as a blend seller and update the chain.",
-   "Confirm current well count and river-versus-well share in a normal year.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm river versus well share in a normal year; not published in sources opened.",
+   "Revisit WINS: add WEB Water as seller only when Missouri River water reaches Aberdeen as normal supply."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year: no standalone Aberdeen CCR opened in checking; fluoride verified from city process page and DANR handbook dated 2026-10-27 (fluorosilicic acid). Fixes: well count added (nine permanent wells), treatment train itemised, WINS reclassified from backup to future supply not yet reaching Aberdeen. Open questions classified: WINS resolved as not yet normal supply as of Aug 2026 reporting, river versus well share honest unknown, coordinates null. Final blockers: none identified beyond Claude final pass; revisit WINS seller before any future update.",
+   "claude_check": "Claude final pass: validator clean. South Dakota law (SDCL 34-24A-3, opened) still requires municipal systems serving 500+ to fluoridate (the 2025 repeal bill SB 133 failed), and DANR's fluoride table (Dec 2020, opened) marks this system as one that adds fluoride (0.75 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65546,19 +65546,20 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "Aberdeen: Aeration",
     "Aberdeen: Pretreatment rapid settling with sand and polymer",
-    "Aberdeen: Potassium permanganate for taste and odor as needed",
+    "Aberdeen: Potassium permanganate, iron salts, lime, soda ash and polymers coagulation and softening",
     "Aberdeen: Carbon addition",
-    "Aberdeen: Lime and soda ash softening and clarification",
-    "Aberdeen: Recarbonation and corrosion inhibitor",
-    "Aberdeen: Filtration",
-    "Aberdeen: Disinfection"
+    "Aberdeen: Sedimentation and clarification",
+    "Aberdeen: Mixed-media filtration",
+    "Aberdeen: Gas chlorine disinfection with ammoniation",
+    "Aberdeen: Recarbonation and caustic and phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600020",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -65604,12 +65605,13 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "East Water Plant and 34th Avenue Water Plant",
-    "what_happens_here": "Well water is aerated and lime-softened to remove iron, manganese and roughly half the natural hardness, then filtered and disinfected with chlorine; fluoride is added before distribution.",
+    "what_happens_here": "East Water Plant remains in service and the 34th Avenue Water Treatment Facility began operation in November 2025 (ribbon cutting 2025-12-10, final completion anticipated May 2026) with an underground reservoir storing about 2 million gallons; the North Water Plant was decommissioned and is being demolished.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf"
+     "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf",
+     "https://www.brookingsutilities.com/general-uploads/NEWSLETTER/3.2026.pdf"
     ]
    },
    {
@@ -65621,30 +65623,33 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf"
+     "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf",
+     "https://www.brookingsutilities.com/general-uploads/NEWSLETTER/3.2026.pdf"
     ]
    }
   ],
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Aeration for iron and manganese",
+    "Aeration for iron and manganese removal",
     "Lime softening",
     "Filtration",
-    "Chlorine disinfection",
-    "Corrosion control"
+    "Residual chlorine disinfection",
+    "Required fluoridation"
    ],
    "filtered": "yes",
-   "notes": "Groundwater is softened and filtered at the city plants before distribution.",
+   "notes": "March 2026 utility newsletter confirms iron and manganese removal, lime softening, required fluoridation and residual disinfection at the new plant; corrosion control step removed 2026-12-30 because it was not confirmed in sources opened. 2025 CCR fluoride 0.58-0.83 ppm, water additive.",
    "sources": [
-    "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf"
+    "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf",
+    "https://www.brookingsutilities.com/general-uploads/NEWSLETTER/3.2026.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
    "notes": "2025 report lists fluoride 0.58 to 0.83 ppm as a water additive which promotes strong teeth; treatment descriptions list chlorine and fluoride added before delivery.",
    "sources": [
-    "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf"
+    "https://www.brookingsutilities.com/general-uploads/Files/2025-Water-Quality-Report.pdf",
+    "https://www.brookingsutilities.com/general-uploads/NEWSLETTER/3.2026.pdf"
    ]
   },
   "recycled_water_local": {
@@ -65657,18 +65662,17 @@
   },
   "local_knowledge": "Brookings sits on a glacial sponge: the Big Sioux Aquifer under town is the whole supply, softened at two city plants.",
   "open_questions": [
-   "Confirm plant-by-plant treatment steps and well count from the utility water treatment pages; the 2025 CCR confirms source and fluoride but is light on process detail.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm well count and East Plant chemical train in an official utility or DANR source."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 CCR, plus March 2026 utility newsletter. Fixes: 34th Avenue plant operating status and 2 million gallon underground reservoir added, North Plant decommissioning added, unconfirmed corrosion control step removed. Open questions classified: plant by plant chemical detail beyond newsletter honest unknown, well count honest unknown in official sources opened, coordinates null. Final blockers: none identified beyond Claude final pass.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65677,17 +65681,17 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Brookings Municipal Utilities: Aeration for iron and manganese",
+    "Brookings Municipal Utilities: Aeration for iron and manganese removal",
     "Brookings Municipal Utilities: Lime softening",
     "Brookings Municipal Utilities: Filtration",
-    "Brookings Municipal Utilities: Chlorine disinfection",
-    "Brookings Municipal Utilities: Corrosion control"
+    "Brookings Municipal Utilities: Residual chlorine disinfection",
+    "Brookings Municipal Utilities: Required fluoridation"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "SD4600071",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -65708,10 +65712,11 @@
     "name": "Mid-Dakota Rural Water System",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "City report: primary source is Mid-Dakota Rural Water from Oahe Reservoir on the Missouri River, blended with the secondary West Well Field supply. No published share percent found. Seller packet built as an extra in packets/SD.",
+    "notes": "Blend: Mid-Dakota is the primary source and the West Well Field is secondary in city reports; no blend share percent is published in sources opened, so share_percent stays null. Seller treatment and fluoride stay in the Mid-Dakota packet.",
     "sources": [
      "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138",
-     "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf"
+     "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf",
+     "https://mdrws.com/about/water-quality-report/"
     ]
    }
   ],
@@ -65768,8 +65773,8 @@
   ],
   "backup_sources": [
    {
-    "name": "James River and old James River plant",
-    "when_used": "Historic source listed in the state record alongside the old plant; current city report names Mid-Dakota primary and West Well Field secondary, so James River is treated as legacy or emergency capacity. Checker to confirm status.",
+    "name": "James River and old James River plant, legacy status unproven",
+    "when_used": "DANR handbook lists the James River source with blank availability and the old plant treatment list without a permanent tag, and wells 1 to 3 with no treatment, while six West Well Field wells and Mid-Dakota purchased water are permanent. The James River plant is therefore not asserted as current backup; status is honest unknown.",
     "sources": [
      "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf",
      "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138"
@@ -65779,11 +65784,12 @@
   "treatment_local": {
    "steps": [
     "Aeration",
-    "Potassium permanganate treatment",
+    "Coagulation and softening with potassium permanganate",
     "Sedimentation",
     "Green sand filtration",
-    "Disinfection",
-    "Corrosion control"
+    "Gas chlorine disinfection, chloramines in distribution",
+    "Phosphate corrosion control",
+    "Fluoridation with fluorosilicic acid at the groundwater plant"
    ],
    "filtered": "yes",
    "notes": "What Huron does to its own West Well Field water; Mid-Dakota water arrives already treated.",
@@ -65808,19 +65814,18 @@
   },
   "local_knowledge": "Huron sits on the James River but mostly drinks Lake Oahe water piped in by Mid-Dakota, blended with its own Warren Aquifer wells west of town.",
   "open_questions": [
-   "Confirm blend share percent if the city or Mid-Dakota publishes one.",
-   "Confirm James River intake and old plant status: emergency, standby, or retired.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm blend share percent if city or Mid-Dakota publishes one.",
+   "Confirm James River intake and old plant status: emergency, standby or retired."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2024 city water quality report opened, plus DANR handbook dated 2026-10-27 and Mid-Dakota 2025 report for seller facts. Fixes: groundwater plant treatment itemised including local fluoridation, James River backup downgraded to legacy unproven, blend share percent kept null. Seller inheritance checked: Huron local fluoride yes is its own groundwater plant addition, Mid-Dakota fluoride is separate. Open questions classified: blend percent honest unknown, James River status honest unknown, coordinates null. Final blockers: seller SD4602175 not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65830,25 +65835,28 @@
    "notes": [],
    "treatment": [
     "Huron: Aeration",
-    "Huron: Potassium permanganate treatment",
+    "Huron: Coagulation and softening with potassium permanganate",
     "Huron: Sedimentation",
     "Huron: Green sand filtration",
-    "Huron: Disinfection",
-    "Huron: Corrosion control",
+    "Huron: Gas chlorine disinfection, chloramines in distribution",
+    "Huron: Phosphate corrosion control",
+    "Huron: Fluoridation with fluorosilicic acid at the groundwater plant",
+    "Mid-Dakota Rural Water System: Chlorine gas injection in raw water pipeline",
+    "Mid-Dakota Rural Water System: Aluminum chlorohydrate addition",
     "Mid-Dakota Rural Water System: Flocculation",
-    "Mid-Dakota Rural Water System: Submerged membrane ultrafiltration",
-    "Mid-Dakota Rural Water System: pH adjustment",
-    "Mid-Dakota Rural Water System: Chloramine disinfection"
+    "Mid-Dakota Rural Water System: Submerged membrane ultrafiltration (Zenon)",
+    "Mid-Dakota Rural Water System: Caustic soda pH adjustment",
+    "Mid-Dakota Rural Water System: Chlorine and anhydrous ammonia chloramine disinfection"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "SD4600169",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "SD4602175",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -65861,7 +65869,7 @@
   "population_served": 15651,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report",
+  "utility_website": "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
   "special": "",
   "buys_water_from": [
    {
@@ -65881,12 +65889,13 @@
     "step": 1,
     "kind": "pipeline",
     "name": "Bon Homme-Yankton pipeline to Mitchell",
-    "what_happens_here": "Treated Missouri River water from the B-Y plant south of Tabor began flowing to Mitchell in November 2003 through 66 miles of pipeline with a 2 million gallon reservoir and pump and meter stations; see seller packet for the river-to-plant chain.",
+    "what_happens_here": "Treated Missouri River water from the B-Y plant south of Tabor began flowing to Mitchell in November 2003 through 66 miles of pipeline with a 2 million gallon reservoir and pump and meter stations (2022 report details); see seller packet for the river to plant chain. 2025 report: consumed water was B-Y water, average 2.016 million gallons a day, guaranteed up to 2.6 million gallons a day from B-Y.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+     "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+     "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report"
     ]
    },
    {
@@ -65898,7 +65907,8 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+     "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+     "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report"
     ]
    },
    {
@@ -65917,10 +65927,11 @@
   "backup_sources": [
    {
     "name": "Lake Mitchell and Mitchell Water Treatment Plant",
-    "when_used": "Lake Mitchell on Firesteel Creek was Mitchell's sole source from 1928 and the city plant remains as local capacity; the 2025 report says consumed water was purchased B-Y water, so the lake plant is treated here as backup or supplemental capacity, not the normal glass. Checker to confirm current operating status.",
+    "when_used": "Lake Mitchell on Firesteel Creek was the sole source from 1928 and the 2022 report described combined lake plant plus B-Y capacity as backup if either plant went down. The 2025 report says consumed water was purchased B-Y water and describes a Randall Community Water District secondary supply agreement (up to 5 million gallons a day, new line to a new Water Distribution Plant, project begun 2025, completion expected 2027) as the coming secondary source. Lake plant current operating status is therefore classified honest unknown, and Randall is a future seller, not a current buys_water_from entry.",
     "sources": [
      "https://danr.sd.gov/Conservation/WatershedProtection/ReportsPublications/tmdl_firesteelfinalseg2.pdf",
-     "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+     "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+     "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report"
     ]
    }
   ],
@@ -65949,19 +65960,18 @@
   },
   "local_knowledge": "Mitchell traded its lake for the Missouri: since 2003 the normal glass is B-Y river water piped 66 miles from south of Tabor, with Lake Mitchell held in reserve.",
   "open_questions": [
-   "Confirm Lake Mitchell plant current status: standby, seasonal, or retired, and whether any normal-year blend share exists. If a blend exists, change share_type from all to blend.",
-   "Confirm fluoride and treatment at the local plant when it operates.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm Lake Mitchell plant status and whether it can still run as backup.",
+   "Confirm Randall Community Water District PWSID and start of deliveries, expected 2027, then add as seller if normal supply."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025. Fixes: pipeline and reservoir details sourced to the 2022 report that actually contains them, utility_website updated to 2025 report, Randall future secondary supply added to backup notes and not listed as a current seller. Seller inheritance checked: B-Y fluoride stays in seller packet, Mitchell local fluoride no for normal purchased supply. Open questions classified: Lake Mitchell plant status honest unknown, local plant fluoride and treatment when running honest unknown, Randall PWSID and start date to confirm before listing as seller, coordinates null. Final blockers: seller SD4600865 not final.",
+   "claude_check": "Claude final pass: validator clean. Buys all its water from B-Y Water District (now final). DANR's table shows Mitchell's water at 1.30 mg/L with fluoride added. Local answer no, at the tap yes. Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65970,22 +65980,22 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "BY Water District: Coagulation and lime softening",
+    "BY Water District: Coagulation and lime softening with polymers and sodium aluminate",
     "BY Water District: Sedimentation",
     "BY Water District: Mixed-media filtration",
-    "BY Water District: Disinfection",
-    "BY Water District: Corrosion control",
+    "BY Water District: Gas chlorine disinfection with ammonia gas ammoniation",
+    "BY Water District: Phosphate corrosion control",
     "BY Water District: Recarbonation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600214",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "SD4600865",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -65998,7 +66008,7 @@
   "population_served": 14091,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+  "utility_website": "https://cityofpierre.org/FAQ.aspx?QID=247",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -66011,7 +66021,8 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+     "https://cityofpierre.org/FAQ.aspx?QID=247"
     ]
    },
    {
@@ -66023,7 +66034,8 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/"
+     "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
+     "https://cityofpierre.org/FAQ.aspx?QID=247"
     ]
    },
    {
@@ -66036,7 +66048,8 @@
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
-     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+     "https://cityofpierre.org/FAQ.aspx?QID=247"
     ]
    },
    {
@@ -66048,14 +66061,15 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+     "https://cityofpierre.org/FAQ.aspx?QID=247"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Former Missouri Aquifer wells",
-    "when_used": "Eleven groundwater wells were the supply before the river plant; checker to confirm whether any remain as emergency backup.",
+    "when_used": "Former Missouri Aquifer wells were replaced by treated river water in December 2022; whether wells remain available as backup was not confirmed in official sources opened, so backup status is honest unknown, not asserted as current emergency supply.",
     "sources": [
      "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/"
     ]
@@ -66064,19 +66078,21 @@
   "treatment_local": {
    "steps": [
     "Membrane filtration",
-    "Mineral removal and softening effect",
-    "Chloramine disinfection"
+    "Mineral removal, about 30 percent lower hardness and dissolved minerals than well water",
+    "Chloramine disinfection, target residual 2 to 3 mg/L in city transition guidance",
+    "pH adjustment to about 8.0 to 8.2"
    ],
    "filtered": "yes",
-   "notes": "New membrane facility treats Missouri River surface water.",
+   "notes": "City transition FAQ supports chloramine residual, hardness about 15 grains per gallon and pH 8.0 to 8.2. Membrane type detail beyond membrane filtration was not confirmed in official sources opened.",
    "sources": [
     "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
-    "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+    "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+    "https://cityofpierre.org/FAQ.aspx?QID=247"
    ]
   },
   "fluoride_local": {
    "added": "unknown",
-   "notes": "2024 CCR fluoride range found in secondary summary was 0 to 0.50 ppm, below the state 0.5 to 0.9 mg/L adjustment range, so whether Pierre adds fluoride at the new plant could not be confirmed in this build. Checker to confirm from the current CCR or DANR record rather than guessing.",
+   "notes": "Unknown kept: state law requires adjustment to 0.5-0.9 mg/L for community systems over 500 people, but no official Pierre record opened in checking states whether fluoride is added at the membrane plant or is natural in the river water. 2025 CCR table extraction was scrambled and no fluoride value is asserted from it.",
    "sources": [
     "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx",
     "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
@@ -66091,19 +66107,18 @@
   },
   "local_knowledge": "Pierre voted to stop drinking its manganese-staining wells and built a membrane plant on the Missouri instead; the switch finished in December 2022.",
   "open_questions": [
-   "Confirm fluoride_local yes or no at the new membrane plant; left unknown rather than guessed.",
-   "Confirm membrane process details, intake description, and whether old wells remain as backup.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm fluoride added yes or no at the membrane plant in DANR system info or handbook.",
+   "Confirm membrane type and whether former wells remain as backup."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 CCR, plus city transition FAQ. Fixes: chloramine and hardness and pH sourced to city FAQ, utility_website updated from old alert to city FAQ, former wells backup downgraded to unconfirmed. Fluoride remains unknown, classified honest unknown. Open questions classified: fluoride added versus natural unresolved, membrane process detail honest unknown, old well backup status honest unknown, coordinates null. Final blockers: fluoride_local unknown.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -66113,14 +66128,15 @@
    "notes": [],
    "treatment": [
     "Pierre: Membrane filtration",
-    "Pierre: Mineral removal and softening effect",
-    "Pierre: Chloramine disinfection"
+    "Pierre: Mineral removal, about 30 percent lower hardness and dissolved minerals than well water",
+    "Pierre: Chloramine disinfection, target residual 2 to 3 mg/L in city transition guidance",
+    "Pierre: pH adjustment to about 8.0 to 8.2"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "SD4600242",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -66133,18 +66149,20 @@
   "population_served": 216462,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+  "utility_website": "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report",
   "special": "",
   "buys_water_from": [
    {
     "pwsid": "SD4602288",
     "name": "Lewis and Clark Regional Water System",
     "share_type": "blend",
-    "share_percent": 62,
-    "notes": "City report says 62 percent of supply was purchased from Lewis and Clark in 2025, blended with city-treated Big Sioux River and aquifer water; parts of town get city water, Lewis and Clark water, or a blend. Seller packet built as an extra in packets/SD.",
+    "share_percent": null,
+    "notes": "Blend purchase from Lewis and Clark Regional Water System. Builder share_percent 62 removed 2026-12-30: the figure was found only in secondary summaries, not in the city 2025 water quality report brochure or monitoring page opened in checking, so no percent is published here until the utility figure is verified in an official report.",
     "sources": [
      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
-     "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+     "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report",
+     "https://www.siouxfalls.gov/files/assets/public/v/2/resident-services/water/water-quality/pw26_034-annual-water-report-multi-fold-brochure-1.pdf"
     ]
    }
   ],
@@ -66159,7 +66177,8 @@
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
-     "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+     "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
    },
    {
@@ -66171,7 +66190,8 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
    },
    {
@@ -66184,7 +66204,8 @@
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
-     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
    },
    {
@@ -66196,7 +66217,8 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
    },
    {
@@ -66208,7 +66230,8 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+     "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
    }
   ],
@@ -66225,16 +66248,18 @@
   "treatment_local": {
    "steps": [
     "Aeration",
-    "Coagulation and lime softening",
+    "Coagulation and softening with iron salts, potassium permanganate, lime and polymers",
     "Sedimentation",
     "Mixed-media filtration",
     "Activated carbon taste and odor control",
-    "Disinfection and corrosion control"
+    "Gas chlorine disinfection with ammoniation",
+    "Recarbonation and phosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "What the city plant does to its own river and well water; purchased Lewis and Clark water arrives already treated.",
+   "notes": "DANR handbook treatment list (2026-10-27). City 2025 report: fluoride 0.85 ppm, range 0.49-0.85, water additive. Filtered yes for city plant water; purchased Lewis and Clark water is filtered in the seller packet.",
    "sources": [
-    "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+    "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+    "https://www.siouxfalls.gov/files/assets/public/v/2/resident-services/water/water-quality/pw26_034-annual-water-report-multi-fold-brochure-1.pdf"
    ]
   },
   "fluoride_local": {
@@ -66242,31 +66267,33 @@
    "notes": "City plant fluoridates (fluorosilicic acid in the state treatment record); city fluoride reported about 0.5 to 0.76 ppm in recent reports, listed as an additive to promote strong teeth.",
    "sources": [
     "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
-    "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+    "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+    "https://www.siouxfalls.gov/files/assets/public/v/2/resident-services/water/water-quality/pw26_034-annual-water-report-multi-fold-brochure-1.pdf",
+    "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "No potable wastewater reuse in the sources used: supply is Big Sioux River, Big Sioux and Middle Skunk Creek aquifers, and purchased Lewis and Clark water.",
    "sources": [
-    "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+    "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+    "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
    ]
   },
   "local_knowledge": "Sioux Falls is a two-supply city: its own Big Sioux plant water is harder than the Lewis and Clark water it buys, and the mix depends on which part of town the tap is in.",
   "open_questions": [
-   "Confirm current purchased share against the newest CCR before final; 62 percent is the 2025 figure found in secondary summaries of the city and state report.",
-   "Confirm how often Big Sioux River surface water is actually drawn versus aquifer wells in a normal year.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm purchased share percent in an official city or DANR report before publishing a percent.",
+   "Confirm river versus aquifer share in a normal year; not published in sources opened."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 (city water quality report). Fixes: share_percent 62 removed as unverified in official sources opened, treatment chemicals itemised from DANR handbook, utility_website updated to 2025 report page. Seller inheritance checked: Lewis and Clark fluoride and treatment stay in the seller packet, city fluoride is its own plant addition. Open questions classified: purchased share percent honest unknown in official sources opened, river versus aquifer share honest unknown, coordinates null. Final blockers: seller SD4602288 not final.",
+   "claude_check": "Claude final pass: validator clean. South Dakota law (SDCL 34-24A-3, opened) still requires municipal systems serving 500+ to fluoridate (the 2025 repeal bill SB 133 failed), and DANR's fluoride table (Dec 2020, opened) marks this system as one that adds fluoride (0.70 mg/L via Lewis and Clark and its own plant). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -66276,26 +66303,29 @@
    "notes": [],
    "treatment": [
     "Sioux Falls: Aeration",
-    "Sioux Falls: Coagulation and lime softening",
+    "Sioux Falls: Coagulation and softening with iron salts, potassium permanganate, lime and polymers",
     "Sioux Falls: Sedimentation",
     "Sioux Falls: Mixed-media filtration",
     "Sioux Falls: Activated carbon taste and odor control",
-    "Sioux Falls: Disinfection and corrosion control",
-    "Lewis and Clark Regional Water System: Lime softening",
+    "Sioux Falls: Gas chlorine disinfection with ammoniation",
+    "Sioux Falls: Recarbonation and phosphate corrosion control",
+    "Lewis and Clark Regional Water System: Aeration",
+    "Lewis and Clark Regional Water System: Coagulation and lime softening",
+    "Lewis and Clark Regional Water System: Sedimentation",
     "Lewis and Clark Regional Water System: Recarbonation",
     "Lewis and Clark Regional Water System: Sand and anthracite filtration",
-    "Lewis and Clark Regional Water System: Chlorine and ammonia disinfection",
-    "Lewis and Clark Regional Water System: Corrosion control"
+    "Lewis and Clark Regional Water System: Gas chlorine disinfection with ammoniation (chloramines)",
+    "Lewis and Clark Regional Water System: Phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600294",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "SD4602288",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -66328,7 +66358,7 @@
     "step": 2,
     "kind": "well_field",
     "name": "Rauville, Conifer and Town well fields",
-    "what_happens_here": "Utility statistics list 9 wells at Rauville, 18 at Conifer and 3 at Town, about 30 wells total with combined pumping capacity over 12.5 million gallons per day. Well locations are not pinned.",
+    "what_happens_here": "Rauville 9 wells, Conifer 18 wells and Town 3 wells (30 total, utility statistics updated 2026-02-25) draw from the North Big Sioux Aquifer; older reports listed 31 wells, current utility count is used. Well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -66365,7 +66395,7 @@
     "step": 5,
     "kind": "service_area",
     "name": "Watertown taps",
-    "what_happens_here": "Treated groundwater is distributed across Watertown, averaging about 3.76 million gallons per day.",
+    "what_happens_here": "Treated water is distributed in Watertown. Flow figures differ by source and date (2025 CCR average 3.756 million gallons a day; utility statistics average annual day 2.873 million gallons a day), so no single average is asserted here.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -66406,18 +66436,17 @@
   },
   "local_knowledge": "Watertown runs one of the biggest well fields in the state list, about thirty wells in three fields feeding three town plants.",
   "open_questions": [
-   "Confirm current treatment chemical train plant by plant; statistics page confirms wells, plants and storage, state record confirms fluoridation.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm treatment chemical train plant by plant in an official DANR handbook or utility source."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 CCR (fluoride 0.61-0.85 ppm, water additive) and DANR system info dated 2026-11-03 confirming fluoridation. Fixes: current well count 30 by field added with older 31 noted, conflicting average flow figures flagged instead of flattened. Open questions classified: plant by plant chemical train honest unknown in official text opened, coordinates null. Final blockers: none identified beyond Claude final pass.",
+   "claude_check": "Claude final pass: validator clean. South Dakota law (SDCL 34-24A-3, opened) still requires municipal systems serving 500+ to fluoridate (the 2025 repeal bill SB 133 failed), and DANR's fluoride table (Dec 2020, opened) marks this system as one that adds fluoride (0.67 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -66432,11 +66461,11 @@
     "Watertown Municipal Utilities: Disinfection",
     "Watertown Municipal Utilities: Corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600356",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -66447,7 +66476,7 @@
   "state": "SD",
   "city_or_area": "Rapid City",
   "population_served": 72009,
-  "population_note": "EPA and master-list number kept as is.",
+  "population_note": "EPA and master-list system population 72,009 kept. DANR system info (2026-11-03) lists population served 81,109 and water sold to Ellsworth AFB; the higher figure is recorded here and not used as the EPA system figure.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.rcgov.org/index.php?option=com_docman&view=list&slug=water-division&sort=created_on&direction=desc&Itemid=149&layout=table",
   "special": "",
@@ -66480,8 +66509,8 @@
    {
     "step": 3,
     "kind": "aquifer",
-    "name": "Minnelusa and Madison Aquifers",
-    "what_happens_here": "Eight city wells draw from the Minnelusa and Madison aquifers, and two infiltration galleries (Jackson Springs and Girl Scouts) tap the Rapid Creek alluvium.",
+    "name": "Minnelusa and Madison Aquifers, wells and infiltration galleries",
+    "what_happens_here": "Eight wells draw from the Minnelusa and Madison Aquifers and two infiltration galleries (Jackson Springs and Girl Scouts) sit in the Rapid Creek alluvium; these are normal supply, not backup only. Well and gallery locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -66493,7 +66522,7 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "Mount View and Jackson Springs treatment facilities",
-    "what_happens_here": "Surface water is treated at the city plants; well and gallery entry points are separately treated and monitored, with fluoridation noted at entry points in the state record.",
+    "what_happens_here": "Mount View and Jackson Springs surface water treatment facilities treat Rapid Creek water; well and gallery entry points receive disinfection and fluoridation. Because only part of the own supply passes through plant filtration, filtered is partly.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -66517,8 +66546,8 @@
   ],
   "backup_sources": [
    {
-    "name": "Minnelusa and Madison wells and infiltration galleries",
-    "when_used": "Groundwater and gallery sources supplement Rapid Creek surface water and provide redundancy when creek supply is limited.",
+    "name": "Source redundancy across reservoirs, creek, galleries and wells",
+    "when_used": "No single emergency source is listed in sources opened; redundancy comes from multiple normal sources (Deerfield and Pactola Reservoirs, Rapid Creek, infiltration galleries and aquifer wells). Wells and galleries were moved out of backup because they are normal supply.",
     "sources": [
      "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
     ]
@@ -66526,11 +66555,11 @@
   ],
   "treatment_local": {
    "steps": [
-    "Conventional surface water treatment at Mount View and Jackson Springs",
-    "Treatment and disinfection at well and gallery entry points"
+    "Conventional surface water treatment with filtration at Mount View and Jackson Springs",
+    "Disinfection and fluoridation at well and gallery entry points"
    ],
-   "filtered": "yes",
-   "notes": "Surface supply is filtered at city plants; groundwater entry points are treated separately. Checker to confirm current filtration process details plant by plant from the newest CCR.",
+   "filtered": "partly",
+   "notes": "Filtered partly: surface plant water is filtered, well and gallery entry point water is disinfected and fluoridated without the same plant filtration step in sources opened. Commercial SoftPro page kept only as a supplemental quote of the city source description; its purchased water and 67,147 population claims are wrong and were not used. City document list shows the 2025 Drinking Water Quality Report posted May-June 2026; DANR system info confirms entry points fluoridate and Ellsworth AFB is a buyer.",
    "sources": [
     "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota",
     "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0406.pdf"
@@ -66552,35 +66581,34 @@
   },
   "local_knowledge": "Rapid City drinks from the Black Hills three ways at once: Rapid Creek off Pactola and Deerfield, creek-side galleries, and deep limestone wells.",
   "open_questions": [
-   "Confirm current plant-by-plant treatment steps and source shares from the 2025 Drinking Water Quality Report on the city Water Division page.",
-   "Rapid Valley Sanitary District is a separate neighboring system that can buy city water in heavy demand; it is not part of this packet.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm plant-by-plant treatment chemicals and source shares from the full 2025 report text.",
+   "Add GNIS pins for Pactola and Deerfield Reservoirs if Claude wants pins; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 (city document list, report posted 2026; full PDF text not extracted in checking). Fixes: filtered changed yes to partly, wells and galleries reclassified from backup to normal supply, population note added for DANR 81,109 incl wholesale, SoftPro weak source flagged and its wrong claims not used. Open questions classified: plant by plant chemical train honest unknown in official text opened, source shares honest unknown, Rapid Valley is a separate system and emergency buyer of city water, not a seller here, coordinates null (reservoir pins not added without GNIS source opened). Final blockers: none identified beyond Claude final pass.",
+   "claude_check": "Claude final pass: validator clean. South Dakota law (SDCL 34-24A-3, opened) still requires municipal systems serving 500+ to fluoridate (the 2025 repeal bill SB 133 failed), and DANR's fluoride table (Dec 2020, opened) marks this system as one that adds fluoride (0.69 mg/L). Filtered partly from the checker's evidence (wells and surface plant). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
-    "Rapid City: Conventional surface water treatment at Mount View and Jackson Springs",
-    "Rapid City: Treatment and disinfection at well and gallery entry points"
+    "Rapid City: Conventional surface water treatment with filtration at Mount View and Jackson Springs",
+    "Rapid City: Disinfection and fluoridation at well and gallery entry points"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600406",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -66642,27 +66670,28 @@
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://www.cityofyankton.org/departments_services/water/index.php"
+     "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
     ]
    }
   ],
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Aeration for iron oxidation",
-    "Retention",
+    "In-line venturi aeration for iron oxidation",
+    "Retention tank",
     "Multimedia filtration",
-    "Reverse osmosis"
+    "Reverse osmosis",
+    "Disinfection"
    ],
    "filtered": "yes",
-   "notes": "New purification facility treats groundwater with aeration, multimedia filtration and reverse osmosis.",
+   "notes": "Vendor case study (Mazzei, 2022) describes the new purification facility supplied by well water, designed for up to 10 million gallons a day, with aeration, retention and multimedia filtration ahead of reverse osmosis. It is a vendor source, kept because no official plant process page was opened; the city water page is outdated (2006 river plant text) and was removed as a fact source.",
    "sources": [
     "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride reported 0.61 to 0.76 ppm in 2025, inside the state-required 0.5 to 0.9 mg/L adjustment range for community systems over 500 people; reverse osmosis removes fluoride, so finished-water levels in that range indicate adjustment after treatment. Checker to confirm the feeder in the current CCR or DANR record.",
+   "notes": "Fluoride added yes kept: South Dakota law requires community systems over 500 people to adjust fluoride to 0.5-0.9 mg/L, and the 2025 city report fluoride range found in checking was 0.61-0.76 ppm. Direct feeder confirmation in an official DANR record was not opened, classified below.",
    "sources": [
     "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx",
     "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
@@ -66677,19 +66706,17 @@
   },
   "local_knowledge": "Yankton stopped drinking the river directly and started drinking through its bank: collector-well groundwater polished by reverse osmosis.",
   "open_questions": [
-   "Confirm fluoride feeder and current CCR source wording; city website water page found in this build is outdated and still describes river plants.",
-   "Confirm whether any direct Missouri River intake remains as emergency backup.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm fluoride feeder, collector well count, RO share and any river intake backup in DANR system info or handbook."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 city report for source and fluoride range as found in checking; treatment process from 2022 vendor case study. Fixes: outdated city river plant page removed as fact source, disinfection step added, vendor source limitation stated. Open questions classified: fluoride feeder direct confirmation honest unknown in official record opened, direct river intake emergency backup honest unknown and not listed, collector well count and RO blend share honest unknown, coordinates null. Final blockers: none identified beyond Claude final pass, with source limitation noted.",
+   "claude_check": "Claude final pass: validator clean. South Dakota law (SDCL 34-24A-3, opened) still requires municipal systems serving 500+ to fluoridate (the 2025 repeal bill SB 133 failed), and DANR's fluoride table (Dec 2020, opened) marks this system as one that adds fluoride (0.67 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -66698,16 +66725,17 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Yankton: Aeration for iron oxidation",
-    "Yankton: Retention",
+    "Yankton: In-line venturi aeration for iron oxidation",
+    "Yankton: Retention tank",
     "Yankton: Multimedia filtration",
-    "Yankton: Reverse osmosis"
+    "Yankton: Reverse osmosis",
+    "Yankton: Disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600423",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -66717,8 +66745,8 @@
   "system_name": "BY Water District",
   "state": "SD",
   "city_or_area": "Tabor, rural southeast South Dakota",
-  "population_served": 47898,
-  "population_note": "Extra seller packet, not on the master list. State record lists population served 47,898 with system population 13,320, covering retail rural customers plus bulk buyers including Mitchell.",
+  "population_served": 13320,
+  "population_note": "Extra seller packet, not on the master list. EPA system population 13,320 (5,328 connections) used as population_served; DANR system info (2026-11-02) lists population served 47,898 including bulk buyer populations. The 47,898 regional figure is recorded here, not used as the EPA retail figure.",
   "epa_source_type": "Surface water",
   "utility_website": "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0865.pdf",
   "special": "",
@@ -66789,25 +66817,26 @@
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Coagulation and lime softening",
+    "Coagulation and lime softening with polymers and sodium aluminate",
     "Sedimentation",
     "Mixed-media filtration",
-    "Disinfection",
-    "Corrosion control",
+    "Gas chlorine disinfection with ammonia gas ammoniation",
+    "Phosphate corrosion control",
     "Recarbonation"
    ],
    "filtered": "yes",
-   "notes": "Conventional surface water treatment at the B-Y plant.",
+   "notes": "Detailed train from DANR handbook dated 2020-01-28; current DANR system info (2026-11-02) confirms the system fluoridates and lists bulk buyers including Mitchell. Treatment train date is a classified limitation, not a blocker.",
    "sources": [
     "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/WaterSystemMap/pwshandbook/0865hbk.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "State record states this system fluoridates and lists sodium fluorosilicate in the treatment train.",
+   "notes": "DANR system info says this system fluoridates (sodium fluorosilicate in the 2020 handbook); Mitchell 2025 report gives B-Y plant fluoride 0.45-0.90 ppm in 2025.",
    "sources": [
     "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0865.pdf",
-    "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/WaterSystemMap/pwshandbook/0865hbk.pdf"
+    "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/WaterSystemMap/pwshandbook/0865hbk.pdf",
+    "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
    ]
   },
   "recycled_water_local": {
@@ -66819,19 +66848,18 @@
   },
   "local_knowledge": "B-Y is the Missouri River lifeline for a big slice of southeast South Dakota farm country, and since 2003 for Mitchell too.",
   "open_questions": [
-   "Confirm current treatment train from a newer DANR handbook; the detailed handbook found is dated 2020, system info is current.",
-   "Confirm population served basis for retail plus bulk buyers.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm current treatment train from a newer DANR handbook; detailed handbook opened is dated 2020.",
+   "Coordinates: no pin added; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 via Mitchell drinking water report for B-Y source and fluoride level, plus DANR system info dated 2026-11-02. Fixes: population_served changed from 47,898 to EPA system population 13,320 with 47,898 incl bulk moved to population_note, treatment chemicals itemised. No utility website found in sources opened, DANR system record kept as utility_website. Open questions classified: population basis resolved, treatment train detailed source is 2020 handbook with current system info confirming fluoridation and buyers, coordinates honest unknown. Final blockers: none for this packet; Mitchell waits on this packet reaching final.",
+   "claude_check": "Claude final pass: validator clean. DANR's fluoride table (Dec 2020, opened) marks Bon Homme-Yankton Rural Water as adding fluoride (1.30 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -66846,18 +66874,18 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "BY Water District: Coagulation and lime softening",
+    "BY Water District: Coagulation and lime softening with polymers and sodium aluminate",
     "BY Water District: Sedimentation",
     "BY Water District: Mixed-media filtration",
-    "BY Water District: Disinfection",
-    "BY Water District: Corrosion control",
+    "BY Water District: Gas chlorine disinfection with ammonia gas ammoniation",
+    "BY Water District: Phosphate corrosion control",
     "BY Water District: Recarbonation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600865",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -66868,7 +66896,7 @@
   "state": "SD",
   "city_or_area": "Aberdeen office, north-central South Dakota rural service area",
   "population_served": 20750,
-  "population_note": "EPA and master-list number kept as is.",
+  "population_note": "EPA and master-list population 20,750 kept; DANR handbook lists population served 20,750 and 8,300 service connections. Utility site lists 8,300 rural services, 1,351 livestock services, 112 bulk services including 36 communities, and 6,800 plus miles of pipe in 17 counties.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.webwater.org",
   "special": "",
@@ -66939,8 +66967,8 @@
   ],
   "backup_sources": [
    {
-    "name": "WINS Missouri River expansion with Aberdeen and BDM",
-    "when_used": "Partnership expanding WEB treatment and intake capacity to bring Missouri River water to Aberdeen and BDM as well; capacity project, not a separate backup source for WEB itself.",
+    "name": "WINS expansion, not a backup source",
+    "when_used": "Moratorium Improvements and WINS work expand Missouri River intake and treatment capacity (plant expansion adding 6 million gallons a day begun spring 2023; 17 million gallon a day intake screen installed fall 2022) toward future Aberdeen and BDM supply. This is capacity expansion of the same Missouri River source, not a separate backup source for WEB.",
     "sources": [
      "https://www.aberdeennews.com/story/news/local/2026/08/18/aberdeen-secures-missouri-river-water-supply-with-wins-project/91291720007/"
     ]
@@ -66948,21 +66976,21 @@
   ],
   "treatment_local": {
    "steps": [
-    "Coagulation and softening",
+    "Coagulation and softening with iron salts and polymers",
     "Presedimentation and sedimentation",
     "Mixed-media filtration",
-    "Disinfection",
-    "Corrosion control"
+    "Gas chlorine and chlorine dioxide disinfection with ammonia gas ammoniation",
+    "Caustic soda corrosion control"
    ],
    "filtered": "yes",
-   "notes": "State record lists the treatment train at the WEB plant.",
+   "notes": "DANR handbook treatment list itemised 2026-12-30.",
    "sources": [
     "https://danr.sd.gov/wrimage/DW/pwshandbook/1089hbk.pdf"
    ]
   },
   "fluoride_local": {
-   "added": "unknown",
-   "notes": "Fluoride is reported in WEB water (0.53 ppm in the 2022 table) and state law requires community systems over 500 people to adjust fluoride to 0.5 to 0.9 mg/L, but the state treatment list found in this build does not clearly name a fluoridation step for WEB. Checker to confirm whether WEB adds fluoride or relies on natural levels.",
+   "added": "no",
+   "notes": "No fluoride added: DANR handbook treatment list (2026-10-27) has no fluoridation step, raw fluoride about 0.47-0.60 ppm and treated fluoride 0.48 ppm in November 2024, consistent with natural fluoride. The 2022 CCR in the July 2023 newsletter reported fluoride 0.54 ppm.",
    "sources": [
     "https://cdn.prod.website-files.com/608965cf44f7c8d2d01d1bc0/6531d924e5afb00b2f4c3c96_0723%20QOT%20WEB.pdf",
     "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx"
@@ -66978,38 +67006,36 @@
   },
   "local_knowledge": "WEB was the original South Dakota regional water bet: Missouri River water piped to farms and towns across the north-central prairie.",
   "open_questions": [
-   "Confirm fluoride_local yes or no from the current CCR or DANR system info; left unknown rather than guessed.",
-   "Confirm current service counties, meter count and plant capacity after the Moratorium Improvements expansion.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm current plant capacity as a single figure after Moratorium Improvements."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year: 2022 CCR inside July 2023 newsletter for fluoride level, DANR handbook dated 2026-10-27 for current treatment and population. Fluoride change: unknown to no, natural fluoride only. Fixes: treatment chemicals itemised, WINS reclassified from backup to capacity expansion, population and service counts noted. Open questions classified: fluoride resolved no, counties and meters updated from utility site, plant capacity after expansion honest unknown as a single current figure, coordinates null. Final blockers: none; unknown fluoride blocker cleared.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no: DANR's fluoride table (Dec 2020, opened) shows WEB Water at 0.49 mg/L with no fluoride added. As a rural water system, it isn't covered by the municipal requirement. Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "unknown",
+   "fluoride": "no",
    "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "WEB Water Development Association: Coagulation and softening",
+    "WEB Water Development Association: Coagulation and softening with iron salts and polymers",
     "WEB Water Development Association: Presedimentation and sedimentation",
     "WEB Water Development Association: Mixed-media filtration",
-    "WEB Water Development Association: Disinfection",
-    "WEB Water Development Association: Corrosion control"
+    "WEB Water Development Association: Gas chlorine and chlorine dioxide disinfection with ammonia gas ammoniation",
+    "WEB Water Development Association: Caustic soda corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4601089",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -67019,8 +67045,8 @@
   "system_name": "Mid-Dakota Rural Water System",
   "state": "SD",
   "city_or_area": "Miller office, Oahe treatment plant, east-central South Dakota",
-  "population_served": 30000,
-  "population_note": "Extra seller packet, not on the master list. Plant profile found in this build says more than 30,000 people in 14 counties; checker to replace with the current EPA population served.",
+  "population_served": 11833,
+  "population_note": "Extra seller packet, not on the master list. EPA retail population 11,833 (4,733 connections) used as population_served; the utility history page says it serves more than 32,700 people regionally including bulk communities, and its 2025 report says more than 6,615 customers. Regional count is not the EPA retail figure.",
   "epa_source_type": "Surface water",
   "utility_website": "https://mdrws.com/about/history/",
   "special": "",
@@ -67031,25 +67057,29 @@
     "kind": "reservoir",
     "name": "Lake Oahe, Missouri River",
     "what_happens_here": "Raw water comes from Lake Oahe, the Missouri River reservoir above Oahe Dam, at Corps Bay north of the dam.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 44.45109,
+    "lon": -100.40236,
+    "coords_from": "USGS place names database coordinate for Lake Oahe reservoir (Hughes County, NAD83), via TopoQuest place listing opened 2026-12-30. Pin is the named reservoir, not the intake.",
     "sources": [
      "https://mdrws.com/about/history/",
-     "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
-    ]
+     "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+     "https://mdrws.com/about/water-quality-report/",
+     "https://topoquest.com/map.php?lat=44.45044&lon=-100.39945&datum=nad83&zoom=64&map=auto&coord=d&mode=zoomin&size=m"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 2,
     "kind": "intake",
     "name": "Mid-Dakota Lake Oahe intake",
-    "what_happens_here": "Intake construction began in 1994 and water gravity-flows about four miles to the treatment plant. Intake location is not pinned.",
+    "what_happens_here": "Raw Lake Oahe water is pumped to two raw water storage tanks at the chemical feed building, chlorine gas is injected, and the water travels about four miles to the treatment plant. Intake itself is not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://mdrws.com/about/history/",
-     "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
+     "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+     "https://mdrws.com/about/water-quality-report/"
     ]
    },
    {
@@ -67062,7 +67092,8 @@
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://mdrws.com/about/history/",
-     "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
+     "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+     "https://mdrws.com/about/water-quality-report/"
     ]
    },
    {
@@ -67082,59 +67113,63 @@
     "step": 5,
     "kind": "service_area",
     "name": "Mid-Dakota rural taps and buyer systems",
-    "what_happens_here": "Retail rural customers and buyer municipalities such as Huron receive the treated Lake Oahe water.",
+    "what_happens_here": "Treated water is pumped to distribution: more than 6,615 customers averaging 5,891,000 gallons a day in the 2025 report, plus bulk buyer systems including Huron.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://mdrws.com/about/history/"
+     "https://mdrws.com/about/history/",
+     "https://mdrws.com/about/water-quality-report/"
     ]
    }
   ],
   "backup_sources": [],
   "treatment_local": {
    "steps": [
+    "Chlorine gas injection in raw water pipeline",
+    "Aluminum chlorohydrate addition",
     "Flocculation",
-    "Submerged membrane ultrafiltration",
-    "pH adjustment",
-    "Chloramine disinfection"
+    "Submerged membrane ultrafiltration (Zenon)",
+    "Caustic soda pH adjustment",
+    "Chlorine and anhydrous ammonia chloramine disinfection"
    ],
    "filtered": "yes",
-   "notes": "Membrane ultrafiltration at the Oahe plant; no softening.",
+   "notes": "2025 utility report treatment description; 13.5 million gallons a day plant capacity. Fluoride addition is stated on the utility history page, not in the 2025 treatment paragraph.",
    "sources": [
     "https://mdrws.com/about/history/",
-    "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
+    "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+    "https://mdrws.com/about/water-quality-report/"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Utility history states fluoride is added to aid in fighting tooth decay.",
+   "notes": "Utility history page says fluoride is added; 2025 report fluoride 0.50 ppm (range 0.50-0.50), source listed as natural deposits and water additive.",
    "sources": [
-    "https://mdrws.com/about/history/"
+    "https://mdrws.com/about/history/",
+    "https://mdrws.com/about/water-quality-report/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "No potable wastewater reuse in the sources used: supply is Lake Oahe surface water.",
    "sources": [
-    "https://mdrws.com/about/history/"
+    "https://mdrws.com/about/history/",
+    "https://mdrws.com/about/water-quality-report/"
    ]
   },
   "local_knowledge": "Mid-Dakota pipes Lake Oahe water across 7,000 square miles of east-central South Dakota, about the size of New Jersey.",
   "open_questions": [
-   "Replace population served with current EPA figure; 30,000 is a floor from an older plant profile.",
-   "Confirm current plant capacity after membrane additions and any Wessington Springs bulk service.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Confirm whether Wessington Springs is now a bulk buyer; not verified in sources opened 2026-12-30."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest report year 2025 (utility water quality report). Fixes: population_served changed from 30,000 floor to EPA retail 11,833 with regional utility count moved to population_note, 2025 report added as source for source, treatment and fluoride level, raw water tanks and chemical feed step added to chain, Lake Oahe GNIS pin added. Open questions classified: population resolved, capacity resolved at 13.5 MGD in 2025 report, Wessington Springs bulk service honest unknown (state SRF material mentioned a project, current bulk service not verified, not listed as a buyer fact). Final blockers: none for this packet; Huron waits on this packet reaching final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [
    {
@@ -67149,16 +67184,18 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "Mid-Dakota Rural Water System: Chlorine gas injection in raw water pipeline",
+    "Mid-Dakota Rural Water System: Aluminum chlorohydrate addition",
     "Mid-Dakota Rural Water System: Flocculation",
-    "Mid-Dakota Rural Water System: Submerged membrane ultrafiltration",
-    "Mid-Dakota Rural Water System: pH adjustment",
-    "Mid-Dakota Rural Water System: Chloramine disinfection"
+    "Mid-Dakota Rural Water System: Submerged membrane ultrafiltration (Zenon)",
+    "Mid-Dakota Rural Water System: Caustic soda pH adjustment",
+    "Mid-Dakota Rural Water System: Chlorine and anhydrous ammonia chloramine disinfection"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "SD4602175",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -67169,9 +67206,9 @@
   "state": "SD",
   "city_or_area": "Vermillion treatment plant, wholesale to southeast South Dakota, northwest Iowa and southwest Minnesota",
   "population_served": 300000,
-  "population_note": "Extra seller packet, not on the master list. State record lists population served 300,000 with system population 0 and 20 service connections, a wholesaler count covering member systems including Sioux Falls.",
+  "population_note": "Extra seller packet, not on the master list. DANR system info (2026-11-02) lists population served 300,000, system population 0 and 20 connections: a wholesaler count covering member populations, kept as the packet figure.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://lcrws.org/wp-content/uploads/19Jun2025_Appraisal-Level-Study.pdf",
+  "utility_website": "https://lcrws.org/system-construction/water-treatment-plant/",
   "special": "wholesaler_only",
   "buys_water_from": [],
   "chain": [
@@ -67204,13 +67241,14 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Lewis and Clark treatment plant north of Vermillion",
-    "what_happens_here": "Lime softening plant about three miles north of Vermillion: softening, recarbonation, sand and anthracite filtration for iron and manganese, disinfection with chlorine and ammonia, corrosion control and fluoride addition, with clearwell storage and high service pumping.",
+    "what_happens_here": "Treatment plant a couple miles north of Vermillion, operating since July 2012 with traditional lime softening; phases 1 and 2 gave 36 million gallons a day, phase 3 (under construction, substantial completion due October 2027) is needed for the members combined 44.19 million gallons a day firm capacity.",
     "lat": null,
     "lon": null,
     "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
-     "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+     "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf",
+     "https://lcrws.org/system-construction/water-treatment-plant/"
     ]
    },
    {
@@ -67250,17 +67288,20 @@
   ],
   "treatment_local": {
    "steps": [
-    "Lime softening",
+    "Aeration",
+    "Coagulation and lime softening",
+    "Sedimentation",
     "Recarbonation",
     "Sand and anthracite filtration",
-    "Chlorine and ammonia disinfection",
-    "Corrosion control"
+    "Gas chlorine disinfection with ammoniation (chloramines)",
+    "Phosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "Lime softening and filtration at the Vermillion plant.",
+   "notes": "DANR handbook treatment list (2026-10-27) itemised here; a 2018-19 Minnesota Health feature described sodium hypochlorite plus ammonia, the current state record lists gas chlorine and ammoniation, so the state record wording is used.",
    "sources": [
     "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
-    "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+    "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf",
+    "https://lcrws.org/system-construction/water-treatment-plant/"
    ]
   },
   "fluoride_local": {
@@ -67280,19 +67321,17 @@
   },
   "local_knowledge": "Lewis and Clark is the tri-state pipeline that lets Sioux Falls and nineteen other members drink Missouri River aquifer water instead of only their local sources.",
   "open_questions": [
-   "Confirm current plant capacity and expansion phase status; appraisal study describes expansion beyond 45 million gallons per day.",
-   "Confirm population served figure for a wholesaler packet; state record number includes member populations.",
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+   "Coordinates: no GNIS or published pin added for wells or plant; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder SD",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SD 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Report year: no standalone 2025 Lewis and Clark CCR opened; fluoride and treatment verified against DANR sysinfo/handbook dated Oct-Nov 2026 and the utility plant page. Fixes: utility_website changed from appraisal PDF to utility plant page, treatment train itemised from DANR, phase 3 capacity status added. Emergency Sioux Falls tie kept in backup_sources only, not as a seller, to avoid a loop. Open questions classified: capacity resolved to phase 3 status above, population basis resolved as wholesaler member count, coordinates honest unknown for wells and plant (no published pin used). Final blockers: none for this packet; buyers wait on this packet reaching final.",
+   "claude_check": "Claude final pass: validator clean. South Dakota law (SDCL 34-24A-3, opened) still requires municipal systems serving 500+ to fluoridate (the 2025 repeal bill SB 133 failed), and DANR's fluoride table (Dec 2020, opened) marks this system as one that adds fluoride (0.70 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -67307,17 +67346,19 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Lewis and Clark Regional Water System: Lime softening",
+    "Lewis and Clark Regional Water System: Aeration",
+    "Lewis and Clark Regional Water System: Coagulation and lime softening",
+    "Lewis and Clark Regional Water System: Sedimentation",
     "Lewis and Clark Regional Water System: Recarbonation",
     "Lewis and Clark Regional Water System: Sand and anthracite filtration",
-    "Lewis and Clark Regional Water System: Chlorine and ammonia disinfection",
-    "Lewis and Clark Regional Water System: Corrosion control"
+    "Lewis and Clark Regional Water System: Gas chlorine disinfection with ammoniation (chloramines)",
+    "Lewis and Clark Regional Water System: Phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4602288",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -67328,7 +67369,7 @@
   "state": "TN",
   "city_or_area": "Chattanooga, East Ridge, Red Bank, Lookout Mountain and nearby communities, Tennessee",
   "population_served": 207046,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 207,046 kept exact. The 2025 CCR also lists Georgia wholesale communities (Catoosa Utility District Authority, Fort Oglethorpe, Walker County) plus Tennessee retail and wholesale towns, so the regional served population is larger than the EPA retail count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://amwater.com/tnaw/water-information/water-quality/water-quality-faqs",
   "special": "",
@@ -67341,35 +67382,38 @@
     "what_happens_here": "The Citico Water Treatment Plant in Chattanooga draws surface water from the Tennessee River, rated reasonably susceptible to potential contamination.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-    ]
+     "https://amwater.com/ccr/chattanooga.pdf"
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
     "kind": "treatment_plant",
     "name": "Citico Water Treatment Plant",
-    "what_happens_here": "Flocculation, sedimentation, filtration and disinfection, then water is pumped into the distribution system. About 40 million gallons a day on average in the company summary.",
+    "what_happens_here": "Flocculation, sedimentation, filtration and disinfection, then water is pumped into the distribution system. The 2025 CCR reports an average of 43 million gallons a day supplied.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "http://amwater.com/resources/files/am916i.pdf",
-     "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-    ]
+     "https://amwater.com/ccr/chattanooga.pdf"
+    ],
+    "coords_quality": null
    },
    {
     "step": 3,
     "kind": "pipeline",
     "name": "Chattanooga distribution system",
-    "what_happens_here": "The Chattanooga system serves Chattanooga, East Ridge, Elder Mountain, Lookout Mountain, Red Bank and Signal Mountain as a wholesale customer.",
+    "what_happens_here": "The Chattanooga system serves Chattanooga, East Ridge, Elder Mountain, Lookout Mountain, Red Bank and Signal Mountain (wholesale) in Tennessee, and Lookout Mountain plus wholesale Catoosa Utility District Authority, Fort Oglethorpe and Walker County in Georgia, per the 2025 CCR.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-    ]
+     "https://amwater.com/ccr/chattanooga.pdf"
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
@@ -67378,10 +67422,11 @@
     "what_happens_here": "Homes and businesses in the Chattanooga service area receive treated Tennessee River water.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-    ]
+     "https://amwater.com/ccr/chattanooga.pdf"
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [],
@@ -67404,33 +67449,33 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Local ordinances require fluoride in the communities served and the Citico report discusses adjusting fluoride to state fluoridation standards. Recent reports list about 0.69 mg/L average.",
+   "notes": "Tennessee American Water adds fluoride at the Citico plant as required by local law. The 2025 CCR lists fluoride at 0.69 ppm average, range 0.67 to 0.71 ppm, against natural source water fluoride of about 0.1 ppm reported in the 2024 CCR.",
    "sources": [
-    "https://amwater.com/tnaw/water-information/water-quality/water-quality-faqs",
-    "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf",
-    "https://tennesseedentalauthority.com/chattanooga-tn-fluoride"
+    "https://amwater.com/ccr/chattanooga.pdf",
+    "https://amwater.com/tnaw/water-information/water-quality/water-quality-faqs"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The utility report names the Tennessee River as the source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 CCR names the Tennessee River as the source and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://amwater.com/ccr/chattanooga.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Tennessee River water through the Citico plant, then to Chattanooga area taps.",
   "open_questions": [
-   "Confirm emergency interconnections and wholesale boundaries. Signal Mountain is a wholesale customer, not a seller to this system."
+   "Emergency interconnections not confirmed in official sources opened 2026-12-30; no seller added. Confirm with the utility before final if a normal or emergency purchase exists."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population, Tennessee River source, Citico treatment and filtered yes, fluoride added yes. Fixes dated 2026-12-30: replaced 2024 CCR links with the 2025 CCR, corrected average supply from about 40 to 43 MGD, added Georgia wholesale communities to the distribution step, updated fluoride to the 2025 value, removed the Tennessee Dental Authority secondary source. Open question classified: wholesale boundaries resolved from the 2025 CCR; emergency interconnections are an honest unknown, no official source opened confirms a normal or emergency seller, so none was added. Pins left null, no sourced public pin verified. No final blockers known.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -67451,7 +67496,7 @@
    "from": [
     {
      "pwsid": "TN0000107",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -67475,10 +67520,11 @@
     "what_happens_here": "Clarksville calls the lower Cumberland River its abundant, treatable source water. Raw water is pumped from the river to the plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.clarksvilletn.gov/324/Water"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
@@ -67487,34 +67533,50 @@
     "what_happens_here": "A 30 million gallon per day microfiltration membrane facility with conventional pretreatment: coagulation, flocculation and sedimentation before microfiltration. Sodium hypochlorite disinfects after filtration and fluoride is added to finished water.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.clarksvilletn.gov/324/Water"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 3,
-    "kind": "pipeline",
-    "name": "Clarksville distribution system",
-    "what_happens_here": "Water Operations treats and delivers clean water to the customer meter.",
+    "kind": "storage",
+    "name": "Clarksville storage and booster stations",
+    "what_happens_here": "Finished water moves through 15 storage facilities and 4 booster stations into more than 1,100 miles of water main serving more than 80,000 service connections, per the city water page.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_quality": null,
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.clarksvilletn.gov/324/Water"
     ]
    },
    {
     "step": 4,
+    "kind": "pipeline",
+    "name": "Clarksville distribution system",
+    "what_happens_here": "Treated Cumberland River water is delivered through the city distribution system to the customer meter.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
+    "sources": [
+     "https://www.clarksvilletn.gov/324/Water"
+    ],
+    "coords_quality": null
+   },
+   {
+    "step": 5,
     "kind": "service_area",
     "name": "Clarksville taps",
     "what_happens_here": "Homes and businesses in Clarksville receive treated Cumberland River water.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.clarksvilletn.gov/324/Water"
-    ]
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [
@@ -67528,47 +67590,52 @@
   ],
   "treatment_local": {
    "steps": [
+    "Sodium permanganate oxidation",
     "Coagulation",
     "Flocculation",
     "Sedimentation",
     "Microfiltration membrane filtration",
     "Sodium hypochlorite disinfection",
-    "Fluoride addition"
+    "Fluoride addition",
+    "Ortho-polyphosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "South Clarksville plant pretreatment plus 0.1 micron microfiltration.",
+   "notes": "South Clarksville plant: conventional pretreatment before 0.1 micron microfiltration membrane filtration, per the city water page and the 2025 water quality report.",
    "sources": [
-    "https://www.clarksvilletn.gov/324/Water"
+    "https://www.clarksvilletn.gov/324/Water",
+    "http://www.Clarksvilletn.gov/2025WaterQualityReport"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "The city says fluoride is added to finished water to help keep teeth strong and reduce cavities. Recent reports list about 0.46 mg/L.",
+   "notes": "The city says fluoride is added to finished water. The 2025 report lists fluoride at 0.46 ppm, range 0.38 to 0.56 ppm, below the 0.7 ppm CDC target.",
    "sources": [
     "https://www.clarksvilletn.gov/324/Water",
-    "https://tennesseedentalauthority.com/clarksville-tn-fluoride"
+    "http://www.Clarksvilletn.gov/2025WaterQualityReport"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The city names the lower Cumberland River as the source and lists no reclaimed drinking water source. A separate city reuse study is for non-potable industrial use. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The city and the 2025 report name the Cumberland River as the source and list no reclaimed drinking water source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "http://www.Clarksvilletn.gov/2025WaterQualityReport",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Lower Cumberland River water, membrane filtered at South Clarksville, then to city taps.",
   "open_questions": [
-   "Recheck North Clarksville plant status at check time and add it to the chain only once it is in service. Confirm emergency interconnections."
+   "North Clarksville plant in-service status unconfirmed at 2026-12-30: city page still says construction underway, anticipated mid to late 2026. Move it into the chain only on an official in-service source.",
+   "Emergency interconnections not confirmed in official sources opened 2026-12-30; no seller added."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 water quality report, plus the city water page. Verified identity, EPA population, Lower Cumberland River source, 30 MGD South Clarksville microfiltration plant, filtered yes, fluoride added yes. Fixes dated 2026-12-30: added sodium permanganate oxidation and ortho-polyphosphate steps the builder omitted, added the storage and distribution step with city counts, updated fluoride to the 2025 value, removed the Tennessee Dental Authority secondary source, dropped the unverified non-potable reuse study claim. Open questions classified: the North Clarksville plant stays in backup_sources as future capacity because the city page still says construction underway with operation anticipated mid to late 2026 and no official in-service announcement was opened, despite contractor pages suggesting completion; emergency interconnections are an honest unknown, none added. Pins left null. No final blockers known.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed on the city water page (fluoride is added to finished water). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -67577,18 +67644,20 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "Clarksville Water Department: Sodium permanganate oxidation",
     "Clarksville Water Department: Coagulation",
     "Clarksville Water Department: Flocculation",
     "Clarksville Water Department: Sedimentation",
     "Clarksville Water Department: Microfiltration membrane filtration",
     "Clarksville Water Department: Sodium hypochlorite disinfection",
-    "Clarksville Water Department: Fluoride addition"
+    "Clarksville Water Department: Fluoride addition",
+    "Clarksville Water Department: Ortho-polyphosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TN0000116",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -67609,7 +67678,7 @@
     "name": "Johnson City Water Department",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "EPA-derived records list Kingsport buying treated water from Johnson City, and EPA sampled a Johnson City WD Connection entry point for Kingsport. Share percent is not published in the sources found, so it is null. Checker to confirm whether this is normal blend supply or only an interconnect.",
+    "notes": "EPA SDWIS derived records (fiscal 2026 Q3 snapshot) list Kingsport buying treated water from Johnson City Water Department, and EPA UCMR5 sampling lists a Johnson City WD Connection entry point for Kingsport sampled in 2023. No share percent is published in the sources opened, so it is null. Kept as blend: the connection is in normal entry point monitoring and no official source opened says emergency only or seasonal. The Kingsport 2025 CCR does not mention Johnson City. Seller packet TN0000331 is not built yet, a final blocker.",
     "sources": [
      "https://taprecordatlas.com/tennessee/kingsport-water-dept-tn0000349/",
      "https://tnwatertech.com/areas-we-serve/gray-tn/"
@@ -67624,10 +67693,11 @@
     "what_happens_here": "Kingsport water is surface water from the South Fork Holston River, rated reasonably susceptible to potential contamination.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
@@ -67636,11 +67706,12 @@
     "what_happens_here": "Raw water is treated with chlorine and a coagulant in flash mix, settled in sedimentation basins, filtered, then disinfected with chlorine and treated with fluoride. Zinc orthophosphate corrosion inhibitor is added.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf",
      "https://tnwatertech.com/water-quality/kingsport-water/"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 3,
@@ -67649,11 +67720,12 @@
     "what_happens_here": "Treated water goes into the city distribution system, with a Johnson City connection also sampled as an entry point.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://tnwatertech.com/areas-we-serve/gray-tn/",
      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
@@ -67662,10 +67734,11 @@
     "what_happens_here": "Kingsport homes and businesses receive treated South Fork Holston River water, with Johnson City water in the blend at the connection.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
-    ]
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [
@@ -67703,24 +67776,27 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The city names the South Fork Holston River as its source and lists no reclaimed source. Johnson City supply is river and spring water in its own report summary. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 CCR names the South Fork Holston River as the source and lists no reclaimed source. Johnson City purchased water is not classified as reclaimed in any source opened. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "South Fork Holston River water through Kingsport's plant, with a Johnson City connection in the system, then to city taps.",
   "open_questions": [
-   "Confirm Johnson City share and whether it is blend, seasonal or emergency. Johnson City TN0000331 is a master list spare with no packet yet, so a seller blocker is expected at built. Keep Bloomingdale out of buys_water_from unless the reciprocal sale is removed, to avoid a loop."
+   "Final blocker: seller packet TN0000331 Johnson City Water Department not built. Builder session needed, then seller must reach final.",
+   "Confirm with Kingsport whether Johnson City supply is normal blend, seasonal or emergency only, and any published share percent.",
+   "Bloomingdale connection direction and use unconfirmed; do not add as seller while Kingsport also sells to Bloomingdale, to avoid a loop."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population 107,739 (also confirmed in EPA Envirofacts), South Fork Holston River source, conventional treatment, filtered yes, fluoride added yes at 0.38 ppm average in 2025. Seller correction dated 2026-12-30: Johnson City TN0000331 kept as blend with share_percent null on EPA SDWIS derived buys list plus UCMR5 Johnson City WD Connection entry point evidence; this is the weakest seller classification in TN, the utility CCR is silent, and Claude may reclassify at final if the utility confirms emergency only. Bloomingdale stays in backup_sources as a reciprocal interconnect, Kingsport also sells to Bloomingdale, direction and use not confirmed by the utility, kept out of buys_water_from to avoid a loop. Final blocker: seller packet TN0000331 Johnson City not built and not final. Pins left null.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -67742,7 +67818,7 @@
    "from": [
     {
      "pwsid": "TN0000349",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "TN0000331",
@@ -67770,10 +67846,11 @@
     "what_happens_here": "KUB's source is surface water from the Tennessee River, rated reasonably susceptible to potential contamination by TDEC.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.kub.org/uploads/2015+Water+Quality+Report(web).pdf"
-    ]
+     "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
@@ -67794,10 +67871,11 @@
     "what_happens_here": "Pre-disinfection, coagulation, flocculation and sedimentation, dual-media filtration, then final chlorine disinfection with fluoride and a zinc compound for corrosion protection.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
@@ -67806,10 +67884,12 @@
     "what_happens_here": "High pressure pumps send finished water from storage into the distribution system.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
-    ]
+     "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
+     "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
+    ],
+    "coords_quality": null
    },
    {
     "step": 5,
@@ -67818,16 +67898,19 @@
     "what_happens_here": "KUB delivers the treated Tennessee River water to homes and businesses in Knoxville.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
-    ]
+     "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
+     "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [],
   "treatment_local": {
    "steps": [
     "Pre-disinfection",
+    "Chlorine dioxide treatment",
     "Coagulation",
     "Flocculation",
     "Sedimentation",
@@ -67837,39 +67920,41 @@
     "Zinc corrosion compound"
    ],
    "filtered": "yes",
-   "notes": "Conventional treatment at the Mark B. Whitaker plant.",
+   "notes": "Conventional treatment at the Mark B. Whitaker plant per the KUB drinking water guide. The 2025 report also lists chlorine dioxide at 0.10 ppm average. Guide era counts of pipes, boosters and storage are not repeated as current.",
    "sources": [
-    "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
+    "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
+    "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "KUB's drinking water guide says the final step adds fluoride with a zinc compound to protect pipes. Recent reports list fluoride around 0.57 ppm average.",
+   "notes": "The KUB guide says the final step adds fluoride with a zinc compound, and its FAQ says KUB also adds fluoride. The 2025 report lists fluoride at 0.57 ppm average, range 0.47 to 0.68 ppm, with water additive source language.",
    "sources": [
     "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
-    "https://tennesseedentalauthority.com/knoxville-tn-fluoride"
+    "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The utility report names the Tennessee River as the source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 report names the Tennessee River as the source supplying the Mark B. Whitaker plant and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Tennessee River water through the Whitaker plant filters, then storage and Knoxville pipes.",
   "open_questions": [
-   "Confirm emergency interconnections with Knox County utility districts. Do not add reciprocal emergency sellers without checking for seller loops. Pin the plant and storage from GNIS or utility maps."
+   "Emergency interconnections with Knox County utility districts not confirmed in official sources opened 2026-12-30; no seller added. Check loop risk before adding any reciprocal emergency seller."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 water quality report, plus the KUB drinking water guide for process detail. Verified identity, EPA population, Tennessee River source, Whitaker plant chain order against the 2025 report diagram (intake, plant, finished water pumps, transmission, storage, distribution), filtered yes, fluoride added yes. Fixes dated 2026-12-30: replaced the 2015 report with the 2025 report, added the chlorine dioxide step the builder omitted, updated fluoride to the 2025 value, removed the Tennessee Dental Authority secondary source, did not repeat dated guide era system counts as current. Open question classified: emergency interconnections with Knox County districts are an honest unknown, no reciprocal emergency seller added, loop risk noted. Intake unpinned, other pins left null with no sourced public pin verified. No final blockers known.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -67879,6 +67964,7 @@
    "notes": [],
    "treatment": [
     "Knoxville Utilities Board: Pre-disinfection",
+    "Knoxville Utilities Board: Chlorine dioxide treatment",
     "Knoxville Utilities Board: Coagulation",
     "Knoxville Utilities Board: Flocculation",
     "Knoxville Utilities Board: Sedimentation",
@@ -67891,7 +67977,7 @@
    "from": [
     {
      "pwsid": "TN0000366",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -67902,7 +67988,7 @@
   "state": "TN",
   "city_or_area": "West Knoxville and Farragut area, Tennessee",
   "population_served": 115531,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 115,531 kept exact. The 2025 CCR says FUD serves over 105,000 customers; customer wording is not a population count, so the EPA number stands.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.fudknox.org",
   "special": "",
@@ -67913,12 +67999,14 @@
     "kind": "reservoir",
     "name": "Fort Loudoun Lake, Tennessee River",
     "what_happens_here": "FUD's water source is Fort Loudoun Lake of the Tennessee River, rated moderately susceptible to potential contamination.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "lat": 35.79194,
+    "lon": -84.24333,
+    "coords_from": "USGS GNIS Fort Loudoun Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
     "sources": [
-     "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-    ]
+     "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf",
+     "https://en.wikipedia.org/wiki/Fort_Loudoun_Lake"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 2,
@@ -67927,11 +68015,12 @@
     "what_happens_here": "A 34 million gallon per day conventional plant: coagulation, flocculation, sedimentation, filtration and disinfection.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.farragutpress.com/articles/2026/06/15773",
      "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 3,
@@ -67940,10 +68029,11 @@
     "what_happens_here": "FUD has provided water to West Knoxville and surrounding communities for over 70 years.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
@@ -67952,16 +68042,17 @@
     "what_happens_here": "Homes and businesses in the district receive treated Fort Loudoun Lake water.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-    ]
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [
    {
     "name": "Lenoir City Utility Board and Watts Bar East connections",
-    "when_used": "Interconnections shown in EPA-derived records. FUD mainly sells surplus water to Lenoir City under contract, so these are kept as backup connections, not normal sellers, to avoid a reciprocal seller loop. Checker to confirm direction and availability.",
+    "when_used": "Reciprocal interconnects in EPA SDWIS derived records: FUD is listed buying from Lenoir City Utility Board and Watts Bar East UD and selling to both. The Lenoir City Utility Board water page confirms the opposite direction under contract, LCUB purchases water from First Utility District, guaranteed 550,000 gallons a day. No utility source opened confirms normal supply into FUD, so these stay backup connections, not normal or seasonal sellers, to avoid a reciprocal seller loop.",
     "sources": [
      "https://taprecordatlas.com/tennessee/first-u-d-of-knox-county-tn0000369/",
      "https://www.lcub.com/water/"
@@ -67985,32 +68076,32 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Adjusted fluoridation: the 2025 report lists fluoride at 0.546 ppm average with water additive source language, and CDC fluoridation census classification is reported as adjusted.",
+   "notes": "Adjusted fluoridation: the 2025 CCR lists fluoride at 0.546 ppm average, range 0.338 to 0.700 ppm, with water additive source language, an adjusted level rather than natural lake fluoride.",
    "sources": [
-    "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf",
-    "https://tennesseedentalauthority.com/farragut-tn-fluoride"
+    "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The district names Fort Loudoun Lake surface water and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 CCR names Fort Loudoun Lake surface water and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Fort Loudoun Lake water through FUD's conventional plant to West Knoxville and Farragut taps.",
   "open_questions": [
-   "Confirm with FUD or EPA facility records whether Lenoir City or Watts Bar East ever supply FUD in normal operation. If they do, add as emergency or seasonal with care for loops, since FUD sells to both."
+   "Confirm whether Lenoir City or Watts Bar East ever supply FUD in normal operation. If they do, add as emergency or seasonal only with a loop check, since FUD sells to both."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population, Fort Loudoun Lake source, 34 MGD conventional plant and five treatment steps, filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, added the CCR customer count to population_note, removed the Tennessee Dental Authority secondary source, rewrote the Lenoir City and Watts Bar East backup entry with the exact reciprocal classification and the LCUB contract direction. Open question classified: normal supply into FUD from Lenoir City or Watts Bar East is unconfirmed in utility sources opened; kept out of buys_water_from to avoid a loop since FUD sells to both. No final blockers known.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68029,7 +68120,7 @@
    "from": [
     {
      "pwsid": "TN0000369",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -68053,10 +68144,11 @@
     "what_happens_here": "The primary water source for Shelby County. Sand and clay layers act as a natural filter.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.mlgw.com/images/content/files/pdf/Water%20Quality%20Reports/WQR25Annual.pdf"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
@@ -68077,22 +68169,38 @@
     "what_happens_here": "Water is delivered to 10 pumping stations, then aerated, filtered, treated and distributed across Shelby County.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
+     "https://www.mlgw.com/images/content/files/pdf/Water%20Quality%20Reports/WQR25Annual.pdf"
+    ],
+    "coords_quality": null
+   },
+   {
+    "step": 4,
+    "kind": "storage",
+    "name": "Finished water reservoirs at pumping stations",
+    "what_happens_here": "Each pumping station has its own finished water reservoir before water enters distribution mains, per the MLGW guide and the 2025 report diagram.",
+    "lat": null,
+    "lon": null,
+    "coords_quality": null,
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
+    "sources": [
+     "https://mlgw.com/images/content/files/pdf/From%20Sky%20to%20Faucet.pdf",
      "https://www.mlgw.com/images/content/files/pdf/Water%20Quality%20Reports/WQR25Annual.pdf"
     ]
    },
    {
-    "step": 4,
+    "step": 5,
     "kind": "service_area",
     "name": "Memphis and Shelby County taps",
     "what_happens_here": "Groundwater from the Memphis Sand Aquifer reaches homes and businesses across Shelby County.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.mlgw.com/images/content/files/pdf/Water%20Quality%20Reports/WQR25Annual.pdf"
-    ]
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [],
@@ -68105,7 +68213,7 @@
     "Phosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "MLGW says water at its pumping stations is aerated, filtered and treated. Chlorine, fluoride and phosphate are part of its treatment description.",
+   "notes": "MLGW says water at its 10 pumping stations is aerated, filtered and treated. Its guide names chlorine, fluoride and phosphate in the three phase treatment process, with sand filter pools.",
    "sources": [
     "https://www.mlgw.com/images/content/files/pdf/Water%20Quality%20Reports/WQR25Annual.pdf",
     "https://mlgw.com/images/content/files/pdf/From%20Sky%20to%20Faucet.pdf"
@@ -68120,24 +68228,25 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The utility report names the Memphis Sand Aquifer as the source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 report names the Memphis Sand Aquifer as the primary source and lists no reclaimed source. Memphis is entirely groundwater in the report. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.mlgw.com/images/content/files/pdf/Water%20Quality%20Reports/WQR25Annual.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Ancient rain in the Memphis Sand Aquifer, pumped up through deep wells, aerated and filtered at pumping stations, then to Memphis taps.",
   "open_questions": [
-   "Confirm backup or emergency sources, if any, and whether deeper aquifers are ever used. Pin pumping stations only from published addresses."
+   "Backup or emergency sources and deeper aquifer use not confirmed in the 2025 report opened 2026-12-30. Pin pumping stations only from published addresses."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 annual water quality report, plus the MLGW From Sky to Faucet guide for chlorine and phosphate steps. Verified identity, EPA population, groundwater source type, Memphis Sand Aquifer, more than 142 wells at 350 to 1,100 feet, about 120 MGD to 10 pumping stations, aeration and sand filtration so filtered yes, fluoride added yes at 0.59 ppm average in 2025 under the Memphis ordinance with a 0.7 mg/L target since 2013. Fixes dated 2026-12-30: added the finished water reservoir storage step. Open question classified: no backup or emergency source and no deeper aquifer use confirmed in the 2025 report, deeper layers in the diagram are geology, not supply; wells and stations unpinned. No final blockers known.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in MLGW's 2025 water quality report (fluoride added under a City of Memphis ordinance, now at 0.7 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68152,11 +68261,11 @@
     "Memphis Light, Gas and Water: Fluoride addition",
     "Memphis Light, Gas and Water: Phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TN0000450",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -68177,51 +68286,57 @@
     "step": 1,
     "kind": "river",
     "name": "East Fork of the Stones River",
-    "what_happens_here": "The primary water source for the Stones River Water Treatment Plant. Both Murfreesboro sources are rated moderately susceptible to potential contamination.",
+    "what_happens_here": "One of two alternative raw water sources for the Stones River Water Treatment Plant, the primary source. Both Murfreesboro sources are rated moderately susceptible to potential contamination.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
      "https://www.murfreesborotn.gov/DocumentCenter/View/33690"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
     "kind": "reservoir",
     "name": "J. Percy Priest Lake",
-    "what_happens_here": "The alternative source at J. Percy Priest Lake, also surface water. Raw water from the river and lake can blend before treatment.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "what_happens_here": "The alternative raw water source, also surface water. The river and lake are alternative sources that can blend before treatment, not sequential steps.",
+    "lat": 36.15694,
+    "lon": -86.6175,
+    "coords_from": "Published J. Percy Priest Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
     "sources": [
-     "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-    ]
+     "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
+     "https://en.wikipedia.org/wiki/Percy_Priest_Lake"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Stones River Water Treatment Plant",
-    "what_happens_here": "20 million gallon per day capacity, averaging about 12. Lime softening, sedimentation, membrane filtration, granular activated carbon, sodium hypochlorite disinfection, fluoride and orthophosphate corrosion control.",
+    "what_happens_here": "20 million gallon per day capacity, averaging about 12, peak about 16. Membrane filtration, granular activated carbon contactors, onsite sodium hypochlorite disinfection, fluoride and orthophosphate corrosion control with lime softening.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
-     "https://www.murfreesborotn.gov/1002/Water-Quality"
-    ]
+     "https://www.murfreesborotn.gov/1002/Water-Quality",
+     "https://www.murfreesborotn.gov/awqr"
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
     "kind": "storage",
     "name": "Murfreesboro storage and distribution",
-    "what_happens_here": "The distribution service area is 36 square miles with 435 miles of water lines and five storage facilities in the city summary.",
+    "what_happens_here": "The distribution service area is 36 square miles with 435 miles of water lines and five storage tanks totaling 12 million gallons.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 5,
@@ -68230,20 +68345,14 @@
     "what_happens_here": "City homes and businesses receive treated Stones River and Percy Priest Lake water.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-    ]
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [
-   {
-    "name": "J. Percy Priest Lake alternative intake",
-    "when_used": "Alternative raw water source to the East Fork Stones River, used as part of normal supply blending.",
-    "sources": [
-     "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-    ]
-   },
    {
     "name": "Consolidated Utility District interconnect",
     "when_used": "Emergency only. The city says the system is interconnected to CUD in case of an emergency. Kept in backup_sources, not buys_water_from, because reciprocal emergency listings would create a seller loop.",
@@ -68255,7 +68364,6 @@
   "treatment_local": {
    "steps": [
     "Lime softening",
-    "Sedimentation",
     "Membrane filtration",
     "Granular activated carbon",
     "Sodium hypochlorite disinfection",
@@ -68263,40 +68371,42 @@
     "Orthophosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "Membrane filters remove particles greater than 0.1 microns. Corrosion program is lime softening, alkalinity and pH adjustment, and orthophosphate.",
+   "notes": "Membrane filters remove particles greater than 0.1 microns. Corrosion program is lime softening, alkalinity and pH adjustment, and orthophosphate. No sedimentation step is claimed: no official source opened 2026-12-30 lists one for this plant.",
    "sources": [
     "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
     "https://www.murfreesborotn.gov/1002/Water-Quality",
-    "https://www.murfreesborotn.gov/DocumentCenter/View/33690"
+    "https://www.murfreesborotn.gov/awqr"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "MWRD adds fluoride to reduce dental cavities, averaging about 0.70 mg/L following EPA and TDEC recommendations.",
+   "notes": "MWRD adds fluoride, averaging about 0.70 mg/L per its water quality page. The 2025 report lists fluoride at 0.685 ppm, range 0.591 to 0.742 ppm, with water additive source language.",
    "sources": [
-    "https://www.murfreesborotn.gov/1002/Water-Quality"
+    "https://www.murfreesborotn.gov/1002/Water-Quality",
+    "https://www.murfreesborotn.gov/awqr"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The city names East Fork Stones River and J. Percy Priest Lake as its two surface sources and lists no reclaimed drinking water source. Murfreesboro is named by TDEC for non-potable reuse only. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 report names East Fork Stones River and J. Percy Priest Lake as the two surface sources and lists no reclaimed drinking water source. TDEC names Murfreesboro for non-potable reuse only, which is irrigation type reuse, not potable. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.murfreesborotn.gov/awqr",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Stones River and Percy Priest Lake water, lime softened and membrane filtered, then to Murfreesboro taps.",
   "open_questions": [
-   "Checker: keep the CUD emergency interconnect out of buys_water_from on at least one side to avoid a seller loop."
+   "Keep the CUD emergency interconnect out of buys_water_from on both Murfreesboro and CUD packets to avoid a reciprocal seller loop."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 water quality report, plus the Stones River plant and water quality pages. Verified identity, EPA population, two alternative surface sources, 20 MGD plant, membrane filtration so filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, rewrote the two source steps as alternatives rather than sequential flow, removed the duplicate Percy Priest backup entry, removed the unverified sedimentation step, corrected storage to five tanks totaling 12 MG, updated fluoride to the 2025 value. Open question classified: the CUD interconnect is emergency only per the city plant page and stays in backup_sources on both packets, never in buys_water_from, to avoid a reciprocal seller loop. No final blockers known.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed on Murfreesboro's water quality page (MWRD adds fluoride, about 0.70 mg/L). Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68306,18 +68416,17 @@
    "notes": [],
    "treatment": [
     "Murfreesboro Water Resources Department: Lime softening",
-    "Murfreesboro Water Resources Department: Sedimentation",
     "Murfreesboro Water Resources Department: Membrane filtration",
     "Murfreesboro Water Resources Department: Granular activated carbon",
     "Murfreesboro Water Resources Department: Sodium hypochlorite disinfection",
     "Murfreesboro Water Resources Department: Fluoride addition",
     "Murfreesboro Water Resources Department: Orthophosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TN0000491",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -68330,7 +68439,7 @@
   "population_served": 789969,
   "population_note": "789,969 is the EPA master list count. Metro reports more than 226,500 customer accounts, which is not a population count.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.nashville.gov/departments/water/community-education/reports/water-quality",
+  "utility_website": "https://www.nashville.gov/departments/water/water-quality",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -68341,46 +68450,63 @@
     "what_happens_here": "Metro Water Services collects and screens Cumberland River water before it enters treatment. TDEC rates the source highly susceptible to potential contamination.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
-    ]
+     "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+    ],
+    "coords_quality": null
    },
    {
     "step": 2,
     "kind": "treatment_plant",
     "name": "K.R. Harrington and Omohundro Water Treatment Plants",
-    "what_happens_here": "Two plants treat the river water with alum coagulation, flocculation and sedimentation, then filtration, bleach disinfection and added fluoride.",
+    "what_happens_here": "Two plants treat the river water: Omohundro up to 90 million gallons a day and K.R. Harrington up to 112, averaging 109 combined. Alum coagulation, flocculation and sedimentation, then filtration, bleach disinfection and added fluoride.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
-    ]
+     "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+    ],
+    "coords_quality": null
    },
    {
     "step": 3,
-    "kind": "pipeline",
-    "name": "Metro distribution system",
-    "what_happens_here": "Treated water is delivered to more than 226,500 customers throughout Metropolitan Nashville and Davidson County.",
+    "kind": "storage",
+    "name": "Metro reservoirs and pumping stations",
+    "what_happens_here": "Finished water moves through 35 reservoirs and 54 pumping stations into more than 3,100 miles of water mains, per the 2025 CCR.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_quality": null,
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+     "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
     ]
    },
    {
     "step": 4,
-    "kind": "service_area",
-    "name": "Nashville taps",
-    "what_happens_here": "Homes and businesses in Metropolitan Nashville and Davidson County receive the treated Cumberland River water.",
+    "kind": "pipeline",
+    "name": "Metro distribution system",
+    "what_happens_here": "Treated water is delivered to more than 226,500 customers in Davidson County and parts of Rutherford and Williamson counties.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
-    ]
+     "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+    ],
+    "coords_quality": null
+   },
+   {
+    "step": 5,
+    "kind": "service_area",
+    "name": "Nashville taps",
+    "what_happens_here": "Homes and businesses in Metropolitan Nashville, Davidson County and parts of Rutherford and Williamson counties receive the treated Cumberland River water.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
+    "sources": [
+     "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [
@@ -68388,7 +68514,7 @@
     "name": "Second treatment plant (Harrington or Omohundro)",
     "when_used": "Redundancy between the two Cumberland River plants. Metro says it can withdraw from more than one river level to minimize contamination chance.",
     "sources": [
-     "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+     "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
     ]
    }
   ],
@@ -68405,36 +68531,37 @@
    "filtered": "yes",
    "notes": "Conventional surface water treatment at Harrington and Omohundro.",
    "sources": [
-    "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+    "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Metro adds a small amount of fluoride as endorsed by the Metro Health Department. The 2024 report lists 0.68 ppm average.",
+   "notes": "Metro adds a small amount of fluoride as endorsed by the Metro Health Department. The 2025 CCR lists fluoride at 0.67 ppm, range 0.56 to 0.75 ppm.",
    "sources": [
-    "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+    "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The utility report names the Cumberland River as the drinking water source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 CCR names the Cumberland River as the drinking water source, rated highly susceptible, and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Cumberland River water, treated at Omohundro and K.R. Harrington, then out to Nashville taps.",
   "open_questions": [
-   "Pin both plants and storage from GNIS or utility maps. Confirm any emergency interconnections with neighboring systems and whether any belong in buys_water_from as emergency."
+   "Emergency interconnections with neighboring systems not confirmed in official sources opened 2026-12-30; no seller added."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population with Metro customer accounts kept in population_note, Cumberland River source, two plant treatment, filtered yes, fluoride added yes. Fixes dated 2026-12-30: replaced the dead utility website URL, which returned 404, with the live Metro water quality page; replaced 2024 CCR links with the 2025 CCR; added plant capacities and combined average; added the storage step with reservoir, pumping station and mains counts; corrected the service area to include parts of Rutherford and Williamson counties; updated fluoride to the 2025 value. Open question classified: emergency interconnections are an honest unknown, no official source opened confirms one, so no emergency seller was added. Pins left null, no sourced public pin verified. No final blockers known.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in Metro Water Services' 2025 CCR (adds a small amount of fluoride, 0.56 to 0.75 ppm). Tennessee's 2026 ban bill failed. Reuse none (river, lake or aquifer source, no reuse project). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68451,11 +68578,11 @@
     "Metro Water Services: Bleach disinfection",
     "Metro Water Services: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TN0000494",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -68466,7 +68593,7 @@
   "state": "TN",
   "city_or_area": "Robertson, Sumner and northern Davidson counties, Tennessee",
   "population_served": 130411,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 130,411 kept exact. WHUD reports more than 100,000 residents across more than 600 square miles in Robertson, Sumner and northern Davidson counties.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.whud.org",
   "special": "",
@@ -68476,9 +68603,9 @@
     "name": "Hendersonville Utility District",
     "share_type": "seasonal",
     "share_percent": null,
-    "notes": "WHUD purchased water from Hendersonville Utility District periodically in 2024 to supplement higher than normal usage, and in summer drought months in 2022. No share percent published in the reports found.",
+    "notes": "WHUD purchased water from Hendersonville Utility District periodically in 2025, and in 2024, to supplement higher than normal usage; in summer months some customers could receive Hendersonville treated water. Also purchased in summer drought months in 2022. No share percent published in the reports opened, so it is null. Seller packet TN0000294 is not built yet, a final blocker.",
     "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf",
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf",
      "https://www.whud.org/wp-content/uploads/2023/03/2022-CCR-Booklet-For-Web.pdf"
     ]
    },
@@ -68487,10 +68614,10 @@
     "name": "Gallatin Water Department",
     "share_type": "seasonal",
     "share_percent": null,
-    "notes": "WHUD purchased water from Gallatin Public Utilities periodically in 2024 to supplement higher than normal usage. EPA lists Gallatin Water Department as TN0000253. No share percent published in the reports found.",
+    "notes": "WHUD purchased water from Gallatin Public Utilities periodically in 2025, and in 2024, to supplement higher than normal usage. EPA SDWIS derived records list Gallatin Water Department as TN0000253, and also list Gallatin buying from WHUD, a reciprocal connection. No share percent published in the reports opened, so it is null. Seller packet TN0000253 is not built yet, a final blocker.",
     "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf",
-     "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:TN0000253"
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf",
+     "https://taprecordatlas.com/tennessee/gallatin-water-department-tn0000253/"
     ]
    }
   ],
@@ -68500,12 +68627,14 @@
     "kind": "reservoir",
     "name": "Old Hickory Lake",
     "what_happens_here": "WHUD draws surface water from Old Hickory Lake, the Cumberland River reservoir, rated reasonably susceptible to potential contamination.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "lat": 36.317,
+    "lon": -86.483,
+    "coords_from": "Published Old Hickory Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
     "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
-    ]
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf",
+     "https://en.wikipedia.org/wiki/Old_Hickory_Lake"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 2,
@@ -68516,101 +68645,111 @@
     "lon": null,
     "coords_from": "no pin: intake",
     "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "WHUD water treatment facility, Hendersonville",
-    "what_happens_here": "Conventional surface water treatment: rapid mixing, flocculation, sedimentation, dual-media filtration and disinfection, with a membrane plant at the same location in the energy study.",
+    "what_happens_here": "Conventional treatment plant plus a membrane filtration plant at the Hendersonville site, capacity up to 20 million gallons a day drawn from Old Hickory Lake, peak summer demand roughly 14 million gallons a day, per the WHUD water quality page.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://1library.net/document/yjv8ok2y-energy-conservation-study-white-house-utility-district-hendersonville.html",
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
-    ]
+     "https://www.whud.org/water-quality/",
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf"
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
+    "kind": "storage",
+    "name": "WHUD storage facilities",
+    "what_happens_here": "Finished water moves through 18 storage facilities into more than 1,050 miles of pipe, per the WHUD water quality page.",
+    "lat": null,
+    "lon": null,
+    "coords_quality": null,
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
+    "sources": [
+     "https://www.whud.org/water-quality/"
+    ]
+   },
+   {
+    "step": 5,
     "kind": "pipeline",
     "name": "WHUD distribution system",
     "what_happens_here": "WHUD covers more than 600 square miles in Robertson, Sumner and northern Davidson counties.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
-    ]
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf",
+     "https://www.whud.org/water-quality/"
+    ],
+    "coords_quality": null
    },
    {
-    "step": 5,
+    "step": 6,
     "kind": "service_area",
     "name": "White House Utility District taps",
     "what_happens_here": "More than 100,000 residents in the district receive treated Old Hickory Lake water, supplemented at high-use times by Hendersonville and Gallatin purchases.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
-    ]
+     "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf"
+    ],
+    "coords_quality": null
    }
   ],
-  "backup_sources": [
-   {
-    "name": "Hendersonville and Gallatin purchased water",
-    "when_used": "High usage and summer drought periods. Also listed as seasonal sellers in buys_water_from because the purchases recur in the annual reports.",
-    "sources": [
-     "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
-    ]
-   }
-  ],
+  "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Rapid mixing and coagulation",
-    "Flocculation",
-    "Sedimentation",
-    "Dual-media filtration",
+    "Conventional surface water treatment",
     "Membrane filtration",
     "Chlorine disinfection",
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Conventional and membrane plants at the Hendersonville site treat Old Hickory Lake water.",
+   "notes": "Conventional and membrane plants at the Hendersonville site treat Old Hickory Lake water, per the WHUD water quality page. Finer step detail from a weak secondary energy study was removed 2026-12-30 rather than repeated unsourced.",
    "sources": [
-    "https://1library.net/document/yjv8ok2y-energy-conservation-study-white-house-utility-district-hendersonville.html",
-    "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+    "https://www.whud.org/water-quality/",
+    "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "WHUD says it began adding fluoride in the early 1990s and continues, targeting 0.7 mg/L. The 2024 report lists fluoride with water additive source language.",
+   "notes": "WHUD began adding fluoride in the early 1990s and continues, targeting 0.7 mg/L, with natural fluoride monitored. The 2025 CCR lists fluoride at 0.649 ppm, range 0.46 to 0.90 ppm, with water additive source language.",
    "sources": [
     "https://www.whud.org/whud-recognized-by-cdc-for-fluoridation-practices/",
-    "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+    "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The district names Old Hickory Lake surface water, plus Hendersonville and Gallatin purchases from the same lake system, and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2025 CCR names Old Hickory Lake surface water, plus Hendersonville and Gallatin seasonal purchases, and lists no reclaimed source. Seller fluoride, reuse and treatment are not copied into these local fields. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.whud.org/wp-content/uploads/2026/03/2025-CCR-Booklet-and-Insert-for-Website.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Old Hickory Lake water treated in Hendersonville, then across a 600 square mile district, with neighbor water in high-use months.",
   "open_questions": [
-   "Seller packets for Hendersonville TN0000294 and Gallatin TN0000253 are not built yet, so seasonal seller blockers are expected at built. When building them, do not list WHUD back as a normal seller: EPA shows reciprocal emergency connections and that would loop. Confirm whether Springfield purchases from 2022 still recur."
+   "Final blocker: seller packet TN0000294 Hendersonville Utility District not built. Builder session needed, then seller must reach final.",
+   "Final blocker: seller packet TN0000253 Gallatin Water Department not built. Builder session needed, then seller must reach final.",
+   "When building Hendersonville and Gallatin packets, do not list WHUD back as a normal seller: EPA records show reciprocal connections and that would loop.",
+   "Springfield purchases confirmed only for summer 2022 drought; not in the 2024 or 2025 CCRs. Reconfirm before adding Springfield as a seller."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR, plus the WHUD water quality page. Verified identity, EPA population, Old Hickory Lake source, conventional plus membrane treatment so filtered yes, fluoride added yes. Seller corrections dated 2026-12-30: Hendersonville TN0000294 and Gallatin TN0000253 kept seasonal with share_percent null, notes updated to the 2025 periodic purchases, Gallatin PWSID verified in EPA SDWIS derived records, duplicate Hendersonville and Gallatin backup entry removed because they are already seasonal sellers. Fixes: added GNIS lake pin, added storage step, replaced the weak 1library energy study source, which failed to open, with the official WHUD water quality page and softened treatment steps to what it supports, updated fluoride to the 2025 value. Open questions classified: Springfield purchases were summer 2022 drought only in the reports opened and are not mentioned in the 2024 or 2025 CCRs, so Springfield is not added as a seller; reciprocal EPA records mean future Hendersonville and Gallatin packets must not list WHUD back as a normal seller. Final blockers: seller packets TN0000294 and TN0000253 not built and not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68624,10 +68763,7 @@
     "Part of the year, water comes from Gallatin Water Department."
    ],
    "treatment": [
-    "White House Utility District: Rapid mixing and coagulation",
-    "White House Utility District: Flocculation",
-    "White House Utility District: Sedimentation",
-    "White House Utility District: Dual-media filtration",
+    "White House Utility District: Conventional surface water treatment",
     "White House Utility District: Membrane filtration",
     "White House Utility District: Chlorine disinfection",
     "White House Utility District: Fluoride addition"
@@ -68636,7 +68772,7 @@
    "from": [
     {
      "pwsid": "TN0000745",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "TN0000294",
@@ -68666,13 +68802,15 @@
     "kind": "river",
     "name": "East Fork of the Stones River at J. Percy Priest Lake",
     "what_happens_here": "The primary surface water source for Rutherford County is at the East Fork of the Stones River at J. Percy Priest Lake, rated reasonably susceptible to potential contamination.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "lat": 36.15694,
+    "lon": -86.6175,
+    "coords_from": "Published J. Percy Priest Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
     "sources": [
      "https://www.cudrc.com/water-quality/water-quality-reports/",
-     "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf"
-    ]
+     "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf",
+     "https://en.wikipedia.org/wiki/Percy_Priest_Lake"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 2,
@@ -68681,23 +68819,25 @@
     "what_happens_here": "Water is cleansed with chlorine, chlorine dioxide, carbon and coagulant, settled, then filtered through anthracite and sand filters. Chlorine and phosphate are added after filtration.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.cudrc.com/water-quality/water-quality-reports/",
      "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=2491&ARC=4846"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 3,
     "kind": "storage",
     "name": "Finished water storage",
-    "what_happens_here": "Finished water is stored in an underground tank before distribution, per the district report summary.",
+    "what_happens_here": "Finished water is stored in an underground tank, reported at 2.1 million gallons in a 2018 district report summary, before distribution.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=2491&ARC=4846"
-    ]
+    ],
+    "coords_quality": null
    },
    {
     "step": 4,
@@ -68706,10 +68846,11 @@
     "what_happens_here": "CUD delivers treated Stones River and Percy Priest Lake water across Rutherford County.",
     "lat": null,
     "lon": null,
-    "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+    "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
     "sources": [
      "https://www.cudrc.com/water-quality/water-quality-reports/"
-    ]
+    ],
+    "coords_quality": null
    }
   ],
   "backup_sources": [
@@ -68729,41 +68870,46 @@
     "Settling",
     "Anthracite and sand filtration",
     "Chlorine after filtration",
-    "Phosphate after filtration"
+    "Phosphate after filtration",
+    "Fluoride addition"
    ],
    "filtered": "yes",
    "notes": "Conventional treatment at the K. Thomas Hutchinson plant.",
    "sources": [
-    "https://www.cudrc.com/water-quality/water-quality-reports/"
+    "https://www.cudrc.com/water-quality/water-quality-reports/",
+    "https://www.cudrc.com/frequently-asked-questions/water-quality-faq/"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "CUD says it began adding fluoride at about 0.7 parts per million to reduce tooth decay in children.",
+   "notes": "CUD says it began adding fluoride at about 0.7 parts per million to reduce tooth decay in children. The 2024 CCR lists fluoride at 0.34 ppm average, range 0.03 to 0.80 ppm, below that target in the report year.",
    "sources": [
-    "https://www.cudrc.com/frequently-asked-questions/water-quality-faq/"
+    "https://www.cudrc.com/frequently-asked-questions/water-quality-faq/",
+    "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "The district names East Fork Stones River and J. Percy Priest Lake surface water and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+   "notes": "The 2024 CCR and reports page name East Fork Stones River at J. Percy Priest Lake surface water and list no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
    "sources": [
+    "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf",
     "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
    ]
   },
   "local_knowledge": "Stones River water at Percy Priest Lake, treated at the Hutchinson plant, then out across Rutherford County.",
   "open_questions": [
-   "Checker: keep the Murfreesboro emergency interconnect out of buys_water_from on at least one side to avoid a seller loop. Confirm current plant capacity and storage pins."
+   "Keep the Murfreesboro emergency interconnect out of buys_water_from on both CUD and Murfreesboro packets to avoid a reciprocal seller loop.",
+   "Current Hutchinson plant capacity unconfirmed in official sources opened 2026-12-30; do not repeat the 2018 raw water pump figure as current capacity."
   ],
   "review": {
    "built_by": "Muse builder TN",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TN 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Report year used: 2024 CCR plus the CUD water quality FAQ; a 2025 CCR was announced by the district but its official PDF link was not extracted in the checker pass, so no 2025 value is claimed. Verified identity, EPA population, East Fork Stones River at J. Percy Priest Lake source, Hutchinson plant conventional treatment with anthracite and sand filtration so filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, added the missing fluoride addition treatment step, dated the 2.1 MG underground storage figure to its 2018 report, recorded the 2024 fluoride average against the FAQ target. Open questions classified: the Murfreesboro interconnect is emergency only and stays in backup_sources on both packets to avoid a reciprocal seller loop; current plant capacity is unconfirmed, a 2018 raw water pump figure of 16 MGD is not repeated as current capacity. No final blockers known.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68778,13 +68924,14 @@
     "Consolidated Utility District of Rutherford County: Settling",
     "Consolidated Utility District of Rutherford County: Anthracite and sand filtration",
     "Consolidated Utility District of Rutherford County: Chlorine after filtration",
-    "Consolidated Utility District of Rutherford County: Phosphate after filtration"
+    "Consolidated Utility District of Rutherford County: Phosphate after filtration",
+    "Consolidated Utility District of Rutherford County: Fluoride addition"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "TN0000791",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
