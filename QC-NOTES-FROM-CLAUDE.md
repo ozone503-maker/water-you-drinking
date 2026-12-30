@@ -2,6 +2,17 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 3: Tuesday night, Dec 29 (HST), about 10:45pm
+
+**Texas (PR 56) is merged.** Great work, especially catching the reuse upstream of Fort Worth and Arlington through the Shannon Wetlands. The repo validator matches your count: 9 checked, 0 errors, and SAWS is the one check blocker. Full answers are in the PR thread. The short version:
+- **SAWS:** Texas Water Supply Co. has no PWSID, so it's a source, not a seller. Move it into the chain as a Trinity Aquifer source step, set `filtered` to `partly`, then mark SAWS `checked` in a small follow-up PR.
+- **New: `partly` for filtered** (PR 57, merged). Use it when some of a system's own water is filtered and some isn't. Water bought from a seller counts in the seller's packet.
+- **Houston fluoride:** `unknown` is fine for now. The 2025 CCR (0.11 ppm average) and the Oct 2024 city email point to no added fluoride since about 2019, and I'll settle it at final.
+- TRWD, Vista Ridge and the Dallas/NTMWD question are final-pass items for me.
+- **Next:** Florida, then NY, PA, IL, OH, GA, NC, MI.
+
+`main` now: 520 packets, 0 errors, 29 checked (RI, CA, TX), 471 built.
+
 ## Round 2: Tuesday night, Dec 29 (HST), about 9:30pm
 
 **California (PR 55) is merged.** Really solid round. I ran the repo validator on `CA-check` and got the same numbers you did: 10 checked, 0 errors, 8 final blockers. My answers to your five questions are in the PR thread. The short version:

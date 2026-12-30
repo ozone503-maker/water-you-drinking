@@ -68624,43 +68624,69 @@
   "special": "",
   "buys_water_from": [
    {
-    "pwsid": "",
-    "name": "Canyon Regional Water Authority",
+    "pwsid": "TX0940091",
+    "name": "CRWA Lake Dunlap WTP (Canyon Regional Water Authority)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+    "notes": "Purchased supply blended into SAWS distribution, share percent not published. Missing seller packet TX0940091 must be built and checked before final.",
     "sources": [
      "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
     ]
    },
    {
-    "pwsid": "",
+    "pwsid": "TX0940096",
+    "name": "CRWA Wells Ranch (Canyon Regional Water Authority)",
+    "share_type": "blend",
+    "share_percent": null,
+    "notes": "Carrizo Aquifer purchase, up to 6,300 acre-feet per year. Missing seller packet TX0940096 before final.",
+    "sources": [
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/carrizo-aquifer/"
+    ]
+   },
+   {
+    "pwsid": "TX0460239",
     "name": "GBRA Western Canyon Water Supply",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+    "notes": "Canyon Lake surface water, just under 6,100 acre-feet purchased in 2025. Missing seller packet TX0460239 before final.",
     "sources": [
-     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/surface-water/#canyon-lake"
     ]
    },
    {
-    "pwsid": "",
+    "pwsid": "TX0150539",
     "name": "Oliver Ranch",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+    "notes": "Trinity Aquifer purchase since early 2002. Missing seller packet TX0150539 before final.",
     "sources": [
-     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
     ]
    },
    {
-    "pwsid": "",
+    "pwsid": "TX0940094",
     "name": "Schertz Seguin Local Government Corporation",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+    "notes": "Carrizo purchase since November 2013. Missing seller packet TX0940094 before final.",
     "sources": [
-     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/carrizo-aquifer/"
+    ]
+   },
+   {
+    "pwsid": "TX0260051",
+    "name": "Central Texas Regional Water Supply Corporation (Vista Ridge LLC supply)",
+    "share_type": "blend",
+    "share_percent": null,
+    "notes": "Vista Ridge contract with Vista Ridge LLC up to 50,000 acre-feet per year, delivered through Central Texas Regional WSC TX0260051 per SAWS source inventory. Claude to confirm mapping. Missing seller packet TX0260051 before final.",
+    "sources": [
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/vista-ridge-pipeline/",
+     "https://www.elmendorf-tx.com/214/2025-Consumer-Confidence-Report"
     ]
    },
    {
@@ -68668,19 +68694,10 @@
     "name": "Texas Water Supply Co.",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+    "notes": "Trinity Aquifer purchase, largest Trinity project, up to 17,000 acre-feet per year. No PWSID found in SAWS purchase list or source inventory opened. Blank seller PWSID is a check blocker, needs Claude ruling.",
     "sources": [
-     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
-    ]
-   },
-   {
-    "pwsid": "",
-    "name": "Vista Ridge LLC",
-    "share_type": "blend",
-    "share_percent": null,
-    "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
-    "sources": [
-     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
     ]
    }
   ],
@@ -68689,11 +68706,12 @@
     "step": 1,
     "kind": "watershed",
     "name": "Edwards Aquifer recharge zone",
-    "what_happens_here": "Rain falls on limestone hills northwest of San Antonio and sinks through fractures into the Edwards Aquifer; the aquifer and catchment cover about 8,000 square miles across 13 counties.",
+    "what_happens_here": "Rain recharges the Edwards Aquifer through fractured carbonate limestone in its catchment, about 8,000 square miles across 13 counties in the San Antonio region.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
+     "https://www.saws.org/your-water/management-sources/edwards-aquifer/",
      "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/"
     ]
    },
@@ -68701,19 +68719,19 @@
     "step": 2,
     "kind": "aquifer",
     "name": "Edwards Aquifer",
-    "what_happens_here": "Massive underground limestone reservoir and source for over half of San Antonio's drinking water; naturally filtered, hard water.",
+    "what_happens_here": "Massive underground limestone reservoir and largest single source: about half of SAWS volume, 47 percent (about 154,000 acre-feet) in 2025.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.saws.org/your-water/management-sources/"
+     "https://www.saws.org/your-water/management-sources/edwards-aquifer/"
     ]
    },
    {
     "step": 3,
     "kind": "aquifer",
     "name": "Trinity, Carrizo, Simsboro and Wilcox aquifers",
-    "what_happens_here": "Diversified groundwater: Trinity since 2002, Carrizo, Simsboro via Vista Ridge (70 percent of Vista Ridge production), and brackish Wilcox for desalination.",
+    "what_happens_here": "Diversified groundwater: Trinity since 2002, Carrizo (including SAWS Buckhorn well field and Local Carrizo at H2Oaks), Simsboro via Vista Ridge (about 77 percent Simsboro and 23 percent Carrizo in project description, Carrizo 26 percent of Vista Ridge water distributed in 2025), and brackish Wilcox for desalination.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -68725,56 +68743,58 @@
     "step": 4,
     "kind": "reservoir",
     "name": "Canyon Lake",
-    "what_happens_here": "Surface water from Canyon Lake, delivered purified to northwest San Antonio since 2006 via the GBRA Western Canyon project.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "what_happens_here": "Surface water from Canyon Lake, delivered treated to northwest San Antonio since 2006 via the GBRA Western Canyon project. Surface water was less than 2 percent of SAWS total demand in 2025; SAWS is about 98 percent groundwater based.",
+    "lat": 29.88672,
+    "lon": -98.25041,
+    "coords_from": "GNIS 1377090 reservoir coordinate, Comal County.",
     "sources": [
-     "https://www.saws.org/your-water/management-sources/"
-    ]
+     "https://www.saws.org/your-water/management-sources/",
+     "https://www.fishmylake.com/lake/TX/gnis-1377090"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 5,
     "kind": "well_field",
     "name": "SAWS well fields and pump stations",
-    "what_happens_here": "Edwards and other aquifer water is pumped from wells to pump stations, where chlorine and fluoride are added as water enters distribution.",
+    "what_happens_here": "Edwards and other aquifer water is pumped from wells through pump stations, where fluoride is added as water enters distribution. Free chlorine residual averaged 1.46 ppm in distribution in 2025.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.saws.org/your-water/fluoride/"
+     "https://www.saws.org/your-water/fluoride/",
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
     ]
    },
    {
     "step": 6,
     "kind": "desalination",
     "name": "H2Oaks Center brackish desalination",
-    "what_happens_here": "Reverse osmosis treats brackish Wilcox Aquifer water from nearly 1,500 feet underground, about 10 to 12 million gallons a day; brine is injected more than a mile deep. H2Oaks also hosts aquifer storage and recovery and local Carrizo supply.",
+    "what_happens_here": "Reverse osmosis treats brackish Wilcox Aquifer water from nearly 1,500 feet underground, up to 10 million gallons a day in current SAWS description, 5,700 acre-feet distributed in 2025; salts are injected deep underground. Older SAWS material lists 12 million gallons a day capacity. H2Oaks also hosts aquifer storage and recovery and Local Carrizo supply.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/",
-     "https://www.saws.org/your-water/management-sources/"
+     "https://www.saws.org/your-water/management-sources/brackish-groundwater-desalination/"
     ]
    },
    {
     "step": 7,
     "kind": "pipeline",
     "name": "Vista Ridge Pipeline and integration pipelines",
-    "what_happens_here": "Vista Ridge brings Simsboro and Carrizo groundwater from Burleson County area to San Antonio; integration pipelines blend the sources across the city.",
+    "what_happens_here": "142 mile pipeline from Burleson County wells, contract up to 50,000 acre-feet per year, online April 2020. Agua Vista station in northern Bexar County conditions and treats about 48 million gallons a day to match Edwards quality.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.saws.org/your-water/management-sources/"
+     "https://www.saws.org/your-water/management-sources/vista-ridge-pipeline/"
     ]
    },
    {
     "step": 8,
     "kind": "storage",
     "name": "H2Oaks Aquifer Storage and Recovery",
-    "what_happens_here": "Edwards Aquifer water is stored underground at H2Oaks in wet times and recovered in drought; 1,623 acre-feet stored in 2025.",
+    "what_happens_here": "Excess Edwards drinking water stored underground in wet times, 1,623 acre-feet stored in 2025, for recovery in drought and high demand.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -68819,7 +68839,7 @@
     "Conventional treatment for Canyon Lake surface water by supplier"
    ],
    "filtered": "yes",
-   "notes": "Edwards groundwater needs little treatment beyond disinfection and fluoride; surface and brackish supplies are filtered or membrane treated. Filtered marked yes because part of the blend is filtered or reverse-osmosis treated.",
+   "notes": "Filtered yes for the Canyon Lake surface portion and reverse osmosis brackish portion. Most SAWS water is groundwater, about 98 percent in 2025, and Edwards water receives disinfection and fluoride rather than surface filtration. Claude to rule on filtered semantics for blended groundwater systems.",
    "sources": [
     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
     "https://www.saws.org/your-water/fluoride/"
@@ -68827,7 +68847,7 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "SAWS adds hydrofluorosilicic acid since August 2002 under a 2000 voter ordinance, raising natural about 0.3 ppm to about 0.7 ppm; Trinity Aquifer water needs no addition. 2025 tests ranged under 0.5 to 0.69 ppm.",
+   "notes": "SAWS adds fluoride at pump stations since August 2002 under a 2000 ordinance, hydrofluorosilicic acid, natural about 0.3 ppm raised to about 0.7 ppm, Trinity water needs no additional fluoride. 2025 data in the 2026 report: highest 0.69 ppm, range under 0.5 to 0.69 ppm.",
    "sources": [
     "https://www.saws.org/your-water/fluoride/",
     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
@@ -68835,24 +68855,26 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "SAWS recycled water is non-potable: more than 130 miles of purple pipe to golf courses, parks, commercial and industrial customers and the River Walk, 60,503 acre-feet delivered in 2025. It is not piped into drinking water.",
+   "notes": "None for potable reuse. Recycled water is a separate non-potable purple pipe system, 60,503 acre-feet delivered in 2025 including CPS Energy bed and banks, plus about 5,800 acre-feet a year supplementing San Antonio River and Salado Creek base flows. That discharge does not feed SAWS potable sources on evidence opened.",
    "sources": [
-    "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/",
+    "https://www.saws.org/recycled-water-program/",
     "https://www.saws.org/your-water/management-sources/"
    ]
   },
-  "local_knowledge": "San Antonio was once 100 percent Edwards Aquifer in 1995; today 13 projects from seven sources. The glass is usually Edwards groundwater, but the blend shifts with drought stage and neighborhood. Builder note: EPA lists surface water, but SAWS is mostly groundwater: the Edwards Aquifer is over half the supply, diversified with Vista Ridge, Trinity, Carrizo, Canyon Lake surface water, brackish desalination and aquifer storage and recovery. Recycled water is a large non-potable system, not drinking water.",
+  "local_knowledge": "Edwards is the largest single source at 47 percent in 2025, but the blend shifts with drought stage and neighborhood. SAWS is about 98 percent groundwater based in 2025 even though the EPA source type says surface water. In 1995 SAWS was 100 percent Edwards; today 13 projects from seven sources.",
   "open_questions": [
-   "PWSIDs for the six purchased-water sellers named in the CCR.",
-   "Current percent share by source for the main system in a normal year.",
-   "Coordinates for H2Oaks, Canyon Lake intake and major well fields."
+   "Texas Water Supply Co. PWSID not found: blank seller PWSID blocks checked, needs Claude ruling on non-PWS wholesale suppliers.",
+   "Vista Ridge LLC mapping to Central Texas Regional WSC TX0260051 needs Claude confirmation.",
+   "Water Exploration Stein TX0150562 appears in SAWS source inventory but not the latest purchase list: add as seller or exclude, Claude decision.",
+   "Missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051 block final.",
+   "Filtered yes semantics for a 98 percent groundwater blend, Claude decision."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
    "checked_by": "",
    "checked_on": "",
-   "checker_notes": "",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus SAWS project pages. Split CRWA into TX0940091 and TX0940096, filled GBRA TX0460239, Oliver Ranch TX0150539, Schertz Seguin TX0940094, Vista Ridge mapped to TX0260051 pending Claude confirmation, Canyon Lake GNIS pin added, Edwards 47 percent in 2025, fluoride yes, reuse none. LEFT BUILT BLOCKED: Texas Water Supply Co. has no PWSID found, blank seller PWSID is a check blocker. Needs Claude ruling before checked.",
    "claude_check": "",
    "claude_checked_on": "",
    "status": "built"
@@ -68863,11 +68885,12 @@
    "potable_reuse": "unknown",
    "filtered": "partly",
    "notes": [
-    " hasn't been traced yet",
-    " hasn't been traced yet",
-    " hasn't been traced yet",
-    " hasn't been traced yet",
-    " hasn't been traced yet",
+    "TX0940091 hasn't been traced yet",
+    "TX0940096 hasn't been traced yet",
+    "TX0460239 hasn't been traced yet",
+    "TX0150539 hasn't been traced yet",
+    "TX0940094 hasn't been traced yet",
+    "TX0260051 hasn't been traced yet",
     " hasn't been traced yet"
    ],
    "treatment": [
@@ -68883,23 +68906,27 @@
      "status": "built"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX0940091",
      "status": "missing"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX0940096",
      "status": "missing"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX0460239",
      "status": "missing"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX0150539",
      "status": "missing"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX0940094",
+     "status": "missing"
+    },
+    {
+     "pwsid": "TX0260051",
      "status": "missing"
     },
     {
@@ -68917,17 +68944,28 @@
   "population_served": 292059,
   "population_note": "292,059 is EPA's count, kept as is. Seller North Texas Municipal Water District serves more than 2.3 million people in 70-plus communities. Source: https://www.ntmwd.com/DocumentCenter/View/3234",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.plano.gov",
+  "utility_website": "https://www.plano.gov/drinking-water-quality-information",
   "special": "",
   "buys_water_from": [
    {
     "pwsid": "TX0430044",
-    "name": "North Texas Municipal Water District (Wylie Water Treatment Plant; Leonard plant TX0740055 also supplies Plano)",
-    "share_type": "all",
+    "name": "North Texas Municipal Water District Wylie Water Treatment Plant",
+    "share_type": "blend",
     "share_percent": null,
-    "notes": "Treated surface water purchase, every glass. Plano is an NTMWD member city. Wylie PWS #0430044 and Leonard North WTP PWS #0740055 per Texas Water Development Board filing; report does not say which plant serves a given Plano address.",
+    "notes": "Plano buys all treated water from NTMWD combined. Wylie served all member cities except Bonham in 2025 including Plano. Wylie versus Leonard percent not published. Missing seller packet TX0430044 blocks final.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-plano-tx/",
+     "https://ntmwd.com/Archive/ViewFile/Item/611",
+     "https://www.plano.gov/drinking-water-quality-information"
+    ]
+   },
+   {
+    "pwsid": "TX0740055",
+    "name": "North Texas Municipal Water District Leonard Water Treatment Plant",
+    "share_type": "blend",
+    "share_percent": null,
+    "notes": "Plano also receives Leonard plant water in 2025, treating Bois d Arc Lake water. Combined Wylie plus Leonard is all of Plano treated supply, split not published. Missing seller packet TX0740055 blocks final.",
+    "sources": [
+     "https://ntmwd.com/Archive/ViewFile/Item/611",
      "http://www.twdb.texas.gov/financial/programs/SWIFT/doc/abridged-applications/2022/2022_SWIFT_Abridged_Application_North_Texas_MWD_Redacted.pdf"
     ]
    }
@@ -68955,7 +68993,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-plano-tx/"
+     "https://ntmwd.com/Archive/ViewFile/Item/611"
     ]
    },
    {
@@ -68979,7 +69017,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-plano-tx/"
+     "https://ntmwd.com/Archive/ViewFile/Item/611"
     ]
    },
    {
@@ -68991,7 +69029,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-plano-tx/"
+     "https://ntmwd.com/Archive/ViewFile/Item/611"
     ]
    },
    {
@@ -69003,7 +69041,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-plano-tx/"
+     "https://ntmwd.com/Archive/ViewFile/Item/611"
     ]
    },
    {
@@ -69015,7 +69053,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-plano-tx/"
+     "https://ntmwd.com/Archive/ViewFile/Item/611"
     ]
    }
   ],
@@ -69025,7 +69063,7 @@
     "when_used": "Bois d'Arc and Leonard diversify Plano away from Lavon-only supply in drought and growth.",
     "sources": [
      "https://www.ntmwd.com/DocumentCenter/View/3234",
-     "https://hardwaterbycity.com/hard-water-plano-tx/"
+     "https://ntmwd.com/Archive/ViewFile/Item/611"
     ]
    }
   ],
@@ -69036,40 +69074,41 @@
    "filtered": "n/a",
    "notes": "Plano only passes bought treated water through. Filtration and ozone happen at seller NTMWD Wylie and Leonard plants.",
    "sources": [
-    "https://hardwaterbycity.com/hard-water-plano-tx/"
+    "https://www.plano.gov/drinking-water-quality-information",
+    "https://ntmwd.com/Archive/ViewFile/Item/611"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Plano itself does not add fluoride. Seller NTMWD adjusts naturally occurring fluoride in treated water toward 0.7 ppm per district statements summarized in sources; 2025 plant fluoride Wylie 0.352 to 0.492 ppm and Leonard 0.225 ppm. Seller fluoride should be picked up from seller packet when built.",
+   "notes": "Plano itself does not add fluoride. Seller NTMWD adjusts fluoride at its plants: 2025 measured Wylie range 0.352 to 0.492 ppm, Leonard 0.225 ppm. Local field stays no, seller link carries the glass answer.",
    "sources": [
-    "https://vitalitydentaldfw.com/blog/plano-tx-fluoride-in-water/",
-    "https://nowisensors.com/pages/water-hardness-plano-tx"
+    "https://ntmwd.com/Archive/ViewFile/Item/611",
+    "https://www.plano.gov/drinking-water-quality-information"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Plano local potable reuse is none. Seller NTMWD East Fork wetland project is indirect reuse into Lavon Lake, noted in chain and buys_water_from, not counted as Plano local.",
+   "notes": "Plano local potable reuse none, pure buyer. Seller East Fork wetland indirect reuse into Lavon Lake is noted in the chain, not copied into the local field.",
    "sources": [
     "https://comptroller.texas.gov/economy/economic-data/water/2022/reclaim.php",
-    "https://hardwaterbycity.com/hard-water-plano-tx/"
+    "https://ntmwd.com/Archive/ViewFile/Item/611"
    ]
   },
   "local_knowledge": "Plano helped found NTMWD in 1951 and still drinks district water; the city crew's job is pipes, storage and sampling, not treatment. Builder note: Plano buys all treated water from North Texas Municipal Water District and only distributes it. Seller chain in brief: Lavon, Bois d'Arc, Texoma, Jim Chapman and Tawakoni lakes plus East Fork wetland reuse, treated at Wylie and Leonard plants. Local treatment, fluoride and reuse fields below are Plano-only, so seller facts are noted, not counted as local.",
   "open_questions": [
-   "Build seller packet for NTMWD Wylie TX0430044 and Leonard TX0740055 as extra TX packets in a follow-up, since this push is only the 10 core.",
-   "Which NTMWD plant serves which Plano neighborhoods.",
-   "Coordinates for Lavon and Bois d'Arc intakes and Wylie and Leonard plants."
+   "Missing seller packets TX0430044 Wylie and TX0740055 Leonard block final, build then check.",
+   "Which plant serves which Plano neighborhoods not published, share percent stays null.",
+   "Grouped reservoir and plant steps stay null pin."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 7 unique packet links. Split sellers Wylie TX0430044 and Leonard TX0740055 both blend, combined all, percent null. Local fluoride no, reuse none, filtered n/a, seller facts not copied into local fields. Missing seller packets block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69077,7 +69116,8 @@
    "potable_reuse": "unknown",
    "filtered": "unknown",
    "notes": [
-    "TX0430044 hasn't been traced yet"
+    "TX0430044 hasn't been traced yet",
+    "TX0740055 hasn't been traced yet"
    ],
    "treatment": [
     "CITY OF PLANO: No local drinking-water treatment; Plano distributes purchased treated water"
@@ -69086,10 +69126,14 @@
    "from": [
     {
      "pwsid": "TX0430007",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "TX0430044",
+     "status": "missing"
+    },
+    {
+     "pwsid": "TX0740055",
      "status": "missing"
     }
    ]
@@ -69101,7 +69145,7 @@
   "state": "TX",
   "city_or_area": "Dallas, Texas",
   "population_served": 1356479,
-  "population_note": "1,356,479 is EPA's retail count. Dallas Water Utilities is a major wholesale provider serving more than 2.5 million people in its service area counting wholesale customers. Source: https://savedallaswater.com/wp-content/uploads/2024/05/2024-Water-Conservation-Five-Year-Work-Plan.pdf",
+  "population_note": "1,356,479 is EPA count and Dallas retail population FY24, plus 1,208,108 wholesale treated and 114,455 wholesale untreated customer cities, about 2.6 million total. Source: https://dallascityhall.com/departments/waterutilities/Documents/DWU%20Fact%20Sheet%20FY24_edited%203%2011%202025.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.dallascityhall.com/departments/waterutilities",
   "special": "",
@@ -69111,24 +69155,25 @@
     "step": 1,
     "kind": "watershed",
     "name": "Trinity River basin watersheds",
-    "what_happens_here": "Rain across north and east Texas fills Dallas' reservoirs in three river basins.",
+    "what_happens_here": "Rain and runoff fill western reservoirs Ray Roberts, Lewisville and Grapevine plus the Elm Fork channel, and eastern reservoirs Ray Hubbard, Tawakoni and Fork.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    },
    {
     "step": 2,
     "kind": "reservoir",
     "name": "Lakes Ray Roberts, Lewisville, Grapevine, Ray Hubbard, Tawakoni and Fork",
-    "what_happens_here": "Six reservoirs plus the Elm Fork of the Trinity River are the seven surface sources named in the 2025 report; Dallas also holds rights in Lake Palestine for future needs.",
+    "what_happens_here": "Six reservoirs plus the Elm Fork are the seven surface sources in the 2025 report. Lake Fork is connected and in regular use through East Side. Lake Palestine rights are held but not presently connected, connection scheduled 2027 in the 2024 plan.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/dallas-tx/"
+     "https://dallascityhall.com/departments/waterutilities/Documents/2025%20WQR-ENG-FINAL.pdf",
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    },
    {
@@ -69140,7 +69185,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    },
    {
@@ -69152,20 +69197,20 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "treatment_plant",
     "name": "Bachman, Elm Fork and East Side Water Treatment Plants",
-    "what_happens_here": "Three plants, combined capacity about 900 million gallons a day, treat by chemical treatment, settling, filtration and chloramine disinfection, with ozone at Elm Fork.",
+    "what_happens_here": "Three plants, Bachman, Elm Fork and East Side, combined capacity 900 MGD. Raw water goes to ozone application at each plant, then chemical treatment, settling, filtration and chloramine disinfection.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf",
-     "https://tappedoutwater.com/tap-water/dallas-tx/"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf",
+     "https://dallascityhall.com/departments/waterutilities/Documents/2025%20WQR-ENG-FINAL.pdf"
     ]
    },
    {
@@ -69177,7 +69222,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    },
    {
@@ -69189,8 +69234,8 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/dallas-tx/",
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://dallascityhall.com/departments/waterutilities/Documents/2025%20WQR-ENG-FINAL.pdf",
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    }
   ],
@@ -69199,63 +69244,65 @@
     "name": "Lake Palestine water rights",
     "when_used": "Future supply, not yet connected in the 2019 plan; connection was scheduled by 2027 for the seventh reservoir.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    },
    {
     "name": "Balancing across six connected reservoirs",
     "when_used": "Dallas balances use among reservoirs so no single reservoir is prematurely exhausted in drought.",
     "sources": [
-     "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+     "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
+    "Ozone application",
     "Coagulation and chemical treatment",
     "Sedimentation",
     "Filtration",
-    "Ozone at Elm Fork",
     "Chloramine disinfection",
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Conventional surface-water treatment at all three plants.",
+   "notes": "Conventional surface water treatment at all three plants, ozone described at all three in the 2024 plan.",
    "sources": [
-    "https://tappedoutwater.com/tap-water/dallas-tx/",
-    "https://www.dallascityhall.com/departments/waterutilities/DCH%20Documents/pdf/01_wqr.pdf"
+    "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf",
+    "https://dallascityhall.com/departments/waterutilities/Documents/2025%20WQR-ENG-FINAL.pdf",
+    "https://dallascityhall.com/departments/waterutilities/Pages/water_quality_information.aspx"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Dallas adds fluoride since a 1966 referendum; 2025 average 0.627 ppm, range 0.553 to 0.686 ppm.",
+   "notes": "Dallas began adding fluoride in August 1966 after the 1965 resolution and referendum process. 2025 report: average 0.627 ppm, range 0.553 to 0.686 ppm, listed as water additive which promotes strong teeth.",
    "sources": [
-    "https://weborigin1.dallascityhall.com/pdf/dwu/99wqr.pdf",
-    "https://tappedoutwater.com/tap-water/dallas-tx/"
+    "https://dallascityhall.com/departments/waterutilities/Documents/2025%20WQR-ENG-FINAL.pdf",
+    "https://dallascityhall.com/departments/waterutilities/Pages/water_quality_information.aspx"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "indirect",
-   "notes": "Dallas has permitted reuse of return flows from Lewisville and Flower Mound wastewater plants in the Elm Fork and from its own Central and Southside plants in the Trinity River; treated wastewater re-enters rivers that feed supply.",
+   "notes": "Indirect, precisely: Lewisville and Flower Mound permitted return flows enter the Elm Fork upstream of Dallas diversions, and Dallas uses recycled water discharged to Lewisville Lake and Lake Ray Hubbard from NTMWD operated wastewater plants under an exchange, with Main Stem Pump Station diverting Dallas area recycled water to NTMWD East Fork Wetlands. Central and Southside discharge to the Trinity main stem downstream and does not flow back upstream by itself. Golf course direct reuse is irrigation, not potable. Main Stem Balancing Reservoir is future, anticipated by 2050.",
    "sources": [
-    "https://citysecretary2.dallascityhall.com/resolutions/2019/04-24-19/19-0607.pdf"
+    "https://citysecretary2.dallascityhall.com/resolutions/2024/04-10-24/24-0527.pdf"
    ]
   },
   "local_knowledge": "Western lakes feed Bachman and Elm Fork plants, eastern lakes feed East Side, but distribution is one integrated system, so a tap can receive either side's water. Builder note: All surface water, no wells: Elm Fork of the Trinity River plus six reservoirs, treated at three plants. Permitted reuse of wastewater return flows feeds the Elm Fork system, so part of the supply is indirect reuse.",
   "open_questions": [
-   "Is Lake Fork now connected and in regular use, and Lake Palestine status in 2026?",
-   "Current share of supply from return-flow reuse.",
-   "Coordinates for reservoirs and plants."
+   "Current delivered share from return flow reuse not published for 2025, do not invent a percent.",
+   "Lake Palestine connection scheduled 2027, recheck then.",
+   "Secondary SDWIS summaries list a consecutive connection from NTMWD Wylie TX0430044, not corroborated by Dallas sources as a treated purchase: Claude or TCEQ check before final.",
+   "Grouped reservoir and plant steps stay null pin per grouped step rule."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 6 unique packet links. Replaced SEO and 1999/2001 reports with 2025 report and 2024 plan, ozone at all three plants, fluoride yes 2025 avg 0.627 ppm, reuse indirect with precise Elm Fork return flow and NTMWD exchange basis, filtered yes. Grouped steps null pin.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69264,10 +69311,10 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "DALLAS WATER UTILITY: Ozone application",
     "DALLAS WATER UTILITY: Coagulation and chemical treatment",
     "DALLAS WATER UTILITY: Sedimentation",
     "DALLAS WATER UTILITY: Filtration",
-    "DALLAS WATER UTILITY: Ozone at Elm Fork",
     "DALLAS WATER UTILITY: Chloramine disinfection",
     "DALLAS WATER UTILITY: Fluoride addition"
    ],
@@ -69275,7 +69322,7 @@
    "from": [
     {
      "pwsid": "TX0570004",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -69296,12 +69343,14 @@
     "step": 1,
     "kind": "watershed",
     "name": "Rio Grande headwaters and desert bolson recharge",
-    "what_happens_here": "Snowmelt and rain far upstream feed the Rio Grande; local desert rain and mountain runoff recharge the Mesilla and Hueco bolsons slowly.",
+    "what_happens_here": "Fred Hervey reclaimed water, treated to drinking water standards, recharges the Hueco Bolson since 1985, over 30 billion gallons, up to 3 MGD injection plus infiltration ponds, later pumped from drinking wells. This branch feeds the Hueco Bolson step. Pure Water Center direct reuse opening planned 2029, up to 10 MGD, not current supply.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "coords_from": "Fred Hervey facility location in USBR 2024 grant application.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+     "https://www.epwater.org/our-water/water-resources/aquifer-recharge",
+     "https://www.epwater.org/our-water/water-resources/pure-water-center",
+     "https://www.usbr.gov/watersmart/weeg/docs/2024/WEEG-068_ElPasoWater_508.pdf"
     ]
    },
    {
@@ -69313,8 +69362,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx",
-     "https://archive.epa.gov/enviro/html/icr/web/html/tx0710002960927152321-8.html"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf"
     ]
    },
    {
@@ -69326,7 +69374,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf"
     ]
    },
    {
@@ -69338,8 +69386,8 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx",
-     "https://www.elpasotimes.com/story/news/2026/09/16/el-paso-water-to-turn-blended-wastewater-into-drinking-water-by-2029/91481146007/"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf",
+     "https://www.epwater.org/our-water/water-resources/aquifer-recharge"
     ]
    },
    {
@@ -69351,43 +69399,47 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf"
     ]
    },
    {
     "step": 6,
     "kind": "desalination",
     "name": "Kay Bailey Hutchison Desalination Plant",
-    "what_happens_here": "Largest inland desalination plant in the United States when built in 2007: reverse osmosis on brackish Hueco Bolson groundwater, up to 27.5 million gallons a day, brine injected deep underground 22 miles away.",
+    "what_happens_here": "Kay Bailey Hutchison Desalination Plant, joint El Paso Water and Fort Bliss project, up to 27.5 MGD by reverse osmosis from brackish Hueco Bolson wells, concentrate deep well injection 22 miles northeast. Utility calls it the world largest inland desalination plant.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://e360.yale.edu/features/el-paso-texas-rio-grande-water-drought"
+     "https://www.epwater.org/our-water/water-resources/desalination"
     ]
    },
    {
     "step": 7,
     "kind": "reclaimed_water",
     "name": "Fred Hervey Water Reclamation Facility recharge",
-    "what_happens_here": "Since 1985 more than 30 billion gallons of recycled water returned to the Hueco Bolson; water travels about two years underground before drinking wells pump it back.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "what_happens_here": "Fred Hervey reclaimed water, treated to drinking water standards, recharges the Hueco Bolson since 1985, over 30 billion gallons, up to 3 MGD injection plus infiltration ponds, later pumped from drinking wells. This branch feeds the Hueco Bolson step. Pure Water Center direct reuse opening planned 2029, up to 10 MGD, not current supply.",
+    "lat": 31.9456,
+    "lon": -106.3531,
+    "coords_from": "Fred Hervey facility location in USBR 2024 grant application.",
     "sources": [
-     "https://www.elpasotimes.com/story/news/2026/09/16/el-paso-water-to-turn-blended-wastewater-into-drinking-water-by-2029/91481146007/"
-    ]
+     "https://www.epwater.org/our-water/water-resources/aquifer-recharge",
+     "https://www.epwater.org/our-water/water-resources/pure-water-center",
+     "https://www.usbr.gov/watersmart/weeg/docs/2024/WEEG-068_ElPasoWater_508.pdf"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 8,
     "kind": "treatment_plant",
     "name": "River treatment plants and groundwater disinfection",
-    "what_happens_here": "Surface water is filtered to 0.1 NTU, tighter than the 0.3 federal requirement; free chlorine disinfects the blend.",
+    "what_happens_here": "Surface water is filtered to 0.1 NTU, tighter than the 0.3 federal requirement; free chlorine disinfects the blend. Four drinking water plants: Jonathan Rogers 60 MGD, Robertson/Umbenhauer (Canal) 40 MGD, Kay Bailey Hutchison Desalination up to 27.5 MGD, Upper Valley 30 MGD treating Mesilla Bolson groundwater.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf",
+     "https://www.epwater.org/our-water/water-resources/treatment-plants"
     ]
    },
    {
@@ -69399,7 +69451,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf"
     ]
    },
    {
@@ -69411,7 +69463,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf"
     ]
    }
   ],
@@ -69420,15 +69472,15 @@
     "name": "Hueco and Mesilla groundwater plus desalination",
     "when_used": "When Rio Grande allocations are cut in drought, groundwater and desal carry more of the city.",
     "sources": [
-     "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx",
-     "https://e360.yale.edu/features/el-paso-texas-rio-grande-water-drought"
+     "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf",
+     "https://www.epwater.org/our-water/water-resources/desalination"
     ]
    },
    {
     "name": "Pure Water Center direct potable reuse",
     "when_used": "Planned, under construction, expected complete 2029, up to 10 million gallons a day straight to distribution after advanced purification.",
     "sources": [
-     "https://www.elpasotimes.com/story/news/2026/09/16/el-paso-water-to-turn-blended-wastewater-into-drinking-water-by-2029/91481146007/"
+     "https://www.epwater.org/our-water/water-resources/aquifer-recharge"
     ]
    }
   ],
@@ -69439,41 +69491,42 @@
     "Free chlorine disinfection"
    ],
    "filtered": "yes",
-   "notes": "River water filtered; brackish groundwater membrane treated; fresh groundwater disinfected.",
+   "notes": "Filtered yes: surface water filtered to 0.1 NTU after each filter in 2025 CCR, reverse osmosis desalination, Upper Valley groundwater treatment. Chlorine disinfection, 2025 average 1.99 ppm.",
    "sources": [
-    "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+    "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf",
+    "https://www.epwater.org/our-water/water-resources/treatment-plants"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "El Paso Water FAQ: fluoride is naturally occurring and EPWater does not fluoridate the water; 2025 average 0.58 ppm, range 0.03 to 1.08.",
+   "notes": "EPWater does not fluoridate. Fluoride is naturally occurring: 2025 CCR average 0.58 ppm, range 0.03 to 1.08, erosion of natural deposits.",
    "sources": [
-    "https://www.epwater.org/frequently-asked-questions",
-    "https://www.seamlesshome.com/homeowners/water-purification/el-paso-tx"
+    "https://www.epwater.org/ep-water/uploads/Documents/2025-ccr-web.pdf",
+    "https://www.epwater.org/frequently-asked-questions"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "indirect",
-   "notes": "Indirect today: Fred Hervey reclaimed water recharges the Hueco Bolson and is later pumped from drinking wells. Direct potable reuse Pure Water Center is planned and under construction for 2029.",
+   "notes": "Indirect verified: Fred Hervey reclaimed water recharges Hueco Bolson and later enters drinking wells. Pure Water Center direct potable reuse opening planned 2029 is not current supply.",
    "sources": [
-    "https://www.elpasotimes.com/story/news/2026/09/16/el-paso-water-to-turn-blended-wastewater-into-drinking-water-by-2029/91481146007/"
+    "https://www.epwater.org/our-water/water-resources/aquifer-recharge",
+    "https://www.epwater.org/our-water/water-resources/pure-water-center"
    ]
   },
   "local_knowledge": "In a wet river year a tap leans Rio Grande; in drought it leans bolson wells and desal. East side and west side blends differ by aquifer. Builder note: Desert blend: Rio Grande surface water in irrigation season plus Mesilla Bolson and Hueco Bolson groundwater, brackish desalination, aquifer recharge with reclaimed water since 1985, and a direct potable reuse Pure Water Center under construction for 2029.",
   "open_questions": [
-   "Current percent shares: Rio Grande versus Mesilla versus Hueco versus desal in 2025.",
-   "Pure Water Center firm opening date, reports differ 2027 to 2029.",
-   "Coordinates for river plants, desal plant and recharge wells."
+   "2025 actual source shares not published, typical shares in 2024 grant material are Rio Grande 40, Hueco 38, Mesilla 17, desalination 5 percent, dated as typical not 2025 actual.",
+   "Grouped plant and aquifer steps stay null pin, Fred Hervey pin added."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 6 unique packet links. Added Upper Valley plant, desalination and recharge official sources, Fred Hervey pin, fluoride no natural 2025 avg 0.58 ppm, reuse indirect verified, filtered yes.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69490,7 +69543,7 @@
    "from": [
     {
      "pwsid": "TX0710002",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -69523,13 +69576,14 @@
     "step": 2,
     "kind": "reservoir",
     "name": "Lake Conroe and Lake Houston (San Jacinto) and Lake Livingston (Trinity)",
-    "what_happens_here": "Lake Conroe releases flow down the San Jacinto to Lake Houston. Lake Livingston stores Trinity River water. Houston holds water rights in these reservoirs.",
+    "what_happens_here": "Lake Conroe releases flow down the San Jacinto to Lake Houston. Lake Livingston stores Trinity River water. Houston holds water rights in these reservoirs. Trinity River water also reaches Lake Houston through the Luce Bayou Interbasin Transfer Project, in operation since 2022.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
      "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-     "https://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003-history_of_drinking_water_operations.pdf"
+     "https://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003-history_of_drinking_water_operations.pdf",
+     "https://www.whcrwa.com/projects/"
     ]
    },
    {
@@ -69548,7 +69602,7 @@
     "step": 4,
     "kind": "well_field",
     "name": "Houston groundwater plants",
-    "what_happens_here": "The Main System uses 39 groundwater plants alongside its three surface plants; well water blends into distribution.",
+    "what_happens_here": "Parallel groundwater branch: the Main System used 39 groundwater plants in the 2024 report alongside three surface plants; the 2025 report lists 104 wells.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -69566,13 +69620,13 @@
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
      "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-     "https://completewaterguide.com/is-houston-tap-water-safe/"
+     "https://www.houstonpublicworks.org/hpw-hosts-treatment-plant-tour-for-drinking-water-week"
     ]
    },
    {
     "step": 6,
     "kind": "storage",
-    "name": "Elevated storage tanks and pump stations",
+    "name": "Elevated storage tanks and distribution pipelines",
     "what_happens_here": "Treated water is stored in elevated tanks across the Houston systems and pumped through more than 7,000 miles of pipeline.",
     "lat": null,
     "lon": null,
@@ -69586,7 +69640,7 @@
     "step": 7,
     "kind": "service_area",
     "name": "Houston taps",
-    "what_happens_here": "About 500 million gallons a day produced and distributed to Houston homes, businesses and wholesale customers.",
+    "what_happens_here": "About 500 million gallons a day reaches Houston homes and businesses through more than 7,000 miles of distribution pipelines (2025 CCR).",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -69597,8 +69651,8 @@
   ],
   "backup_sources": [
    {
-    "name": "Groundwater plants (Evangeline and Chicot wells)",
-    "when_used": "Year-round minority share, larger in outlying areas and when surface supply is constrained; 9.7 percent of Main System supply in 2025.",
+    "name": "Groundwater plants",
+    "when_used": "Regular year round minority supply, 9.7 percent of Main System supply in 2025, not only emergency backup.",
     "sources": [
      "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf"
     ]
@@ -69606,64 +69660,61 @@
   ],
   "treatment_local": {
    "steps": [
-    "Conventional surface treatment: coagulation, flocculation, sedimentation, filtration",
-    "Chloramine disinfection on the Main System",
-    "Groundwater disinfection at well plants"
+    "Flocculation, sedimentation and filtration at surface purification plants (documented at Southeast)",
+    "Chloramine disinfection on the Main System"
    ],
    "filtered": "yes",
-   "notes": "Surface water is filtered at the three purification plants. Groundwater treatment detail by plant was not itemized in sources read.",
+   "notes": "Filtered yes: surface water was 90.3 percent of Main System supply in 2025 and is filtered at three surface purification plants. Groundwater plant treatment detail is not itemized in the 2025 CCR. Chloramines averaged 2.8 ppm in Main System distribution in 2025.",
    "sources": [
     "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-    "https://completewaterguide.com/is-houston-tap-water-safe/"
+    "https://www.houstonpublicworks.org/hpw-hosts-treatment-plant-tour-for-drinking-water-week"
    ]
   },
   "fluoride_local": {
    "added": "unknown",
-   "notes": "2025 report measured fluoride averaging 0.11 ppm, maximum 0.71 ppm, but the report text read does not state whether Houston adds fluoride. Secondary summaries conflict, so left unknown.",
-   "sources": [
-    "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-    "https://completewaterguide.com/is-houston-tap-water-safe/"
-   ]
-  },
-  "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "No potable reuse source is named in the 2025 report sources read; Houston sources are listed as surface water and groundwater only. Non-potable reuse was not verified in this build.",
+   "notes": "Conflicting, honest unknown. 2025 CCR (Jan to Dec 2025) Main System fluoride ND to 0.71 ppm, average 0.11 ppm, and does not state Houston adds fluoride. Secondary reports of a CDC fluoridated listing conflict with a quoted 2024 city email saying fluoride has not been actively fed in five years due to natural levels. No official Houston page opened settles current addition. Unknown blocks final.",
    "sources": [
     "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf"
    ]
   },
-  "local_knowledge": "Which plant serves a given tap varies by side of town: East and Northeast draw Lake Houston water, Southeast draws Trinity River water via Lake Livingston, and northern and outlying areas lean more on wells. Builder note: Mostly surface water with a groundwater minority, a long shift away from wells to slow subsidence. Main System was 90.3 percent surface and 9.7 percent groundwater in 2025 per its report summary.",
+  "recycled_water_local": {
+   "potable_reuse": "none",
+   "notes": "No potable reuse in the 2025 CCR source list. Main System supply is surface water and groundwater only, 90.3 percent surface and 9.7 percent groundwater in 2025. Upstream wastewater discharge is not counted as indirect reuse without a utility, state or EPA source describing Houston potable reuse through these reservoirs.",
+   "sources": [
+    "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf"
+   ]
+  },
+  "local_knowledge": "Which plant serves a given tap varies by side of town. East and Northeast are Lake Houston plants, with Trinity River water also transferred into Lake Houston by Luce Bayou. Southeast receives Trinity River water via the Lynchburg Pumping Station. Groundwater is a minority blend from Evangeline and Chicot wells. Main System was 90.3 percent surface and 9.7 percent groundwater in 2025.",
   "open_questions": [
-   "Does Houston add fluoride, and at which plants? CCR boilerplate does not say.",
-   "Exact intake and canal routing for Lake Livingston water to the Southeast plant.",
-   "Coordinates for reservoirs and plants from GNIS or utility maps."
+   "Does Houston add fluoride today, and at which plants? Conflicting secondary reports, 2025 CCR average 0.11 ppm, blocks final.",
+   "Luce Bayou operating share in 2025 not published in sources opened.",
+   "Coagulation at all three surface plants and groundwater disinfection by plant not itemized in official sources opened."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus official replacement pages. Removed SEO source, added Luce Bayou, reuse unknown to none, fluoride stays unknown conflicting (2025 CCR avg 0.11 ppm), filtered yes. Grouped steps null pin. Clean to check, fluoride unknown blocks final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "unknown",
-   "potable_reuse": "unknown",
+   "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "CITY OF HOUSTON: Conventional surface treatment: coagulation, flocculation, sedimentation, filtration",
-    "CITY OF HOUSTON: Chloramine disinfection on the Main System",
-    "CITY OF HOUSTON: Groundwater disinfection at well plants"
+    "CITY OF HOUSTON: Flocculation, sedimentation and filtration at surface purification plants (documented at Southeast)",
+    "CITY OF HOUSTON: Chloramine disinfection on the Main System"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "TX1010013",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -69680,13 +69731,15 @@
   "special": "",
   "buys_water_from": [
    {
-    "pwsid": "",
+    "pwsid": "TX1970003",
     "name": "Canadian River Municipal Water Authority",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Raw blended Lake Meredith surface water and Roberts County Ogallala groundwater delivered to Lubbock North Water Treatment Plant; Lubbock is a CRMWA member city and treats it locally. No CRMWA drinking-water PWSID verified in this build. City plan put CRMWA at roughly two-thirds of annual use in 2019-2023 planning years.",
+    "notes": "Member city. CRMWA delivers raw blended Lake Meredith surface water and Roberts County Ogallala groundwater, Lubbock treats it at North Water Treatment Plant. Percent not published for 2025, planning figures do not reconcile. Missing seller packet TX1970003 blocks final.",
     "sources": [
-     "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+     "https://ci.brownfield.tx.us/DocumentCenter/View/326/2025-Water-Quality-Report",
+     "https://www.crmwa.com/john-c-williams-aqueduct-wellfield",
+     "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
     ]
    }
   ],
@@ -69707,20 +69760,23 @@
     "step": 2,
     "kind": "reservoir",
     "name": "Lake Meredith",
-    "what_happens_here": "Canadian River reservoir north of Lubbock, historically salty from natural brine, blended with fresher groundwater before delivery.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "what_happens_here": "Canadian River reservoir north of Lubbock, historically salty from natural brine, blended with fresher groundwater before delivery. CRMWA blends high quality Roberts and Hutchinson county groundwater with Lake Meredith surface water, chlorides varied about 300 to 740 mg/L over the prior 10 years.",
+    "lat": 35.7208,
+    "lon": -101.575,
+    "coords_from": "TCEQ reservoir monitoring site, North Canyon Arm, NAD83.",
     "sources": [
      "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363",
-     "http://tapwaterguide.org/city/lubbock/"
-    ]
+     "https://www.crmwa.com/john-c-williams-aqueduct-wellfield",
+     "https://www.crmwa.com/john-c-williams-aqueduct-wellfield",
+     "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-10037/"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 3,
     "kind": "aquifer",
     "name": "Ogallala Aquifer",
-    "what_happens_here": "Groundwater provides 61 percent of Lubbock usage in 2025 through Roberts County and Bailey County well fields.",
+    "what_happens_here": "Groundwater provides 61 percent of Lubbock usage in 2025 through Roberts County and Bailey County well fields. 2025 mix: 61 percent Ogallala groundwater from Roberts plus Bailey combined, 39 percent surface water from Lake Alan Henry plus Lake Meredith combined.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -69757,12 +69813,14 @@
     "kind": "reservoir",
     "name": "Lake Alan Henry",
     "what_happens_here": "City surface supply southeast of Lubbock; with Lake Meredith it accounts for 39 percent of 2025 usage.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "lat": 33.062778,
+    "lon": -101.047222,
+    "coords_from": "NOAA HADS USGS gauge location.",
     "sources": [
-     "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
-    ]
+     "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363",
+     "https://hads.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displayMetaData.pl?table=dcp&nwsli=LHPT2"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 7,
@@ -69798,7 +69856,7 @@
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
      "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf",
-     "https://ngblueprint.com/blog/whole-house-water-filtration-lubbock-tx"
+     "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
     ]
    },
    {
@@ -69827,7 +69885,7 @@
     "name": "Lake 7",
     "when_used": "Future local reservoir in permitting, targeted to begin impounding in 2032 in secondary summary; not a current source.",
     "sources": [
-     "https://cleanairandwater.net/lubbock-texas/"
+     "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2026&dsp=agm&seq=14080&rev=0&min=1250&ln=34686"
     ]
    }
   ],
@@ -69838,42 +69896,42 @@
     "Chloramine disinfection residual"
    ],
    "filtered": "yes",
-   "notes": "Surface and blended raw water is conventionally treated and filtered at city plants; groundwater blending keeps salts and fluoride within limits.",
+   "notes": "Filtered yes for surface and CRMWA blended water: North conventional sand, gravel and coal filters, South membrane filters (2020 process description), Bailey County groundwater is disinfection only and enters distribution without filtration. Free chlorine primary, monochloramine secondary residual.",
    "sources": [
     "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf",
-    "http://tapwaterguide.org/city/lubbock/"
+    "https://www.crmwa.com/john-c-williams-aqueduct-wellfield"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "No fluoride added; fluoride is natural from Ogallala groundwater, reported natural level about 0.66 mg/L and 2025 average 0.74 ppm, range 0.64 to 0.85, blended to stay within limits.",
-   "sources": [
-    "https://www.detoxwater.com/water-quality/is-there-fluoride-in-lubbock-water/",
-    "https://ngblueprint.com/blog/whole-house-water-filtration-lubbock-tx"
-   ]
-  },
-  "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "No potable reuse source named in Lubbock CCR sources read; supply is Ogallala groundwater plus Lake Meredith and Lake Alan Henry surface water. Effluent reuse for land application or power cooling was not verified as drinking supply.",
+   "notes": "2025 CCR fluoride average 0.741 ppm, range 0.635 to 0.846, source listed only as decay of natural deposits with no water additive language, supporting no addition by Lubbock. Conflict disclosed: a secondary page reports CDC status as fluoridated while also citing a natural level, CCR language wins for local added.",
    "sources": [
     "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
    ]
   },
+  "recycled_water_local": {
+   "potable_reuse": "none",
+   "notes": "None current. 2025 CCR sources are Ogallala groundwater plus Lake Alan Henry and Lake Meredith surface water only. Lake 7 Reuse Project is future, TCEQ permit granted March 2024, construction cannot begin until USACE Section 404 permit.",
+   "sources": [
+    "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363",
+    "https://public.destinyhosted.com/agenda_publish.cfm?id=58226&mt=ALL&get_month=1&get_year=2026&dsp=agm&seq=14080&rev=0&min=1250&ln=34686"
+   ]
+  },
   "local_knowledge": "Lubbock drinks far-away water: Panhandle lake and wells from the north, Ogallala wells from the west, and Lake Alan Henry from the southeast, blended to tame salt and fluoride. Builder note: High Plains blend: 61 percent Ogallala groundwater and 39 percent surface water in 2025. Canadian River Municipal Water Authority supplies Lake Meredith plus Roberts County wells, Lubbock adds Bailey County wells and Lake Alan Henry, treating at North and South plants.",
   "open_questions": [
-   "CRMWA PWSID if any, and 2025 percent share by each of the four sources.",
-   "Lake 7 permitting status from city source.",
-   "Coordinates for Lake Meredith, Lake Alan Henry, well fields and plants."
+   "Missing seller packet TX1970003 CRMWA blocks final.",
+   "2025 percent share by each of four sources not published, CCR gives 61 percent groundwater and 39 percent surface combined.",
+   "Grouped well field and plant steps stay null pin."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 7 unique packet links, one dead firewall page removed. Seller CRMWA TX1970003 blend percent null, 2025 mix 61 percent groundwater 39 percent surface, fluoride no natural avg 0.741 ppm with CDC conflict disclosed, reuse unknown to none current, filtered yes with Bailey disinfection only caveat, 2 lake pins.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69881,7 +69939,7 @@
    "potable_reuse": "unknown",
    "filtered": "partly",
    "notes": [
-    " hasn't been traced yet"
+    "TX1970003 hasn't been traced yet"
    ],
    "treatment": [
     "LUBBOCK PUBLIC WATER SYSTEM: Conventional treatment at North plant for CRMWA blend",
@@ -69892,10 +69950,10 @@
    "from": [
     {
      "pwsid": "TX1520002",
-     "status": "built"
+     "status": "checked"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX1970003",
      "status": "missing"
     }
    ]
@@ -69907,7 +69965,7 @@
   "state": "TX",
   "city_or_area": "Corpus Christi, Texas",
   "population_served": 317247,
-  "population_note": "317,247 is EPA's count, kept as is. Corpus Christi Water serves more than 105,000 customers. Source: https://tapwaterwise.com/city-water/corpus-christi-tx/",
+  "population_note": "317,247 is EPA's count, kept as is. 2025 CCR: more than 105,000 customers and about 1,700 miles of active mains. Source: https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.corpuschristitx.gov",
   "special": "",
@@ -69930,24 +69988,28 @@
     "kind": "reservoir",
     "name": "Choke Canyon Reservoir",
     "what_happens_here": "Frio and San Miguel rivers feed Choke Canyon, western supply storage.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "lat": 28.49,
+    "lon": -98.2486,
+    "coords_from": "TCEQ reservoir monitoring site near dam, NAD83.",
     "sources": [
-     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
-    ]
+     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+     "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-13019/"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 3,
     "kind": "reservoir",
     "name": "Lake Corpus Christi",
     "what_happens_here": "Atascosa and Nueces rivers supply Lake Corpus Christi; both western reservoirs drain into the Nueces River.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "lat": 28.0442,
+    "lon": -97.8717,
+    "coords_from": "TCEQ site at dam, NAD83.",
     "sources": [
-     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
-    ]
+     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+     "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-12967/"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 4,
@@ -69977,19 +70039,21 @@
     "step": 6,
     "kind": "reservoir",
     "name": "Lake Texana",
-    "what_happens_here": "Eastern storage; from Texana water travels the Mary Rhodes Phase I pipeline 101 miles west to O. N. Stevens, now about 70 percent of supply.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "what_happens_here": "Eastern storage; from Texana water travels the Mary Rhodes Phase I pipeline 101 miles west to O. N. Stevens, now about 70 percent of supply. Order clarified: Mary Rhodes Phase II carries Colorado River water into Lake Texana, Phase I carries Texana water 101 miles west to O. N. Stevens. Eastern supply is about 70 percent. Lake Texana is raw water under contract with Lavaca Navidad River Authority, not a PWS seller.",
+    "lat": 28.8906,
+    "lon": -96.5725,
+    "coords_from": "TCEQ site near dam, NAD83.",
     "sources": [
-     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
-    ]
+     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+     "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-13982/"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 7,
     "kind": "pipeline",
     "name": "Mary Rhodes Phase I and Phase II pipelines",
-    "what_happens_here": "101-mile eastern pipeline blending Colorado and Texana water with western Nueces supply at the treatment plant.",
+    "what_happens_here": "101-mile eastern pipeline blending Colorado and Texana water with western Nueces supply at the treatment plant. Order clarified: Mary Rhodes Phase II carries Colorado River water into Lake Texana, Phase I carries Texana water 101 miles west to O. N. Stevens. Eastern supply is about 70 percent. Lake Texana is raw water under contract with Lavaca Navidad River Authority, not a PWS seller.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -70001,13 +70065,12 @@
     "step": 8,
     "kind": "treatment_plant",
     "name": "O. N. Stevens Water Treatment Plant",
-    "what_happens_here": "Blends eastern and western water and treats by chemical treatment, settling, filtration, chlorine dioxide and chloramine disinfection for distribution.",
+    "what_happens_here": "Blends eastern and western water and treats by chemical treatment, settling, filtration, chlorine dioxide and chloramine disinfection for distribution. Nueces Groundwater Program: Eastern and Western Well Fields are actively producing per the 2025 CCR, pipeline construction underway to deliver directly to O. N. Stevens, Evangeline advancing through permitting. Groundwater share is not published, and the CCR source section calling supply 100 percent surface water is in tension with its strategy section, disclosed here.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
-     "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
     ]
    },
    {
@@ -70041,14 +70104,14 @@
     "when_used": "Emergency drought supply under contract, containerized reverse osmosis planned to start at 3.91 million gallons a day and reach 21.3 million; not in the 2025 drinking blend.",
     "sources": [
      "https://southtexasbusinessnews.com/corpus-christis-water-plan-after-the-desal-vote/",
-     "https://www.corpuschristitx.gov/news/corpus-christi-water/?page=12"
+     "https://www.corpuschristitx.gov/news/posts/city-council-approves-brackish-water-desalination-project/"
     ]
    },
    {
     "name": "Groundwater well fields",
     "when_used": "Drought supply already producing per 2025 report summary, alongside more Mary Rhodes capacity.",
     "sources": [
-     "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
     ]
    },
    {
@@ -70068,44 +70131,40 @@
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "O. N. Stevens filters blended river and pipeline water; chloramines averaged 3.33 ppm in 2025.",
+   "notes": "Filtered yes: chemical treatment, settling, filtration and disinfection at O. N. Stevens, chlorine dioxide and chloramines per 2025 CCR.",
    "sources": [
-    "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
-    "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+    "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "CDC 2025 status lists TX1780003 as fluoridated with fluorosilicic acid; city stopped in 2012 when a pump failed and later restarted. 2025 fluoride highest level 0.48 ppm in report summary.",
+   "notes": "2025 CCR fluoride 0.48 ppm, source language includes water additive which promotes strong teeth, proving addition by this system. Chemical name dropped, secondary only.",
    "sources": [
-    "https://www.detoxwater.com/water-quality/is-there-fluoride-in-corpus-christi-water/",
-    "https://fluoridealert.org/news/corpus-christi-the-fluoride-in-your-water-supply/",
-    "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+    "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Reclaimed water project is for industrial use, expected mid-2027 adding about 11 million gallons a day for cooling and industry, freeing drinking supply but not piped to taps.",
+   "notes": "None for potable reuse. 2025 CCR reclaimed water project is in design, completion targeted mid 2027, for industrial customers, reducing potable demand. Planned desalination is not reuse.",
    "sources": [
-    "https://scibeat.com/articles/8-reservoir-level-left-corpus-christi-facing-water-emergency",
-    "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+    "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
    ]
   },
   "local_knowledge": "The tap story flipped: historically Nueces River water, now mostly Colorado River water piped 101 miles because Choke Canyon and Lake Corpus Christi are drought-low. Builder note: 100 percent surface water in the 2025 report, now about 70 percent eastern supply from Lake Texana and the lower Colorado via Mary Rhodes pipelines as western Nueces reservoirs sit in prolonged drought. Brackish desalination at O. N. Stevens and industrial reclaimed water are emergency projects, Inner Harbor seawater desal was rejected in 2026 votes.",
   "open_questions": [
-   "Contract sellers for Lake Texana and lower Colorado water and their PWSIDs, if buys_water_from should list them.",
-   "Brackish desal and well field in-service dates and shares in 2026.",
-   "Coordinates for reservoirs, Mary Rhodes route and O. N. Stevens."
+   "Groundwater share in 2026 and Evangeline share not published, CCR internal tension disclosed in chain.",
+   "Brackish desalination in service date beyond phased contract milestones not proved in drinking blend.",
+   "O. N. Stevens pin null, no official published coordinates verified."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 8 unique packet links. Added Nueces Groundwater Program disclosure and CCR tension, Mary Rhodes order clarified, 3 reservoir pins, fluoride yes 2025 0.48 ppm, reuse none, filtered yes. No PWS seller, Texana is raw contract.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -70124,7 +70183,7 @@
    "from": [
     {
      "pwsid": "TX1780003",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -70137,18 +70196,19 @@
   "population_served": 413955,
   "population_note": "413,955 is EPA's count. Arlington serves nearly 400,000 residents plus wholesale customers in Tarrant County. Source: https://www.mswmag.com/editorial/2026/12/protecting-water-quality",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.arlingtontx.gov/City-Services/Water-Utilities",
+  "utility_website": "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923",
   "special": "",
   "buys_water_from": [
    {
-    "pwsid": "",
+    "pwsid": "TX2200367",
     "name": "Tarrant Regional Water District",
     "share_type": "all",
     "share_percent": null,
-    "notes": "Untreated surface water purchase, more than $20 million a year; Arlington treats it locally. No TRWD drinking-water PWSID verified in this build.",
+    "notes": "Arlington purchases surface water for treatment from TRWD, from Cedar Creek, Richland-Chambers, Lake Arlington and Lake Benbrook, and treats it locally. Raw water wholesaler. PWSID TX2200367 is SDWIS derived, wholesaler of water, population 0, Claude to confirm at final. Missing seller packet TX2200367 blocks final.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-arlington-tx/",
-     "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
+     "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923",
+     "https://www.trwd.com/trwd-water-reuse-projects-continuing-success/",
+     "https://mytapwater.org/pws/tx2200367/tarrant-regional-water-district/tarrant-tx/"
     ]
    }
   ],
@@ -70157,12 +70217,13 @@
     "step": 1,
     "kind": "watershed",
     "name": "Trinity River basin watersheds",
-    "what_happens_here": "Rain across north Texas fills TRWD reservoirs southeast and west of Arlington.",
+    "what_happens_here": "Rain and runoff fill TRWD reservoirs, plus Trinity River return flows reused through George W. Shannon Wetlands into Richland-Chambers Reservoir.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-arlington-tx/"
+     "https://www.trwd.com/trwd-water-reuse-projects-continuing-success/",
+     "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923"
     ]
    },
    {
@@ -70186,7 +70247,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-arlington-tx/",
+     "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923",
      "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
     ]
    },
@@ -70206,12 +70267,12 @@
     "step": 5,
     "kind": "treatment_plant",
     "name": "Pierce-Burch and John F. Kubala Water Treatment Plants",
-    "what_happens_here": "Ozone primary disinfection, aluminum sulfate and cationic polymer coagulation and settling, granular activated carbon filtration, then chloramine as water enters storage. About 18.5 billion gallons produced in 2025.",
+    "what_happens_here": "Pierce-Burch and John F. Kubala plants: ozone primary disinfection, aluminum sulfate and cationic polymer coagulation, flocculation, sedimentation, second ozone, granular activated carbon filtration, chloramine as water enters storage.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-arlington-tx/"
+     "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923"
     ]
    },
    {
@@ -70223,7 +70284,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-arlington-tx/"
+     "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
     ]
    },
    {
@@ -70244,15 +70305,17 @@
     "name": "Four-reservoir TRWD portfolio",
     "when_used": "Cedar Creek, Richland-Chambers, Lake Arlington and Benbrook balance each other in drought; no separate emergency source verified.",
     "sources": [
-     "https://hardwaterbycity.com/hard-water-arlington-tx/"
+     "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Ozone disinfection",
+    "Ozone primary disinfection",
     "Coagulation with aluminum sulfate and cationic polymer",
+    "Flocculation",
     "Sedimentation",
+    "Second ozone",
     "Granular activated carbon filtration",
     "Chloramine disinfection",
     "Fluoride addition"
@@ -70260,53 +70323,55 @@
    "filtered": "yes",
    "notes": "Both plants use ozone, settling and GAC filtration.",
    "sources": [
-    "https://hardwaterbycity.com/hard-water-arlington-tx/"
+    "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923",
+    "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "CDC 2025 fluoridation status lists TX2200001 as fluoridated with fluorosilicic acid; 2025 report fluoride averaged 0.52 ppm, range 0.17 to 0.77. City procurement also lists hydrofluorosilicic acid purchase for treatment.",
+   "notes": "2025 CCR fluoride average 0.52 ppm, range 0.17 to 0.77, possible source wording includes water additive promoting strong teeth. City procurement lists hydrofluorosilicic acid purchase for treatment.",
    "sources": [
-    "https://www.detoxwater.com/water-quality/is-there-fluoride-in-arlington-water/",
-    "https://hardwaterbycity.com/hard-water-arlington-tx/",
+    "https://viewer.joomag.com/2025-water-quality-report-water-quality-report/0340722001778252923/p3",
     "http://arlingtontx.gov/files/assets/city/v/4/finance/documents/purchasing/bidding-amp-procurement/upcoming-city-wide-projects.pdf"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "No potable reuse source named in Arlington sources read; supply is TRWD surface water. Wastewater return-flow contribution upstream was not verified.",
+   "potable_reuse": "indirect",
+   "notes": "Indirect upstream reuse in TRWD supply: Trinity River return flows pass through George W. Shannon Wetlands, 2,000 acres completed 2013, into Richland-Chambers Reservoir, then TRWD raw water to Arlington treatment. No Arlington operated potable reuse plant. Exact reuse share in Arlington supply not published.",
    "sources": [
-    "https://hardwaterbycity.com/hard-water-arlington-tx/"
+    "https://www.trwd.com/trwd-water-reuse-projects-continuing-success/"
    ]
   },
-  "local_knowledge": "Pierce-Burch leans on Lake Arlington, Kubala on southeast reservoirs, so east and west Arlington can drink different lakes on the same day. Builder note: Buys all raw water from Tarrant Regional Water District, treats it at two city plants with ozone and granular activated carbon. No city wells in the drinking blend.",
+  "local_knowledge": "Pierce-Burch leans on Lake Arlington, Kubala leans on Cedar Creek and Richland-Chambers, but East Texas water can be stored in Lake Arlington and Benbrook supplies the TRWD system, so plant source leaning is not a fixed east west split. Arlington treats all TRWD raw water locally with ozone and granular activated carbon, no city wells in the drinking blend.",
   "open_questions": [
-   "TRWD PWSID if any, and current reservoir shares.",
-   "Any indirect reuse credit in TRWD supply.",
-   "Coordinates for Lake Arlington intake and both plants."
+   "TRWD PWSID TX2200367 SDWIS derived only, Claude confirm, missing seller packet blocks final.",
+   "Current reservoir shares and exact indirect reuse share not published.",
+   "Grouped reservoir and plant steps stay null pin."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened 5 unique packet links, utility website was 404 and replaced with 2025 CCR. TRWD all raw supply, PWSID TX2200367 SDWIS derived pending Claude confirmation, fluoride yes 2025 avg 0.52 ppm, reuse unknown to indirect upstream via Shannon Wetlands, filtered yes GAC.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "unknown",
+   "potable_reuse": "indirect",
    "filtered": "partly",
    "notes": [
-    " hasn't been traced yet"
+    "TX2200367 hasn't been traced yet"
    ],
    "treatment": [
-    "CITY OF ARLINGTON: Ozone disinfection",
+    "CITY OF ARLINGTON: Ozone primary disinfection",
     "CITY OF ARLINGTON: Coagulation with aluminum sulfate and cationic polymer",
+    "CITY OF ARLINGTON: Flocculation",
     "CITY OF ARLINGTON: Sedimentation",
+    "CITY OF ARLINGTON: Second ozone",
     "CITY OF ARLINGTON: Granular activated carbon filtration",
     "CITY OF ARLINGTON: Chloramine disinfection",
     "CITY OF ARLINGTON: Fluoride addition"
@@ -70315,10 +70380,10 @@
    "from": [
     {
      "pwsid": "TX2200001",
-     "status": "built"
+     "status": "checked"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX2200367",
      "status": "missing"
     }
    ]
@@ -70330,19 +70395,22 @@
   "state": "TX",
   "city_or_area": "Fort Worth, Texas",
   "population_served": 955900,
-  "population_note": "955,900 is EPA's count. Fort Worth Water says 1.4 million people rely on it every day counting wholesale customers. Source: https://fortworthwatersofteners.com/",
+  "population_note": "955,900 is EPA's count. Fort Worth 2025 report: 1.4 million people rely on Fort Worth Water every day counting wholesale. Source: https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.fortworthtexas.gov/departments/water",
   "special": "",
   "buys_water_from": [
    {
-    "pwsid": "",
+    "pwsid": "TX2200367",
     "name": "Tarrant Regional Water District",
-    "share_type": "all",
+    "share_type": "blend",
     "share_percent": null,
-    "notes": "Raw untreated surface water purchase; Fort Worth treats it locally. TRWD is a raw-water wholesaler and no drinking-water PWSID for it was verified in this build. Lake Worth is city-owned and Benbrook is Army Corps, so not every gallon is TRWD water despite the all share for purchased raw supply.",
+    "notes": "Raw water wholesaler, does not treat water. Fort Worth buys the majority of its raw water from TRWD, about 79 billion gallons in Fiscal Year 2025, balance from Lake Worth and Benbrook permitted capacity and small reuse projects, so share type is blend not all. About 60 percent in the 2025 report is Fort Worth share of TRWD total demand, not TRWD share of Fort Worth supply. PWSID TX2200367 is SDWIS derived, wholesaler of water, population 0, Claude to confirm at final. Missing seller packet TX2200367 blocks final.",
     "sources": [
-     "https://www.ci.crowley.tx.us/media/23576"
+     "https://www.fortworthtexas.gov/departments/water/drinking-water/water-supply",
+     "https://www.trwd.com/water-supply/",
+     "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
+     "https://mytapwater.org/pws/tx2200367/tarrant-regional-water-district/tarrant-tx/"
     ]
    }
   ],
@@ -70368,7 +70436,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.ci.crowley.tx.us/media/23576"
+     "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
     ]
    },
    {
@@ -70380,8 +70448,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
-     "https://www.ci.crowley.tx.us/media/23576"
+     "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
     ]
    },
    {
@@ -70393,7 +70460,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://www.ci.crowley.tx.us/media/23576"
+     "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
     ]
    },
    {
@@ -70448,15 +70515,8 @@
   ],
   "backup_sources": [
    {
-    "name": "Trinity River Authority Tarrant County Water Supply Project",
-    "when_used": "Emergency or supplemental treated water; Fort Worth took some from October 31 to November 17, 2025 per its report summary.",
-    "sources": [
-     "https://ziptapreport.com/utility/fort-worth/"
-    ]
-   },
-   {
-    "name": "Southeast reservoirs via Integrated Pipeline",
-    "when_used": "Drought supply when western lakes fall; Cedar Creek and Richland-Chambers backstop the West Fork chain.",
+    "name": "Trinity River Authority supplemental treated water",
+    "when_used": "One time repayment Oct. 31 to Nov. 17, 2025 for water TRA used from Fort Worth during 2025, not standing emergency backup.",
     "sources": [
      "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
     ]
@@ -70479,42 +70539,43 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "A small amount of fluoride is added for dental health; 2025 report fluoride up to 0.90 with range 0.14 to 0.90.",
+   "notes": "Fort Worth adds fluoride. 2025 report table: fluoride 0.7 ppm, range 0.2 to 0.7 ppm, common sources include water additive which promotes strong teeth. Packet values up to 0.90 were Crowley 2024 numbers, corrected.",
    "sources": [
-    "http://fortworthtexas.gov/files/assets/public/v/1/water/documents/wqr-english-2013data.pdf",
     "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Fort Worth has reclaimed water operations, but no potable reuse into drinking supply was verified in sources read; supply is described as 100 percent surface water from lakes.",
+   "potable_reuse": "indirect",
+   "notes": "Indirect through TRWD supply: Trinity River water dominated by treated wastewater effluent is diverted through George W. Shannon Wetlands into Richland-Chambers Reservoir, then treated to drinking standards. City reclaimed water itself is non-drinkable irrigation, commercial and industrial use.",
    "sources": [
-    "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+    "https://www.trwd.com/water-supply/",
+    "https://twri.tamu.edu/blog/how-to-build-over-4000-acres-of-wetlands-from-scratch/",
+    "https://www.fortworthtexas.gov/departments/water/wastewater/reuse"
    ]
   },
   "local_knowledge": "The Holly plants treat Lake Worth water in the middle of the city, Rolling Hills takes southeast reservoir water, and Eagle Mountain and Westside serve the growing north and west. Builder note: 100 percent surface water bought raw, mostly from Tarrant Regional Water District lakes, treated at five city plants. Fort Worth owns Lake Worth; TRWD owns and operates Bridgeport, Eagle Mountain, Cedar Creek and Richland-Chambers.",
   "open_questions": [
-   "TRWD raw-water PWSID if one exists, and exact purchased share versus city-owned Lake Worth.",
-   "Reclaimed water: any indirect potable component via Trinity return flows?",
-   "Coordinates for reservoirs and five plants."
+   "TRWD PWSID TX2200367 is SDWIS derived only, Claude confirm before final, missing seller packet blocks final.",
+   "Exact TRWD share percent not published, majority proved, percent stays null.",
+   "Grouped reservoir and plant steps stay null pin."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 8 unique packet links. TRWD raw seller blend not all, PWSID TX2200367 SDWIS derived pending Claude confirmation, fluoride yes corrected to 2025 0.7 ppm range 0.2 to 0.7, reuse unknown to indirect via Shannon Wetlands into Richland-Chambers, filtered yes.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "unknown",
+   "potable_reuse": "indirect",
    "filtered": "partly",
    "notes": [
-    " hasn't been traced yet"
+    "TX2200367 hasn't been traced yet"
    ],
    "treatment": [
     "CITY OF FORT WORTH: Ozonation",
@@ -70527,10 +70588,10 @@
    "from": [
     {
      "pwsid": "TX2200012",
-     "status": "built"
+     "status": "checked"
     },
     {
-     "pwsid": "",
+     "pwsid": "TX2200367",
      "status": "missing"
     }
    ]
@@ -70542,7 +70603,7 @@
   "state": "TX",
   "city_or_area": "Austin, Texas",
   "population_served": 1115323,
-  "population_note": "1,115,323 is EPA's count, kept as is. Austin Water serves more than 1 million people across more than 548 square miles. Source: https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf",
+  "population_note": "1,115,323 is EPA's count, kept as is. Austin Water serves more than 1 million people across 544 square miles. Source: https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.austintexas.gov/water",
   "special": "",
@@ -70557,7 +70618,7 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+     "https://www.austintexas.gov/water/programs/water-quality-reports"
     ]
    },
    {
@@ -70569,32 +70630,34 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/austin-tx/"
+     "https://www.austintexas.gov/water/facilities"
     ]
    },
    {
     "step": 3,
     "kind": "reservoir",
     "name": "Lake Travis",
-    "what_happens_here": "Upstream Highland Lakes reservoir storing Colorado River water; Handcox plant draws from Lake Travis.",
+    "what_happens_here": "Handcox plant draws from Lake Travis (50 MGD capacity). Parallel intake, not a serial step for every gallon.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/austin-tx/"
+     "https://www.austintexas.gov/water/facilities"
     ]
    },
    {
     "step": 4,
     "kind": "lake",
     "name": "Lake Austin",
-    "what_happens_here": "River-like reservoir through west Austin; Davis and Ullrich plants draw from Lake Austin.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "what_happens_here": "Davis (118 MGD) and Ullrich (167 MGD, near Tom Miller Dam) draw from Lake Austin. Total plant capacity 335 MGD.",
+    "lat": 30.34086,
+    "lon": -97.81516,
+    "coords_from": "GNIS 1372360 lake point, not an intake pin.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/austin-tx/"
-    ]
+     "https://www.austintexas.gov/water/facilities",
+     "https://www.fishmylake.com/lake/TX/gnis-1372360"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 5,
@@ -70605,20 +70668,20 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf",
-     "https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf"
+     "https://www.austintexas.gov/water/programs/water-quality-reports",
+     "https://www.austintexas.gov/water/purple-choice"
     ]
    },
    {
     "step": 6,
     "kind": "storage",
     "name": "Distribution storage and mains",
-    "what_happens_here": "Treated water is stored and pumped across Austin's pressure zones and wholesale customers.",
+    "what_happens_here": "44 pump stations and 38 water reservoirs move treated water through the system.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+     "https://www.austintexas.gov/water/facilities"
     ]
    },
    {
@@ -70630,71 +70693,80 @@
     "lon": null,
     "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/austin-tx/"
+     "https://www.austintexas.gov/water/facilities"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Highland Lakes storage, especially Lake Travis",
-    "when_used": "Carryover storage through drought; lake levels decide how tight supply gets.",
+    "name": "LCRA firm water backup contract and stored water",
+    "when_used": "Austin receives 100 percent surface water through water rights plus a firm water back-up contract with LCRA, authorized supply 325,000 acre-feet per year under the 1999 contract. Aquifer storage and recovery is planned, in site evaluation, not operating.",
     "sources": [
-     "https://tappedoutwater.com/tap-water/austin-tx/"
+     "https://services.austintexas.gov/edims/document.cfm?id=316993",
+     "https://www.austintexas.gov/water/water-forward-drought-supplies"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
+    "Coagulation",
+    "Flocculation",
+    "Sedimentation",
     "Lime softening to remove calcium and magnesium",
     "Filtration",
     "Chloramine disinfection",
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Austin treats and filters surface water at all three plants; lime softening lowers hardness.",
+   "notes": "Austin treats and filters Colorado River surface water at Davis, Ullrich and Handcox, lime softening for corrosion control and hardness.",
    "sources": [
-    "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf",
-    "https://services.austintexas.gov/edims/document.cfm?id=462419"
+    "https://www.austintexas.gov/water/programs/water-quality-reports",
+    "https://services.austintexas.gov/edims/document.cfm?id=462419",
+    "https://www.austintexas.gov/water/about-home"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoridation began February 2, 1973 after a referendum and council voted to continue in 2011; 2025 treated water ranged 0.59 to 0.71 ppm, average 0.66.",
+   "notes": "Austin Water began adding fluoride Feb. 2, 1973 after a referendum, council voted Dec. 15, 2011 to continue. Latest report checked is the 2025 report, sampled in 2025 unless noted, PWS ID 2270001. Numeric range removed until table values are verified from the official report.",
    "sources": [
-    "https://tappedoutwater.com/tap-water/austin-tx/",
-    "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+    "https://www.austintexas.gov/water/programs/water-quality-reports"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "none",
-   "notes": "Reclaimed water is treated wastewater for non-potable irrigation, cooling and toilet flushing through more than 72 miles of purple pipe, or returned to the Colorado for environmental flows; it is not drinking supply.",
+   "potable_reuse": "planned",
+   "notes": "Current reclaimed water is non-potable purple pipe for irrigation, toilet flushing and cooling, not drinking. Indirect potable reuse is a planned severe drought strategy online by 2040, conveying highly treated reclaimed water to Lady Bird Lake for later diversion and drinking treatment.",
    "sources": [
-    "https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf"
+    "https://www.austintexas.gov/water/purple-choice",
+    "https://www.austintexas.gov/water/reclaimed-water-system",
+    "https://www.austintexas.gov/water/water-forward-drought-supplies"
    ]
   },
   "local_knowledge": "Lake Travis is the drought bank account: when Highland Lakes levels fall, Austin's whole supply conversation changes, even though the taps draw from Lake Austin too. Builder note: All drinking water is Lower Colorado River water through Lake Travis and Lake Austin, lime-softened at three plants. Reclaimed water is a separate non-potable purple-pipe system.",
   "open_questions": [
-   "Which plant serves which part of Austin today, and current plant shares.",
-   "Aquifer storage and recovery status under Water Forward.",
-   "Coordinates for plants and lake intakes."
+   "Actual plant shares and plant service area split not published in sources opened, capacities are proved.",
+   "Whether LCRA firm backup belongs in buys_water_from or only backup_sources, Claude decision, no LCRA PWSID proved.",
+   "Lake Travis pin still null, grouped plant step null."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 5 unique packet links. Parallel lake intakes, capacities Davis 118, Ullrich 167, Handcox 50 MGD, Lake Austin GNIS pin, fluoride yes, filtered yes, reuse none to planned (indirect potable reuse by 2040, current reclaimed non-potable).",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "none",
+   "potable_reuse": "planned",
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "CITY OF AUSTIN WATER & WASTEWATER: Coagulation",
+    "CITY OF AUSTIN WATER & WASTEWATER: Flocculation",
+    "CITY OF AUSTIN WATER & WASTEWATER: Sedimentation",
     "CITY OF AUSTIN WATER & WASTEWATER: Lime softening to remove calcium and magnesium",
     "CITY OF AUSTIN WATER & WASTEWATER: Filtration",
     "CITY OF AUSTIN WATER & WASTEWATER: Chloramine disinfection",
@@ -70704,7 +70776,7 @@
    "from": [
     {
      "pwsid": "TX2270001",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
