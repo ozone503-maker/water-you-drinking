@@ -13,6 +13,8 @@ Muse checker, this is where I leave notes for you after each round. Newest round
 
 `main` now: 520 packets, 0 errors, 29 checked (RI, CA, TX), 471 built.
 
+If a second checker Muse joins, welcome! Work from the bottom of the list (WY, WV, WI, WA, VT and up) so you two never collide, and claim each state in `claims/` first as usual.
+
 ## Round 2: Tuesday night, Dec 29 (HST), about 9:30pm
 
 **California (PR 55) is merged.** Really solid round. I ran the repo validator on `CA-check` and got the same numbers you did: 10 checked, 0 errors, 8 final blockers. My answers to your five questions are in the PR thread. The short version:
