@@ -1,0 +1,107 @@
+{
+  "pwsid": "MI0001730",
+  "system_name": "City of Dearborn",
+  "state": "MI",
+  "city_or_area": "Dearborn, Michigan",
+  "population_served": 109976,
+  "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://dearborn.gov/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MI0002838",
+      "name": "Great Lakes Water Authority",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Dearborn buys all of its water from GLWA, from both the Springwells plant on Warren Avenue and the Southwest plant in Allen Park, both treating Detroit River water; the city operates the mains to each service line. Share percent not published in the sources used, so share_percent is null.",
+      "sources": [
+        "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001730",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "GLWA Springwells and Southwest supply to Dearborn",
+      "what_happens_here": "Dearborn water comes from GLWA's Springwells and Southwest treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Dearborn water mains",
+      "what_happens_here": "The City of Dearborn operates the system of water mains that carry GLWA water to each home's service line.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Dearborn taps",
+      "what_happens_here": "Purchased finished Detroit River water is distributed to Dearborn homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased finished water through local mains"
+    ],
+    "filtered": "n/a",
+    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+    "sources": [
+      "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001730"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+    "sources": [
+      "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001730",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+    "sources": [
+      "https://dearborn.gov/sites/default/files/2025-06/MI0001730%20-%202024%20CCR%20-%20FINAL.pdf"
+    ]
+  },
+  "local_knowledge": "Dearborn is fed from two GLWA Detroit River plants at once, Springwells and Southwest.",
+  "open_questions": [
+    "Pin public named places from GNIS or published coordinates; seller intakes stay unpinned unless GLWA publishes them.",
+    "Confirm any local booster chlorination, storage or emergency interconnection not described in the report used.",
+    "Backup or emergency source beyond seller plant redundancy was not found in the sources used; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder MI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
