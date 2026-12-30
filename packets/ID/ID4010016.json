@@ -27,7 +27,7 @@
       "step": 2,
       "kind": "reservoir",
       "name": "Lucky Peak, Arrowrock and Anderson Ranch reservoirs",
-      "what_happens_here": "The three upstream reservoirs store snowmelt and release it down the Boise River. Lucky Peak is the lowest of the three, just east of Boise.",
+      "what_happens_here": "The three upstream reservoirs store snowmelt and release it down the Boise River as a system managed for flood control and irrigation storage.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -53,7 +53,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Marden and Columbia Water Treatment Plants",
-      "what_happens_here": "Marden uses direct filtration with dual-media filters and pH adjustment to reduce corrosion. Columbia uses ultrafiltration membranes. Chlorine is added at both plants before distribution.",
+      "what_happens_here": "Marden uses direct filtration with dual-media filters and pH adjustment to reduce corrosion. Columbia uses ultrafiltration. Chlorine is added at both plants before distribution.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -66,26 +66,29 @@
       "step": 5,
       "kind": "well_field",
       "name": "81 wells in Boise and Eagle",
-      "what_happens_here": "About 70 percent of supply is groundwater from 81 wells in Boise and Eagle. Well water gets small amounts of chlorine, and very low doses of polyphosphate at 13 wells to keep water clear. This leg runs in parallel with the river leg.",
+      "what_happens_here": "About 70 percent of supply is groundwater from deep aquifers through 81 wells in Boise and Eagle. Well water gets small amounts of chlorine, and very low doses of polyphosphate at 13 wells to keep water clear. This leg runs in parallel with the river leg.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf",
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-01/2026_student_conservation_video_contest_0.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "service_area",
       "name": "Boise and Eagle area taps",
-      "what_happens_here": "River water and well water are blended through the service territory, so the mix in a given glass depends on which sources feed that pressure zone. Veolia is a private investor-owned utility, not the city, which is unusual for a city this size.",
+      "what_happens_here": "River water and well water are blended throughout the service territory, so no single customer receives water from only one source. Veolia is a private water company, not the city, serving Boise, about two-thirds of Eagle, a small portion of Meridian and parts of unincorporated Ada County.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf",
+        "https://fluoridealert.org/news/is-fluoride-in-your-idaho-water-what-to-know-as-utah-and-rfk-jr-fight-it/",
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-01/2026_student_conservation_video_contest_0.pdf"
       ]
     }
   ],
@@ -94,14 +97,16 @@
     "steps": [
       "Marden: direct filtration, dual-media filters",
       "Marden: pH adjustment for corrosion control",
-      "Columbia: ultrafiltration membranes",
+      "Columbia: ultrafiltration",
       "Chlorine disinfection at both plants and at wells",
-      "Polyphosphate at 13 wells"
+      "Polyphosphate at 13 wells",
+      "Taggart Well Facility filtration treatment system (Boise Bench, completed by 2022)"
     ],
     "filtered": "partly",
-    "notes": "The river share, about 30 percent, is filtered at Marden (direct filtration, dual-media) and Columbia (ultrafiltration membranes). The well share, about 70 percent, is disinfected with chlorine and not filtered, so filtered is partly, not yes for every glass.",
+    "notes": "The river share, about 30 percent, is filtered at Marden (direct filtration, dual-media) and Columbia (ultrafiltration). The 2025 report describes well water generally as chlorine disinfection with polyphosphate at 13 wells and names no filtration for wells as a whole, so filtered is partly, not yes for every glass. One exception is on record: Veolia completed a Taggart Well Facility filtration treatment system for the Boise Bench by 2022, so at least some well water is filtered too.",
     "sources": [
-      "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf",
+      "https://puc.idaho.gov/Fileroom/PublicFiles/WATER/VEO/VEOW2202/CaseFiles/20220930Customer%20Notice%20and%20Press%20Release.pdf"
     ]
   },
   "fluoride_local": {
@@ -119,20 +124,19 @@
       "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
     ]
   },
-  "local_knowledge": "Two glasses in one city: roughly 70 percent deep well water, 30 percent snowmelt river water filtered at two plants, blended by pressure zone. Hardness swings widely by zone because the two sources differ.",
+  "local_knowledge": "Two glasses in one city: roughly 70 percent deep aquifer well water, 30 percent snowmelt river water filtered at two plants, blended throughout the territory so no tap gets a single source. Hardness in the 2025 report runs 13 to 219 ppm across sources, so it swings widely by where you live.",
   "open_questions": [
-    "BLOCKER: open the 2025 Consumer Confidence Report PDF, the Corps snowpack page and confirm every chain and treatment figure directly; those fetches were rate-limited (HTTP 429) in this checker session, so the every-link gate is not met and this packet stays built.",
-    "Checker: confirm whether any emergency interconnect or small purchased-water arrangement exists and whether it is normal supply; none is listed in buys_water_from without a normal-supply source.",
-    "Checker: confirm current service territory towns and pressure-zone blending description from Veolia directly."
+    "Final: an intertie with the City of Eagle system at Old Horseshoe Bend Road and Greenbrook Street was isolated with closed valves in the December 2023 Idaho PUC filing, and no normal-supply purchased water was found in the 2025 report or the Veolia and PUC sources opened, so buys_water_from stays empty. Claude to decide at final whether an emergency seller entry is wanted for that isolated intertie.",
+    "Final: the 2025 report does not state how many wells beyond the Taggart Well Facility have filtration; filtered stays partly either way because the report names no filtration for wells as a whole."
   ],
   "review": {
     "built_by": "Muse builder ID",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "Checker 2026-12-30, left built. Blocker: the 2025 Consumer Confidence Report PDF, the Corps of Engineers snowpack page and the Veolia homepage fetches were rate-limited (HTTP 429) in this checker session and were not repeated, so not every packet link was opened and the checked gate is not met. Facts were corroborated in the search-indexed 2025 report text and in opened state reporting quoting Veolia and Idaho DEQ, and the opened Veolia Idaho water quality reports page and EPA system record, but that does not replace opening the report. Fixes dated 2026-12-30: filtered corrected yes to partly (about 70 percent well water is chlorinated, not filtered), city_or_area expanded to Boise, about two-thirds of Eagle, a small portion of Meridian and unincorporated Ada County, EPA surface-water label explained against the 70/30 mix, reuse classified none under the Dec 30 de facto decision, fluoride no with the spokesperson sentence added as a source. Next checker: open the 2025 report and Corps page, confirm 81 wells, plant treatment, polyphosphate at 13 wells and blending, then sign checked.",
+    "checked_by": "Muse checker ID 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, left built. Blocker: the 2025 Consumer Confidence Report PDF, the Corps of Engineers snowpack page and the Veolia homepage fetches were rate-limited (HTTP 429) in this checker session and were not repeated, so not every packet link was opened and the checked gate is not met. Facts were corroborated in the search-indexed 2025 report text and in opened state reporting quoting Veolia and Idaho DEQ, and the opened Veolia Idaho water quality reports page and EPA system record, but that does not replace opening the report. Fixes dated 2026-12-30: filtered corrected yes to partly (about 70 percent well water is chlorinated, not filtered), city_or_area expanded to Boise, about two-thirds of Eagle, a small portion of Meridian and unincorporated Ada County, EPA surface-water label explained against the 70/30 mix, reuse classified none under the Dec 30 de facto decision, fluoride no with the spokesperson sentence added as a source. Next checker: open the 2025 report and Corps page, confirm 81 wells, plant treatment, polyphosphate at 13 wells and blending, then sign checked. Retry checker 2026-12-30: gate now met. Opened every packet link with no rate limit this time: the 2025 Consumer Confidence Report PDF (PWS ID4010016, issued spring 2026), the Corps snowpack page, the Veolia Idaho water quality reports page and the state fluoride reporting. The 2025 report confirms 70 percent from 81 wells in Boise and Eagle, 30 percent Boise River treated at Marden (direct filtration, dual-media, pH adjustment) and Columbia (ultrafiltration), chlorine at both plants and at wells, polyphosphate at 13 wells, blending throughout the territory with no customer on a single source, and Veolia does not add fluoride (natural average 0.4 ppm, one 2025 source sample at 3 ppm above the secondary standard, not a violation). Fluoride no and reuse none stand, reuse under the Dec 30 de facto decision. Filtered partly stands, with a correction: a Taggart Well Facility filtration system for the Boise Bench was completed by 2022 per Veolia's Idaho PUC filing, added to treatment steps and sources, so the notes no longer say well water is simply not filtered. Territory and private-company wording verified against the Veolia spokesperson quote and Veolia's own 2026 Idaho page (more than 260,000 residents, Boise, Eagle, small portion of Meridian and unincorporated Ada County, deep aquifers, 81 wells); Idaho DEQ source water assessment page opened confirming system identity. Sellers: no normal-supply purchase found; the City of Eagle intertie was isolated with closed valves in the Dec 2023 PUC filing, classified in open_questions for Claude at final. Remaining final items are those two open questions only; no unknown fluoride, reuse or filtered answers, no estimated coordinates, no missing seller packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
