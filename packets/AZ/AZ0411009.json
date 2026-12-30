@@ -1,0 +1,131 @@
+{
+  "pwsid": "AZ0411009",
+  "system_name": "Arizona Water Company Pinal Valley",
+  "state": "AZ",
+  "city_or_area": "Casa Grande and Coolidge areas, Pinal Valley",
+  "population_served": 134432,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.azwater.com/files/water-quality/CCR_PINAL_VALLEY_2025_FINAL.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Pinal Valley groundwater aquifer",
+      "what_happens_here": "Arizona Water Company provides groundwater to Pinal Valley customers from wells throughout the Casa Grande and Coolidge areas. EPA source type is groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.azwater.com/files/water-quality/CCR_PINAL_VALLEY_2025_FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Pinal Valley wells",
+      "what_happens_here": "The interconnected Casa Grande and Coolidge systems were merged in 2010 as Pinal Valley. Arizona Corporation Commission staff reported 27 wells in the 2023 annual report summary and 0 gallons purchased from other systems in 2023.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Arsenic, nitrate and wellhead treatment facilities",
+      "what_happens_here": "Commission filings describe arsenic treatment plants and a nitrate treatment plant in earlier system descriptions, and 13 water treatment facilities in a 2023 filing summary. Checker must confirm current treatment by well.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://docket.images.azcc.gov/0000177398.pdf?i=1793495080475",
+        "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Storage tanks and pumping facilities",
+      "what_happens_here": "Commission summaries report 17 storage tanks in 2023 and 20 storage tanks in a 2023 filing summary, with pumping facilities and distribution mains. Count needs checker confirmation.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Casa Grande and Coolidge area taps",
+      "what_happens_here": "Groundwater from Pinal Valley wells is disinfected and distributed to Casa Grande and Coolidge area customers, with wholesale connections to smaller nearby systems not traced in this packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for AZ0411009; no pin",
+      "sources": [
+        "https://www.azwater.com/files/water-quality/CCR_PINAL_VALLEY_2025_FINAL.pdf",
+        "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Interconnected Casa Grande, Coolidge and Stanfield well system",
+      "when_used": "Interconnection and storage tanks provide redundancy when individual wells or treatment facilities are out of service. No purchased water was reported for 2023 in the commission summary found.",
+      "sources": [
+        "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection, with chlorine residual reported monthly in 2025",
+      "Arsenic treatment at some facilities",
+      "Nitrate treatment at a facility described in commission filings"
+    ],
+    "filtered": "unknown",
+    "notes": "Filtered is unknown. Builder found chlorine residual and arsenic and nitrate treatment facilities, but no current utility process description stating whether the system as a whole filters. Tried Pinal Valley CCR and Arizona Corporation Commission filings.",
+    "sources": [
+      "https://www.azwater.com/files/water-quality/CCR_PINAL_VALLEY_2025_FINAL.pdf",
+      "https://docket.images.azcc.gov/0000177398.pdf?i=1793495080475",
+      "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown whether this system adds fluoride. The 2025 CCR reports fluoride 0.92 to 2.47 parts per million and a dental fluorosis notice above 2, which suggests high natural fluoride, but the standard source line also says water additive. Builder tried the CCR, commission filings and Arizona fluoridation lists, which conflict for Casa Grande and Coolidge, so no yes or no is claimed.",
+    "sources": [
+      "https://www.azwater.com/files/water-quality/CCR_PINAL_VALLEY_2025_FINAL.pdf",
+      "https://fluoridealert.org/researchers/states/arizona/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown. Builder found groundwater wells, no purchased water in 2023, and no reclaimed water or recharge source in the CCR or commission filings tried. Checker to confirm from Arizona Water Company and ADEQ records whether any effluent recharge feeds Pinal Valley wells.",
+    "sources": [
+      "https://www.azwater.com/files/water-quality/CCR_PINAL_VALLEY_2025_FINAL.pdf",
+      "https://docket.images.azcc.gov/E000038024.pdf?i=1783795422453"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Pinal Valley is desert groundwater, Casa Grande and Coolidge wells tied together, arsenic and nitrate treatment where needed, and fluoride already high in the ground.",
+  "open_questions": [
+    "Checker: determine fluoride added yes or no from Arizona Water Company directly. This is a final blocker if left unknown.",
+    "Checker: determine recycled water and recharge status from ADEQ and Arizona Water Company. Builder tried CCR and commission filings and found no reclaimed source.",
+    "Checker: confirm current wells, storage tanks, treatment facilities and aquifer or subbasin name from a current utility or ADWR source. Counts in filings differ by year."
+  ],
+  "review": {
+    "built_by": "Muse builder AZ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

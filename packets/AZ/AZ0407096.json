@@ -1,0 +1,157 @@
+{
+  "pwsid": "AZ0407096",
+  "system_name": "City of Peoria",
+  "state": "AZ",
+  "city_or_area": "Peoria",
+  "population_served": 187676,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.peoriaaz.gov/government/departments/water-services/water-supply",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Colorado River",
+      "what_happens_here": "CAP water is Peoria largest source, 58.9 percent of delivered water in the city 2025 supply table and about 57 percent in 2024 reporting found.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Salt River and Verde River",
+      "what_happens_here": "SRP water was 29.5 percent of delivered water in the city 2025 supply table.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Central Arizona Project and Salt River Project canals",
+      "what_happens_here": "CAP and SRP surface water is delivered to Peoria treatment plants, with reclaimed water and groundwater completing the portfolio.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply",
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Greenway, Pyramid Peak and Quintero water treatment plants",
+      "what_happens_here": "Greenway treats SRP water. Pyramid Peak, joint ownership with Glendale, treats CAP water. Quintero treats CAP water. The strategic plan lists three plants treating up to about 40 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "Peoria groundwater and recovery wells",
+      "what_happens_here": "Well pumping was 7.8 percent in the 2025 table. City says well pumping includes CAP, SRP or reclaimed water recharged underground and recovered for potable use, as well as groundwater pumping. Strategic plan describes about 30 wells and a later rate study found 37 wells, so count needs checker confirmation.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply",
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Storage reservoirs and underground storage credits",
+      "what_happens_here": "Peoria has stored CAP and reclaimed water underground, about 243,000 acre feet of credits by end of 2024 in the supply page, plus distribution storage reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply",
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Peoria taps",
+      "what_happens_here": "Peoria taps blend CAP first, SRP second, and recovered well water, with reclaimed water used directly for irrigation and indirectly through underground storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for AZ0407096; no pin",
+      "sources": [
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wells and underground storage credits",
+      "when_used": "Wells provide redundancy to surface supplies and stored CAP and reclaimed credits protect against shortage.",
+      "sources": [
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000",
+        "https://www.peoriaaz.gov/government/departments/water-services/water-supply"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface water treatment at Greenway, Pyramid Peak and Quintero",
+      "Chlorine disinfection, with chlorine residual reported in the 2025 water quality report",
+      "Fluoridation of treatment plant water"
+    ],
+    "filtered": "yes",
+    "notes": "This system treats surface water at three plants. Checker to confirm unit processes plant by plant from city pages.",
+    "sources": [
+      "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000",
+      "https://www.peoriaaz.gov/home/showpublisheddocument/36790/639288829301670000",
+      "https://nowisensors.com/pages/water-hardness-peoria-az"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Treatment plant water is fluoridated and well water is not, per a summary of Peoria city water FAQ and 2025 report. ADHS also listed Peoria among fluoridating Arizona communities. Checker must confirm with a current city source before final.",
+    "sources": [
+      "https://nowisensors.com/pages/water-hardness-peoria-az",
+      "https://directorsblog.health.azdhs.gov/the-scoop-on-fluoride/",
+      "https://www.peoriaaz.gov/home/showpublisheddocument/36790/639288829301670000"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Peoria uses reclaimed water directly for irrigation and indirectly by storing it underground for later recovery with wells. City supply page says recovered well pumping for potable use includes reclaimed water that was recharged, which is indirect potable reuse.",
+    "sources": [
+      "https://www.peoriaaz.gov/government/departments/water-services/water-supply"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Peoria is CAP first on the west side, SRP second, and its wells are not just native groundwater, they recover river and reclaimed water banked underground.",
+  "open_questions": [
+    "Checker: confirm fluoride with a current Peoria city page. Builder found ADHS listing and a secondary summary of the city FAQ, not the FAQ text itself in search results.",
+    "Checker: confirm Pyramid Peak joint ownership versus wholesale purchase from Glendale and whether Glendale should be listed as a blend seller.",
+    "Checker: confirm current well count and Quintero service area and source."
+  ],
+  "review": {
+    "built_by": "Muse builder AZ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
