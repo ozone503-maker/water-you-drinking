@@ -1,0 +1,165 @@
+{
+  "pwsid": "CA3310009",
+  "system_name": "Eastern Municipal WD",
+  "state": "CA",
+  "city_or_area": "Western Riverside County communities including Moreno Valley, Perris, Menifee, Hemet and San Jacinto",
+  "population_served": 659923,
+  "population_note": "EPA master list count retained exactly as listed. EMWD's 2024 consumer confidence report describes serving nearly 1 million people across its growing service area.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.emwd.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CA1910087",
+      "name": "Metropolitan Water District of Southern California",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "EMWD relies on Metropolitan for approximately half of its retail supply, imported Colorado River and State Water Project water delivered both treated from Metropolitan's Mills and Skinner filtration plants and raw for treatment at EMWD's own Perris and Hemet plants. No exact current percent was recorded, so share_percent is null.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=2556&tinwsys_st_code=CA&tinwsf_is_number=28348&tinwsf_st_code=CA&wsf_id=036&wsf_name=LOS%20ANGELES%20AQUEDUCT"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Metropolitan imported water connections",
+      "what_happens_here": "Imported Colorado River and State Water Project water purchased from Metropolitan enters EMWD treated, or raw for local treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Perris and Hemet Water Filtration Plants",
+      "what_happens_here": "EMWD's two filtration plants treat imported Colorado River and State Water Project water with ultrafiltration and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Perris Valley, Hemet, San Jacinto and Moreno Valley area groundwater basins",
+      "what_happens_here": "Local basins under western Riverside County supply EMWD wells across the Perris Valley, Hemet, San Jacinto, Moreno Valley and Menifee areas.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "well_field",
+      "name": "EMWD groundwater wells",
+      "what_happens_here": "District wells pump local groundwater, including brackish supplies sent to the desalters, to blend with imported water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "desalination",
+      "name": "Menifee, Perris I and Perris II desalters",
+      "what_happens_here": "The brackish groundwater desalination complex uses reverse osmosis to turn salty local groundwater into drinking water, finished with chloramine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "District storage and distribution",
+      "what_happens_here": "Imported, filtered, well and desalted supplies blend in district storage and move through distribution mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Western Riverside County taps",
+      "what_happens_here": "Blended supply reaches homes and businesses across EMWD's western Riverside County service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Mountain Avenue West groundwater replenishment storage",
+      "when_used": "Imported State Water Project water is recharged and stored underground in wet and normal years, then pumped back for use in normal and dry years.",
+      "sources": [
+        "https://www.emwd.org/GWRplus",
+        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ultrafiltration at Perris and Hemet filtration plants",
+      "Reverse osmosis desalination of brackish groundwater",
+      "Chloramine final disinfection at filtration and desalination facilities",
+      "Free chlorine for some deep groundwater wells"
+    ],
+    "filtered": "yes",
+    "notes": "EMWD filters imported water at Perris and Hemet, desalts brackish groundwater by reverse osmosis, and disinfects with chloramine, with free chlorine on some deep wells east of State Street.",
+    "sources": [
+      "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Metropolitan adjusts fluoride at its Mills and Skinner plants on the seller side, and EMWD material describes that purchased water arriving at optimal fluoride levels. Whether EMWD itself adds fluoride at Perris, Hemet or the desalters was not confirmed, so local addition is unknown.",
+    "sources": [
+      "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf",
+      "https://content.emwd.org/sites/default/files/migrate-documents/fluoridation.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "Pure Water EMWD is planned indirect potable reuse: advanced treatment by microfiltration and reverse osmosis, blending with tertiary recycled water, percolation at Mountain Avenue West, years underground, then pumping and final treatment. Program material set a goal of 4,000 acre-feet a year for potable use by 2030, with construction breaking ground in 2027.",
+    "sources": [
+      "https://content.emwd.org/sites/default/files/2025-06/PWR%20Fact%20Sheet.pdf",
+      "https://www.emwd.org/GWRplus"
+    ]
+  },
+  "local_knowledge": "Western Riverside County drinks about half imported Metropolitan water, filtered locally or by Metropolitan, blended with local groundwater and desalted brackish water.",
+  "open_questions": [
+    "Local fluoride addition at EMWD plants is unconfirmed. Tried the 2024 consumer confidence report and EMWD fluoridation material; both credit Metropolitan's Mills and Skinner plants and do not state an EMWD fluoride step.",
+    "The 2024 report supply contribution graphic did not extract cleanly, so no exact Metropolitan share percent is recorded.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "pwsid": "CA3010092",
+  "system_name": "Irvine Ranch Water District",
+  "state": "CA",
+  "city_or_area": "Irvine and nearby Orange County communities in the IRWD service area",
+  "population_served": 450323,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.irwd.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CA1910087",
+      "name": "Metropolitan Water District of Southern California",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "IRWD blends local groundwater with a lesser amount of imported Metropolitan surface water, purchased through the Municipal Water District of Orange County. The district reported purchasing 15 percent of total water supply in fiscal 2023-24 from the Municipal Water District of Orange County, which buys from Metropolitan; raw Metropolitan Colorado River water also feeds the Baker plant. Because the 15 percent is an intermediary purchase figure, share_percent for Metropolitan is left null to avoid double counting.",
+      "sources": [
+        "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
+        "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
+        "https://publications.irwd.com/view/98497189/",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=2556&tinwsys_st_code=CA&tinwsf_is_number=28348&tinwsf_st_code=CA&wsf_id=036&wsf_name=LOS%20ANGELES%20AQUEDUCT"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Orange County Groundwater Basin",
+      "what_happens_here": "The basin under Irvine and neighboring communities, managed by the Orange County Water District, is IRWD's main local drinking water source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Dyer Road Well Field and local wells",
+      "what_happens_here": "IRWD wells including the Dyer Road Well Field pump basin groundwater into the drinking system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "desalination",
+      "name": "Irvine Desalter Project and Wells 21-22 desalter",
+      "what_happens_here": "Desalters treat salty or impaired local groundwater, with Wells 21-22 removing nitrites and other impurities, turning unusable water into supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Irvine Lake",
+      "what_happens_here": "Local surface water and captured rainwater stored in Irvine Lake feed the Baker treatment plant alongside imported water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.irwd.com/what-we-do/baker-water-treatment-plant"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Baker Water Treatment Plant",
+      "what_happens_here": "Treats raw imported Colorado River water purchased from Metropolitan and local Irvine Lake water by microfiltration and ultraviolet disinfection, then chlorine contact, giving IRWD local treatment capacity during Metropolitan delivery interruptions.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.irwd.com/what-we-do/baker-water-treatment-plant"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "pipeline",
+      "name": "Imported Metropolitan water connections",
+      "what_happens_here": "Treated and raw imported water arrives through regional pipelines via the Municipal Water District of Orange County and blends with local groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "storage",
+      "name": "Storage tanks and distribution",
+      "what_happens_here": "Blended local and imported supplies are held in storage tanks and distributed across the service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "service_area",
+      "name": "Irvine Ranch taps",
+      "what_happens_here": "Irvine and nearby Orange County customers receive mostly local groundwater blended with lesser imported surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Baker plant local treatment and groundwater banking",
+      "when_used": "Baker provides local treatment during Metropolitan delivery interruptions or emergencies, and local wells plus groundwater banking reduce dependence on imports.",
+      "sources": [
+        "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
+        "https://publications.irwd.com/view/98497189/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Microfiltration at Baker",
+      "Ultraviolet disinfection at Baker",
+      "Chlorine contact basin",
+      "Groundwater desalting for salty or impaired wells",
+      "Blending of groundwater, desalted and imported supplies"
+    ],
+    "filtered": "yes",
+    "notes": "Baker membrane filters and UV disinfects imported raw and Irvine Lake water. Desalters treat salty groundwater. Basin well water blends with imported treated supply.",
+    "sources": [
+      "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
+      "https://publications.irwd.com/view/98497189/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "IRWD states local groundwater has natural fluoride but the district does not supplement with additional fluoride. Metropolitan adds fluoride to the imported portion on the seller side.",
+    "sources": [
+      "https://publications.irwd.com/view/98497189/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "IRWD states recycled water is not used for drinking. Tertiary treated recycled water serves irrigation, toilet flushing in large commercial buildings and other non-potable uses, offsetting potable demand.",
+    "sources": [
+      "https://irwd.joomla-5.bwmmedia.com/services/recycled-water",
+      "https://publications.irwd.com/view/98497189/"
+    ]
+  },
+  "local_knowledge": "Irvine Ranch drinks mostly its own basin groundwater, desalts salty wells back into service, and treats a smaller imported stream locally at Baker.",
+  "open_questions": [
+    "Direct seller of record needs checker confirmation. Sources show purchases through the Municipal Water District of Orange County, CA3010007, of Metropolitan water, plus raw Metropolitan water at Baker. This packet points buys_water_from at Metropolitan, CA1910087, to avoid double counting the same imported water; SDWIS purchase records for CA3010092 should settle it.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

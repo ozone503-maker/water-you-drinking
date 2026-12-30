@@ -1,0 +1,153 @@
+{
+  "pwsid": "CA3710020",
+  "system_name": "San Diego, City of",
+  "state": "CA",
+  "city_or_area": "San Diego",
+  "population_served": 1408937,
+  "population_note": "EPA master list count retained exactly as listed. The city describes serving about 1.4 million customers in its 2024 drinking water quality report.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.sandiego.gov/public-utilities",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CA3710042",
+      "name": "San Diego County Water Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "The city imports most of its supply as bulk raw untreated water purchased from the San Diego County Water Authority and treats it locally. Less than 10 percent of the imported purchased water arrives already treated, a blend from Metropolitan's Skinner plant, the Water Authority's Twin Oaks Valley plant and the Carlsbad Desalination Plant. That treated fraction is not the total purchase share, so share_percent is null.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=3927&tinwsys_st_code=CA&wsnumber=CA3710042"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "San Diego local watersheds",
+      "what_happens_here": "Local watersheds drain winter runoff into the city's reservoir system, capturing local supply in wet years.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "City reservoirs: El Capitan, Murray, San Vicente, Sutherland, Barrett, Morena, Otay, Upper Otay, Hodges and Miramar",
+      "what_happens_here": "Ten city reservoirs store local runoff and imported raw water before treatment. The city captured and stored about 19.5 billion gallons of local runoff in 2024.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Imported water connections from the San Diego County Water Authority",
+      "what_happens_here": "Bulk raw imported water purchased from the Water Authority enters city reservoirs and the treatment system, with a smaller treated blend delivered ready for distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Alvarado, Miramar and Otay water treatment plants",
+      "what_happens_here": "Three city plants treat reservoir and imported raw water by coagulation, flocculation, sedimentation and sand or multimedia filtration. Alvarado and Miramar disinfect primarily with ozone, Otay with chlorine dioxide, and all finish with chloramines and pH corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "City distribution storage",
+      "what_happens_here": "Treated water from the three plants and purchased treated blend move into interconnected distribution storage across the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "San Diego taps",
+      "what_happens_here": "The interconnected distribution system delivers the blended local and imported supply to San Diego homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Local reservoir storage and captured runoff",
+      "when_used": "Stored local runoff in the ten city reservoirs buffers imported supply interruptions and dry periods; about 19.5 billion gallons were captured and stored in 2024.",
+      "sources": [
+        "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Sand or multimedia filtration",
+      "Ozone primary disinfection at Alvarado and Miramar",
+      "Chlorine dioxide primary disinfection at Otay",
+      "Chloramine secondary disinfection",
+      "pH corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "City plants run conventional treatment with filtration, plant specific primary disinfection, chloramine residual and pH control.",
+    "sources": [
+      "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city supplements naturally occurring fluoride under California law, with 2024 treatment related fluoride averages about 0.7 to 0.8 ppm by plant.",
+    "sources": [
+      "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "Pure Water San Diego Phase 1 was over 70 percent complete in the 2024 report. Purified water will go to Miramar Reservoir for later treatment and distribution, making it planned indirect potable reuse once operating, with first deliveries expected around early 2027 in program material checked.",
+    "sources": [
+      "https://www.sandiego.gov/sites/default/files/2025-06/pud-annual-drinking-water-quality-report-2024.pdf"
+    ]
+  },
+  "local_knowledge": "San Diego drinks mostly imported water bought raw from the County Water Authority and treated at three city plants, topped up with local reservoir runoff in wet years.",
+  "open_questions": [
+    "No official exact total purchase share percent was recorded; the under 10 percent figure in the 2024 report covers only the already treated portion of imports.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

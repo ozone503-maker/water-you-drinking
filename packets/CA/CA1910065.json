@@ -1,0 +1,157 @@
+{
+  "pwsid": "CA1910065",
+  "system_name": "Long Beach Utilities Department",
+  "state": "CA",
+  "city_or_area": "Long Beach",
+  "population_served": 466772,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.lbutilities.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CA1910087",
+      "name": "Metropolitan Water District of Southern California",
+      "share_type": "blend",
+      "share_percent": 40,
+      "notes": "In 2024 Long Beach supply was 60 percent local groundwater and 40 percent purchased imported surface water from Metropolitan, per the utility's 2024 water quality release. Share percent is that 2024 figure and will move year to year.",
+      "sources": [
+        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=2556&tinwsys_st_code=CA&tinwsf_is_number=28348&tinwsf_st_code=CA&wsf_id=036&wsf_name=LOS%20ANGELES%20AQUEDUCT"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Central Basin groundwater aquifer",
+      "what_happens_here": "The Central Basin under Long Beach is recharged by rain and snowmelt moving through the San Gabriel River and Whittier Narrows, and protected from seawater intrusion by barrier injection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf",
+        "https://www.wrd.org/lvl"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Long Beach city wells",
+      "what_happens_here": "City wells across Long Beach pump Central Basin groundwater, about 60 percent of supply in 2024.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR",
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Long Beach Groundwater Treatment Plant",
+      "what_happens_here": "Treats about 32 million gallons a day of well water by coagulation, floc formation, sedimentation, chlorine disinfection and filtration through fine coal and silicate sand, finishing with chloramine, fluoride and pH adjustment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.lbutilities.org/water/water-quality/water-treatment"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Metropolitan imported water connections",
+      "what_happens_here": "Purchased imported surface water from Metropolitan, 40 percent of 2024 supply, blends with treated local groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "City reservoirs and distribution",
+      "what_happens_here": "Blended groundwater and imported water are pumped to reservoirs and through distribution across Long Beach.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.lbutilities.org/water/water-quality/water-treatment",
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Long Beach taps",
+      "what_happens_here": "Homes and businesses receive the groundwater and imported blend.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Imported Metropolitan water and Alamitos Barrier protection",
+      "when_used": "Imported connections supplement local groundwater, while advanced treated recycled water injected at the Alamitos Barrier holds back seawater intrusion so the Central Basin stays usable for drinking supply.",
+      "sources": [
+        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR",
+        "https://www.wrd.org/lvl"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulants and floc formation",
+      "Sedimentation",
+      "Chlorine disinfection",
+      "Filtration through fine coal and silicate sand",
+      "Chlorine and ammonia to form chloramine",
+      "Fluoride addition",
+      "pH adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "The groundwater treatment plant runs full conventional treatment on well water before blending with imported supply and pumping to reservoirs.",
+    "sources": [
+      "https://www.lbutilities.org/water/water-quality/water-treatment"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The utility treatment page states fluoride is added during groundwater treatment, alongside chloramine formation and pH adjustment.",
+    "sources": [
+      "https://www.lbutilities.org/water/water-quality/water-treatment"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Advanced treated recycled water from the Leo J. Vander Lans facility, purified by microfiltration, reverse osmosis and ultraviolet advanced oxidation, is injected at the Alamitos Barrier into the Central Basin system Long Beach pumps for drinking water. Injected water flows inland as basin replenishment while holding back seawater. Ordinary recycled water in the city is non-potable. Checker should confirm how the project is classified for potable reuse permitting, since injection targets barrier zones rather than the main production aquifer directly.",
+    "sources": [
+      "https://www.wrd.org/lvl",
+      "https://waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/non-npdes/Leo_J_Vander_Lans_Water_Treatment_Facility_and_Alamitos_Barrier_Recycled_Water_Project/ChangeAcceptedRevisedTentativeOrder.pdf"
+    ]
+  },
+  "local_knowledge": "Long Beach is a groundwater city first: Central Basin wells treated locally carry most of the supply, Metropolitan imports fill the rest, and recycled water injected at the coast keeps the sea out of the aquifer.",
+  "open_questions": [
+    "Indirect potable reuse classification rests on barrier injection replenishing the basin Long Beach pumps. Board material notes injection into barrier zones, not the main aquifer, so a checker should confirm the right enum.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

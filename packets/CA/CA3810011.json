@@ -1,0 +1,143 @@
+{
+  "pwsid": "CA3810011",
+  "system_name": "SFPUC City Distribution Division",
+  "state": "CA",
+  "city_or_area": "San Francisco",
+  "population_served": 848019,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.sfpuc.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CA3810001",
+      "name": "San Francisco Regional Water System",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "City Distribution buys treated water from the SFPUC Regional Water System, a separate public water system, and blends in a very small amount of local groundwater. Surface water made up almost all of the 2025 city supply. The regional chain, mostly Hetch Hetchy water, belongs in the seller packet.",
+      "sources": [
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4007&tinwsys_st_code=CA",
+        "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf",
+        "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Regional Water System connection into San Francisco",
+      "what_happens_here": "Treated regional water enters the city distribution system from the SFPUC Regional Water System.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4007&tinwsys_st_code=CA"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Westside Groundwater Basin",
+      "what_happens_here": "A 45 square mile basin of aquifers under western San Francisco, extending south through San Bruno, holds the city's local groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sfpuc.gov/programs/water-supply/groundwater"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "San Francisco groundwater wells",
+      "what_happens_here": "Six project wells pump groundwater from 120 to 460 feet below ground on the west side of the city. Pumping began in 2017, with a goal of blending 4 million gallons a day of treated groundwater with regional supplies.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
+        "https://www.sfpuc.gov/programs/water-supply/groundwater"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Sunset and Sutro Reservoirs",
+      "what_happens_here": "Pumped groundwater is treated and blended in small quantities with Regional Water System water in the Sunset and Sutro Reservoirs before entering distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "San Francisco taps",
+      "what_happens_here": "City distribution delivers the regional and local groundwater blend to San Francisco homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Local groundwater wells",
+      "when_used": "Westside Basin wells diversify the city supply and reduce dependence on imported surface water, adding reliability in drought and after earthquakes.",
+      "sources": [
+        "https://www.sfpuc.gov/programs/water-supply/groundwater",
+        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorination of local groundwater",
+      "pH adjustment of local groundwater",
+      "Blending groundwater with regional treated water in Sunset and Sutro Reservoirs"
+    ],
+    "filtered": "no",
+    "notes": "City Distribution does not filter. Regional water arrives already treated by the seller, and local groundwater is chlorinated, pH adjusted and blended in small quantities. Regional treatment, including filtration exempt Hetch Hetchy water with UV and chlorine, belongs in the seller packet.",
+    "sources": [
+      "https://www.isa.org/web/acom/article/online-water-quality-and-control-system",
+      "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
+      "https://www.sfpuc.gov/water-treatment-process"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "The Regional Water System adds fluoride on the seller side. Whether City Distribution adds any fluoride locally after blending groundwater was not confirmed from a source that separates the two systems, so local addition is unknown rather than copied from the seller.",
+    "sources": [
+      "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf",
+      "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "San Francisco recycled water is for non-potable uses such as irrigation and lake fill. The Westside Enhanced Water Recycling Project will serve non-drinking uses to conserve potable supply, with deliveries scheduled to begin at the end of 2026. No potable reuse was found.",
+    "sources": [
+      "https://www.sfpuc.gov/ar/sites/default/files/documents/Westside-Enhanced-Water-Recycled-Project-Fact-Sheet-Sept-2024.pdf"
+    ]
+  },
+  "local_knowledge": "San Francisco taps drink treated Regional Water System water, mostly Hetch Hetchy supply on the seller side, with a small blend of west side groundwater added in city reservoirs.",
+  "open_questions": [
+    "Local fluoride addition after groundwater blending is unconfirmed. Tried the 2025 city and regional water quality reports and SFPUC treatment and groundwater pages; none separates a City Distribution fluoride step from the regional one.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

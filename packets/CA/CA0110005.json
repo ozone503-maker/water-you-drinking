@@ -1,0 +1,169 @@
+{
+  "pwsid": "CA0110005",
+  "system_name": "East Bay MUD",
+  "state": "CA",
+  "city_or_area": "Oakland and East Bay communities in Alameda and Contra Costa counties",
+  "population_served": 1468000,
+  "population_note": "EPA master list count retained exactly as listed. EBMUD describes serving about 1.4 million East Bay customers in its 2024 water quality report.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.ebmud.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CA0710003",
+      "name": "Contra Costa Water District",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "California SDWIS lists a Contra Costa Water District purchase connection for EBMUD. Normal supply is EBMUD's own Mokelumne water; outside supplies such as Sacramento River water are drawn on in dry years, so this connection is recorded as emergency or drought supplemental rather than a normal blend. Checker should confirm the exact operating terms.",
+      "sources": [
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=31&tinwsys_st_code=CA&wsnumber=CA0110005",
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Mokelumne River watershed",
+      "what_happens_here": "A 578 square mile Sierra Nevada watershed on the western slope in Alpine, Amador and Calaveras counties collects snowmelt and runoff for EBMUD.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Mokelumne River",
+      "what_happens_here": "The river carries watershed runoff down to Pardee Reservoir, EBMUD's main raw water source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Pardee Reservoir",
+      "what_happens_here": "Pardee Reservoir near Valley Springs stores Mokelumne River water before it enters the aqueducts to the East Bay.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf",
+        "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Mokelumne aqueducts",
+      "what_happens_here": "Three aqueducts carry Pardee water about 90 miles west to the East Bay terminal reservoirs and treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "reservoir",
+      "name": "Briones, San Pablo and Upper San Leandro terminal reservoirs",
+      "what_happens_here": "Terminal reservoirs in the East Bay hills store aqueduct water, where some of it blends with local East Bay runoff before treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "EBMUD East Bay treatment plants",
+      "what_happens_here": "Six plants at Orinda, Walnut Creek, Lafayette, Sobrante, San Pablo and Upper San Leandro filter and disinfect the water; San Pablo and Upper San Leandro were out of service in 2024. Every drop delivered is filtered through sand and anthracite.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment",
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "East Bay taps",
+      "what_happens_here": "Treated water moves through EBMUD distribution to Oakland and neighboring East Bay communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Sacramento River supply through the Freeport Regional Water Project",
+      "when_used": "In dry years EBMUD may draw on other sources such as the Sacramento River. Federal material describes up to 100 million gallons a day of Central Valley Project supply available in dry years only, estimated three years in ten.",
+      "sources": [
+        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf",
+        "https://www.usbr.gov/watersmart/watermarketing/docs/applications/2017/WMSG-011_EBMUD_Application_Package_508.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Sand and anthracite filtration",
+      "Chlorine disinfection, then ammonia to form chloramine",
+      "Fluoridation",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "EBMUD's six treatment plants filter every drop through sand and anthracite and provide disinfection, fluoridation and corrosion control. Inline plants use coagulation and dual media filtration; conventional plants add flocculation, sedimentation and ozonation.",
+    "sources": [
+      "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "EBMUD adds fluoride at its treatment plants before water leaves for distribution, with levels held around 0.6 to 0.8 mg/L. District material dates fluoridation to 1976.",
+    "sources": [
+      "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment",
+      "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "EBMUD recycled water projects serve non-potable irrigation, industrial and commercial uses. No potable reuse supply was found in the 2024 report or district pages checked.",
+    "sources": [
+      "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+    ]
+  },
+  "local_knowledge": "East Bay taps drink Sierra snowmelt from the Mokelumne, stored at Pardee, piped 90 miles west, blended with a little local runoff, then filtered in the East Bay hills.",
+  "open_questions": [
+    "Exact operating role and terms of the Contra Costa Water District purchase connection in SDWIS were not confirmed from an EBMUD source; recorded as emergency based on dry year supplemental use described in the 2024 report.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
