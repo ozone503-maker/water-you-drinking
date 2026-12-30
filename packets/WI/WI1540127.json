@@ -40,7 +40,7 @@
       "step": 3,
       "kind": "storage",
       "name": "Pumping stations, mixing reservoirs and storage",
-      "what_happens_here": "Pumping stations contain wells and mixing reservoirs where higher nitrate water is blended with deep well water to lower nitrate levels. Excess water collects in two earth-covered concrete storage reservoirs, with booster stations and an elevated tower in the system.",
+      "what_happens_here": "Pumping stations contain wells and mixing reservoirs where higher nitrate water is blended with deep well water to lower nitrate levels. Excess water collects in two earth-covered concrete storage reservoirs totaling 14 million gallons, with a half million gallon elevated tower in the northwest and three booster stations maintaining pressure.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
@@ -54,12 +54,13 @@
       "step": 4,
       "kind": "service_area",
       "name": "Janesville taps",
-      "what_happens_here": "Treated water is delivered through over 350 miles of pressurized water mains.",
+      "what_happens_here": "Treated water is delivered through over 371 miles of pressurized water mains to over 22,900 meters. Checker correction 2026-12-30: utility page mileage replaces the builder over 350 miles from older general information text.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-general-information"
+        "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-general-information",
+        "https://www.janesvillewi.gov/departments-services/public-works/water-utility"
       ]
     }
   ],
@@ -71,16 +72,19 @@
       "Fluoride addition at each pumping station"
     ],
     "filtered": "no",
-    "notes": "Treatment at pumping stations is chlorine and fluoride addition plus blending; no filtration step is described in the utility sources used. Checker to confirm against the current CCR.",
+    "notes": "Treatment at pumping stations is blending to lower nitrate, chlorine disinfection and fluoride addition. Checker confirmation 2026-12-30: the 2025 report lists only the eight groundwater sources, IDs 5, 6, 7, 8, 9, 10, 12 and 14, and no filtration step is described in the utility pages or report opened, so filtered stays no. Nitrate is handled by blending, 2025 report nitrate 6.77 ppm, range 2.7 to 7.1.",
     "sources": [
+      "https://www.janesvillewi.gov/departments-services/public-works/water-utility",
+      "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-general-information",
       "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-faqs",
-      "https://www.janesvillewi.gov/departments-services/public-works/water-utility"
+      "https://www.janesvillewi.gov/home/showpublisheddocument/14050/639082067073730000"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added at pumping stations; Janesville started fluoridation in 1949. The FAQ puts the fluoride target at 0.5 parts per million, checker to confirm the current target.",
+    "notes": "Fluoride is added at each pumping station, fluoridation started in 1949. Checker correction 2026-12-30: FAQ target 0.5 ppm kept dated, current level is 0.6 ppm, range 0.5 to 0.6, in the 2025 report from a June 7, 2023 sample, source described as a water additive.",
     "sources": [
+      "https://www.janesvillewi.gov/home/showpublisheddocument/14050/639082067073730000",
       "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-faqs",
       "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-general-information"
     ]
@@ -89,23 +93,20 @@
     "potable_reuse": "none",
     "notes": "No potable reuse source is listed in the utility sources used; the supply described is eight wells in sand and gravel deposits and the deep sandstone aquifer.",
     "sources": [
-      "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-general-information"
+      "https://www.janesvillewi.gov/departments-services/public-works/water-utility/water-utility-general-information",
+      "https://www.janesvillewi.gov/home/showpublisheddocument/14050/639082067073730000"
     ]
   },
   "local_knowledge": "Rock River runs through town, but the taps run on wells: shallow valley gravel blended with 1,150 foot sandstone water to keep nitrate down.",
-  "open_questions": [
-    "Confirm current fluoride target and whether any well has iron, manganese or nitrate treatment beyond blending.",
-    "Backup or emergency interconnection beyond eight-well redundancy was not found in the sources used; checker to confirm.",
-    "Pin storage reservoirs from GNIS or published coordinates; wells stay unpinned."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened all 3 packet links plus the 2025 CCR. Report year 2025 for fluoride, nitrate and source list, PWS ID printed in the report with an extra trailing digit, master PWSID WI1540127 stands. Fixes: mains corrected to over 371 miles, storage volumes itemized, fluoride current level updated to 0.6 ppm, filtered no confirmed with blending as the nitrate treatment. FAQ well count of seven is superseded by eight wells in the utility page, general information page and 2025 report. Backup classified: eight-well redundancy is documented, no emergency interconnection found in sources opened. Pins left null: wells unpinned, storage coordinates not published in sources opened. Final blockers: none identified in this packet. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

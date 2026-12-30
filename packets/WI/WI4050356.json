@@ -4,9 +4,9 @@
   "state": "WI",
   "city_or_area": "Green Bay and wholesale neighbors including Ashwaubenon, Scott, Hobart and Wrightstown",
   "population_served": 107369,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. Utility services page says 107,395 City of Green Bay residents, plus wholesale neighbors, utility count close to the EPA number.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.gbwater.org/s/Tapped_In_July_2026.pdf",
+  "utility_website": "https://www.gbwater.org/services",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -14,12 +14,14 @@
       "step": 1,
       "kind": "lake",
       "name": "Lake Michigan",
-      "what_happens_here": "Main source is Lake Michigan surface water, not Green Bay itself. A second Lake Michigan source is listed in service as of May 2025.",
+      "what_happens_here": "Main source is Lake Michigan surface water, not Green Bay itself and not the Fox River. Raw water is obtained more than a mile from shore and 60 feet deep, and a second Lake Michigan source is listed in service as of May 2025 in the 2025 report source table.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf"
+        "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf",
+        "https://www.gbwater.org/services",
+        "https://www.gbwater.org/faqs"
       ]
     },
     {
@@ -39,18 +41,31 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Green Bay filtration facility, Luxemburg",
-      "what_happens_here": "Lake water is treated at the utility filtration facility on Finger Road in Luxemburg before delivery. The utility describes the route as Lake Michigan, intake pipes, Lake Station, Filter Plant, then home.",
+      "what_happens_here": "Lake water is treated at the utility filtration facility on Finger Road in Luxemburg, capacity up to 42 million gallons a day, average delivery about 22 million gallons a day. The utility describes the route as Lake Michigan, intake pipes, Lake Station, Filter Plant, then home.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf",
         "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100N7LM.TXT",
-        "https://www.gbwater.org/s/Tapped_In_July_2026.pdf"
+        "https://www.gbwater.org/s/Tapped_In_July_2026.pdf",
+        "https://www.gbwater.org/services"
       ]
     },
     {
       "step": 4,
+      "kind": "storage",
+      "name": "Elevated tanks, reservoir and booster stations",
+      "what_happens_here": "Finished water moves through seven pressure zones with four elevated tanks, one reservoir, three booster stations and 13 pressure-reducing structures, then through 440 miles of distribution pipes in the city plus wholesale mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: grouped storage facilities, coordinates not published in the sources used. Null pins do not block final per Claude QC notes round 2.",
+      "sources": [
+        "https://www.gbwater.org/services"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Green Bay area taps",
       "what_happens_here": "Treated water is delivered throughout the service area, including wholesale service to Ashwaubenon, the Town of Scott, Hobart and Wrightstown.",
@@ -59,31 +74,35 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf",
-        "https://www.gbwater.org/s/Tapped_In_July_2026.pdf"
+        "https://www.gbwater.org/s/Tapped_In_July_2026.pdf",
+        "https://www.gbwater.org/services"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Eight backup wells",
-      "when_used": "Emergency use only. The utility maintains eight backup wells that are not used under normal operating conditions and would only be placed in service to help ensure reliable supply during an emergency.",
+      "when_used": "Emergency use only. The utility maintains eight backup wells that are not used under normal operating conditions and would only be placed in service to help ensure reliable supply during an emergency. Checker note 2026-12-30: the 2025 report source table lists the groundwater sources as Active with depths, but the report text says emergency only, so they are not part of the normal glass.",
       "sources": [
-        "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf"
+        "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf",
+        "https://www.gbwater.org/services"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Chlorine at the intakes for zebra mussel control",
+      "Chlorine at the intakes for zebra mussel control, documented in the 2003 EPA study",
+      "Ozone disinfection",
       "Filtration at the Luxemburg filtration facility",
-      "Ozone and chlorine disinfection",
+      "Chlorine disinfection",
       "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "Surface water treated at a filtration facility per the 2025 report; ozone plus chlorine disinfection is described in the utility and study sources used. Checker to itemize the full chemical sequence from the current CCR.",
+    "notes": "Surface water treated at a filtration facility per the 2025 report, filtered yes with turbidity below 0.3 NTU. Ozone is supported by the report ozonization and bromate discussion, chlorine by chlorination byproducts in the report. Checker note 2026-12-30: intake chlorine is dated to the 2003 EPA study, that study membrane pilot is not claimed as the current full-plant process, and the full chemical sequence is not itemized in the 2025 report, so no coagulation or sedimentation step was invented.",
     "sources": [
       "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf",
-      "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100N7LM.TXT"
+      "https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100N7LM.TXT",
+      "https://www.gbwater.org/services"
     ]
   },
   "fluoride_local": {
@@ -95,25 +114,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets. Checker note 2026-12-30: utility FAQ says plainly it does not turn sewage into tap water and that NEW Water releases treated wastewater to the Fox River, which supports no local potable reuse program. Checker classification 2026-12-30: potable reuse stays unknown, not none and not indirect. No utility, state or EPA source opened describes a potable reuse program run by this system, and none classifies upstream treated wastewater discharges into the lake as indirect reuse for this system. That matches the built IL Chicago and OH Cleveland Great Lakes packets, which are also unknown, and differs from the final NY Buffalo Lake Erie packet at none, so Claude needs one Great Lakes rule at final. Unknown blocks final, not checked.",
     "sources": [
-      "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf"
+      "https://hen-tan-z7wb.squarespace.com/s/2025AnnualWaterReport_English.pdf",
+      "https://www.gbwater.org/faqs"
     ]
   },
   "local_knowledge": "Green Bay does not drink the bay: its water is open Lake Michigan water drawn off Kewaunee and piped west to a filter plant in Luxemburg, with eight deep backup wells held for emergencies.",
   "open_questions": [
-    "Itemize the full treatment sequence, storage and transmission route from current utility sources.",
-    "Pin Lake Michigan and the Luxemburg plant from GNIS or published coordinates; intakes and backup wells stay unpinned.",
-    "Settle recycled_water_local classification for Lake Michigan at Green Bay."
+    "Settle recycled_water_local classification for Lake Michigan at Green Bay. Utility FAQ says no sewage into tap water, built IL and OH lake packets are unknown, final NY Buffalo is none."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened all 3 packet links plus utility services and FAQ pages. Report year 2025 CCR for fluoride 0.72 ppm, filtration and backup wells. The CCR PDF is hosted on a Squarespace file domain linked by the utility, kept because the official CCR page link was not opened in this session, utility_website changed from the newsletter PDF to the services page. Fixes: storage chain step added, second Lake Michigan source in service May 2025 kept in chain, backup wells clarified emergency only despite Active in the source table, treatment steps dated and membrane pilot not claimed as current process, population note added. Pins left null: lake is an area feature, plant coordinates not published in sources opened, intakes and backup wells unpinned. Final blockers: recycled_water_local unknown pending one Great Lakes rule. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -6,7 +6,7 @@
   "population_served": 70587,
   "population_note": "EPA/master-list number kept.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF",
+  "utility_website": "https://www.eauclairewi.gov/718/Fresh-Water-Distribution",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -26,24 +26,26 @@
       "step": 2,
       "kind": "well_field",
       "name": "16 wells, Riverview Drive well field",
-      "what_happens_here": "Sixteen wells in the city well field on Riverview Drive pump groundwater to the water treatment plant. No pin: well coordinates are not published in the sources used.",
+      "what_happens_here": "The 2025 report says 16 wells in the city well field on Riverview Drive pump groundwater to the water treatment plant. Checker note 2026-12-30: the city fresh water page says 15 operating wells, conflict kept visible, 2025 report count used in the chain name. No pin: well coordinates are not published in the sources used.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF",
+        "https://www.eauclairewi.gov/718/Fresh-Water-Distribution"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "Eau Claire water treatment plant",
+      "name": "Eau Claire water treatment plant, 2711 Riverview Drive",
       "what_happens_here": "The plant filters the water to remove iron and manganese, then chlorinates it and adds fluoride before pumping it into the distribution system.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
+        "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF",
+        "https://www.eauclairewi.gov/718/Fresh-Water-Distribution"
       ]
     },
     {
@@ -74,7 +76,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added for dental health before the water is pumped into the distribution system.",
+    "notes": "Fluoride is added for dental health before the water is pumped into the distribution system, 0.6 ppm in the 2025 report table from a June 6, 2023 sample, source described as a water additive.",
     "sources": [
       "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
     ]
@@ -86,20 +88,19 @@
       "https://www.eauclairewi.gov/DocumentCenter/View/1194/Water-Quality-Report-for-Year-2025-PDF"
     ]
   },
-  "local_knowledge": "Chippewa River country, but the glass is groundwater: 16 wells on Riverview Drive, iron and manganese filtered out at the plant.",
+  "local_knowledge": "Chippewa River country, but the glass is groundwater: wells on Riverview Drive, 16 in the 2025 report and 15 operating on the city page, iron and manganese filtered out at the plant.",
   "open_questions": [
-    "Name the aquifer or aquifers from a DNR or USGS source and confirm well depths.",
-    "Backup or emergency interconnection beyond 16-well redundancy was not found in the sources used; checker to confirm.",
-    "Pin the treatment plant and service area from GNIS or published coordinates; wells stay unpinned."
+    "Name the aquifer or aquifers and well depths from a current DNR or USGS source. Older EPA well field documents describe glacial outwash sand and gravel, the 2025 report only says underground aquifers, so no aquifer name was put in the chain.",
+    "Itemize storage tanks, towers or reservoirs from an opened official source, none was itemized in the 2025 report or city page opened, so no storage chain step was invented."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened the packet link plus the city fresh water distribution page. Report year 2025 CCR for fluoride, filtration and well count, fluoride sample dated June 6, 2023 in that report. Fixes: utility website changed from the CCR PDF to the city fresh water page, plant address added, well count conflict recorded, 16 wells in the 2025 report versus 15 operating wells on the city page. Backup classified: well field redundancy is documented, no emergency interconnection found in sources opened. Aquifer name and storage classified as open questions, not invented. Pins left null: wells unpinned, plant coordinates not published in sources opened. Final blockers: none identified in this packet. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

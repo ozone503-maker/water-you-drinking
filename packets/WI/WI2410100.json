@@ -50,9 +50,22 @@
     },
     {
       "step": 4,
+      "kind": "storage",
+      "name": "Clearwells, underground storage, reservoirs, tanks and towers",
+      "what_happens_here": "Treated water is stored in clearwells and deep underground tanks, then moves by gravity and pumping stations through about 1,960 miles of mains, with reservoirs, tanks and towers across the system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: grouped storage facilities, coordinates not published in the sources used. Null pins do not block final per Claude QC notes round 2.",
+      "sources": [
+        "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm",
+        "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Milwaukee area taps",
-      "what_happens_here": "Treated water goes to Milwaukee retail customers and wholesale communities including Waukesha and West Allis, whose packets point back here as seller.",
+      "what_happens_here": "Treated water goes to Milwaukee retail customers and wholesale communities including Waukesha and West Allis, whose packets point back here as seller. The 2025 report lists wholesale Brown Deer, Butler, Greendale, Menomonee Falls, Mequon, New Berlin, Shorewood, Thiensville, Waukesha, Wauwatosa and West Allis, and retail Milwaukee, Greenfield, Hales Corners, part of Franklin, St Francis and West Milwaukee.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
@@ -64,9 +77,10 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Chlorine at the intakes",
+      "Chlorine at the intakes for quagga mussel control",
       "Ozone primary disinfection",
       "Coagulation and flocculation with alum and polymer",
+      "Sedimentation",
       "Biologically active dual-media filtration (anthracite over sand)",
       "Chlorine secondary disinfection",
       "Fluoride addition",
@@ -74,15 +88,16 @@
       "Ammonia to form chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "Ozone plus biological filtration at both plants per the utility treatment pages.",
+    "notes": "Ozone, coagulation and flocculation, sedimentation, biologically active filtration, chlorine, fluoridation, corrosion control and chloramine per the utility treatment pages and the 2025 report treatment list. Checker correction 2026-12-30: sedimentation added, builder list omitted it.",
     "sources": [
       "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm",
-      "https://city.milwaukee.gov/water/about/WaterTreatment"
+      "https://city.milwaukee.gov/water/about/WaterTreatment",
+      "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added to help prevent tooth decay; the 2025 report says Milwaukee maintains a fluoride level following public health recommendations.",
+    "notes": "Fluoride is added to help prevent tooth decay. The 2025 report says Milwaukee maintains a fluoride level following public health recommendations and has fluoridated to not exceed 0.7 mg/L since August 31, 2012.",
     "sources": [
       "https://city.milwaukee.gov/water/customer/FAQs/qualityandhealth/Water-treatment-process.htm",
       "https://city.milwaukee.gov/water/about/WaterTreatment",
@@ -91,7 +106,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets. Checker classification 2026-12-30: potable reuse stays unknown, not none and not indirect. No utility, state or EPA source opened describes a potable reuse program run by this system, and none classifies upstream treated wastewater discharges into the lake as indirect reuse for this system. That matches the built IL Chicago and OH Cleveland Great Lakes packets, which are also unknown, and differs from the final NY Buffalo Lake Erie packet at none, so Claude needs one Great Lakes rule at final. Unknown blocks final, not checked.",
     "sources": [
       "https://city.milwaukee.gov/water/about/WaterTreatment",
       "https://city.milwaukee.gov/ImageLibrary/Groups/WaterWorks/Consumer-Confidence-Reports/2025-CCR/2025-Annual-Water-Quality-Report1.pdf"
@@ -99,18 +114,16 @@
   },
   "local_knowledge": "Two lakefront plants, Linnwood north and Howard Avenue south, ozone since the post-1993 rebuild of the process, and a wholesale ring that now reaches Waukesha.",
   "open_questions": [
-    "Backup or emergency source beyond two-plant redundancy was not found on the utility pages used; checker to confirm.",
-    "Pin Lake Michigan and the two plants from GNIS or published coordinates; intakes stay unpinned.",
-    "Settle recycled_water_local classification for Lake Michigan at Milwaukee."
+    "Settle recycled_water_local classification for Lake Michigan at Milwaukee. One Great Lakes rule needed at final: built IL and OH lake packets are unknown, final NY Buffalo is none."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened all 3 packet links. Report year 2025 CCR for fluoride, treatment and wholesale list. Identity and EPA population 626,000 match master, utility count about 923,000 including wholesale kept in population_note only. Fixes: sedimentation added to treatment steps, clearwell and underground storage chain step added, wholesale and retail lists itemized from the 2025 report. Backup classified: two plants and two intakes are the documented redundancy, no separate backup source found in sources opened, backup_sources stays empty. Pins left null: Lake Michigan is an area feature and plant coordinates were not published in sources opened, intakes unpinned, null pins do not block final. Final blockers: recycled_water_local unknown pending one Great Lakes rule. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

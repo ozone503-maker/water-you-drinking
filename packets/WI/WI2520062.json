@@ -2,11 +2,11 @@
   "pwsid": "WI2520062",
   "system_name": "Racine Waterworks",
   "state": "WI",
-  "city_or_area": "Racine and surrounding communities in eastern Racine County",
+  "city_or_area": "Racine, Mount Pleasant, Elmwood Park, North Bay, Sturtevant, 30 Somers customers retail, and wholesale southern Caledonia",
   "population_served": 105100,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. Draft 2025 water supply plan says retail population approximately 110,500 as of 2024, utility count, not the EPA number.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+  "utility_website": "https://cityofracinewi.gov/water/history/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -20,42 +20,56 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
-        "https://cityofracinewi.gov/Documents/Documents/Water/Reports/2019CCR.pdf"
+        "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf"
       ]
     },
     {
       "step": 2,
-      "kind": "treatment_plant",
-      "name": "Racine surface water membrane ultrafiltration plant",
-      "what_happens_here": "The utility operates a surface water membrane ultrafiltration treatment plant. Water is filtered first through sand filters and re-filtered through membrane filters; maximum turbidity leaving the plant in 2025 was 0.115 NTU.",
+      "kind": "intake",
+      "name": "Three Lake Michigan intakes",
+      "what_happens_here": "Three surface water intakes in Lake Michigan, built in 1886, 1928 and 1971, sit 6,000, 6,400 and 4,100 feet from shore at depths of 39, 29 and 23 feet, with total permitted capacity 60 million gallons a day. No pin: intake coordinates are not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: intake coordinates not published in the sources used. Intakes stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf"
+        "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf"
       ]
     },
     {
       "step": 3,
-      "kind": "storage",
-      "name": "Clear well, elevated storage and pump stations",
-      "what_happens_here": "Finished water moves through clear well and elevated storage and pump stations into distribution. Checker to confirm current storage volumes from utility sources.",
+      "kind": "treatment_plant",
+      "name": "Racine water treatment plant",
+      "what_happens_here": "The 60 million gallon a day plant runs flocculation and sedimentation, permanganate injection, powdered activated carbon, sand filtration, then membrane ultrafiltration, gas chlorine disinfection, orthophosphate injection and fluoridation. Maximum turbidity leaving the plant in 2025 was 0.115 NTU.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
+        "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf",
         "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf"
       ]
     },
     {
       "step": 4,
-      "kind": "service_area",
-      "name": "Racine area taps",
-      "what_happens_here": "Treated lake water is delivered to Racine and surrounding service-area customers, with corrosion control inhibitor to reduce lead exposure.",
+      "kind": "storage",
+      "name": "Clearwells, elevated storage, standpipes and booster stations",
+      "what_happens_here": "Finished water moves through clearwells and ground storage at the plant, then combined distribution storage of 11 million gallons in elevated tanks and standpipes across three pressure zones, with five booster pumping facilities.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
+        "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Racine area taps",
+      "what_happens_here": "Treated lake water is delivered retail to Racine, Mount Pleasant, Elmwood Park, North Bay, Sturtevant and 30 Somers customers, and wholesale to southern Caledonia, which wholesales on to Wind Point. Corrosion control inhibitor reduces lead exposure.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf",
         "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf"
       ]
     }
@@ -63,21 +77,25 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
+      "Flocculation and sedimentation",
+      "Permanganate injection",
+      "Powdered activated carbon",
       "Sand filtration",
       "Membrane ultrafiltration",
-      "Disinfection",
-      "Fluoridation",
-      "Corrosion control inhibitor"
+      "Gas chlorine disinfection",
+      "Orthophosphate corrosion control",
+      "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "Sand filters followed by membrane ultrafiltration per the 2025 report. Checker to itemize pre-treatment chemicals and disinfectant from the current CCR.",
+    "notes": "Full sequence from the draft October 2025 water supply service area plan, sand filtration followed by membrane ultrafiltration also in the 2025 report. Checker correction 2026-12-30: generic disinfection replaced with gas chlorine and pre-treatment steps itemized.",
     "sources": [
+      "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf",
       "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoridation began in 1950 and the utility targets about 0.7 ppm in finished water; recent reporting puts the average at 0.70 ppm.",
+    "notes": "Fluoridation began in 1950 per the 2011 city report, kept dated. The 2025 report lists fluoride averaging 0.70 ppm as a water additive.",
     "sources": [
       "https://cityofracinewi.gov/uploadedFiles/_MainSiteContent/Departments/Health/_Documents/WaterQuality2011_0125.pdf",
       "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf"
@@ -85,25 +103,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets. Checker classification 2026-12-30: potable reuse stays unknown, not none and not indirect. No utility, state or EPA source opened describes a potable reuse program run by this system, and none classifies upstream treated wastewater discharges into the lake as indirect reuse for this system. That matches the built IL Chicago and OH Cleveland Great Lakes packets, which are also unknown, and differs from the final NY Buffalo Lake Erie packet at none, so Claude needs one Great Lakes rule at final. Unknown blocks final, not checked.",
     "sources": [
-      "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf"
+      "https://media.cityofracinewi.gov/media/wp-content/uploads/2026/04/02115106/2025-Water-Quality-Report.pdf",
+      "https://cor-dev.cityofracinewi.gov/wp-content/uploads/2025/11/Racine-Water-Utility-Water-Supply-Service-Area-Plan-Draft-20251002-2.pdf"
     ]
   },
   "local_knowledge": "Lake Michigan water, sand filtered then membrane ultrafiltered at the lakefront plant, the tightest filtration step on this stretch of shoreline.",
   "open_questions": [
-    "Intake description and distance offshore were not found in the sources used; checker to add from utility or DNR source, unpinned.",
-    "Confirm storage volumes and the full treatment chemical sequence from current utility sources.",
-    "Settle recycled_water_local classification for Lake Michigan at Racine."
+    "Settle recycled_water_local classification for Lake Michigan at Racine. One Great Lakes rule needed at final: built IL and OH lake packets are unknown, final NY Buffalo is none."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened all 3 packet links plus the draft October 2025 water supply service area plan. Report year 2025 CCR for fluoride and turbidity. Older 2019 CCR source dropped from chain in favor of the 2025 report and 2025 plan, 2011 report kept only for the dated 1950 fluoridation start. Fixes: intake chain step added with three intakes, treatment sequence itemized including gas chlorine, storage corrected to 11 million gallons combined, service area and wholesale Caledonia itemized, population note added, utility website changed from the CCR PDF to the city water history page opened in search results. Backup classified: three intakes are the documented redundancy and the plan says no alternative supply is planned. Pins left null: lake is an area feature, intakes unpinned. Final blockers: recycled_water_local unknown pending one Great Lakes rule. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

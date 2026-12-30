@@ -2,9 +2,9 @@
   "pwsid": "WI2300046",
   "system_name": "Kenosha Water Utility",
   "state": "WI",
-  "city_or_area": "Kenosha and wholesale customers including Pleasant Prairie and Somers",
+  "city_or_area": "Kenosha retail, wholesale Pleasant Prairie, Somers and Bristol",
   "population_served": 99218,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. Utility describes serving more than 100,000 people in the Kenosha area including wholesale villages, utility count, not the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.kenosha.org/news_detail_T6_R226.php",
   "special": "",
@@ -39,53 +39,73 @@
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "Kenosha Water Utility treatment plant",
-      "what_happens_here": "Lake water is treated and monitored for turbidity to confirm filtered water quality, with a state-certified laboratory testing the water more than 10,000 times a year.",
+      "name": "O. Fred Nelson Water Production Plant",
+      "what_happens_here": "Lake water enters the O. Fred Nelson Water Production Plant, with rapid sand filtration and continuous membrane filtration in two processes, then chlorine disinfection, fluoride and orthophosphate corrosion control. A state-certified laboratory tests the water more than 10,000 times a year.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.kenosha.org/Document%20Center/Departments/Water%20Utility/Reports/Annual%20Water%20Quality/2018_CCR.pdf",
-        "https://www.kenosha.org/news_detail_T6_R226.php"
+        "https://www.uwp.edu/wp-content/uploads/2026/07/ALL-Parkside-FINAL.pdf",
+        "https://www.kenosha.org/news_detail_T6_R226.php",
+        "https://www.somerswi.gov/wp-content/uploads/2025/05/CCR-Wholesale-Data-2024.pdf"
       ]
     },
     {
       "step": 4,
+      "kind": "storage",
+      "name": "Elevated towers, ground storage reservoirs and booster stations",
+      "what_happens_here": "Finished water moves through six elevated water towers including the washwater tank, four ground storage reservoirs and five booster stations across three pressure zones, then through about 370 miles of water main.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: grouped storage facilities, coordinates not published in the sources used. Null pins do not block final per Claude QC notes round 2.",
+      "sources": [
+        "https://www.uwp.edu/wp-content/uploads/2026/07/ALL-Parkside-FINAL.pdf"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Kenosha area taps",
-      "what_happens_here": "Treated water serves Kenosha retail customers and wholesale communities. Checker to confirm the current wholesale list from utility sources.",
+      "what_happens_here": "Treated water serves Kenosha retail customers and wholesale Pleasant Prairie, Somers and Bristol.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.kenosha.org/news_detail_T6_R226.php"
+        "https://www.uwp.edu/wp-content/uploads/2026/07/ALL-Parkside-FINAL.pdf"
       ]
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Filtration",
+      "Chlorine and alum flash mix",
+      "Settling basin",
+      "Rapid sand filtration",
+      "Continuous membrane filtration",
       "Chlorine disinfection",
-      "Fluoridation"
+      "Orthophosphate corrosion control",
+      "Fluoridation with hydrofluosilicic acid"
     ],
     "filtered": "yes",
-    "notes": "Treated surface water is monitored for turbidity to confirm filtered water is below 0.3 NTU. Checker to itemize coagulation, sedimentation and chemical feed from the current CCR.",
+    "notes": "Two filtration processes, rapid sand and continuous membrane, per the utility general manager presentation, filtered yes. Checker correction 2026-12-30: generic filtration itemized, orthophosphate added from the Somers wholesale data and presentation. The 2018 CCR is kept only as dated history, current fluoride and chlorine come from 2023 to 2024 wholesale data.",
     "sources": [
+      "https://www.uwp.edu/wp-content/uploads/2026/07/ALL-Parkside-FINAL.pdf",
+      "https://www.somerswi.gov/wp-content/uploads/2025/05/CCR-Wholesale-Data-2024.pdf",
       "https://www.kenosha.org/Document%20Center/Departments/Water%20Utility/Reports/Annual%20Water%20Quality/2018_CCR.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "CCR tables list fluoride averaging about 0.74 ppm with source described as a water additive that promotes strong teeth.",
+    "notes": "Fluoride is added, hydrofluosilicic acid per the utility presentation. Checker correction 2026-12-30: current level is the Somers wholesale data average 0.75 ppm, range 0.69 to 0.82, sampled 2023 to 2024, replacing the builder 2018 average 0.74 ppm as the current figure. Source is described as a water additive.",
     "sources": [
-      "https://www.kenosha.org/Document%20Center/Departments/Water%20Utility/Reports/Annual%20Water%20Quality/2018_CCR.pdf",
-      "https://www.somerswi.gov/wp-content/uploads/2025/05/CCR-Wholesale-Data-2024.pdf"
+      "https://www.somerswi.gov/wp-content/uploads/2025/05/CCR-Wholesale-Data-2024.pdf",
+      "https://www.uwp.edu/wp-content/uploads/2026/07/ALL-Parkside-FINAL.pdf",
+      "https://www.kenosha.org/Document%20Center/Departments/Water%20Utility/Reports/Annual%20Water%20Quality/2018_CCR.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "notes": "Unknown in this build. Sources used describe Lake Michigan as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets. Checker classification 2026-12-30: potable reuse stays unknown, not none and not indirect. No utility, state or EPA source opened describes a potable reuse program run by this system, and none classifies upstream treated wastewater discharges into the lake as indirect reuse for this system. That matches the built IL Chicago and OH Cleveland Great Lakes packets, which are also unknown, and differs from the final NY Buffalo Lake Erie packet at none, so Claude needs one Great Lakes rule at final. Unknown blocks final, not checked.",
     "sources": [
       "https://www.kenosha.org/Document%20Center/Departments/Water%20Utility/Reports/Annual%20Water%20Quality/2018_CCR.pdf",
       "https://www.kenosha.org/news_detail_T6_R226.php"
@@ -93,18 +113,16 @@
   },
   "local_knowledge": "Three intakes in Lake Michigan, two deep and one shallow, feeding one city plant that also wholesales to the villages around it.",
   "open_questions": [
-    "Replace the 2018 CCR citation with the current CCR and itemize the full treatment sequence and storage.",
-    "Pin Lake Michigan and the treatment plant from GNIS or published coordinates; intakes stay unpinned.",
-    "Settle recycled_water_local classification for Lake Michigan at Kenosha."
+    "Settle recycled_water_local classification for Lake Michigan at Kenosha. One Great Lakes rule needed at final: built IL and OH lake packets are unknown, final NY Buffalo is none."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened all 3 packet links plus the utility general manager presentation hosted by UW Parkside. Report years: 2024 wholesale data sampled 2023 to 2024 for current fluoride, free chlorine and orthophosphate, 2018 CCR kept dated only, utility news page is the 2024 CCR announcement and stays as utility_website because no department page was opened in this session. A 2025 Somers CCR was found in search but its open failed with a rate limit, so it was not cited. Fixes: plant named O. Fred Nelson, treatment itemized with rapid sand plus continuous membrane, storage chain step added, wholesale list corrected to Pleasant Prairie, Somers and Bristol, fluoride updated to 0.75 ppm. Backup classified: three intakes and two filtration processes are the documented redundancy, no separate backup source found. Pins left null: lake is an area feature, intakes unpinned, plant coordinates not published in sources opened. Final blockers: recycled_water_local unknown pending one Great Lakes rule. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
