@@ -1,0 +1,142 @@
+{
+  "pwsid": "RI1592021",
+  "system_name": "Pawtucket Water Supply Board",
+  "state": "RI",
+  "city_or_area": "Pawtucket, Central Falls and Valley Falls section of Cumberland",
+  "population_served": 98130,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Abbott Run watershed",
+      "what_happens_here": "Surface water and groundwater come from the approximately 27.4-square-mile Abbott Run watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Diamond Hill Reservoir, Arnold Mills Reservoir, Robin Hollow Pond and Happy Hollow Pond",
+      "what_happens_here": "Four surface reservoirs in downstream order store Abbott Run water, 4,970 million gallons combined.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Abbott Run wells",
+      "what_happens_here": "Eight active groundwater wells in the watershed supplement the surface supply; exact well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Pawtucket water treatment facility, 87 Branch Street",
+      "what_happens_here": "Raw water pumped from Happy Hollow Pond is treated at the facility completed in 2008, designed for 25 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Finished-water storage tanks",
+      "what_happens_here": "Finished water is stored in tanks before high-lift pumping into distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Pawtucket area taps",
+      "what_happens_here": "Direct service covers Pawtucket, Central Falls and the Valley Falls section of Cumberland, about 98,130 people.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency well pumping direct to distribution",
+      "when_used": "Emergency only; well water is normally treated at the purification facility.",
+      "sources": [
+        "https://purchasing.ri.gov/rivip/externalbids/municipalities/pawtucketbids/13-027a1.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Up-flow clarification",
+      "Granular activated carbon filtration",
+      "Ultraviolet disinfection",
+      "Sodium hypochlorite disinfection",
+      "Hydrated lime pH control",
+      "Fluoride addition",
+      "Orthophosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Up-flow clarifiers, deep-bed granular activated carbon filters and UV, then chlorine, lime, fluoride and orthophosphate in finished water.",
+    "sources": [
+      "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "All finished water entering distribution gets fluoride; the 2025 report lists fluoride 0.51 to 0.79 ppm.",
+    "sources": [
+      "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/",
+      "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "sources": [
+      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+    ]
+  },
+  "local_knowledge": "Pawtucket drinks its own Abbott Run watershed, reservoirs plus wells, not Providence water.",
+  "open_questions": [
+    "Coordinates left null; no sourced pins recorded.",
+    "Checker to confirm current active well count."
+  ],
+  "review": {
+    "built_by": "Muse builder RI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
