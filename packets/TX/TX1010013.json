@@ -26,13 +26,14 @@
       "step": 2,
       "kind": "reservoir",
       "name": "Lake Conroe and Lake Houston (San Jacinto) and Lake Livingston (Trinity)",
-      "what_happens_here": "Lake Conroe releases flow down the San Jacinto to Lake Houston. Lake Livingston stores Trinity River water. Houston holds water rights in these reservoirs.",
+      "what_happens_here": "Lake Conroe releases flow down the San Jacinto to Lake Houston. Lake Livingston stores Trinity River water. Houston holds water rights in these reservoirs. Trinity River water also reaches Lake Houston through the Luce Bayou Interbasin Transfer Project, in operation since 2022.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
         "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-        "https://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003-history_of_drinking_water_operations.pdf"
+        "https://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003-history_of_drinking_water_operations.pdf",
+        "https://www.whcrwa.com/projects/"
       ]
     },
     {
@@ -51,7 +52,7 @@
       "step": 4,
       "kind": "well_field",
       "name": "Houston groundwater plants",
-      "what_happens_here": "The Main System uses 39 groundwater plants alongside its three surface plants; well water blends into distribution.",
+      "what_happens_here": "Parallel groundwater branch: the Main System used 39 groundwater plants in the 2024 report alongside three surface plants; the 2025 report lists 104 wells.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -69,13 +70,13 @@
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
         "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-        "https://completewaterguide.com/is-houston-tap-water-safe/"
+        "https://www.houstonpublicworks.org/hpw-hosts-treatment-plant-tour-for-drinking-water-week"
       ]
     },
     {
       "step": 6,
       "kind": "storage",
-      "name": "Elevated storage tanks and pump stations",
+      "name": "Elevated storage tanks and distribution pipelines",
       "what_happens_here": "Treated water is stored in elevated tanks across the Houston systems and pumped through more than 7,000 miles of pipeline.",
       "lat": null,
       "lon": null,
@@ -89,7 +90,7 @@
       "step": 7,
       "kind": "service_area",
       "name": "Houston taps",
-      "what_happens_here": "About 500 million gallons a day produced and distributed to Houston homes, businesses and wholesale customers.",
+      "what_happens_here": "About 500 million gallons a day reaches Houston homes and businesses through more than 7,000 miles of distribution pipelines (2025 CCR).",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -100,8 +101,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Groundwater plants (Evangeline and Chicot wells)",
-      "when_used": "Year-round minority share, larger in outlying areas and when surface supply is constrained; 9.7 percent of Main System supply in 2025.",
+      "name": "Groundwater plants",
+      "when_used": "Regular year round minority supply, 9.7 percent of Main System supply in 2025, not only emergency backup.",
       "sources": [
         "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf"
       ]
@@ -109,46 +110,44 @@
   ],
   "treatment_local": {
     "steps": [
-      "Conventional surface treatment: coagulation, flocculation, sedimentation, filtration",
-      "Chloramine disinfection on the Main System",
-      "Groundwater disinfection at well plants"
+      "Flocculation, sedimentation and filtration at surface purification plants (documented at Southeast)",
+      "Chloramine disinfection on the Main System"
     ],
     "filtered": "yes",
-    "notes": "Surface water is filtered at the three purification plants. Groundwater treatment detail by plant was not itemized in sources read.",
+    "notes": "Filtered yes: surface water was 90.3 percent of Main System supply in 2025 and is filtered at three surface purification plants. Groundwater plant treatment detail is not itemized in the 2025 CCR. Chloramines averaged 2.8 ppm in Main System distribution in 2025.",
     "sources": [
       "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-      "https://completewaterguide.com/is-houston-tap-water-safe/"
+      "https://www.houstonpublicworks.org/hpw-hosts-treatment-plant-tour-for-drinking-water-week"
     ]
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "2025 report measured fluoride averaging 0.11 ppm, maximum 0.71 ppm, but the report text read does not state whether Houston adds fluoride. Secondary summaries conflict, so left unknown.",
-    "sources": [
-      "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf",
-      "https://completewaterguide.com/is-houston-tap-water-safe/"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "No potable reuse source is named in the 2025 report sources read; Houston sources are listed as surface water and groundwater only. Non-potable reuse was not verified in this build.",
+    "notes": "Conflicting, honest unknown. 2025 CCR (Jan to Dec 2025) Main System fluoride ND to 0.71 ppm, average 0.11 ppm, and does not state Houston adds fluoride. Secondary reports of a CDC fluoridated listing conflict with a quoted 2024 city email saying fluoride has not been actively fed in five years due to natural levels. No official Houston page opened settles current addition. Unknown blocks final.",
     "sources": [
       "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf"
     ]
   },
-  "local_knowledge": "Which plant serves a given tap varies by side of town: East and Northeast draw Lake Houston water, Southeast draws Trinity River water via Lake Livingston, and northern and outlying areas lean more on wells. Builder note: Mostly surface water with a groundwater minority, a long shift away from wells to slow subsidence. Main System was 90.3 percent surface and 9.7 percent groundwater in 2025 per its report summary.",
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the 2025 CCR source list. Main System supply is surface water and groundwater only, 90.3 percent surface and 9.7 percent groundwater in 2025. Upstream wastewater discharge is not counted as indirect reuse without a utility, state or EPA source describing Houston potable reuse through these reservoirs.",
+    "sources": [
+      "http://houstonpublicworks.org/sites/g/files/nwywnm456/files/doc/003_2025_houston_water_quality_report.pdf"
+    ]
+  },
+  "local_knowledge": "Which plant serves a given tap varies by side of town. East and Northeast are Lake Houston plants, with Trinity River water also transferred into Lake Houston by Luce Bayou. Southeast receives Trinity River water via the Lynchburg Pumping Station. Groundwater is a minority blend from Evangeline and Chicot wells. Main System was 90.3 percent surface and 9.7 percent groundwater in 2025.",
   "open_questions": [
-    "Does Houston add fluoride, and at which plants? CCR boilerplate does not say.",
-    "Exact intake and canal routing for Lake Livingston water to the Southeast plant.",
-    "Coordinates for reservoirs and plants from GNIS or utility maps."
+    "Does Houston add fluoride today, and at which plants? Conflicting secondary reports, 2025 CCR average 0.11 ppm, blocks final.",
+    "Luce Bayou operating share in 2025 not published in sources opened.",
+    "Coagulation at all three surface plants and groundwater disinfection by plant not itemized in official sources opened."
   ],
   "review": {
     "built_by": "Muse builder TX",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TX 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus official replacement pages. Removed SEO source, added Luce Bayou, reuse unknown to none, fluoride stays unknown conflicting (2025 CCR avg 0.11 ppm), filtered yes. Grouped steps null pin. Clean to check, fluoride unknown blocks final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
