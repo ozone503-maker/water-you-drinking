@@ -1,0 +1,134 @@
+{
+  "pwsid": "AR0000465",
+  "system_name": "Central Arkansas Water",
+  "state": "AR",
+  "city_or_area": "Little Rock, North Little Rock and central Arkansas communities",
+  "population_served": 368455,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.carkw.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Maumelle",
+      "what_happens_here": "Surface-water source in Pulaski County; one of Central Arkansas Water's two supply lakes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/465"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Winona",
+      "what_happens_here": "Surface-water source in Saline County; the second supply lake. Either lake can supply Jackson Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/465"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Jackson Reservoir",
+      "what_happens_here": "Regulating reservoir in Little Rock that both lakes can supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/465"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Pipelines to the Little Rock treatment plants",
+      "what_happens_here": "Water is delivered by pipeline from the lakes and Jackson Reservoir to the treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/465"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Jack H. Wilson and Ozark Point Water Treatment Plants",
+      "what_happens_here": "Both plants are in Little Rock and use conventional treatment: pre-oxidation, flash mixing, coagulation and flocculation, sedimentation, filtration and disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/465",
+        "https://carkw.com/site/assets/files/2047/water-quality-report-2013_web.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Central Arkansas taps",
+      "what_happens_here": "Homes and businesses in the Central Arkansas Water service area receive treated lake water; some blending of the two plants takes place in distribution pipelines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/465"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Pre-oxidation",
+      "Flash mixing",
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional treatment at both Little Rock plants; turbidity monitoring is described as an indicator of filtration effectiveness.",
+    "sources": [
+      "https://health.arkansas.gov/eng/465",
+      "https://carkw.com/site/assets/files/2047/water-quality-report-2013_web.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is reported as a water additive at about 0.82 ppm in the 2025 report, and Arkansas rules require systems producing and treating raw water for 5,000 or more people to maintain optimum fluoride.",
+    "sources": [
+      "https://health.arkansas.gov/eng/465",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://health.arkansas.gov/eng/465"
+    ]
+  },
+  "local_knowledge": "Lake Maumelle and Lake Winona water, regulated at Jackson Reservoir, treated in Little Rock.",
+  "open_questions": [
+    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+  ],
+  "review": {
+    "built_by": "Muse builder AR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

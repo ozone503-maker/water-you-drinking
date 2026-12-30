@@ -1,0 +1,133 @@
+{
+  "pwsid": "AR0000189",
+  "system_name": "Conway Water System",
+  "state": "AR",
+  "city_or_area": "Conway, Arkansas",
+  "population_served": 65233,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://conwaycorp.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AR0000101",
+      "name": "Community Water System",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Emergency and drought supply only: Conway Corp reports bringing in water from Community Water System, whose source is Greers Ferry Lake, when Brewer Lake is strained, and an agreement involving Greers Ferry Lake water in severe drought or emergencies. Not the usual glass, and no packet is built for this emergency seller here because Community Water System also purchases from Conway, which would loop the seller chain.",
+      "sources": [
+        "https://www.triarkradio.com/local-news/conway-corp-shares-plans-for-water-investment",
+        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Brewer Lake",
+      "what_happens_here": "Primary source: a 28,900 acre-feet lake near Plumerville.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Raw-water line from Brewer Lake to Conway",
+      "what_happens_here": "Lake water is brought to Conway for treatment; a second raw-water line is among the planned projects.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Roger Q. Mills Jr. Water Treatment Plant",
+      "what_happens_here": "Filters remove debris and particles and disinfectant is added; capacity up to 24 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Conway taps",
+      "what_happens_here": "Homes and businesses receive treated Brewer Lake water through more than 400 miles of distribution pipe.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Cadron Creek",
+      "when_used": "Backup source, brought in when Brewer Lake is low or strained.",
+      "sources": [
+        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/",
+        "https://www.triarkradio.com/local-news/conway-corp-shares-plans-for-water-investment"
+      ]
+    },
+    {
+      "name": "Greers Ferry Lake via Community Water System",
+      "when_used": "Severe drought or emergency shortage, under agreement and emergency purchases.",
+      "sources": [
+        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration",
+      "Disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Conway Corp says filters remove debris and particles at the Roger Q. Mills plant and disinfectant is added before delivery.",
+    "sources": [
+      "https://conwaycorp.com/water-collection-treatment-and-distribution/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Arkansas rules require producing systems serving 5,000 or more to maintain optimum fluoride, and downstream reports list Conway Corp fluoride around 0.76 to 1.0 ppm as a water additive.",
+    "sources": [
+      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20",
+      "https://health.arkansas.gov/eng/105"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://conwaycorp.com/water-collection-treatment-and-distribution/"
+    ]
+  },
+  "local_knowledge": "Brewer Lake water treated at the Roger Q. Mills plant, with Cadron Creek and Greers Ferry emergency help in drought.",
+  "open_questions": [
+    "Confirm current emergency purchase terms with Community Water System and whether Greers Ferry water has entered normal supply; note the mutual purchase relationship would loop if both packets list each other as sellers.",
+    "Pin public named places from GNIS or a utility map."
+  ],
+  "review": {
+    "built_by": "Muse builder AR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

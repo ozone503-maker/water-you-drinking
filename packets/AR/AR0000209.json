@@ -1,0 +1,114 @@
+{
+  "pwsid": "AR0000209",
+  "system_name": "Hot Springs Utilities",
+  "state": "AR",
+  "city_or_area": "Hot Springs, Arkansas",
+  "population_served": 75343,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityhs.net",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Hamilton",
+      "what_happens_here": "Surface-water source treated at the Ouachita Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Ricks",
+      "what_happens_here": "Surface-water source treated at the Lakeside Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Ouachita and Lakeside Water Treatment Plants",
+      "what_happens_here": "The Ouachita Plant treats Lake Hamilton water and the Lakeside Plant treats Lake Ricks water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Hot Springs taps",
+      "what_happens_here": "Homes and businesses receive treated water from Lakes Hamilton and Ricks.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Lake Ouachita intake and Randall Road plant",
+      "when_used": "New supply project reported by the city; the 2025 annual report still names Lakes Hamilton and Ricks as the sources, so checker should confirm whether Ouachita water is in normal service yet.",
+      "sources": [
+        "https://www.CityHS.net/ArchiveCenter/ViewFile/Item/745"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface-water treatment",
+      "Filtration",
+      "Disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Two surface-water treatment plants; turbidity results are reported for the Ouachita Plant as a filtration indicator.",
+    "sources": [
+      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride averages about 0.57 ppm in the 2025 report and is listed as a water additive; Arkansas rules require producing systems serving 5,000 or more to maintain optimum fluoride.",
+    "sources": [
+      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+    ]
+  },
+  "local_knowledge": "Lake Hamilton and Lake Ricks water through the Ouachita and Lakeside plants. Note the famous Hot Springs thermal springs are not the drinking-water source named in the report.",
+  "open_questions": [
+    "Confirm whether the Lake Ouachita intake and Randall Road treatment plant are in normal service, and if so move Ouachita into the main chain.",
+    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+  ],
+  "review": {
+    "built_by": "Muse builder AR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

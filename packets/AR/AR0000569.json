@@ -1,0 +1,101 @@
+{
+  "pwsid": "AR0000569",
+  "system_name": "Fayetteville Waterworks",
+  "state": "AR",
+  "city_or_area": "Fayetteville, Arkansas",
+  "population_served": 116398,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.fayetteville-ar.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AR0000038",
+      "name": "Beaver Water District",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Every glass is treated Beaver Lake water purchased from Beaver Water District; no separate local source is named in the annual report.",
+      "sources": [
+        "https://health.arkansas.gov/eng/569"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Beaver Water District wholesale supply",
+      "what_happens_here": "This system purchases treated surface water from Beaver Water District, whose source is Beaver Lake; the seller packet traces the lake, intakes and treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/569"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Fayetteville Waterworks distribution and storage",
+      "what_happens_here": "Purchased treated water enters this system's storage and distribution network; no local treatment plant filters it.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/569"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Fayetteville taps",
+      "what_happens_here": "Homes and businesses receive treated Beaver Lake water distributed by this system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://health.arkansas.gov/eng/569"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution only: no local water treatment plant"
+    ],
+    "filtered": "n/a",
+    "notes": "This system purchases treated water and distributes it; it does not filter the water locally. The seller packet carries the treatment and fluoride answers.",
+    "sources": [
+      "https://health.arkansas.gov/eng/569"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride locally; the purchased treated water is fluoridated by Beaver Water District, whose packet carries that answer.",
+    "sources": [
+      "https://health.arkansas.gov/eng/569",
+      "https://www.bwdh2o.org/wp-content/uploads/2025/08/080625-BWD-Fluoride-Fact-Sheet.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://health.arkansas.gov/eng/569"
+    ]
+  },
+  "local_knowledge": "All purchased treated Beaver Lake water from Beaver Water District, distributed locally.",
+  "open_questions": [
+    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+  ],
+  "review": {
+    "built_by": "Muse builder AR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
