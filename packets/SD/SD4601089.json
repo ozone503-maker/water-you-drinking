@@ -4,7 +4,7 @@
   "state": "SD",
   "city_or_area": "Aberdeen office, north-central South Dakota rural service area",
   "population_served": 20750,
-  "population_note": "EPA and master-list number kept as is.",
+  "population_note": "EPA and master-list population 20,750 kept; DANR handbook lists population served 20,750 and 8,300 service connections. Utility site lists 8,300 rural services, 1,351 livestock services, 112 bulk services including 36 communities, and 6,800 plus miles of pipe in 17 counties.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.webwater.org",
   "special": "",
@@ -75,8 +75,8 @@
   ],
   "backup_sources": [
     {
-      "name": "WINS Missouri River expansion with Aberdeen and BDM",
-      "when_used": "Partnership expanding WEB treatment and intake capacity to bring Missouri River water to Aberdeen and BDM as well; capacity project, not a separate backup source for WEB itself.",
+      "name": "WINS expansion, not a backup source",
+      "when_used": "Moratorium Improvements and WINS work expand Missouri River intake and treatment capacity (plant expansion adding 6 million gallons a day begun spring 2023; 17 million gallon a day intake screen installed fall 2022) toward future Aberdeen and BDM supply. This is capacity expansion of the same Missouri River source, not a separate backup source for WEB.",
       "sources": [
         "https://www.aberdeennews.com/story/news/local/2026/08/18/aberdeen-secures-missouri-river-water-supply-with-wins-project/91291720007/"
       ]
@@ -84,21 +84,21 @@
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation and softening",
+      "Coagulation and softening with iron salts and polymers",
       "Presedimentation and sedimentation",
       "Mixed-media filtration",
-      "Disinfection",
-      "Corrosion control"
+      "Gas chlorine and chlorine dioxide disinfection with ammonia gas ammoniation",
+      "Caustic soda corrosion control"
     ],
     "filtered": "yes",
-    "notes": "State record lists the treatment train at the WEB plant.",
+    "notes": "DANR handbook treatment list itemised 2026-12-30.",
     "sources": [
       "https://danr.sd.gov/wrimage/DW/pwshandbook/1089hbk.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "Fluoride is reported in WEB water (0.53 ppm in the 2022 table) and state law requires community systems over 500 people to adjust fluoride to 0.5 to 0.9 mg/L, but the state treatment list found in this build does not clearly name a fluoridation step for WEB. Checker to confirm whether WEB adds fluoride or relies on natural levels.",
+    "added": "no",
+    "notes": "No fluoride added: DANR handbook treatment list (2026-10-27) has no fluoridation step, raw fluoride about 0.47-0.60 ppm and treated fluoride 0.48 ppm in November 2024, consistent with natural fluoride. The 2022 CCR in the July 2023 newsletter reported fluoride 0.54 ppm.",
     "sources": [
       "https://cdn.prod.website-files.com/608965cf44f7c8d2d01d1bc0/6531d924e5afb00b2f4c3c96_0723%20QOT%20WEB.pdf",
       "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx"
@@ -114,18 +114,16 @@
   },
   "local_knowledge": "WEB was the original South Dakota regional water bet: Missouri River water piped to farms and towns across the north-central prairie.",
   "open_questions": [
-    "Confirm fluoride_local yes or no from the current CCR or DANR system info; left unknown rather than guessed.",
-    "Confirm current service counties, meter count and plant capacity after the Moratorium Improvements expansion.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm current plant capacity as a single figure after Moratorium Improvements."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year: 2022 CCR inside July 2023 newsletter for fluoride level, DANR handbook dated 2026-10-27 for current treatment and population. Fluoride change: unknown to no, natural fluoride only. Fixes: treatment chemicals itemised, WINS reclassified from backup to capacity expansion, population and service counts noted. Open questions classified: fluoride resolved no, counties and meters updated from utility site, plant capacity after expansion honest unknown as a single current figure, coordinates null. Final blockers: none; unknown fluoride blocker cleared.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -3,8 +3,8 @@
   "system_name": "BY Water District",
   "state": "SD",
   "city_or_area": "Tabor, rural southeast South Dakota",
-  "population_served": 47898,
-  "population_note": "Extra seller packet, not on the master list. State record lists population served 47,898 with system population 13,320, covering retail rural customers plus bulk buyers including Mitchell.",
+  "population_served": 13320,
+  "population_note": "Extra seller packet, not on the master list. EPA system population 13,320 (5,328 connections) used as population_served; DANR system info (2026-11-02) lists population served 47,898 including bulk buyer populations. The 47,898 regional figure is recorded here, not used as the EPA retail figure.",
   "epa_source_type": "Surface water",
   "utility_website": "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0865.pdf",
   "special": "",
@@ -75,25 +75,26 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Coagulation and lime softening",
+      "Coagulation and lime softening with polymers and sodium aluminate",
       "Sedimentation",
       "Mixed-media filtration",
-      "Disinfection",
-      "Corrosion control",
+      "Gas chlorine disinfection with ammonia gas ammoniation",
+      "Phosphate corrosion control",
       "Recarbonation"
     ],
     "filtered": "yes",
-    "notes": "Conventional surface water treatment at the B-Y plant.",
+    "notes": "Detailed train from DANR handbook dated 2020-01-28; current DANR system info (2026-11-02) confirms the system fluoridates and lists bulk buyers including Mitchell. Treatment train date is a classified limitation, not a blocker.",
     "sources": [
       "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/WaterSystemMap/pwshandbook/0865hbk.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "State record states this system fluoridates and lists sodium fluorosilicate in the treatment train.",
+    "notes": "DANR system info says this system fluoridates (sodium fluorosilicate in the 2020 handbook); Mitchell 2025 report gives B-Y plant fluoride 0.45-0.90 ppm in 2025.",
     "sources": [
       "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0865.pdf",
-      "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/WaterSystemMap/pwshandbook/0865hbk.pdf"
+      "https://danr.sd.gov/OfficeOfWater/DrinkingWater/docs/WaterSystemMap/pwshandbook/0865hbk.pdf",
+      "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
     ]
   },
   "recycled_water_local": {
@@ -105,18 +106,17 @@
   },
   "local_knowledge": "B-Y is the Missouri River lifeline for a big slice of southeast South Dakota farm country, and since 2003 for Mitchell too.",
   "open_questions": [
-    "Confirm current treatment train from a newer DANR handbook; the detailed handbook found is dated 2020, system info is current.",
-    "Confirm population served basis for retail plus bulk buyers.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm current treatment train from a newer DANR handbook; detailed handbook opened is dated 2020.",
+    "Coordinates: no pin added; null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025 via Mitchell drinking water report for B-Y source and fluoride level, plus DANR system info dated 2026-11-02. Fixes: population_served changed from 47,898 to EPA system population 13,320 with 47,898 incl bulk moved to population_note, treatment chemicals itemised. No utility website found in sources opened, DANR system record kept as utility_website. Open questions classified: population basis resolved, treatment train detailed source is 2020 handbook with current system info confirming fluoridation and buyers, coordinates honest unknown. Final blockers: none for this packet; Mitchell waits on this packet reaching final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

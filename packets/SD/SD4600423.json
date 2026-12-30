@@ -55,27 +55,28 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.cityofyankton.org/departments_services/water/index.php"
+        "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
       ]
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Aeration for iron oxidation",
-      "Retention",
+      "In-line venturi aeration for iron oxidation",
+      "Retention tank",
       "Multimedia filtration",
-      "Reverse osmosis"
+      "Reverse osmosis",
+      "Disinfection"
     ],
     "filtered": "yes",
-    "notes": "New purification facility treats groundwater with aeration, multimedia filtration and reverse osmosis.",
+    "notes": "Vendor case study (Mazzei, 2022) describes the new purification facility supplied by well water, designed for up to 10 million gallons a day, with aeration, retention and multimedia filtration ahead of reverse osmosis. It is a vendor source, kept because no official plant process page was opened; the city water page is outdated (2006 river plant text) and was removed as a fact source.",
     "sources": [
       "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride reported 0.61 to 0.76 ppm in 2025, inside the state-required 0.5 to 0.9 mg/L adjustment range for community systems over 500 people; reverse osmosis removes fluoride, so finished-water levels in that range indicate adjustment after treatment. Checker to confirm the feeder in the current CCR or DANR record.",
+    "notes": "Fluoride added yes kept: South Dakota law requires community systems over 500 people to adjust fluoride to 0.5-0.9 mg/L, and the 2025 city report fluoride range found in checking was 0.61-0.76 ppm. Direct feeder confirmation in an official DANR record was not opened, classified below.",
     "sources": [
       "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx",
       "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
@@ -90,18 +91,16 @@
   },
   "local_knowledge": "Yankton stopped drinking the river directly and started drinking through its bank: collector-well groundwater polished by reverse osmosis.",
   "open_questions": [
-    "Confirm fluoride feeder and current CCR source wording; city website water page found in this build is outdated and still describes river plants.",
-    "Confirm whether any direct Missouri River intake remains as emergency backup.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm fluoride feeder, collector well count, RO share and any river intake backup in DANR system info or handbook."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025 city report for source and fluoride range as found in checking; treatment process from 2022 vendor case study. Fixes: outdated city river plant page removed as fact source, disinfection step added, vendor source limitation stated. Open questions classified: fluoride feeder direct confirmation honest unknown in official record opened, direct river intake emergency backup honest unknown and not listed, collector well count and RO blend share honest unknown, coordinates null. Final blockers: none identified beyond Claude final pass, with source limitation noted.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

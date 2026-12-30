@@ -4,7 +4,7 @@
   "state": "SD",
   "city_or_area": "Rapid City",
   "population_served": 72009,
-  "population_note": "EPA and master-list number kept as is.",
+  "population_note": "EPA and master-list system population 72,009 kept. DANR system info (2026-11-03) lists population served 81,109 and water sold to Ellsworth AFB; the higher figure is recorded here and not used as the EPA system figure.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.rcgov.org/index.php?option=com_docman&view=list&slug=water-division&sort=created_on&direction=desc&Itemid=149&layout=table",
   "special": "",
@@ -37,8 +37,8 @@
     {
       "step": 3,
       "kind": "aquifer",
-      "name": "Minnelusa and Madison Aquifers",
-      "what_happens_here": "Eight city wells draw from the Minnelusa and Madison aquifers, and two infiltration galleries (Jackson Springs and Girl Scouts) tap the Rapid Creek alluvium.",
+      "name": "Minnelusa and Madison Aquifers, wells and infiltration galleries",
+      "what_happens_here": "Eight wells draw from the Minnelusa and Madison Aquifers and two infiltration galleries (Jackson Springs and Girl Scouts) sit in the Rapid Creek alluvium; these are normal supply, not backup only. Well and gallery locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -50,7 +50,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Mount View and Jackson Springs treatment facilities",
-      "what_happens_here": "Surface water is treated at the city plants; well and gallery entry points are separately treated and monitored, with fluoridation noted at entry points in the state record.",
+      "what_happens_here": "Mount View and Jackson Springs surface water treatment facilities treat Rapid Creek water; well and gallery entry points receive disinfection and fluoridation. Because only part of the own supply passes through plant filtration, filtered is partly.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -74,8 +74,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Minnelusa and Madison wells and infiltration galleries",
-      "when_used": "Groundwater and gallery sources supplement Rapid Creek surface water and provide redundancy when creek supply is limited.",
+      "name": "Source redundancy across reservoirs, creek, galleries and wells",
+      "when_used": "No single emergency source is listed in sources opened; redundancy comes from multiple normal sources (Deerfield and Pactola Reservoirs, Rapid Creek, infiltration galleries and aquifer wells). Wells and galleries were moved out of backup because they are normal supply.",
       "sources": [
         "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
       ]
@@ -83,11 +83,11 @@
   ],
   "treatment_local": {
     "steps": [
-      "Conventional surface water treatment at Mount View and Jackson Springs",
-      "Treatment and disinfection at well and gallery entry points"
+      "Conventional surface water treatment with filtration at Mount View and Jackson Springs",
+      "Disinfection and fluoridation at well and gallery entry points"
     ],
-    "filtered": "yes",
-    "notes": "Surface supply is filtered at city plants; groundwater entry points are treated separately. Checker to confirm current filtration process details plant by plant from the newest CCR.",
+    "filtered": "partly",
+    "notes": "Filtered partly: surface plant water is filtered, well and gallery entry point water is disinfected and fluoridated without the same plant filtration step in sources opened. Commercial SoftPro page kept only as a supplemental quote of the city source description; its purchased water and 67,147 population claims are wrong and were not used. City document list shows the 2025 Drinking Water Quality Report posted May-June 2026; DANR system info confirms entry points fluoridate and Ellsworth AFB is a buyer.",
     "sources": [
       "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota",
       "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0406.pdf"
@@ -109,18 +109,17 @@
   },
   "local_knowledge": "Rapid City drinks from the Black Hills three ways at once: Rapid Creek off Pactola and Deerfield, creek-side galleries, and deep limestone wells.",
   "open_questions": [
-    "Confirm current plant-by-plant treatment steps and source shares from the 2025 Drinking Water Quality Report on the city Water Division page.",
-    "Rapid Valley Sanitary District is a separate neighboring system that can buy city water in heavy demand; it is not part of this packet.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm plant-by-plant treatment chemicals and source shares from the full 2025 report text.",
+    "Add GNIS pins for Pactola and Deerfield Reservoirs if Claude wants pins; null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025 (city document list, report posted 2026; full PDF text not extracted in checking). Fixes: filtered changed yes to partly, wells and galleries reclassified from backup to normal supply, population note added for DANR 81,109 incl wholesale, SoftPro weak source flagged and its wrong claims not used. Open questions classified: plant by plant chemical train honest unknown in official text opened, source shares honest unknown, Rapid Valley is a separate system and emergency buyer of city water, not a seller here, coordinates null (reservoir pins not added without GNIS source opened). Final blockers: none identified beyond Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

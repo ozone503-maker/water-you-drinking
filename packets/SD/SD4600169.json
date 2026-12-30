@@ -14,10 +14,11 @@
       "name": "Mid-Dakota Rural Water System",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "City report: primary source is Mid-Dakota Rural Water from Oahe Reservoir on the Missouri River, blended with the secondary West Well Field supply. No published share percent found. Seller packet built as an extra in packets/SD.",
+      "notes": "Blend: Mid-Dakota is the primary source and the West Well Field is secondary in city reports; no blend share percent is published in sources opened, so share_percent stays null. Seller treatment and fluoride stay in the Mid-Dakota packet.",
       "sources": [
         "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138",
-        "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf"
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf",
+        "https://mdrws.com/about/water-quality-report/"
       ]
     }
   ],
@@ -74,8 +75,8 @@
   ],
   "backup_sources": [
     {
-      "name": "James River and old James River plant",
-      "when_used": "Historic source listed in the state record alongside the old plant; current city report names Mid-Dakota primary and West Well Field secondary, so James River is treated as legacy or emergency capacity. Checker to confirm status.",
+      "name": "James River and old James River plant, legacy status unproven",
+      "when_used": "DANR handbook lists the James River source with blank availability and the old plant treatment list without a permanent tag, and wells 1 to 3 with no treatment, while six West Well Field wells and Mid-Dakota purchased water are permanent. The James River plant is therefore not asserted as current backup; status is honest unknown.",
       "sources": [
         "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf",
         "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138"
@@ -85,11 +86,12 @@
   "treatment_local": {
     "steps": [
       "Aeration",
-      "Potassium permanganate treatment",
+      "Coagulation and softening with potassium permanganate",
       "Sedimentation",
       "Green sand filtration",
-      "Disinfection",
-      "Corrosion control"
+      "Gas chlorine disinfection, chloramines in distribution",
+      "Phosphate corrosion control",
+      "Fluoridation with fluorosilicic acid at the groundwater plant"
     ],
     "filtered": "yes",
     "notes": "What Huron does to its own West Well Field water; Mid-Dakota water arrives already treated.",
@@ -114,18 +116,17 @@
   },
   "local_knowledge": "Huron sits on the James River but mostly drinks Lake Oahe water piped in by Mid-Dakota, blended with its own Warren Aquifer wells west of town.",
   "open_questions": [
-    "Confirm blend share percent if the city or Mid-Dakota publishes one.",
-    "Confirm James River intake and old plant status: emergency, standby, or retired.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm blend share percent if city or Mid-Dakota publishes one.",
+    "Confirm James River intake and old plant status: emergency, standby or retired."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2024 city water quality report opened, plus DANR handbook dated 2026-10-27 and Mid-Dakota 2025 report for seller facts. Fixes: groundwater plant treatment itemised including local fluoridation, James River backup downgraded to legacy unproven, blend share percent kept null. Seller inheritance checked: Huron local fluoride yes is its own groundwater plant addition, Mid-Dakota fluoride is separate. Open questions classified: blend percent honest unknown, James River status honest unknown, coordinates null. Final blockers: seller SD4602175 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

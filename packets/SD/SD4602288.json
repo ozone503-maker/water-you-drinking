@@ -4,9 +4,9 @@
   "state": "SD",
   "city_or_area": "Vermillion treatment plant, wholesale to southeast South Dakota, northwest Iowa and southwest Minnesota",
   "population_served": 300000,
-  "population_note": "Extra seller packet, not on the master list. State record lists population served 300,000 with system population 0 and 20 service connections, a wholesaler count covering member systems including Sioux Falls.",
+  "population_note": "Extra seller packet, not on the master list. DANR system info (2026-11-02) lists population served 300,000, system population 0 and 20 connections: a wholesaler count covering member populations, kept as the packet figure.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://lcrws.org/wp-content/uploads/19Jun2025_Appraisal-Level-Study.pdf",
+  "utility_website": "https://lcrws.org/system-construction/water-treatment-plant/",
   "special": "wholesaler_only",
   "buys_water_from": [],
   "chain": [
@@ -39,13 +39,14 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Lewis and Clark treatment plant north of Vermillion",
-      "what_happens_here": "Lime softening plant about three miles north of Vermillion: softening, recarbonation, sand and anthracite filtration for iron and manganese, disinfection with chlorine and ammonia, corrosion control and fluoride addition, with clearwell storage and high service pumping.",
+      "what_happens_here": "Treatment plant a couple miles north of Vermillion, operating since July 2012 with traditional lime softening; phases 1 and 2 gave 36 million gallons a day, phase 3 (under construction, substantial completion due October 2027) is needed for the members combined 44.19 million gallons a day firm capacity.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
-        "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf",
+        "https://lcrws.org/system-construction/water-treatment-plant/"
       ]
     },
     {
@@ -85,17 +86,20 @@
   ],
   "treatment_local": {
     "steps": [
-      "Lime softening",
+      "Aeration",
+      "Coagulation and lime softening",
+      "Sedimentation",
       "Recarbonation",
       "Sand and anthracite filtration",
-      "Chlorine and ammonia disinfection",
-      "Corrosion control"
+      "Gas chlorine disinfection with ammoniation (chloramines)",
+      "Phosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Lime softening and filtration at the Vermillion plant.",
+    "notes": "DANR handbook treatment list (2026-10-27) itemised here; a 2018-19 Minnesota Health feature described sodium hypochlorite plus ammonia, the current state record lists gas chlorine and ammoniation, so the state record wording is used.",
     "sources": [
       "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
-      "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf",
+      "https://lcrws.org/system-construction/water-treatment-plant/"
     ]
   },
   "fluoride_local": {
@@ -115,18 +119,16 @@
   },
   "local_knowledge": "Lewis and Clark is the tri-state pipeline that lets Sioux Falls and nineteen other members drink Missouri River aquifer water instead of only their local sources.",
   "open_questions": [
-    "Confirm current plant capacity and expansion phase status; appraisal study describes expansion beyond 45 million gallons per day.",
-    "Confirm population served figure for a wholesaler packet; state record number includes member populations.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Coordinates: no GNIS or published pin added for wells or plant; null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Report year: no standalone 2025 Lewis and Clark CCR opened; fluoride and treatment verified against DANR sysinfo/handbook dated Oct-Nov 2026 and the utility plant page. Fixes: utility_website changed from appraisal PDF to utility plant page, treatment train itemised from DANR, phase 3 capacity status added. Emergency Sioux Falls tie kept in backup_sources only, not as a seller, to avoid a loop. Open questions classified: capacity resolved to phase 3 status above, population basis resolved as wholesaler member count, coordinates honest unknown for wells and plant (no published pin used). Final blockers: none for this packet; buyers wait on this packet reaching final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -6,7 +6,7 @@
   "population_served": 14091,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+  "utility_website": "https://cityofpierre.org/FAQ.aspx?QID=247",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -19,7 +19,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+        "https://cityofpierre.org/FAQ.aspx?QID=247"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/"
+        "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
+        "https://cityofpierre.org/FAQ.aspx?QID=247"
       ]
     },
     {
@@ -44,7 +46,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
-        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+        "https://cityofpierre.org/FAQ.aspx?QID=247"
       ]
     },
     {
@@ -56,14 +59,15 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+        "https://cityofpierre.org/FAQ.aspx?QID=247"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Former Missouri Aquifer wells",
-      "when_used": "Eleven groundwater wells were the supply before the river plant; checker to confirm whether any remain as emergency backup.",
+      "when_used": "Former Missouri Aquifer wells were replaced by treated river water in December 2022; whether wells remain available as backup was not confirmed in official sources opened, so backup status is honest unknown, not asserted as current emergency supply.",
       "sources": [
         "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/"
       ]
@@ -72,19 +76,21 @@
   "treatment_local": {
     "steps": [
       "Membrane filtration",
-      "Mineral removal and softening effect",
-      "Chloramine disinfection"
+      "Mineral removal, about 30 percent lower hardness and dissolved minerals than well water",
+      "Chloramine disinfection, target residual 2 to 3 mg/L in city transition guidance",
+      "pH adjustment to about 8.0 to 8.2"
     ],
     "filtered": "yes",
-    "notes": "New membrane facility treats Missouri River surface water.",
+    "notes": "City transition FAQ supports chloramine residual, hardness about 15 grains per gallon and pH 8.0 to 8.2. Membrane type detail beyond membrane filtration was not confirmed in official sources opened.",
     "sources": [
       "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
-      "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+      "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+      "https://cityofpierre.org/FAQ.aspx?QID=247"
     ]
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "2024 CCR fluoride range found in secondary summary was 0 to 0.50 ppm, below the state 0.5 to 0.9 mg/L adjustment range, so whether Pierre adds fluoride at the new plant could not be confirmed in this build. Checker to confirm from the current CCR or DANR record rather than guessing.",
+    "notes": "Unknown kept: state law requires adjustment to 0.5-0.9 mg/L for community systems over 500 people, but no official Pierre record opened in checking states whether fluoride is added at the membrane plant or is natural in the river water. 2025 CCR table extraction was scrambled and no fluoride value is asserted from it.",
     "sources": [
       "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx",
       "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
@@ -99,18 +105,17 @@
   },
   "local_knowledge": "Pierre voted to stop drinking its manganese-staining wells and built a membrane plant on the Missouri instead; the switch finished in December 2022.",
   "open_questions": [
-    "Confirm fluoride_local yes or no at the new membrane plant; left unknown rather than guessed.",
-    "Confirm membrane process details, intake description, and whether old wells remain as backup.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm fluoride added yes or no at the membrane plant in DANR system info or handbook.",
+    "Confirm membrane type and whether former wells remain as backup."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025 CCR, plus city transition FAQ. Fixes: chloramine and hardness and pH sourced to city FAQ, utility_website updated from old alert to city FAQ, former wells backup downgraded to unconfirmed. Fluoride remains unknown, classified honest unknown. Open questions classified: fluoride added versus natural unresolved, membrane process detail honest unknown, old well backup status honest unknown, coordinates null. Final blockers: fluoride_local unknown.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
