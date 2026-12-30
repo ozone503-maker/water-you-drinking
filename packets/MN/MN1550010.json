@@ -1,0 +1,107 @@
+{
+  "pwsid": "MN1550010",
+  "system_name": "Rochester",
+  "state": "MN",
+  "city_or_area": "Rochester",
+  "population_served": 123624,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.rpu.org/water/water-quality/annual-report/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Jordan and related aquifers",
+      "what_happens_here": "Most water is drawn from the Jordan Aquifer, with multi-formation wells in Prairie du Chien-Jordan, Prairie du Chien-Wonewoc, Jordan-Wonewoc and Jordan-St. Lawrence aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.rpu.org/water/water-quality/annual-report/",
+        "https://www.rpu.org/media/ti5d5xgn/2025-consumer-confidence-report-city-of-rochester.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Rochester municipal wells",
+      "what_happens_here": "29 wells in the 2025 report, 389 to 981 feet deep, located throughout the city. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.rpu.org/media/ti5d5xgn/2025-consumer-confidence-report-city-of-rochester.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Well-house treatment",
+      "what_happens_here": "Water is pumped directly from wells into distribution; chlorine, hydrofluosilicic acid fluoride and blended polyphosphate corrosion control are added at each well house.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.rpu.org/water/water-quality/annual-report/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Rochester taps",
+      "what_happens_here": "Treated well water enters the Rochester distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.rpu.org/water/water-quality/annual-report/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection at each well house",
+      "Fluoride addition (hydrofluosilicic acid)",
+      "Blended polyphosphate corrosion control and iron stabilization"
+    ],
+    "filtered": "no",
+    "notes": "RPU pumps wells directly into distribution with chemical addition at well houses; no filtration plant is described.",
+    "sources": [
+      "https://www.rpu.org/water/water-quality/annual-report/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. RPU adds hydrofluosilicic acid at each well house to about 0.7 mg/L.",
+    "sources": [
+      "https://www.rpu.org/water/water-quality/annual-report/",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in this build: sources describe deep groundwater wells only, with no reuse program.",
+    "sources": [
+      "https://www.rpu.org/water/water-quality/annual-report/",
+      "https://www.rpu.org/media/ti5d5xgn/2025-consumer-confidence-report-city-of-rochester.pdf"
+    ]
+  },
+  "local_knowledge": "Rochester drinks deep Jordan aquifer water straight from well houses, hard water with no softening or filtration plant in between.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

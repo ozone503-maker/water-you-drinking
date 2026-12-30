@@ -1,0 +1,120 @@
+{
+  "pwsid": "MN1820025",
+  "system_name": "Woodbury",
+  "state": "MN",
+  "city_or_area": "Woodbury",
+  "population_served": 82643,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.woodburymn.gov/DocumentCenter/View/5711/2025-Drinking-Water-Quality-Report",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Jordan aquifer",
+      "what_happens_here": "Wells draw from the Jordan aquifer, 380 to 540 feet deep.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.woodburymn.gov/DocumentCenter/View/5711/2025-Drinking-Water-Quality-Report",
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/woodbury.html"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Woodbury municipal wells",
+      "what_happens_here": "20 wells in the 2025 report; nine have PFAS health advisories and are treated at the temporary facility and interim well treatment buildings. No well pins.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.woodburymn.gov/DocumentCenter/View/5711/2025-Drinking-Water-Quality-Report",
+        "https://www.woodburymn.gov/321/Addressing-PFAS-in-Drinking-Water"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Temporary PFAS treatment facility and interim well treatment",
+      "what_happens_here": "Granular activated carbon pressure filters in lead-lag arrangement remove PFAS from advisory wells, designed as a blending plant; other wells historically received chlorine and fluoride only, feeding distribution directly. Permanent plant in design and construction.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/woodbury.html",
+        "https://www.woodburymn.gov/321/Addressing-PFAS-in-Drinking-Water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Woodbury taps",
+      "what_happens_here": "Blended treated and untreated well water distributed citywide.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/woodbury.html"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Wells without PFAS advisories",
+      "when_used": "Normal supply alongside GAC-treated advisory wells; blending keeps PFAS within standards until the permanent plant is built.",
+      "sources": [
+        "https://www.woodburymn.gov/321/Addressing-PFAS-in-Drinking-Water",
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/woodbury.html"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Granular activated carbon filtration for PFAS on advisory wells (temporary and interim facilities)"
+    ],
+    "filtered": "yes",
+    "notes": "GAC filtration treats the PFAS advisory wells; not every gallon passes a filter in the blending design.",
+    "sources": [
+      "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/woodbury.html",
+      "https://www.woodburymn.gov/321/Addressing-PFAS-in-Drinking-Water"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. MDH describes chlorine and fluoride addition at Woodbury wells.",
+    "sources": [
+      "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/woodbury.html",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in this build: sources describe Jordan aquifer wells and PFAS treatment, with no reuse program.",
+    "sources": [
+      "https://www.woodburymn.gov/DocumentCenter/View/5711/2025-Drinking-Water-Quality-Report",
+      "https://www.woodburymn.gov/321/Addressing-PFAS-in-Drinking-Water"
+    ]
+  },
+  "local_knowledge": "Woodbury is the PFAS story in this set: Jordan wells, nine under health advisories, carbon filters bridging to a permanent plant.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
+    "Update permanent water treatment plant status at check time."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

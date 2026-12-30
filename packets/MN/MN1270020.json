@@ -1,0 +1,121 @@
+{
+  "pwsid": "MN1270020",
+  "system_name": "Maple Grove",
+  "state": "MN",
+  "city_or_area": "Maple Grove and wholesale customers including Osseo and Corcoran areas",
+  "population_served": 82000,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://maplegrovemn.gov/954/Centralized-water-softening",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Drift aquifer north of the gravel mining area",
+      "what_happens_here": "City supply is from the shallow drift aquifer, a localized source available only to Maple Grove and Brooklyn Park, protected under the gravel mining plan and wellhead protection plan.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Maple Grove wells",
+      "what_happens_here": "About 10 to 11 primary wells, roughly 157 to 295 feet deep with deeper emergency wells reported in the city water quality report summary. No well pins.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326",
+        "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Maple Grove water treatment plant",
+      "what_happens_here": "30 million gallon a day media filtration plant removes iron and manganese by coagulation, sedimentation and filtration; chlorine and fluoride added; hardness is not removed, about 26 grains per gallon.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId=",
+        "https://maplegrovemn.gov/954/Centralized-water-softening"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Maple Grove area taps",
+      "what_happens_here": "Serves Maple Grove and wholesale customers; Osseo reports purchased water from Maple Grove.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.osseomn.gov/DocumentCenter/View/222",
+        "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId="
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Deeper emergency wells",
+      "when_used": "Emergency supply beyond the primary drift-aquifer wells.",
+      "sources": [
+        "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and sedimentation",
+      "Media filtration for iron and manganese",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "No centralized softening (under evaluation)"
+    ],
+    "filtered": "yes",
+    "notes": "Centralized media filtration plant treats the well supply.",
+    "sources": [
+      "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId=",
+      "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. City plan states chlorine and fluoride are added at the plant.",
+    "sources": [
+      "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId=",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in this build: sources describe drift-aquifer wells only, with no reuse program.",
+    "sources": [
+      "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326",
+      "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId="
+    ]
+  },
+  "local_knowledge": "Maple Grove and Brooklyn Park share a shallow drift aquifer under the gravel pits, filtered for iron and manganese, still very hard.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
+    "Replace 2010 plan treatment citation with current CCR if checker finds it; confirm well count and depths from current report."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
