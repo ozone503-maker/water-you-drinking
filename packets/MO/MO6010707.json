@@ -1,0 +1,143 @@
+{
+  "pwsid": "MO6010707",
+  "system_name": "St. Charles PWS",
+  "state": "MO",
+  "city_or_area": "St. Charles, Missouri",
+  "population_served": 78961,
+  "population_note": "78,961 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.stcharlescitymo.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MO6010715",
+      "name": "St. Louis City PWS",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "The city blends its own Elm Point well water with treated water purchased from St. Louis City. A 2022 filing put the purchased share at 40 to 60 percent of supply since at least 1987, under a contract running to 2045. That is a range, not a single published share, so share_percent is null.",
+      "sources": [
+        "https://www.stcharlescitymo.gov/DocumentCenter/View/13677/2024-Annual-Water-Quality-Report",
+        "https://www.ameren.com/-/media/missouri-site/files/saint-charles-protecting-groundwater/public-comment-submission.ashx"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "Elm Point well field",
+      "what_happens_here": "City wells 4 through 10 along Huster Road, Dexter Road and Fountain Lakes Trail pump groundwater to the Elm Point plant. Well 9, a radial collector well, has historically supplied most of the well field output. No pins beyond the published road names.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stcharlescitymo.gov/DocumentCenter/View/13677/2024-Annual-Water-Quality-Report",
+        "https://www.ameren.com/-/media/missouri-site/files/saint-charles-protecting-groundwater/public-comment-submission.ashx"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Elm Point Water Treatment Plant",
+      "what_happens_here": "Aeration for iron removal, lime and soda ash softening, rapid sand filtration, granular activated carbon, chloramine disinfection and fluoridation. Plant capacity about 6 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Heritage Pump Station, St. Louis City water",
+      "what_happens_here": "Purchased St. Louis City water arrives through the Heritage Pump Station, shared with St. Peters, and blends with Elm Point water. This runs in parallel with the wells, not after them.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf",
+        "https://www.ameren.com/-/media/missouri-site/files/saint-charles-protecting-groundwater/public-comment-submission.ashx"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "City storage and distribution",
+      "what_happens_here": "Blended water is stored and distributed across St. Charles.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stcharlescitymo.gov/DocumentCenter/View/13677/2024-Annual-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "St. Charles taps",
+      "what_happens_here": "Homes and restaurants in the City of St. Charles. The glass is part city well water, part St. Louis river water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stcharlescitymo.gov/DocumentCenter/View/13677/2024-Annual-Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Increased St. Louis City purchases",
+      "when_used": "When Elm Point wells are shut down, as several were in 2022 over solvent contamination concerns, the city leans harder on purchased St. Louis City water while carbon filtration is brought online.",
+      "sources": [
+        "https://www.ameren.com/-/media/missouri-site/files/saint-charles-protecting-groundwater/public-comment-submission.ashx"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration iron removal",
+      "Lime and soda ash softening",
+      "Rapid sand filtration",
+      "Granular activated carbon",
+      "Chloramine disinfection",
+      "Fluoridation",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Missouri DNR permit lists rapid sand filtration and fluoridation among Elm Point treatment processes.",
+    "sources": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoridation is listed as a treatment process at Elm Point in the Missouri DNR permit. The purchased St. Louis share is also fluoridated by the seller.",
+    "sources": [
+      "https://dnr.mo.gov/sites/dnr/files/vfc/2023/08/main/mo6010707-st-charles-pws-6000052-23-ptd-fa-st-charles-dw.pdf",
+      "https://www.stcharlescitymo.gov/DocumentCenter/View/13677/2024-Annual-Water-Quality-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are city groundwater wells and purchased St. Louis City river water. No potable reuse.",
+    "sources": [
+      "https://www.stcharlescitymo.gov/DocumentCenter/View/13677/2024-Annual-Water-Quality-Report"
+    ]
+  },
+  "local_knowledge": "Half well water, half St. Louis river water, with a solvent cleanup story at the well field that pushed the city toward carbon filtration and more purchased water.",
+  "open_questions": [
+    "Checker: confirm the current purchased share and which Elm Point wells are in service after the carbon filtration startup.",
+    "Checker: confirm current fluoride target at Elm Point."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

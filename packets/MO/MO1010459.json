@@ -1,0 +1,120 @@
+{
+  "pwsid": "MO1010459",
+  "system_name": "Lee's Summit PWS",
+  "state": "MO",
+  "city_or_area": "Lee's Summit, Missouri",
+  "population_served": 99400,
+  "population_note": "99,400 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cityofls.net",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MO1010415",
+      "name": "Kansas City PWS",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Lee's Summit receives up to 25 million gallons a day from Kansas City. That is a capacity figure, not a published share percent, so share_percent is null.",
+      "sources": [
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+      ]
+    },
+    {
+      "pwsid": "MO1010399",
+      "name": "Independence PWS",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Independence supplies up to 7.5 million gallons a day from wells near the Missouri River. That is a capacity figure, not a published share percent, so share_percent is null.",
+      "sources": [
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Kansas City and Independence supply connections",
+      "what_happens_here": "All of Lee's Summit's water is purchased treated water: Missouri River surface water treated by Kansas City, and Missouri River alluvial well water treated by Independence. The two supplies blend in the city system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Lee's Summit storage and distribution",
+      "what_happens_here": "Purchased water is stored and distributed through the city's own mains, valves and hydrants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Lee's Summit taps",
+      "what_happens_here": "Homes and restaurants across Lee's Summit. Which seller's water is in the glass depends on where in the city you are and how the blend is running.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency connections with additional area suppliers",
+      "when_used": "In a water emergency the utility has connections with additional suppliers in the area. An older report names Tri-County Water Authority among them.",
+      "sources": [
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report",
+        "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2022-water-quality-report"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local treatment plant: distributes purchased treated water"
+    ],
+    "filtered": "n/a",
+    "notes": "Lee's Summit does not treat its own source water. Both sellers filter theirs. Any local rechlorination was not found in the reports used.",
+    "sources": [
+      "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Lee's Summit adds no fluoride itself. The Kansas City share is fluoridated by Kansas City (about 0.75 ppm) and the Independence share is not (about 0.23 ppm natural), so the glass is partly fluoridated.",
+    "sources": [
+      "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local sources at all: all water is purchased from Kansas City and Independence, neither of which uses potable reuse.",
+    "sources": [
+      "https://cityofls.net/water-utilities/customer-education/water-system/water-quality/2025-water-quality-report"
+    ]
+  },
+  "local_knowledge": "A two-seller city: fluoridated Kansas City river water on one side, unfluoridated Independence well water on the other, blended in one set of pipes.",
+  "open_questions": [
+    "Checker: confirm whether the city rechlorinates or otherwise treats purchased water locally.",
+    "Checker: find actual average share split between Kansas City and Independence, not just capacity figures."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "pwsid": "MO1010415",
+  "system_name": "Kansas City PWS (KC Water)",
+  "state": "MO",
+  "city_or_area": "Kansas City, Missouri",
+  "population_served": 553295,
+  "population_note": "553,295 is the EPA master list number. KC Water also serves wholesale customers outside the city.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.kcwater.us",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MO1024276",
+      "name": "Jackson County PWSD 2",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "A very small amount of Kansas City drinking water is supplied through a consecutive connection with Jackson County PWSD 2, which in turn buys from Independence. No share percent published. Loop warning: Jackson County PWSD 2 also buys from Kansas City, so building it as an extra seller packet would create a seller cycle under the current rules. Listed here as a missing seller on purpose, not built.",
+      "sources": [
+        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "The main source. Intake pumps draw raw Missouri River water through screening equipment to the treatment plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf",
+        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Kansas City well field, wells 1 to 14",
+      "what_happens_here": "Fourteen groundwater wells supplement the river supply and feed the same plant. No pins: well locations are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "KC Water treatment plant",
+      "what_happens_here": "Sedimentation, lime softening, disinfection, filtration and stabilization. The plant treats about 90 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Pump stations and storage facilities",
+      "what_happens_here": "Four major pump stations, re-pump stations and storage facilities push treated water citywide through about 2,800 miles of mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Kansas City taps",
+      "what_happens_here": "Homes and restaurants across Kansas City, Missouri, plus wholesale customers beyond the city line.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Screening",
+      "Sedimentation",
+      "Lime softening",
+      "Chlorine and chloramine disinfection",
+      "Filtration",
+      "Stabilization"
+    ],
+    "filtered": "yes",
+    "notes": "KC Water filters the water after softening and disinfection, before citywide delivery.",
+    "sources": [
+      "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Kansas City voters approved water fluoridation in 1980. Fluoride is added to the CDC optimal target level.",
+    "sources": [
+      "https://www.kcwater.us/wp-content/uploads/2020/06/2020-WQR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are the Missouri River, the well field, and a very small consecutive connection. No potable reuse.",
+    "sources": [
+      "https://www.kcwater.us/wp-content/uploads/2023/05/2022-Annual-Consumer-Confidence-Report-v.2-051623.pdf"
+    ]
+  },
+  "local_knowledge": "One big plant on the Missouri River does almost everything, with riverbank wells blended in and a tiny consecutive connection at the edge of the system.",
+  "open_questions": [
+    "Jackson County PWSD 2 seller loop: it buys from Kansas City and Independence while selling a very small amount back to Kansas City. Claude to rule how to represent this without a seller cycle or a missing-seller final blocker.",
+    "Checker: confirm current well count and whether the Jackson County connection is normal blend or emergency only."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "pwsid": "MO6010716",
+  "system_name": "Missouri American Water, St. Louis County and St. Charles County",
+  "state": "MO",
+  "city_or_area": "St. Louis County, St. Charles County and northern Jefferson County, Missouri",
+  "population_served": 1111000,
+  "population_note": "1,111,000 is the EPA master list number. The utility report describes about 365,000 customers in the three-county service area.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.amwater.com/moaw",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MO6010715",
+      "name": "St. Louis City PWS",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Occasionally purchases a small amount of treated water from the City of St. Louis Water Division, which also uses the Missouri River. No share percent published in the report used.",
+      "sources": [
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "About 80 percent of this system's surface water comes from the Missouri River, which borders the service area on the north and west.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Meramec River",
+      "what_happens_here": "About 20 percent comes from the Meramec River in south St. Louis County. This runs in parallel with the Missouri River supply, not after it.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Central, North, South and Meramec treatment plants",
+      "what_happens_here": "Four St. Louis County surface water treatment plants treat the river water with conventional treatment, lime softening and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Distribution storage and mains",
+      "what_happens_here": "Treated water is stored and pumped through the county distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "St. Louis and St. Charles county taps",
+      "what_happens_here": "Homes and businesses across St. Louis County, St. Charles County and northern Jefferson County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface water treatment",
+      "Lime softening",
+      "Chloramine disinfection",
+      "Fluoridation"
+    ],
+    "filtered": "yes",
+    "notes": "Surface water plants with filtration, lime softening and chloramines.",
+    "sources": [
+      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to meet a St. Louis County ordinance, adjusted to an optimal 0.7 ppm with a 0.6 to 0.8 ppm control range.",
+    "sources": [
+      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named in the utility report are the Missouri and Meramec Rivers, plus occasional purchased St. Louis City river water. No potable reuse.",
+    "sources": [
+      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+    ]
+  },
+  "local_knowledge": "Two rivers, one tap: most of the glass is Missouri River water, about a fifth is Meramec River water, and which plant treated it depends on where in the county you are.",
+  "open_questions": [
+    "Checker: confirm the current share and timing of the occasional St. Louis City purchase, and whether blend is the right share_type or it is emergency only.",
+    "Checker: map which of the four plants draw on which river for the chain pins."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

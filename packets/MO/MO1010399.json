@@ -1,0 +1,119 @@
+{
+  "pwsid": "MO1010399",
+  "system_name": "Independence PWS",
+  "state": "MO",
+  "city_or_area": "Independence, Missouri",
+  "population_served": 120000,
+  "population_note": "120,000 is the EPA master list number. The city says it supplies about 250,000 people including 12 wholesale customers, so the EPA number looks like retail only.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.independencemo.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Missouri River alluvial aquifer",
+      "what_happens_here": "Wells pump groundwater from the sand and gravel alluvial aquifer along the Missouri River at Courtney Bend, classified as a groundwater source. River water recharges the aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Courtney Bend well field",
+      "what_happens_here": "Dozens of wells at the Courtney Bend plant on both sides of the river. No pins: individual well locations are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf",
+        "https://www.independencemo.gov/government/city-departments/municipal-services/water-division"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Courtney Bend Water Treatment Plant",
+      "what_happens_here": "Well water is lime softened, filtered and disinfected with chloramines. Capacity up to 48 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf",
+        "https://www.epa.gov/sites/default/files/2015-11/documents/dw-treatment-residuals-mgmt-tech-report-sept-2011.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Storage reservoirs and 770 miles of main",
+      "what_happens_here": "Treated water is stored and delivered through about 770 miles of water main.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Independence taps",
+      "what_happens_here": "Independence homes and restaurants, plus wholesale customers including Lee's Summit and Blue Springs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening",
+      "Filtration",
+      "Chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Precipitative lime softening of groundwater with filter backwash recycling and chloramine disinfection, per EPA treatment records.",
+    "sources": [
+      "https://www.epa.gov/sites/default/files/2015-11/documents/dw-treatment-residuals-mgmt-tech-report-sept-2011.pdf",
+      "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride is added. Fluoride in the report is about 0.23 ppm from natural deposits, well below fluoridated systems nearby.",
+    "sources": [
+      "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is Missouri River alluvial groundwater only. No potable reuse.",
+    "sources": [
+      "https://www.independencemo.gov/sites/default/files/2026-06/2025%20CCR_Draft%20Final.pdf"
+    ]
+  },
+  "local_knowledge": "The unfluoridated glass in the Kansas City metro: river-bottom well water, softened at Courtney Bend, sold wholesale across eastern Jackson County.",
+  "open_questions": [
+    "Checker: the 2025 report says 44 wells in one place and 42 in another. Confirm the current well count.",
+    "Checker: confirm an explicit current city statement that no fluoride is added."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

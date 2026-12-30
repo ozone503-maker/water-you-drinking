@@ -1,0 +1,127 @@
+{
+  "pwsid": "MO6024530",
+  "system_name": "St. Charles County PWSD 2",
+  "state": "MO",
+  "city_or_area": "St. Charles County, Missouri (O'Fallon, Lake Saint Louis and Wentzville area)",
+  "population_served": 100587,
+  "population_note": "100,587 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.waterdistrict2.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MO6010715",
+      "name": "St. Louis City PWS",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Drinking water is supplied in part through a consecutive connection with St. Louis City, from its Howard Bend plant on the Missouri River. No share percent published in the report used.",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
+      ]
+    },
+    {
+      "pwsid": "MO6079507",
+      "name": "St. Charles County Water Dept",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Wells A5 and A7 are listed as purchased from MO6079507, a small county water department system. No share percent published. This seller has no packet yet and was not built as an extra in this core-10 wave, so it stands as a missing-seller final blocker.",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "District groundwater wells",
+      "what_happens_here": "The district's own wells, including wells near Defiance on Highway 94 and wells at Highway N and Z and Laura Hills, supply groundwater. No pins: well locations beyond the road names in the report are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "St. Louis City consecutive connection",
+      "what_happens_here": "Purchased treated surface water from St. Louis City enters the district system and blends with district well water. This runs in parallel with the wells, not after them.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "District storage and distribution",
+      "what_happens_here": "Blended water is stored and distributed across the district. The district also sells water on to Wentzville and O'Fallon systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "St. Charles County PWSD 2 taps",
+      "what_happens_here": "Homes and businesses across the district's part of St. Charles County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection monitoring for groundwater",
+      "Storage and distribution of blended well and purchased water"
+    ],
+    "filtered": "unknown",
+    "notes": "No local filtration step found in the district report used. Purchased St. Louis City water is filtered by the seller. Checker to confirm what treatment the district itself applies to its well water.",
+    "sources": [
+      "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Whether the district itself adds fluoride was not found in the report used. The purchased St. Louis City share is fluoridated by the seller, so the glass is partly fluoridated either way.",
+    "sources": [
+      "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Local sources named are groundwater wells and purchased St. Louis City river water. No local potable reuse.",
+    "sources": [
+      "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+    ]
+  },
+  "local_knowledge": "A blend district: its own Missouri River bottom wells mixed with treated St. Louis City river water, then sold on to neighboring towns.",
+  "open_questions": [
+    "Checker: find the share split between district wells, St. Louis City water and the MO6079507 wells.",
+    "Checker: confirm local treatment and whether the district adds fluoride. Fluoride unknown blocks final.",
+    "MO6079507 needs an extra seller packet before this packet can go final."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

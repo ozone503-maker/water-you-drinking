@@ -1,0 +1,130 @@
+{
+  "pwsid": "MO3010181",
+  "system_name": "City of Columbia Utilities (Columbia Water and Light)",
+  "state": "MO",
+  "city_or_area": "Columbia, Missouri",
+  "population_served": 126254,
+  "population_note": "126,254 is the EPA master list number.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.como.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Missouri River alluvial aquifer, McBaine Bottoms",
+      "what_happens_here": "Wells tap a water-filled bed of sand and gravel in the McBaine Bottoms southwest of the city, beside the Missouri River. Studies put consistent yield at up to 52 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "McBaine well field",
+      "what_happens_here": "About 18 wells averaging 100 feet deep pump roughly 31 million gallons a day to the treatment plant. No pins: individual well locations are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "McBaine Water Treatment Plant",
+      "what_happens_here": "Aeration, lime softening, primary chlorine disinfection, multimedia filtration, then chloramine and fluoride. Capacity about 32 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "West Ash and South pump station reservoirs",
+      "what_happens_here": "Finished water is transported to reservoirs at the West Ash Pump Station and the South Pump Station.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Columbia taps",
+      "what_happens_here": "Homes and restaurants across Columbia.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf",
+        "https://www.como.gov/utilities/water/2025-water-quality-report/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnection with neighboring Boone County systems",
+      "when_used": "EPA-derived records list one emergency supply connection to a neighboring system (Boone County PWSD 9), which also buys from Columbia. Not part of the usual glass and not listed as a normal seller, to avoid a seller loop.",
+      "sources": [
+        "https://taprecordatlas.com/missouri/city-of-columbia-utilities-mo3010181/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Lime softening",
+      "Primary chlorine disinfection",
+      "Multimedia filtration (anthracite, sand, garnet)",
+      "Chloramine secondary disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Eight multimedia filters remove remaining suspended solids and turbidity after softening.",
+    "sources": [
+      "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at the secondary disinfection step. The 2025 report lists fluoride at 0.7 ppm as a water additive.",
+    "sources": [
+      "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf",
+      "https://www.como.gov/utilities/water/2025-water-quality-report/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Not a reuse program, but USGS documented treated wastewater effluent from the Eagle Bluffs treatment wetlands mixing into the McBaine Bottoms alluvial aquifer that the city well field pumps, with effluent fractions of 6 to 88 percent in affected monitoring wells. Built as indirect so the checker and Claude can rule on whether this counts as indirect potable reuse or none.",
+    "sources": [
+      "https://pubs.usgs.gov/publication/sir20085182",
+      "https://www.como.gov/wp-content/uploads/2023/05/2022-CWL-Water-Quality-5.pdf"
+    ]
+  },
+  "local_knowledge": "The glass is Missouri River water filtered through river-bottom sand and gravel, then softened and filtered again at McBaine.",
+  "open_questions": [
+    "Claude to rule: does documented treated-effluent mixing into the McBaine aquifer count as indirect potable reuse, or should this be none with the USGS finding kept as a note?",
+    "Checker: confirm the emergency interconnection partner and its PWSID, and current well count."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
