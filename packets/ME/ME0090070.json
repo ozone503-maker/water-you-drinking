@@ -1,0 +1,125 @@
+{
+  "pwsid": "ME0090070",
+  "system_name": "Auburn Water District",
+  "state": "ME",
+  "city_or_area": "Auburn, Maine",
+  "population_served": 17245,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://awsd.org",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Lake Auburn watershed",
+      "what_happens_here": "A mostly forested watershed including Buckfield, Turner, Hebron, Minot and East Auburn, protected since 1993 by the Lake Auburn Watershed Protection Commission.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Auburn",
+      "what_happens_here": "Source of Lewiston and Auburn public drinking water since 1875, shared by both cities.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Lake Auburn intake pipe",
+      "what_happens_here": "Water enters through an intake pipe, a coarse screen and a drum strainer. Both utilities hold an EPA exemption from filtering before disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Lake Auburn treatment plant (shared by Lewiston and Auburn)",
+      "what_happens_here": "Ultraviolet light, chlorine disinfection, alkalinity and pH adjustment, fluoride, orthophosphate corrosion inhibitor, then ammonia sulfate converts chlorine to chloramines. The same water, treated the same way, feeds both cities; neither city buys from the other.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Auburn taps",
+      "what_happens_here": "Finished water is delivered to the distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coarse screen and drum strainer",
+      "Ultraviolet light treatment",
+      "Chlorine disinfection",
+      "Alkalinity and pH adjustment",
+      "Orthophosphate corrosion inhibitor",
+      "Chloramine conversion with ammonia sulfate"
+    ],
+    "filtered": "no",
+    "notes": "EPA filtration exemption for Lake Auburn water quality; screening and disinfection only, no filtration plant.",
+    "sources": [
+      "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added for dental health benefits. A 2026 fluoride supply shortage reportedly paused addition in Auburn and Lewiston; checker to confirm whether dosing has resumed.",
+    "sources": [
+      "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named in the utility report are the natural sources in the chain only. No potable reuse in sources used.",
+    "sources": [
+      "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+    ]
+  },
+  "local_knowledge": "Auburn owns the Lake Auburn water rights and dams, shares the lake with Lewiston since 1875, and filters none of it.",
+  "open_questions": [
+    "Confirm the 2026 fluoride shortage pause and resumption date.",
+    "No seller link to Lewiston is recorded: the cities share the source and treatment plant rather than one buying finished water from the other. Checker to confirm the legal and operational split.",
+    "Add GNIS or published pins for public named places; keep intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder ME",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
