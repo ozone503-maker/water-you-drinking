@@ -17,10 +17,11 @@
       "what_happens_here": "City water comes from wells pumping the underground aquifer called the Elko Segment of the Humboldt River Basin.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -29,11 +30,12 @@
       "what_happens_here": "Seventeen wells pump directly to the distribution system and tanks. The city reports no water treatment facilities and about 185 miles of distribution lines. No pins for wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf",
         "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -42,10 +44,11 @@
       "what_happens_here": "Wells pump to the distribution system and then to tanks, with one pumping station and a booster station coming online in city project records.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -54,10 +57,11 @@
       "what_happens_here": "Homes and businesses in Elko.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -84,7 +88,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride addition found. The 2025 report lists fluoride at 0.225 ppm, non-detect to 0.225, far below fluoridated systems; the typical source column is boilerplate. Checker to confirm an explicit city statement.",
+    "notes": "No fluoride addition found. The 2025 report lists fluoride at 0.225 ppm, non-detect to 0.225, far below fluoridated systems; the typical source column is boilerplate. Checker to confirm an explicit city statement. Checker 2026-12-30: no explicit no-fluoride statement found in the 2025 CCR or city addendum; 2025 fluoride 0.225 ppm, not detected to 0.225, far below the 0.7 fluoridation target, and the city lists no water treatment facilities beyond well chlorination, so added stays no on that evidence.",
     "sources": [
       "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
     ]
@@ -98,16 +102,16 @@
   },
   "local_knowledge": "Seventeen wells into the Humboldt River Basin aquifer, chlorinated and pumped to tanks. No treatment plant, no river intake.",
   "open_questions": [
-    "Checker: confirm an explicit current city statement that no fluoride is added, and confirm well chlorination is the only treatment step."
+    "Final pass: explicit city statement on fluoride addition not found; added no rests on 0.225 ppm level and chlorination-only treatment in sources opened."
   ],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Elko 2025 CCR and city system addendum: 17 wells in the Elko Segment Humboldt River Basin, no water treatment facilities, wells pump to distribution and tanks, chlorination only. Filtered no and reuse none stand. Fluoride no classified as above, explicit statement not found. Final blocker: none in this packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

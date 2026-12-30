@@ -17,10 +17,11 @@
       "what_happens_here": "All supply is groundwater from the lower Virgin River basin, not Lake Mead surface water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -29,10 +30,11 @@
       "what_happens_here": "Nine deep wells 640 to 2,020 feet deep, with two more under construction in the 2025 report. Water comes out warm, about 80 to 90 degrees Fahrenheit. No pins for wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -41,11 +43,12 @@
       "what_happens_here": "Natural arsenic in the groundwater is removed at six arsenic treatment plants around the network before disinfection. A seventh plant is being engineered for new wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped treatment plants in one step.",
       "sources": [
         "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf",
         "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -54,11 +57,12 @@
       "what_happens_here": "Treated water is stored and distributed to Mesquite, Bunkerville and unincorporated eastern Clark County.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf",
         "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -67,10 +71,11 @@
       "what_happens_here": "Homes and businesses in Mesquite and Bunkerville.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -88,10 +93,11 @@
       "Sodium hypochlorite disinfection"
     ],
     "filtered": "yes",
-    "notes": "Arsenic treatment plants use coagulation filtration style treatment for well water before disinfection, per district and EPA project sources. Checker to confirm the exact process name at each plant.",
+    "notes": "Arsenic treatment plants use coagulation filtration style treatment for well water before disinfection, per district and EPA project sources. Checker to confirm the exact process name at each plant. Checker 2026-12-30: NDEP fact sheet for Arsenic Removal Plant 31 confirms coagulation and filtration removal with chemical addition, pressurized filtration vessels and granular iron media backwash; treated water pumped to distribution or storage. Filtered yes stands.",
     "sources": [
       "https://img1.wsimg.com/blobby/go/02c9c603-0ce6-4bd1-be7a-e1cfd8942226/2025%20Annual%20Water%20Quality%20Report.pdf",
-      "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461"
+      "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=498461",
+      "https://ndep.nv.gov/uploads/documents/FactSheet_PermitNumNS2004509_Draft2.pdf"
     ]
   },
   "fluoride_local": {
@@ -110,16 +116,16 @@
   },
   "local_knowledge": "Warm deep well water in the Virgin Valley, treated for natural arsenic. A completely different glass from Las Vegas, an hour away.",
   "open_questions": [
-    "Checker: confirm arsenic plant process wording and whether filtered yes is the right table answer for all wells or only treated wells."
+    "Final pass: confirm seventh arsenic plant and Wells 35 and 36 plant online status; 2025 report had it scheduled, current count not confirmed in newer official source."
   ],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Virgin Valley 2025 Annual Water Quality Report (25,241 people served) and NDEP arsenic plant fact sheet. Nine deep wells, six arsenic plants, seventh engineered for new wells. Fluoride no stands: 0.42 to 1.2 ppm natural, Nevada limit 2.0. Reuse none stands, groundwater only source. Final blocker: none in this packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

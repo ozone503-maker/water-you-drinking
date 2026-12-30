@@ -17,11 +17,12 @@
       "what_happens_here": "Nearly all Lake Mead water starts as Rocky Mountain snowmelt that flows down the Colorado River.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: no sourced public point for this step.",
       "sources": [
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
         "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -30,24 +31,26 @@
       "what_happens_here": "Snowmelt travels down the Colorado River through the Grand Canyon toward Lake Mead. Nevada draws its Colorado River allocation at Lake Mead.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: river reach, not a single public point.",
       "sources": [
         "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000",
         "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
       "kind": "lake",
       "name": "Lake Mead",
       "what_happens_here": "The reservoir behind Hoover Dam is the source of about 90 percent of Southern Nevada drinking water. The Las Vegas Wash also carries stormwater, urban runoff, shallow groundwater and highly treated wastewater into Las Vegas Bay, under 2 percent of lake inflow.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 36.17246,
+      "lon": -114.42987,
+      "coords_from": "USGS GNIS pin for Lake Mead reservoir via TopoQuest place names, checked 2026-12-30.",
       "sources": [
         "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html",
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
-      ]
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 4,
@@ -56,11 +59,12 @@
       "what_happens_here": "SNWA draws deep lake water through its intakes, including the third intake and low lake level pumping station built for falling lake levels. No pin: intake coordinates are not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: intake location not published here.",
       "sources": [
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
         "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -69,11 +73,12 @@
       "what_happens_here": "Lake water is disinfected with ozone, flocculated, passed through multi-layer anthracite, silica and garnet filtration, then given chlorine for the trip to customers. Fluoride is added to the Lake Mead supply under state law.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped treatment plants in one step.",
       "sources": [
         "https://www.lvvwd.com/water-quality/testing-treatment/index.html",
         "https://www.lvvwd.com/water-quality/facts/index.html"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 6,
@@ -82,11 +87,12 @@
       "what_happens_here": "Treated water moves through the regional transmission system to member agency delivery points across the Las Vegas Valley, including a dedicated River Mountains feed to Henderson in state facility records.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en",
         "https://ndwis.ndep.nv.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=296083&tinwsys_st_code=NV&tinwsf_is_number=1217738&tinwsf_st_code=NV&wsf_id=PF37&wsf_name=RIVER%20MOUNTAINS%202530A"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 7,
@@ -95,11 +101,12 @@
       "what_happens_here": "SNWA is the wholesale provider, not the retail water provider. Las Vegas Valley Water District, North Las Vegas, Henderson, Boulder City, Big Bend and Nellis Air Force Base distribute the water through their own systems.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.snwa.com/water-quality/reports/index.html",
         "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -153,18 +160,15 @@
     ]
   },
   "local_knowledge": "The wholesale heart of Las Vegas water: Rocky Mountain snow, Lake Mead, two ozone plants, then each city runs its own taps. Indoor water makes the loop back through the Wash.",
-  "open_questions": [
-    "Checker: confirm the current EPA SDWIS population for NV0000289 and whether Claude wants the wholesale population note worded differently.",
-    "Checker: pin Lake Mead and the two treatment plants from GNIS or published coordinates; intakes stay unpinned."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity NV0000289 Southern Nevada Water System confirmed in state NDWIS record (NTNC, Clark County, surface water, active). Population 200 is the EPA wholesale count; retail customers are counted in buyer packets. Lake Mead GNIS pin added; intakes and the two grouped treatment plants stay unpinned. Fluoride yes and filtered yes verified against LVVWD 2026 water quality report (2025 data), Henderson 2026 report (2025 data) and Nellis CY2025 CCR: ozone, filtration, chlorine, fluoride added to about 0.7 mg/L. Reuse indirect stands: return flow credits through Las Vegas Wash to Lake Mead per SNWA 2026 Water Resource Plan chapter 3, a permitted return flow project, not mere de facto upstream discharge. Final blocker: none in this packet; buyers wait on this packet reaching final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

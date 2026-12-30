@@ -28,10 +28,11 @@
       "what_happens_here": "Finished Truckee River and well water arrives from the Truckee Meadows Water Authority seller packet.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -40,10 +41,11 @@
       "what_happens_here": "The district checks storage tanks daily, monitors levels and pumping with SCADA, and flushes and maintains its distribution system.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -52,10 +54,11 @@
       "what_happens_here": "Homes and businesses in Sun Valley, north of Reno.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -97,17 +100,15 @@
     ]
   },
   "local_knowledge": "Sun Valley drinks TMWA water: Lake Tahoe and Truckee River snowmelt, stored in district tanks above Reno.",
-  "open_questions": [
-    "Checker: confirm current tank count and combined storage; older district reports listed nine tanks holding 9.4 million gallons."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Sun Valley 2026 CCR (2025 data): all water pre-treated by TMWA seller NV0000190, wholesale points at 5000 Sun Valley Blvd booster and Boundary Tank, 9 storage tanks holding 9.4 million gallons confirmed current, resolving the builder question. District CCR says TMWA wells supply about 25 percent; TMWA 2026 report says river more than 80 percent of annual demand, seller packet governs the mix. Local filtered n/a, fluoride no and reuse none stand; planned reuse is inherited from TMWA, not copied as local. Final blocker: seller NV0000190 not yet final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

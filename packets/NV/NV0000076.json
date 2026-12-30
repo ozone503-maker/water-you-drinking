@@ -16,7 +16,7 @@
       "share_percent": null,
       "notes": "Henderson drinking water is supplied by SNWA from either the Alfred Merritt Smith or River Mountains facility and delivered by the city. All city water comes from the Colorado River in the city report.",
       "sources": [
-        "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000",
+        "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000",
         "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source"
       ]
     }
@@ -29,11 +29,12 @@
       "what_happens_here": "Finished Lake Mead water arrives from the Southern Nevada Water System seller packet. The city does not trace a separate local raw water source in current sources.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source",
-        "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
-      ]
+        "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000"
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -42,10 +43,11 @@
       "what_happens_here": "The city stores and delivers SNWA water through its own distribution system to homes and businesses.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -54,19 +56,21 @@
       "what_happens_here": "Henderson homes, restaurants and businesses, including industrial customers served through city arrangements.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
-        "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
-      ]
+        "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000"
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
     {
       "name": "Regional groundwater and return flow credits",
-      "when_used": "Southern Nevada regional backup is valley groundwater for peak demand plus return flow credits from reclaimed water sent back to Lake Mead. Henderson reuses about 30 percent of reclaimed water locally for irrigation and returns the rest to the Colorado River system.",
+      "when_used": "Southern Nevada regional backup is valley groundwater for peak demand plus return flow credits from reclaimed water sent back to Lake Mead. Henderson reuses about 30 percent of reclaimed water locally for irrigation and returns the rest to the Colorado River system. Checker update 2026-12-30: the old Basic Water Company Lake Mead intake is inactive in state NDWIS records since 2022-06-01, reason Basic Water Co bankrupt; it is not an emergency backup source. Henderson supply is SNWA wholesale only.",
       "sources": [
         "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source",
-        "https://www.cityofhenderson.com/government/departments/utility-services/services/wastewater-treatment"
+        "https://www.cityofhenderson.com/government/departments/utility-services/services/wastewater-treatment",
+        "https://ndwis.ndep.nv.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=295880&tinwsys_st_code=NV&tinwsf_is_number=1216785&tinwsf_st_code=NV&wsf_id=IN01&wsf_name=LAKE%20MEAD%20INTAKE"
       ]
     }
   ],
@@ -78,14 +82,14 @@
     "notes": "No local drinking water filtration in current sources: Henderson passes through finished water supplied by SNWA and delivers it. Filtration is inherited from the seller.",
     "sources": [
       "https://www.cityofhenderson.com/government/departments/utility-services/water-quality/water-source",
-      "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000"
+      "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Henderson does not add fluoride locally in sources used. Its report lists fluoride as a water additive required by state law, added by the SNWA seller to Lake Mead water.",
+    "notes": "Henderson does not add fluoride locally in sources used. Its report lists fluoride as a water additive required by state law, added by the SNWA seller to Lake Mead water. Checker 2026-12-30: Henderson 2026 report (2025 data) fluoride distribution average about 0.70 ppm, plant averages 0.69 to 0.71 ppm, typical source natural deposits plus water additive at the SNWA plants. Local added stays no.",
     "sources": [
-      "https://www.cityofhenderson.com/home/showpublisheddocument/13880/638537207567030000",
+      "https://www.cityofhenderson.com/home/showpublisheddocument/18284/639184439008061000",
       "https://www.lvvwd.com/water-quality/facts/index.html"
     ]
   },
@@ -98,17 +102,15 @@
     ]
   },
   "local_knowledge": "All Colorado River water, treated regionally, delivered by the city. Henderson sends most of its reclaimed water back to Lake Mead for return flow credits.",
-  "open_questions": [
-    "Checker: confirm whether the former Henderson water treatment plant and Basic Water intake are permanently retired or held as emergency backup, and add them here if they can still deliver potable water."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Builder 2024 water quality report replaced everywhere with Henderson 2026 Water Quality Report, revised June 2026, 2025 data: supplied by SNWA from Alfred Merritt Smith or River Mountains, both facilities, delivered by the city; all Henderson water from the Colorado River. Seller NV0000289 share_type all stands. Former Basic Water intake question resolved: inactive since 2022 in NDWIS, not emergency backup. Reuse none local stands, about 30 percent reclaimed reused for irrigation and the rest returned for return flow credits, indirect inherited from SNWA. Final blocker: seller NV0000289 not yet final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

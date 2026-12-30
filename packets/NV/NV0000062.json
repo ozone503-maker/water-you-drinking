@@ -4,7 +4,7 @@
   "state": "NV",
   "city_or_area": "Fernley, Nevada",
   "population_served": 23064,
-  "population_note": "23,064 is the EPA master list number, kept as is.",
+  "population_note": "23,064 is the EPA master list number. Fernley 2025 CCR lists about 25,500 people served.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://cityoffernley.org/1161/Water-Distribution",
   "special": "",
@@ -17,11 +17,12 @@
       "what_happens_here": "All drinking water is groundwater from the local aquifer in the Fernley Area Hydrographic Basin, recharged in part by the Truckee River Canal system.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId",
         "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -30,11 +31,12 @@
       "what_happens_here": "Six municipal drinking water wells plus one construction water well feed the treatment plant through raw water storage and booster infrastructure. No pins for wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://cityoffernley.org/1161/Water-Distribution",
         "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -43,10 +45,11 @@
       "what_happens_here": "Plant processes are coagulation, flocculation, sedimentation, microfiltration and chlorine disinfection through sodium hypochlorite, with no fluoride or softening processes.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped treatment plants in one step.",
       "sources": [
         "https://cityoffernley.org/1161/Water-Distribution"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -55,11 +58,12 @@
       "what_happens_here": "Treated groundwater is stored and distributed across Fernley.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://cityoffernley.org/1161/Water-Distribution",
         "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -68,19 +72,21 @@
       "what_happens_here": "Homes, businesses and industrial customers in Fernley.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
     {
       "name": "Truckee River Canal surface water, planned",
-      "when_used": "The city holds surface water rights and is designing treatment plant expansion to integrate Truckee River Canal water and supplement groundwater. It does not currently use surface water or reclaimed water for drinking water, so this is backup and future supply, not the usual glass.",
+      "when_used": "The city holds surface water rights and is designing treatment plant expansion to integrate Truckee River Canal water and supplement groundwater. It does not currently use surface water or reclaimed water for drinking water, so this is backup and future supply, not the usual glass. Checker update 2026-12-30: city Active Grants page shows 2026 EPA Community Project Funding for design of treatment improvements to integrate Truckee Canal surface water; design stage only, canal water is not delivering drinking water.",
       "sources": [
         "https://cityoffernley.org/1161/Water-Distribution",
-        "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
+        "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775",
+        "https://cityoffernley.org/1310/Active-Grants"
       ]
     }
   ],
@@ -116,16 +122,16 @@
   },
   "local_knowledge": "All well water, microfiltered for arsenic, with Truckee Canal surface water as the planned next source as industry and housing grow.",
   "open_questions": [
-    "Checker: confirm surface water treatment status and first delivery date; if canal water is delivering, add it to the chain as a normal source."
+    "Final pass: Truckee Canal surface water integration is at design funding stage in 2026; add as normal source only when it delivers drinking water."
   ],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Fernley 2025 CCR and city Water Distribution page: entirely groundwater from municipal wells, arsenic removal plant with coagulation, flocculation, sedimentation, microfiltration and sodium hypochlorite, no fluoride or softening process. Filtered yes, fluoride no, reuse none stand; city states it does not currently use surface or reclaimed water for drinking. Population note updated with CCR count about 25,500, EPA number kept. Final blocker: none in this packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
