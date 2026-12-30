@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "City of Pittsburgh and surrounding areas, plus bulk sales to Reserve Township, Fox Chapel Borough and Aspinwall Borough",
   "population_served": 520000,
-  "population_note": "EPA and master-list number kept. Pittsburgh Water describes serving more than 500,000 neighbors and also makes bulk sales to nearby boroughs and townships.",
+  "population_note": "EPA and master-list number kept at 520,000. Pittsburgh Water 2025 water quality page says it serves a population of more than 500,000 throughout the City of Pittsburgh and surrounding areas. Bulk sales to Reserve Township, Fox Chapel Borough and Aspinwall Borough are from the 2019 CCR.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.pgh2o.com",
   "special": "",
@@ -14,7 +14,7 @@
       "name": "Pennsylvania American Water Pittsburgh System",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Emergency and small-amount purchase only, not the normal glass. Pittsburgh Water's report says it is interconnected to several regional systems for emergency purposes and that a small amount of water was purchased from Pennsylvania American Water. The normal supply is its own Allegheny River plant, so this keeps only one direction in buys_water_from and avoids a mutual normal-supply loop.",
+      "notes": "Emergency and small-amount purchase only, not the normal glass, share percent not published. The 2019 CCR says Pittsburgh Water is interconnected to several regional systems for emergency purposes and a small amount of water was purchased from Pennsylvania American Water. The normal supply is its own Allegheny River plant. Final blocker: confirm in the latest full Pittsburgh Water CCR whether this emergency purchase connection and trigger wording remain current.",
       "sources": [
         "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
       ]
@@ -26,12 +26,13 @@
       "kind": "river",
       "name": "Allegheny River",
       "what_happens_here": "Pittsburgh Water draws its water from the Allegheny River and does not use ground or well water.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 40.4434,
+      "lon": -80.01505,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names database coordinate for Allegheny River via TopoQuest, NAD83. This is the named river point near its Pittsburgh mouth, not an intake location.",
       "sources": [
-        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+        "https://topoquest.com/map.php?lat=40.44340&lon=-80.01505&datum=nad83&zoom=4&cross=on"
       ]
     },
     {
@@ -51,14 +52,15 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Aspinwall Water Treatment Plant",
-      "what_happens_here": "Clarification with coagulants and powdered activated carbon, sedimentation, anthracite and sand filtration, then chlorine disinfection with pH adjustment, fluoride and orthophosphate corrosion control. Average production has been reported around 65 to 75 million gallons a day in recent reporting on the 2025 report.",
+      "what_happens_here": "Clarification with coagulants and gravity sedimentation, anthracite and sand filtration, then chlorine disinfection with sodium carbonate pH adjustment, fluoride and orthophosphate corrosion control added in 2019. The 2019 CCR reported average production of 70 million gallons a day and capacity over 100 million gallons a day.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-        "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead"
+        "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead",
+        "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
       ]
     },
     {
@@ -78,27 +80,28 @@
       "step": 5,
       "kind": "storage",
       "name": "Reservoirs, tanks and pumping stations",
-      "what_happens_here": "The distribution system includes reservoirs and tanks, including Highland Reservoir and Lanpher Reservoir, with pumping stations moving treated water across the city.",
+      "what_happens_here": "The 2019 CCR reported five reservoirs and 11 tanks with 455 million gallons of storage, including open-air Highland Reservoir number 1 before microfiltration retreatment. Pittsburgh Water 2025 page still reports a 965 mile distribution system.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-        "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-reliability-plan-progress-abc-project"
+        "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-quality"
       ]
     },
     {
       "step": 6,
       "kind": "service_area",
       "name": "Pittsburgh taps",
-      "what_happens_here": "Treated Allegheny River water is delivered through about 965 miles of water lines reported in 2019 to Pittsburgh customers and bulk-sale communities.",
+      "what_happens_here": "Treated Allegheny River water is delivered through about 965 miles of water lines to Pittsburgh customers and bulk-sale communities. The 965 mile figure is in both the 2019 CCR and the 2025 Pittsburgh Water quality page.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+        "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-quality"
       ]
     }
   ],
@@ -114,7 +117,6 @@
   "treatment_local": {
     "steps": [
       "Clarification with coagulants",
-      "Powdered activated carbon for taste",
       "Sedimentation",
       "Anthracite and sand filtration",
       "Chlorine disinfection",
@@ -124,40 +126,42 @@
       "Highland Park microfiltration for reservoir water"
     ],
     "filtered": "yes",
-    "notes": "The three-stage clarification, filtration and disinfection process is described in Pittsburgh Water reports; orthophosphate was introduced in 2019 for lead corrosion control.",
+    "notes": "Filtered yes. The 2019 CCR describes clarification, anthracite and sand filtration and chlorine disinfection, plus Highland Park microfiltration and chlorination for Highland Reservoir number 1 water. Orthophosphate corrosion control began in April 2019 and is still reported in 2025 sources. Powdered activated carbon was removed because it was not in the CCR and official pages opened for this check.",
     "sources": [
       "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-      "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead"
+      "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead",
+      "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Treatment adds fluoride to prevent cavities; a bulk customer report of Pittsburgh Water data listed fluoride at 0.834 ppm in 2024.",
+    "notes": "Added yes, local treatment. The 2019 CCR says fluoride is added to prevent cavities. Reserve Township 2025 CCR, a Pittsburgh Water bulk customer report, lists Pittsburgh Water fluoride at 0.776 ppm on 2025-05-05 with typical source including water additive which promotes strong teeth.",
     "sources": [
       "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-      "https://reservetwp.com/wp-content/uploads/2025/11/Reserve-CCR-2024.pdf"
+      "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "None. No reclaimed water or potable reuse is listed as a source in the Pittsburgh Water sources opened. The source described is Allegheny River surface water with no ground or well water. Upstream wastewater influences are not counted as potable reuse.",
     "sources": [
-      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+      "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
     ]
   },
   "local_knowledge": "Lead service line replacement and orthophosphate corrosion control are the local story: Pittsburgh Water reported a 2 ppb lead 90th percentile in 2025, described as its lowest recorded level.",
   "open_questions": [
-    "Latest full CCR text was hard to open from search results, so several process facts rely on the 2019 CCR plus 2024 bulk-customer and 2025 utility pages. Checker to open the current Pittsburgh Water CCR and confirm production, storage counts and fluoride level.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+    "Final blocker: open the latest full Pittsburgh Water CCR itself and confirm current production, reservoir and tank counts, treatment chemical list, bulk sale communities, and whether the Pennsylvania American emergency purchase connection remains current. This check used the 2019 full CCR plus 2025 Pittsburgh Water pages and Reserve Township 2025 bulk customer CCR.",
+    "Final blocker: confirm any published public pins beyond the GNIS Allegheny River point. Intake pins are not to be added."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 after seller PA5020039. Builder notes preserved in built_by and built_on. Verified identity PA Public Water Supply ID 5020038 in the 2019 CCR, EPA population 520000 kept with Pittsburgh Water 2025 page saying more than 500,000 served, Allegheny River source with no ground or well water, Aspinwall primary plant, Highland Park microfiltration for Highland Reservoir number 1, filtered yes, fluoride added yes, orthophosphate since April 2019, potable reuse none, emergency small purchase from Pennsylvania American Water with no published share percent. Latest full Pittsburgh Water CCR opened in this check is 2019. Current confirmation used Pittsburgh Water 2025 water quality and lead pages and Reserve Township 2025 bulk customer CCR reporting Pittsburgh Water fluoride 0.776 ppm, orthophosphate, turbidity and Allegheny River source. Fixed: removed powdered activated carbon and Lanpher Reservoir name because neither was in the sources opened, replaced unsourced 65 to 75 MGD wording with 2019 CCR 70 MGD average and over 100 MGD capacity, updated storage and service area sources, updated fluoride source from the unopened 2024 Reserve PDF to the opened 2025 Reserve CCR, clarified emergency seller trigger and final blocker. Pins: added GNIS Allegheny River point 40.44340, -80.01505 via TopoQuest, labeled as river mouth point and not an intake. All other lat and lon remain null. Open questions classified as final blockers in open_questions. Status checked, never final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

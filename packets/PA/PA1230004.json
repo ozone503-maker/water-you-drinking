@@ -2,9 +2,9 @@
   "pwsid": "PA1230004",
   "system_name": "Chester Water Authority",
   "state": "PA",
-  "city_or_area": "City of Chester, western Delaware County and southern Chester County, with wholesale interconnections",
+  "city_or_area": "City of Chester, western Delaware County and southern Chester County, plus Rising Sun, Maryland and wholesale interconnections in northern Delaware and Pennsylvania",
   "population_served": 140437,
-  "population_note": "EPA and master-list number kept. Regional descriptions put Chester Water Authority service at about 200,000 people in southern Chester County, western Delaware County, Rising Sun Maryland and wholesale customers in northern Delaware, which is broader than the EPA retail count.",
+  "population_note": "EPA and master-list number kept. SRBC and regional descriptions put Chester Water Authority service at about 200,000 people in southern Chester County, western Delaware County, Rising Sun, Maryland and wholesale customers in northern Delaware, which is broader than the EPA retail count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://chesterwater.com/about/water-source/",
   "special": "",
@@ -28,14 +28,15 @@
       "step": 2,
       "kind": "reservoir",
       "name": "Octoraro Reservoir",
-      "what_happens_here": "The 520-acre Octoraro Reservoir in Lancaster County is one of the two raw water sources for the Octoraro Treatment Plant.",
+      "what_happens_here": "Octoraro Reservoir in eastern Lancaster County is one of the two raw water sources for the Octoraro Treatment Plant. SRBC describes it as a 650-acre manmade reservoir formed at the confluence of East Branch and West Branch Octoraro Creek, retained by Pine Grove Dam. An older job posting in the packet sources said 520 acres; the checker used the newer SRBC figure.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf",
-        "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham"
+        "https://www.srbc.net/our-work/reports-library/technical-reports/344-harmful-algal-blooms-2024/docs/344-harmful-algal-blooms-octoraro-2024.pdf",
+        "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham",
+        "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf"
       ]
     },
     {
@@ -69,13 +70,14 @@
     {
       "step": 5,
       "kind": "storage",
-      "name": "Oxford Summit and distribution storage tanks",
-      "what_happens_here": "Treated water is pumped to storage tanks including the Oxford Summit tanks, then flows by gravity and booster pumping toward Delaware County demand centers through about 680 miles of main, 18 storage tanks and 22 booster stations reported in 2019.",
+      "name": "Village Green storage and distribution tanks",
+      "what_happens_here": "Treated water is transmitted from the Octoraro plant to Village Green storage facilities and through distribution storage and booster pumping toward Delaware County demand centers. SRBC reported about 680 miles of main, 18 storage tanks and 22 booster stations in 2019. The builder step named Oxford Summit tanks; that name was not verified in the sources opened in this check, so the checker renamed the step to the Village Green storage named by the authority job posting.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
+        "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham",
         "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False"
       ]
     },
@@ -83,7 +85,7 @@
       "step": 6,
       "kind": "service_area",
       "name": "Chester Water Authority taps",
-      "what_happens_here": "Treated Octoraro and Susquehanna water serves Chester, western Delaware County and southern Chester County customers, plus metered wholesale interconnections including Aqua Pennsylvania.",
+      "what_happens_here": "Treated Octoraro and Susquehanna water serves Chester, western Delaware County and southern Chester County customers and Rising Sun, Maryland, plus Artesian Water Company and Suez customers in northern Delaware and metered interconnections with Oxford Borough, London Grove Township Municipal Authority, Kennett Square Borough and Aqua Pennsylvania.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -97,7 +99,7 @@
   "backup_sources": [
     {
       "name": "Susquehanna River raw water supplement",
-      "when_used": "Supplement to Octoraro Reservoir raw water at the treatment plant, blended before treatment rather than bought as treated water.",
+      "when_used": "Regular supplemental raw water source, not only an emergency backup: Susquehanna River raw water supplements Octoraro Reservoir water and is blended before treatment rather than bought as treated water. No purchased treated water seller was found.",
       "sources": [
         "https://www.ghd.com/en-gb/projects/octoraro-water-treatment-plant-improvements",
         "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf"
@@ -110,45 +112,46 @@
       "Conventional coagulation and sedimentation with inclined plate settlers",
       "Filtration",
       "Chlorine disinfection contact",
-      "Chloramine residual",
-      "Fluoride addition"
+      "Ammonia addition for chloramine residual",
+      "Fluoride addition with hydrofluorosilicic acid"
     ],
     "filtered": "yes",
-    "notes": "GHD describes Octoraro as a conventional surface water filtration plant with blend tank, plate settler sedimentation and filter improvements; Chester's glossary states fluoride addition.",
+    "notes": "GHD describes Octoraro as a conventional surface water filtration plant with blend tank, plate settler sedimentation and filters. The 2022 CCR and the 2024 Chester results table in the Veolia Delaware CCR list chloramine residual and fluoride as a water additive. The authority job posting lists alum, lime, chlorine, anhydrous ammonia, hydrofluorosilicic acid, powdered activated carbon, permanganate and polymer among plant chemicals.",
     "sources": [
       "https://www.ghd.com/en-gb/projects/octoraro-water-treatment-plant-improvements",
-      "https://chesterwater.com/resources/glossary/"
+      "https://mywater.veolia.us/sites/cpaccounts/files/2025-05/PWS0000564DelawareCCR2024FinalMay2025.pdf",
+      "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Chester Water Authority's glossary says approximately 0.7 parts per million of fluoride is added to the water, and Chester County lists Chester Water Authority among fluoridated supplies.",
+    "notes": "Yes, added locally. The 2024 Chester results table lists fluoride at 0.5 to 0.8 ppm as a water additive that promotes strong teeth, with treatment controlled to a target of 0.7 ppm leaving the plant. Chester County also lists Chester Water Authority among fluoridated supplies. The builder glossary URL returned a robot challenge in this check, so fluoride was verified from the CCR table and county list instead.",
     "sources": [
-      "https://chesterwater.com/resources/glossary/",
+      "https://mywater.veolia.us/sites/cpaccounts/files/2025-05/PWS0000564DelawareCCR2024FinalMay2025.pdf",
       "https://www.chesco.org/869/Fluoridated-Public-Water"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "None found. The supply described in the CCR and utility sources is two surface sources only, Octoraro Reservoir and the Susquehanna River, with no reclaimed water or planned potable reuse listed as a drinking water source. Upstream wastewater mentions in source assessments do not make this indirect potable reuse.",
     "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2025-05/PWS0000564DelawareCCR2024FinalMay2025.pdf",
       "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf",
       "https://chesterwater.com/about/water-source/"
     ]
   },
   "local_knowledge": "Chester's water travels a long way from a Lancaster County reservoir and the Susquehanna to Delaware County taps, which is why storage tanks and gravity transmission shape the system.",
   "open_questions": [
-    "Latest Chester CCR was not opened in this build because the utility site presented a robot challenge and search results surfaced the 2022 CCR; checker to open the current CCR and confirm source split, chloramine, fluoride and production.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+    "Coordinates: no GNIS or published coordinate was opened for Octoraro Reservoir or the treatment plant in this check, so all lat and lon remain null. Final pass to add a sourced GNIS pin for the reservoir if Claude requires pins; do not pin unpublished intakes."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened every packet URL plus the 2024 Chester results in the Veolia Delaware CCR (buyer CCR carrying the Chester table, PWSID 1230004), Franklin Township notice linking the Chester 2024 Water Quality Report, and SRBC Octoraro Reservoir 2024 summary. The Chester 2024 CCR PDF itself returned no extractable text and the glossary URL returned a robot challenge; facts were verified from the Veolia CCR table, 2022 CCR, SRBC, GHD, PRWA job posting and Chester County instead. CCR year used: 2024 for fluoride and chloramine, with 2022 CCR for source description. Verified identity, two surface sources in the Susquehanna basin, 60 mgd plant, about 31 mgd average in 2022 CCR, filtered yes, fluoride added yes target 0.7 ppm, chloramine residual, potable reuse none, no buys_water_from seller. Fixed reservoir acreage to SRBC 650 acres, renamed unverified Oxford Summit storage step to Village Green storage, expanded service area and wholesale interconnections from SRBC, clarified Susquehanna is a regular supplement not emergency only. Remaining final blockers: coords only, no sourced GNIS pin opened. No other blocker for checked status.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
