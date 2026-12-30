@@ -40,7 +40,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "https://www.howardcountymd.gov/News120226b",
         "https://www.baltimorecity.gov/publicworks/water-system-in-the-city/supplying-your-drinking-water"
@@ -54,7 +54,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "https://www.howardcountymd.gov/News120226b"
       ]
@@ -67,7 +67,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf",
         "https://www.wsscwater.com/waterquality"
@@ -81,7 +81,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
       ]
@@ -94,7 +94,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
       ]
@@ -122,11 +122,11 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Howard County adds no fluoride locally; both sellers fluoridate at their own plants, so the glass is fluoridated upstream.",
+    "notes": "Howard County adds no fluoride locally as a consecutive distribution system; both sellers fluoridate at their own plants, so the glass is fluoridated upstream. Baltimore temporarily lowered added fluoride in 2026 and WSSC restored added fluoride to about 0.7 mg/L on 2026-09-16 after an April reduction. Seller fluoride is not copied into local added.",
     "sources": [
       "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf",
       "https://content.govdelivery.com/accounts/MDBALT/bulletins/412b10b",
-      "https://www.wsscwater.com/news/2026/april/wssc-water-temporarily-reduces-fluoride-levels-drinking-water-due-nationwide-supply"
+      "https://www.wsscwater.com/news/2026/september/wssc-water-restores-fluoride-levels"
     ]
   },
   "recycled_water_local": {
@@ -138,17 +138,19 @@
   },
   "local_knowledge": "A distribution county with two landlords: Baltimore water for most of Howard County, WSSC water for North Laurel.",
   "open_questions": [
-    "Share percents for Baltimore versus WSSC not published in sources read.",
-    "Coordinates left null; checker to add published or GNIS pins for seller features if desired."
+    "Final: Baltimore versus WSSC share percents not published in sources opened; geographic blend shares left null.",
+    "Final: sellers MD0300002 and MD0150005 checked in this PR but not final until Claude final pass.",
+    "Final: coordinates left null for grouped seller reservoirs, plants, rivers and wholesale entry points; no estimated precision.",
+    "Source access: utility website waterqualityreport page returned browser-service 429 on fetch and was not retried; Howard CCR PDF and December 2026 Susquehanna news page were opened and support the packet facts."
   ],
   "review": {
     "built_by": "Muse builder MD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30: identity, EPA population 286,158 and Surface water type match master list. Sellers Baltimore MD0300002 and WSSC MD0150005 checked first. Opened Howard CCR, Howard December 2026 Susquehanna news, Baltimore fluoride bulletin and WSSC September 2026 fluoride restoration page. Consecutive-system geography stands: WSSC for North Laurel east of I-95 and south of Patuxent Range Road, Baltimore elsewhere. Local filtered n/a, fluoride local no, reuse local none; seller treatment and fluoride not copied into local fields. Susquehanna drought blend is through Baltimore seller, not a Howard local source or new seller. Shares null unpublished. Final blockers: sellers not final, shares unpublished, coordinates null by design.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

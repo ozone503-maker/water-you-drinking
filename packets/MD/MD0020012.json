@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "http://amwater.com/resources/ccr/fortmeade.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "http://amwater.com/resources/ccr/fortmeade2019.pdf",
         "http://amwater.com/resources/ccr/fortmeade.pdf"
@@ -45,7 +45,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "http://amwater.com/resources/ccr/fortmeade.pdf"
       ]
@@ -58,7 +58,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "http://amwater.com/resources/ccr/fortmeade2019.pdf"
       ]
@@ -71,7 +71,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "Checker 2026-12-30: left null. Grouped, line or area feature, or unpublished well or intake; no sourced GNIS or published pin added rather than estimated precision.",
       "sources": [
         "http://amwater.com/resources/ccr/fortmeade.pdf"
       ]
@@ -89,13 +89,13 @@
   ],
   "treatment_local": {
     "steps": [
-      "Well water treatment at the Fort Meade plant",
+      "Sodium hypochlorite disinfection of Patuxent aquifer well water",
       "Fluoride addition",
       "Zinc orthophosphate corrosion control",
       "Distribution through pump stations and storage tanks"
     ],
-    "filtered": "unknown",
-    "notes": "The CCR documents treatment at the plant, fluoride and corrosion control, but does not describe a filtration step in the sources read, so filtered is left unknown rather than guessed.",
+    "filtered": "no",
+    "notes": "Checker correction 2026-12-30: builder left filtered unknown. The 2025 CCR treatment section says groundwater supplies are disinfected with sodium hypochlorite to maintain distribution quality, and separately documents fluoride addition and zinc orthophosphate corrosion control, with no filtration step in the treatment description. Filtered changed unknown to no on that complete treatment description, not on a sentence saying not filtered. Claude may recheck this inference at final.",
     "sources": [
       "http://amwater.com/resources/ccr/fortmeade.pdf",
       "http://amwater.com/resources/ccr/fortmeade2019.pdf"
@@ -118,18 +118,17 @@
   },
   "local_knowledge": "A self-contained Army post water system: six deep Patuxent aquifer wells, its own treatment plant, and American Water running the pipes.",
   "open_questions": [
-    "Filtration step at the Fort Meade plant not described in sources read; checker to confirm treatment train.",
-    "Any emergency interconnect with Anne Arundel County not documented in sources read; checker to verify.",
-    "Coordinates left null; no well pins on a military installation."
+    "Final: no emergency interconnect with Anne Arundel County documented in 2025 or 2019 CCRs opened; no emergency seller recorded without a source showing flow into Fort Meade.",
+    "Final: coordinates left null; no well pins on a military installation and no estimated precision."
   ],
   "review": {
     "built_by": "Muse builder MD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30: identity, EPA population 62,234, Groundwater type and military special match master list. Opened Fort Meade 2025 CCR and 2019 CCR. Six Patuxent aquifer wells, average about 1.90 MGD in 2025 report, fluoride added by American Water Fort Meade targeting 0.7 mg/L, zinc orthophosphate corrosion control. Changed filtered unknown to no because the 2025 CCR treatment description names sodium hypochlorite disinfection plus fluoride and corrosion control and no filtration. Reuse none stands. No sellers documented. Utility website is the official current CCR PDF and loads as the utility report. Final blockers: none on fluoride, reuse or filtered if Claude accepts the filtered inference; coordinates null by design.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
