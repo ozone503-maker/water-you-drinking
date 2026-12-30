@@ -6,18 +6,20 @@
   "population_served": 216462,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+  "utility_website": "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report",
   "special": "",
   "buys_water_from": [
     {
       "pwsid": "SD4602288",
       "name": "Lewis and Clark Regional Water System",
       "share_type": "blend",
-      "share_percent": 62,
-      "notes": "City report says 62 percent of supply was purchased from Lewis and Clark in 2025, blended with city-treated Big Sioux River and aquifer water; parts of town get city water, Lewis and Clark water, or a blend. Seller packet built as an extra in packets/SD.",
+      "share_percent": null,
+      "notes": "Blend purchase from Lewis and Clark Regional Water System. Builder share_percent 62 removed 2026-12-30: the figure was found only in secondary summaries, not in the city 2025 water quality report brochure or monitoring page opened in checking, so no percent is published here until the utility figure is verified in an official report.",
       "sources": [
         "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
-        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report",
+        "https://www.siouxfalls.gov/files/assets/public/v/2/resident-services/water/water-quality/pw26_034-annual-water-report-multi-fold-brochure-1.pdf"
       ]
     }
   ],
@@ -32,7 +34,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
-        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
       ]
     },
     {
@@ -44,7 +47,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
       ]
     },
     {
@@ -57,7 +61,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
-        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
       ]
     },
     {
@@ -69,7 +74,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
       ]
     },
     {
@@ -81,7 +87,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
       ]
     }
   ],
@@ -98,16 +105,18 @@
   "treatment_local": {
     "steps": [
       "Aeration",
-      "Coagulation and lime softening",
+      "Coagulation and softening with iron salts, potassium permanganate, lime and polymers",
       "Sedimentation",
       "Mixed-media filtration",
       "Activated carbon taste and odor control",
-      "Disinfection and corrosion control"
+      "Gas chlorine disinfection with ammoniation",
+      "Recarbonation and phosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "What the city plant does to its own river and well water; purchased Lewis and Clark water arrives already treated.",
+    "notes": "DANR handbook treatment list (2026-10-27). City 2025 report: fluoride 0.85 ppm, range 0.49-0.85, water additive. Filtered yes for city plant water; purchased Lewis and Clark water is filtered in the seller packet.",
     "sources": [
-      "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+      "https://www.siouxfalls.gov/files/assets/public/v/2/resident-services/water/water-quality/pw26_034-annual-water-report-multi-fold-brochure-1.pdf"
     ]
   },
   "fluoride_local": {
@@ -115,30 +124,32 @@
     "notes": "City plant fluoridates (fluorosilicic acid in the state treatment record); city fluoride reported about 0.5 to 0.76 ppm in recent reports, listed as an additive to promote strong teeth.",
     "sources": [
       "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
-      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+      "https://www.siouxfalls.gov/files/assets/public/v/2/resident-services/water/water-quality/pw26_034-annual-water-report-multi-fold-brochure-1.pdf",
+      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No potable wastewater reuse in the sources used: supply is Big Sioux River, Big Sioux and Middle Skunk Creek aquifers, and purchased Lewis and Clark water.",
     "sources": [
-      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report"
     ]
   },
   "local_knowledge": "Sioux Falls is a two-supply city: its own Big Sioux plant water is harder than the Lewis and Clark water it buys, and the mix depends on which part of town the tap is in.",
   "open_questions": [
-    "Confirm current purchased share against the newest CCR before final; 62 percent is the 2025 figure found in secondary summaries of the city and state report.",
-    "Confirm how often Big Sioux River surface water is actually drawn versus aquifer wells in a normal year.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm purchased share percent in an official city or DANR report before publishing a percent.",
+    "Confirm river versus aquifer share in a normal year; not published in sources opened."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025 (city water quality report). Fixes: share_percent 62 removed as unverified in official sources opened, treatment chemicals itemised from DANR handbook, utility_website updated to 2025 report page. Seller inheritance checked: Lewis and Clark fluoride and treatment stay in the seller packet, city fluoride is its own plant addition. Open questions classified: purchased share percent honest unknown in official sources opened, river versus aquifer share honest unknown, coordinates null. Final blockers: seller SD4602288 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

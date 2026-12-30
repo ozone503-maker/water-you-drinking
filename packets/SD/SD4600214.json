@@ -6,7 +6,7 @@
   "population_served": 15651,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report",
+  "utility_website": "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
   "special": "",
   "buys_water_from": [
     {
@@ -26,12 +26,13 @@
       "step": 1,
       "kind": "pipeline",
       "name": "Bon Homme-Yankton pipeline to Mitchell",
-      "what_happens_here": "Treated Missouri River water from the B-Y plant south of Tabor began flowing to Mitchell in November 2003 through 66 miles of pipeline with a 2 million gallon reservoir and pump and meter stations; see seller packet for the river-to-plant chain.",
+      "what_happens_here": "Treated Missouri River water from the B-Y plant south of Tabor began flowing to Mitchell in November 2003 through 66 miles of pipeline with a 2 million gallon reservoir and pump and meter stations (2022 report details); see seller packet for the river to plant chain. 2025 report: consumed water was B-Y water, average 2.016 million gallons a day, guaranteed up to 2.6 million gallons a day from B-Y.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+        "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report"
       ]
     },
     {
@@ -43,7 +44,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+        "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report"
       ]
     },
     {
@@ -62,10 +64,11 @@
   "backup_sources": [
     {
       "name": "Lake Mitchell and Mitchell Water Treatment Plant",
-      "when_used": "Lake Mitchell on Firesteel Creek was Mitchell's sole source from 1928 and the city plant remains as local capacity; the 2025 report says consumed water was purchased B-Y water, so the lake plant is treated here as backup or supplemental capacity, not the normal glass. Checker to confirm current operating status.",
+      "when_used": "Lake Mitchell on Firesteel Creek was the sole source from 1928 and the 2022 report described combined lake plant plus B-Y capacity as backup if either plant went down. The 2025 report says consumed water was purchased B-Y water and describes a Randall Community Water District secondary supply agreement (up to 5 million gallons a day, new line to a new Water Distribution Plant, project begun 2025, completion expected 2027) as the coming secondary source. Lake plant current operating status is therefore classified honest unknown, and Randall is a future seller, not a current buys_water_from entry.",
       "sources": [
         "https://danr.sd.gov/Conservation/WatershedProtection/ReportsPublications/tmdl_firesteelfinalseg2.pdf",
-        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+        "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report"
       ]
     }
   ],
@@ -94,18 +97,17 @@
   },
   "local_knowledge": "Mitchell traded its lake for the Missouri: since 2003 the normal glass is B-Y river water piped 66 miles from south of Tabor, with Lake Mitchell held in reserve.",
   "open_questions": [
-    "Confirm Lake Mitchell plant current status: standby, seasonal, or retired, and whether any normal-year blend share exists. If a blend exists, change share_type from all to blend.",
-    "Confirm fluoride and treatment at the local plant when it operates.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm Lake Mitchell plant status and whether it can still run as backup.",
+    "Confirm Randall Community Water District PWSID and start of deliveries, expected 2027, then add as seller if normal supply."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025. Fixes: pipeline and reservoir details sourced to the 2022 report that actually contains them, utility_website updated to 2025 report, Randall future secondary supply added to backup notes and not listed as a current seller. Seller inheritance checked: B-Y fluoride stays in seller packet, Mitchell local fluoride no for normal purchased supply. Open questions classified: Lake Mitchell plant status honest unknown, local plant fluoride and treatment when running honest unknown, Randall PWSID and start date to confirm before listing as seller, coordinates null. Final blockers: seller SD4600865 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

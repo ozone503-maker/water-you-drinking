@@ -3,8 +3,8 @@
   "system_name": "Mid-Dakota Rural Water System",
   "state": "SD",
   "city_or_area": "Miller office, Oahe treatment plant, east-central South Dakota",
-  "population_served": 30000,
-  "population_note": "Extra seller packet, not on the master list. Plant profile found in this build says more than 30,000 people in 14 counties; checker to replace with the current EPA population served.",
+  "population_served": 11833,
+  "population_note": "Extra seller packet, not on the master list. EPA retail population 11,833 (4,733 connections) used as population_served; the utility history page says it serves more than 32,700 people regionally including bulk communities, and its 2025 report says more than 6,615 customers. Regional count is not the EPA retail figure.",
   "epa_source_type": "Surface water",
   "utility_website": "https://mdrws.com/about/history/",
   "special": "",
@@ -15,25 +15,29 @@
       "kind": "reservoir",
       "name": "Lake Oahe, Missouri River",
       "what_happens_here": "Raw water comes from Lake Oahe, the Missouri River reservoir above Oahe Dam, at Corps Bay north of the dam.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 44.45109,
+      "lon": -100.40236,
+      "coords_from": "USGS place names database coordinate for Lake Oahe reservoir (Hughes County, NAD83), via TopoQuest place listing opened 2026-12-30. Pin is the named reservoir, not the intake.",
       "sources": [
         "https://mdrws.com/about/history/",
-        "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
-      ]
+        "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+        "https://mdrws.com/about/water-quality-report/",
+        "https://topoquest.com/map.php?lat=44.45044&lon=-100.39945&datum=nad83&zoom=64&map=auto&coord=d&mode=zoomin&size=m"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 2,
       "kind": "intake",
       "name": "Mid-Dakota Lake Oahe intake",
-      "what_happens_here": "Intake construction began in 1994 and water gravity-flows about four miles to the treatment plant. Intake location is not pinned.",
+      "what_happens_here": "Raw Lake Oahe water is pumped to two raw water storage tanks at the chemical feed building, chlorine gas is injected, and the water travels about four miles to the treatment plant. Intake itself is not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://mdrws.com/about/history/",
-        "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
+        "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+        "https://mdrws.com/about/water-quality-report/"
       ]
     },
     {
@@ -46,7 +50,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://mdrws.com/about/history/",
-        "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
+        "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+        "https://mdrws.com/about/water-quality-report/"
       ]
     },
     {
@@ -66,58 +71,62 @@
       "step": 5,
       "kind": "service_area",
       "name": "Mid-Dakota rural taps and buyer systems",
-      "what_happens_here": "Retail rural customers and buyer municipalities such as Huron receive the treated Lake Oahe water.",
+      "what_happens_here": "Treated water is pumped to distribution: more than 6,615 customers averaging 5,891,000 gallons a day in the 2025 report, plus bulk buyer systems including Huron.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://mdrws.com/about/history/"
+        "https://mdrws.com/about/history/",
+        "https://mdrws.com/about/water-quality-report/"
       ]
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
+      "Chlorine gas injection in raw water pipeline",
+      "Aluminum chlorohydrate addition",
       "Flocculation",
-      "Submerged membrane ultrafiltration",
-      "pH adjustment",
-      "Chloramine disinfection"
+      "Submerged membrane ultrafiltration (Zenon)",
+      "Caustic soda pH adjustment",
+      "Chlorine and anhydrous ammonia chloramine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Membrane ultrafiltration at the Oahe plant; no softening.",
+    "notes": "2025 utility report treatment description; 13.5 million gallons a day plant capacity. Fluoride addition is stated on the utility history page, not in the 2025 treatment paragraph.",
     "sources": [
       "https://mdrws.com/about/history/",
-      "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso"
+      "https://www.tpomag.com/editorial/2012/04/smooth_transition_wso",
+      "https://mdrws.com/about/water-quality-report/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Utility history states fluoride is added to aid in fighting tooth decay.",
+    "notes": "Utility history page says fluoride is added; 2025 report fluoride 0.50 ppm (range 0.50-0.50), source listed as natural deposits and water additive.",
     "sources": [
-      "https://mdrws.com/about/history/"
+      "https://mdrws.com/about/history/",
+      "https://mdrws.com/about/water-quality-report/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No potable wastewater reuse in the sources used: supply is Lake Oahe surface water.",
     "sources": [
-      "https://mdrws.com/about/history/"
+      "https://mdrws.com/about/history/",
+      "https://mdrws.com/about/water-quality-report/"
     ]
   },
   "local_knowledge": "Mid-Dakota pipes Lake Oahe water across 7,000 square miles of east-central South Dakota, about the size of New Jersey.",
   "open_questions": [
-    "Replace population served with current EPA figure; 30,000 is a floor from an older plant profile.",
-    "Confirm current plant capacity after membrane additions and any Wessington Springs bulk service.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm whether Wessington Springs is now a bulk buyer; not verified in sources opened 2026-12-30."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year 2025 (utility water quality report). Fixes: population_served changed from 30,000 floor to EPA retail 11,833 with regional utility count moved to population_note, 2025 report added as source for source, treatment and fluoride level, raw water tanks and chemical feed step added to chain, Lake Oahe GNIS pin added. Open questions classified: population resolved, capacity resolved at 13.5 MGD in 2025 report, Wessington Springs bulk service honest unknown (state SRF material mentioned a project, current bulk service not verified, not listed as a buyer fact). Final blockers: none for this packet; Huron waits on this packet reaching final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -27,7 +27,7 @@
       "step": 2,
       "kind": "well_field",
       "name": "Aberdeen municipal wells",
-      "what_happens_here": "Groundwater wells supplement Elm River surface water and are treated at the plant; well locations are not pinned.",
+      "what_happens_here": "Nine permanent groundwater wells (well 2, B-1 to B-6, J-1 and J-2 in the DANR handbook) supplement Elm River surface water and are treated at the plant; well locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
@@ -72,7 +72,7 @@
     },
     {
       "name": "Future Missouri River supply through the WINS partnership",
-      "when_used": "Aberdeen, WEB Water and BDM Rural Water are developing Missouri River supply through WINS; not the current normal supply in this build, so no seller is listed yet. Checker to revisit before final.",
+      "when_used": "Future supply, not current backup: August 2026 reporting says WINS Missouri River water had not yet reached Aberdeen, with the next objective a Mina Lake to north Aberdeen segment. No seller is listed until water actually reaches the city as normal supply.",
       "sources": [
         "https://www.aberdeennews.com/story/news/local/2026/08/18/aberdeen-secures-missouri-river-water-supply-with-wins-project/91291720007/"
       ]
@@ -80,13 +80,14 @@
   ],
   "treatment_local": {
     "steps": [
+      "Aeration",
       "Pretreatment rapid settling with sand and polymer",
-      "Potassium permanganate for taste and odor as needed",
+      "Potassium permanganate, iron salts, lime, soda ash and polymers coagulation and softening",
       "Carbon addition",
-      "Lime and soda ash softening and clarification",
-      "Recarbonation and corrosion inhibitor",
-      "Filtration",
-      "Disinfection"
+      "Sedimentation and clarification",
+      "Mixed-media filtration",
+      "Gas chlorine disinfection with ammoniation",
+      "Recarbonation and caustic and phosphate corrosion control"
     ],
     "filtered": "yes",
     "notes": "City process page describes the full train from pretreatment to filters, disinfection and fluoride.",
@@ -112,18 +113,17 @@
   },
   "local_knowledge": "Aberdeen softens a prairie blend of Elm River water and well water at a plant northeast of town that has grown in stages since 1934.",
   "open_questions": [
-    "Confirm whether any WINS Missouri River water has begun reaching Aberdeen as a normal supply; if so, add WEB Water as a blend seller and update the chain.",
-    "Confirm current well count and river-versus-well share in a normal year.",
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+    "Confirm river versus well share in a normal year; not published in sources opened.",
+    "Revisit WINS: add WEB Water as seller only when Missouri River water reaches Aberdeen as normal supply."
   ],
   "review": {
     "built_by": "Muse builder SD",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SD 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest report year: no standalone Aberdeen CCR opened in checking; fluoride verified from city process page and DANR handbook dated 2026-10-27 (fluorosilicic acid). Fixes: well count added (nine permanent wells), treatment train itemised, WINS reclassified from backup to future supply not yet reaching Aberdeen. Open questions classified: WINS resolved as not yet normal supply as of Aug 2026 reporting, river versus well share honest unknown, coordinates null. Final blockers: none identified beyond Claude final pass; revisit WINS seller before any future update.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
