@@ -1,0 +1,137 @@
+{
+  "pwsid": "KY0340250",
+  "system_name": "Kentucky-American Water Co",
+  "state": "KY",
+  "city_or_area": "Lexington and Fayette, Clark, Scott, Jessamine, Harrison, Bourbon, Woodford and Owen counties, Kentucky",
+  "population_served": 669042,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://amwater.com/ccr/centralandnorthern.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Kentucky River pools 9 and 3",
+      "what_happens_here": "Kentucky River Station draws pool 9 south of Lexington in Fayette County. Kentucky River Station II draws pool 3 in Owen County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://amwater.com/kyaw/resources/PDF/lexington_twq.pdf",
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Jacobson Reservoir",
+      "what_happens_here": "Richmond Road Station raw water source in Fayette County. The plant can also draw from the Kentucky River.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://amwater.com/kyaw/resources/PDF/lexington_twq.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Kentucky River Station, Richmond Road Station and Kentucky River Station II",
+      "what_happens_here": "Three surface water treatment plants feed an interconnected Central and Northern Division system, so some areas receive blended water from more than one plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/ccr/centralandnorthern.pdf",
+        "http://amwater.com/kyaw/resources/PDF/lexington_twq.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Interconnected Lexington area distribution system",
+      "what_happens_here": "Finished water from the three plants moves through one interconnected pipeline system to Lexington and surrounding counties.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Lexington area taps",
+      "what_happens_here": "Customers receive treated Kentucky River and Jacobson Reservoir water, with the plant mix depending on location.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Kentucky River as alternate raw water for Richmond Road Station",
+      "when_used": "Richmond Road Station can draw from Jacobson Reservoir and the Kentucky River; checker to confirm when each source is used.",
+      "sources": [
+        "https://psc.ky.gov/pscecf/2014-00258/15800_efs/08252014094255/KAW_APP_Corrected_EXC_082514.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface water treatment",
+      "Filtration",
+      "Chlorine primary disinfection",
+      "Chloramine secondary disinfection",
+      "Corrosion inhibitor",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Report turbidity section measures filtration effectiveness at all three plants. Typical quality sheet lists chloramines as disinfectant type.",
+    "sources": [
+      "https://amwater.com/ccr/centralandnorthern.pdf",
+      "http://amwater.com/kyaw/resources/PDF/lexington_twq.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Kentucky American Water states in its 2025 report that it adds fluoride to the water supply as required by state law. Plant fluoride results were about 0.71 to 0.81 ppm.",
+    "sources": [
+      "https://amwater.com/ccr/centralandnorthern.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name Kentucky River pools 3 and 9 and Jacobson Reservoir and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://amwater.com/ccr/centralandnorthern.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Lexington water comes down the Kentucky River staircase: pool 9 by town, pool 3 in Owen County, plus Jacobson Reservoir inside Fayette County.",
+  "open_questions": [
+    "Pin Kentucky River pools, Jacobson Reservoir and the three plants from GNIS or published coordinates.",
+    "Confirm current treatment sequence at each plant from Kentucky American Water, beyond Richmond Road design documents.",
+    "Settle recycled_water_local classification for Kentucky River and Jacobson Reservoir sources."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

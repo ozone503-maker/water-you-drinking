@@ -1,0 +1,140 @@
+{
+  "pwsid": "KY0470175",
+  "system_name": "Hardin County Water District #2",
+  "state": "KY",
+  "city_or_area": "Elizabethtown and Hardin, Larue and Hart counties, Kentucky",
+  "population_served": 76326,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "KY0560258",
+      "name": "Louisville Water Company",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Additional supply through a connection with Louisville Water Company, blended with the district's own White Mills and City Springs plant water. Louisville treats Ohio River surface water; see the Louisville packet. No share percent published in sources used.",
+      "sources": [
+        "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Nolin River at Cave Spring, White Mills",
+      "what_happens_here": "White Mills plant raw water: Nolin River surface water at the confluence with Cave Spring / White Mills Spring.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
+        "https://www.hcwd2.org/treatment-plants-water-loading-stations/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "spring",
+      "name": "Old City Spring and Gaither Spring (Dyer Spring), Elizabethtown",
+      "what_happens_here": "City Springs plant raw water is a combination of surface water and groundwater from Old City Spring, Gaither Spring and four wells in Elizabethtown.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "White Mills Water Treatment Plant and City Springs Water Treatment Plant",
+      "what_happens_here": "White Mills treats up to 8.1 million gallons per day with three ClariCone units. City Springs treats up to 3.3 million gallons per day with one ClariCone. Purchased Louisville water blends into the same distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
+        "https://www.hcwd2.org/treatment-plants-water-loading-stations/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Clear wells and elevated storage tanks",
+      "what_happens_here": "Finished water is disinfected, stored in clear wells and pumped to elevated tanks for distribution pressure.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.hcwd2.org/treatment-plants-water-loading-stations/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Hardin County area taps",
+      "what_happens_here": "Elizabethtown, Cecilia, Glendale, Sonora, Colesburg, Upton, Rineyville, Eastview and White Mills area customers receive a blend depending on location and plant operation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation",
+      "ClariCone solids contact clarification and sedimentation",
+      "Dual media filtration, anthracite and sand",
+      "Chlorine disinfection in clear wells",
+      "Liquid ammonium sulfate to form chloramines",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "District treatment page lists coagulation/flocculation, sedimentation in ClariCones, filtration, chlorine disinfection, then chloramine formation for distribution.",
+    "sources": [
+      "https://www.hcwd2.org/treatment-plants-water-loading-stations/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report tables list fluoride at both district plants, about 0.64 to 0.81 ppm in 2023 reporting, as water additive which promotes strong teeth, under Kentucky fluoridation rules. Purchased Louisville water is also fluoridated by the seller.",
+    "sources": [
+      "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
+      "https://apps.legislature.ky.gov/law/kar/titles/902/115/010/?ref=forwardky.com"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Nolin River, Elizabethtown springs and wells, plus purchased Ohio River water and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Three waters in one county system: Nolin River at White Mills, Elizabethtown springs and wells at City Springs, and Louisville Ohio River water through the connection.",
+  "open_questions": [
+    "Publish or find the Louisville purchase share percent and which areas normally receive it.",
+    "Pin Nolin River, Cave Spring and the two plants from GNIS or published coordinates; leave wells unpinned unless the district publishes them.",
+    "Settle recycled_water_local classification for Nolin River and spring sources."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

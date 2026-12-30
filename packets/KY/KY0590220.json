@@ -1,0 +1,138 @@
+{
+  "pwsid": "KY0590220",
+  "system_name": "Northern Kentucky Water District",
+  "state": "KY",
+  "city_or_area": "Campbell and Kenton counties and portions of Boone, Grant and Pendleton counties, Kentucky",
+  "population_served": 259949,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.nkywater.org/233/Water-Quality-Report",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River and Licking River",
+      "what_happens_here": "Surface water sources for NKWD. Fort Thomas and Memorial Parkway draw from the Ohio River; Taylor Mill draws from the Licking River.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.nkywater.org/233/Water-Quality-Report",
+        "https://www.nkywater.org/ArchiveCenter/ViewFile/Item/63"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Ohio River pump stations and Licking River pump station",
+      "what_happens_here": "River pump stations feed the three treatment plants. No pin: intake locations not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.nkywater.org/233/Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Fort Thomas, Memorial Parkway and Taylor Mill treatment plants",
+      "what_happens_here": "Three plants with combined treatment capacity of 64 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.nkywater.org/233/Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "NKWD pump stations and storage tanks",
+      "what_happens_here": "The 2025 report lists 13 pump stations and 19 water storage tanks moving treated water through the district.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.nkywater.org/233/Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Northern Kentucky taps",
+      "what_happens_here": "Nearly 300,000 people in Campbell, Kenton and portions of Boone, Grant and Pendleton counties per the 2025 report; EPA master list population kept exact in this packet.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.nkywater.org/233/Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Boone-Florence Water Commission emergency supply interconnection",
+      "when_used": "Emergency only under the mutual emergency supply agreement, renewed in 2023. Recorded here as a backup, not as a normal seller, to avoid a reciprocal seller loop with Boone-Florence.",
+      "sources": [
+        "https://florence-ky.gov/wp-content/uploads/2023/10/10.10.23-Business-Meeting-Minutes.esign_.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Sedimentation",
+      "Filtration",
+      "Granular activated carbon",
+      "Ultraviolet disinfection",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "NKWD describes a multi-barrier approach: coagulation, sedimentation, filtration and chlorine, plus granular activated carbon and ultraviolet disinfection.",
+    "sources": [
+      "https://www.nkywater.org/ArchiveCenter/ViewFile/Item/63",
+      "https://www.nkywater.org/233/Water-Quality-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report tables list fluoride about 0.71 to 0.90 ppm by plant with water additive which promotes strong teeth among typical sources, under Kentucky fluoridation rules for systems over 3,000.",
+    "sources": [
+      "https://www.nkywater.org/233/Water-Quality-Report",
+      "https://apps.legislature.ky.gov/law/kar/titles/902/115/010/?ref=forwardky.com"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Ohio and Licking rivers and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.nkywater.org/233/Water-Quality-Report",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Two rivers, three plants: Ohio River water at Fort Thomas and Memorial Parkway, Licking River water at Taylor Mill.",
+  "open_questions": [
+    "Pin Ohio and Licking river reaches and the three plants from GNIS or published coordinates; leave pump station intakes unpinned unless NKWD publishes them.",
+    "Confirm which plant serves which area in normal operation and any normal wholesale purchases beyond the emergency agreement.",
+    "Settle recycled_water_local classification for Ohio and Licking river sources."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

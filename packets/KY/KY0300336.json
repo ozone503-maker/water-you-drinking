@@ -1,0 +1,129 @@
+{
+  "pwsid": "KY0300336",
+  "system_name": "Owensboro Municipal Utilities",
+  "state": "KY",
+  "city_or_area": "Owensboro and nearby Daviess County communities, Kentucky",
+  "population_served": 60473,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Ohio River Alluvium aquifer",
+      "what_happens_here": "Groundwater from a deep underground aquifer on the northeast side of Owensboro, naturally filtered through layers of earth. Not a direct Ohio River intake.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "OMU wellfield, 41 wells",
+      "what_happens_here": "41 wells tap the alluvium aquifer and pump water to the treatment plant. No pin: well locations not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "William R. Cavin Water Treatment Plant",
+      "what_happens_here": "Well water is treated at the Cavin plant before distribution. Older OMU reporting describes aeration, lime softening, chlorination, anthracite sand and gravel filtration, fluoride and polyphosphate addition.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf",
+        "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Owensboro distribution system",
+      "what_happens_here": "Treated groundwater moves from Cavin plant into Owensboro distribution and to nearby water districts OMU supplies.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Owensboro taps",
+      "what_happens_here": "Customers receive treated Ohio River Alluvium groundwater, softened and fluoridated at the plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Lime softening",
+      "Chlorination",
+      "Anthracite, sand and gravel filtration",
+      "Fluoride addition",
+      "Polyphosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Treatment sequence from OMU water quality reporting. Checker to confirm current sequence at Cavin plant alone, since older reporting described two plants.",
+    "sources": [
+      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf",
+      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "OMU reporting says fluoride, as required for dental health by the state of Kentucky, is added after filtration. Recent report fluoride was about 0.67 ppm.",
+    "sources": [
+      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf",
+      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name Ohio River Alluvium groundwater and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Owensboro does not drink the Ohio River straight: 41 wells pull alluvium groundwater northeast of town and the Cavin plant softens it.",
+  "open_questions": [
+    "Confirm current Cavin-only treatment sequence and well count from latest OMU source; well count changes as wells are plugged and added.",
+    "Pin aquifer area and Cavin plant from published coordinates; leave wells unpinned unless OMU publishes them.",
+    "Settle recycled_water_local classification for alluvium groundwater."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

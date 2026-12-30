@@ -1,0 +1,111 @@
+{
+  "pwsid": "KY1140487",
+  "system_name": "Warren County Water District",
+  "state": "KY",
+  "city_or_area": "Warren County, Kentucky outside Bowling Green retail area",
+  "population_served": 91118,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.warrenwater.com/wqr",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "KY1140038",
+      "name": "Bowling Green Municipal Utilities",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Warren County Water District purchases the water delivered to its customers from Bowling Green Municipal Utilities, per its 2025 water quality report. BGMU treats Big Barren River surface water; see the BGMU packet for that chain.",
+      "sources": [
+        "https://www.warrenwater.com/wqr"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Bowling Green Municipal Utilities wholesale delivery",
+      "what_happens_here": "Finished Big Barren River water bought from BGMU enters Warren County Water District distribution. The seller chain is in the BGMU packet.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.warrenwater.com/wqr"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Warren County Water District storage and distribution",
+      "what_happens_here": "District tanks and mains carry purchased water across Warren County. Checker to add named tanks from district sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.warrenwater.com/wqr"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Warren County taps",
+      "what_happens_here": "Customers receive purchased BGMU water; fluoride and filtration answers are inherited from the seller packet.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.warrenwater.com/wqr"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Glasgow Water Company interconnection",
+      "when_used": "EPA wholesale relationship data lists Warren County buying from and selling to Glasgow Water Company, a reciprocal tie. Recorded as a backup and open question here, not as a normal seller, to avoid a seller loop. Checker to confirm direction, share and emergency or normal use from utility sources.",
+      "sources": [
+        "https://taprecordatlas.com/kentucky/warren-county-water-district-ky1140487/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "No local treatment plant in sources used. Warren County passes through finished water purchased from Bowling Green Municipal Utilities.",
+    "sources": [
+      "https://www.warrenwater.com/wqr"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Warren County does not add fluoride locally in sources used. Its report lists fluoride at 0.69 ppm credited to BGMU as water additive which promotes strong teeth, inherited from the seller.",
+    "sources": [
+      "https://www.warrenwater.com/wqr"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source or reuse program: this is a purchased water distribution system. Recycled water answer for the glass is inherited from Bowling Green Municipal Utilities.",
+    "sources": [
+      "https://www.warrenwater.com/wqr"
+    ]
+  },
+  "local_knowledge": "Warren County taps drink Bowling Green city water: Big Barren River water treated by BGMU and sold out into the county.",
+  "open_questions": [
+    "Confirm Glasgow Water Company interconnection direction and use from Warren County or Glasgow utility sources; do not add reciprocal seller links that form a loop.",
+    "Add named storage tanks and wholesale delivery points with sources and pins where published.",
+    "Confirm no local booster chlorination or other local treatment step."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
