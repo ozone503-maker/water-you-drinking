@@ -29,10 +29,10 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.dickinsongov.com/public-works/page/water-distribution",
-        "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+        "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.dickinsongov.com/public-works/page/water-distribution"
       ]
@@ -53,10 +53,10 @@
       "kind": "service_area",
       "name": "Dickinson taps",
       "what_happens_here": "Homes and restaurants in Dickinson, inheriting SWA source, treatment, fluoride and reuse answers.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 46.87904,
+      "lon": -102.79113,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Dickinson, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://www.dickinsongov.com/public-works/page/water-distribution"
       ]
@@ -69,7 +69,7 @@
     "notes": "Distribution only: ozone, clarification, softening, filtration, fluoridation and chloramine disinfection happen at the SWA Dickinson plant and are inherited from the seller packet.",
     "sources": [
       "https://www.dickinsongov.com/public-works/page/water-distribution",
-      "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+      "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
   },
   "fluoride_local": {
@@ -77,7 +77,7 @@
     "notes": "Dickinson adds no fluoride locally; fluoride is added by Southwest Water Authority at its Dickinson plant and inherited from the seller packet.",
     "sources": [
       "https://www.dickinsongov.com/public-works/page/water-distribution",
-      "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+      "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
   },
   "recycled_water_local": {
@@ -85,21 +85,19 @@
     "notes": "No local potable reuse source; supply is bought Southwest Water Authority Lake Sakakawea water.",
     "sources": [
       "https://www.dickinsongov.com/public-works/page/water-distribution",
-      "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+      "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
   },
   "local_knowledge": "Dickinson buys every gallon from Southwest Water Authority, whose plant sits in Dickinson itself, and runs only the distribution pipes.",
-  "open_questions": [
-    "Confirm any Patterson Lake or well emergency backup still held by the city; none documented in sources used, so no backup or seller loop added."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "City distribution page opened: purchases water from Southwest Water Authority, about 2.2 MGD to about 25,000 people, class III distribution. Seller CCR updated to 2025. Local filtered n/a, local fluoride no, inheritance from SWA ND4501434. No Patterson Lake or well emergency backup documented in sources opened, classified honest unknown. Reuse none locally. Final blocker: seller checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

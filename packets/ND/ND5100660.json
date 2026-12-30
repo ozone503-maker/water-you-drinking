@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report",
         "https://www.minotnd.gov/739/Water-Treatment-Plant"
@@ -45,7 +45,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.minotnd.gov/739/Water-Treatment-Plant"
       ]
@@ -54,11 +54,11 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Minot Water Treatment Plant",
-      "what_happens_here": "Lime softening down to about 100 to 150 ppm hardness, filtration and chloramine disinfection.",
+      "what_happens_here": "Softening from about 500 ppm raw hardness to 100 to 150 ppm finished, with chloramine disinfection. Official plant page and 2023 report opened do not state a filtration step.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.minotnd.gov/739/Water-Treatment-Plant",
         "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
@@ -68,11 +68,11 @@
       "step": 5,
       "kind": "storage",
       "name": "Minot storage and distribution",
-      "what_happens_here": "Three ground storage reservoirs, five elevated tanks and booster stations; also supplies NAWS communities.",
+      "what_happens_here": "Three 3-million-gallon ground storage reservoirs, five elevated tanks, seven booster pump stations and nine flow control vaults; also supplies several NAWS communities.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.minotnd.gov/739/Water-Treatment-Plant"
       ]
@@ -82,10 +82,10 @@
       "kind": "service_area",
       "name": "Minot taps",
       "what_happens_here": "Homes and restaurants in Minot.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 48.2361,
+      "lon": -101.2961,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Minot, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
       ]
@@ -94,21 +94,21 @@
   "backup_sources": [
     {
       "name": "Northwest Area Water Supply Project (Lake Sakakawea)",
-      "when_used": "Planned supplement: Missouri River water from Lake Sakakawea through NAWS biota treatment to Minot, expected to begin supplementing wells; not the current glass in the sources used.",
+      "when_used": "Planned supplement, not current glass: Lake Sakakawea water through NAWS biota treatment. November 2026 reporting to Minot City Council said defective underdrain filters at the Max biota plant delay arrival by more than a year, so wells remain the supply at check date.",
       "sources": [
         "https://www.dwr.nd.gov/pdfs/naws_brochure.pdf",
-        "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
+        "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report",
+        "https://www.journalnd.com/articles/neighbors/bakken-briefs-579/"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Lime softening",
-      "Filtration",
+      "Softening",
       "Chloramine disinfection"
     ],
-    "filtered": "yes",
-    "notes": "Groundwater softened from about 500 ppm raw hardness to 100 to 150 ppm finished.",
+    "filtered": "unknown",
+    "notes": "Official city plant page proves softening 500 ppm to 100 to 150 ppm and 2023 report proves chloramine. No filtration step stated in official sources opened, so filtered corrected from yes to unknown rather than guessed.",
     "sources": [
       "https://www.minotnd.gov/739/Water-Treatment-Plant",
       "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
@@ -130,19 +130,15 @@
     ]
   },
   "local_knowledge": "Minot still drinks very hard well water softened at its own plant while the decades-long NAWS pipeline from Lake Sakakawea is finished.",
-  "open_questions": [
-    "Confirm NAWS first delivery date and share at check time; packet treats it as planned backup, not normal supply, until utility reports it flowing.",
-    "Confirm current Sundre versus Minot aquifer split.",
-    "Confirm Minot Air Force Base consecutive status under this PWSID."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Latest official Minot report opened was 2023; no official 2025 CCR URL found, so 59 percent Sundre and 41 percent Minot split stays explicitly dated 2023 and current split is honest unknown. Fluoride added yes from 2023 table, natural plus added. Filtered corrected to unknown, no official filtration step found. NAWS delayed November 2026, not flowing. Minot AFB consecutive status not proven in sources checked, no change made. Reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

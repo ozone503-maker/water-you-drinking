@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf",
         "https://swwater.com/wp-content/uploads/SWA-Tower-Hill-CCR-2025.pdf"
@@ -41,11 +41,11 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Mandan Water Treatment Plant",
-      "what_happens_here": "Pretreatment basin for taste, odor and sediment, then 1958 or 1985 treatment trains: clarification, softening, filtration, fluoridation and disinfection. Average about 3.12 MGD, peak about 12 MGD.",
+      "what_happens_here": "Pretreatment basin for taste, odor and sediment, then 1958 or 1985 treatment trains: softening, clarification, stabilization, disinfection and filtration, with fluoridation. Average about 3.12 MGD, peak about 12 MGD.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf",
         "https://swwater.com/wp-content/uploads/SWA-Tower-Hill-CCR-2025.pdf"
@@ -55,11 +55,11 @@
       "step": 4,
       "kind": "storage",
       "name": "Mandan storage and distribution",
-      "what_happens_here": "Treated water to Mandan mains and wholesale to Missouri West Water System.",
+      "what_happens_here": "Treated water to Mandan mains and wholesale to Missouri West Water System, which supplies Southwest Water Authority pocket customers under separate PWSIDs.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf",
         "https://swwater.com/wp-content/uploads/SWA-Tower-Hill-CCR-2025.pdf"
@@ -70,10 +70,10 @@
       "kind": "service_area",
       "name": "Mandan taps",
       "what_happens_here": "Homes and restaurants in Mandan.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 46.82652,
+      "lon": -100.88894,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Mandan, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf"
       ]
@@ -83,10 +83,11 @@
   "treatment_local": {
     "steps": [
       "Pretreatment",
-      "Clarification",
       "Softening",
-      "Filtration",
-      "Disinfection"
+      "Clarification",
+      "Stabilization",
+      "Disinfection",
+      "Filtration"
     ],
     "filtered": "yes",
     "notes": "Two treatment trains, original 1958 and 1985 addition, after a common pretreatment basin.",
@@ -110,17 +111,15 @@
     ]
   },
   "local_knowledge": "Mandan treats Missouri River water across from Bismarck and sells wholesale west through Missouri West Water System.",
-  "open_questions": [
-    "Confirm wholesale customer list beyond Missouri West; Southwest Water Authority pockets buy Mandan water through Missouri West under separate PWSIDs, not added here to avoid a seller loop."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR year 2025, plus SWA Tower Hill 2025 CCR opened confirming Missouri West purchases from Mandan and SWA pockets purchase through Missouri West under separate PWSIDs. No seller link into Mandan, no loop. Wholesale list beyond Missouri West not enumerated in sources opened, classified not needed for this packet. Filtered yes, fluoride added yes, reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

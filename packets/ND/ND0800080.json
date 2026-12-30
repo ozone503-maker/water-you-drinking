@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
       ]
@@ -40,13 +40,13 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Bismarck Water Treatment Facility",
-      "what_happens_here": "Powdered activated carbon, coagulation, flocculation, lime and soda ash softening, rapid sand filtration, chloramine residual and fluoridation.",
+      "what_happens_here": "Lime softening and media filtration at the city plant, with chloramine residual and fluoridation. Plant treats Missouri River water through collector wells and the surface intake, up to 28 MGD in the master plan.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
-        "https://windowwashingguide.com/states/north-dakota/bismarck",
+        "https://bismarcknd.gov/DocumentCenter/View/40143/WTP-Master-Plan-PDF?bidId=",
         "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
       ]
     },
@@ -54,14 +54,15 @@
       "step": 4,
       "kind": "storage",
       "name": "Bismarck storage and distribution",
-      "what_happens_here": "Treated water through city storage and mains, plus bulk water to part of South Central Regional Water District.",
+      "what_happens_here": "Treated water through city storage and mains, plus a bulk connection to South Central Regional Water District. That purchase belongs to a separate district system, not North Burleigh ND0801502.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf",
-        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf",
+        "https://bismarcknd.gov/DocumentCenter/View/40143/WTP-Master-Plan-PDF?bidId="
       ]
     },
     {
@@ -69,10 +70,10 @@
       "kind": "service_area",
       "name": "Bismarck taps",
       "what_happens_here": "Homes and restaurants in Bismarck.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 46.80536,
+      "lon": -100.77969,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Bismarck, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
       ]
@@ -89,16 +90,14 @@
   ],
   "treatment_local": {
     "steps": [
-      "Powdered activated carbon",
-      "Coagulation and flocculation",
-      "Lime and soda ash softening",
-      "Rapid sand filtration",
+      "Lime softening",
+      "Media filtration",
       "Chloramine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Surface water treatment of river-recharged collector well water, softened at the plant.",
+    "notes": "Official master plan current process alternative is lime softening and media filtration; weak SDWIS-summary source removed and unsourced step detail trimmed.",
     "sources": [
-      "https://windowwashingguide.com/states/north-dakota/bismarck",
+      "https://bismarcknd.gov/DocumentCenter/View/40143/WTP-Master-Plan-PDF?bidId=",
       "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
     ]
   },
@@ -111,24 +110,21 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse in the current glass: supply is Missouri River water through the collector well and backup river intake.",
+    "notes": "No potable reuse project in the current glass: supply is Missouri River water through the collector well and backup river intake. Ordinary upstream wastewater is de facto only.",
     "sources": [
       "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
     ]
   },
   "local_knowledge": "Bismarck drinks Missouri River water filtered first by the riverbed aquifer itself, then softened and filtered at the plant.",
-  "open_questions": [
-    "Confirm treatment step list against the current plant page; step detail beyond fluoride and source came from the SDWIS treatment record summary.",
-    "Confirm bulk share sold to South Central Regional Water District."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR year 2025. Treatment steps trimmed to official master plan plus 2025 report, windowwashingguide source removed. Bulk connection to South Central clarified as separate district system, no published share found and no share added. Filtered yes, fluoride added yes, reuse none. Final blocker: none named beyond Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -14,11 +14,11 @@
       "step": 1,
       "kind": "river",
       "name": "Missouri River",
-      "what_happens_here": "Source water, below the Yellowstone River confluence influence, turbidity high in spring runoff.",
+      "what_happens_here": "Missouri River source water.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270",
         "https://www.northwestruralwater.com/usrfiles/cp/2025-Northwest-Rural-Water.pdf"
@@ -32,7 +32,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270"
       ]
@@ -45,7 +45,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270"
       ]
@@ -54,11 +54,11 @@
       "step": 4,
       "kind": "storage",
       "name": "Williston storage and distribution",
-      "what_happens_here": "Treated water stored and distributed to Williston and Western Area Water Supply rural customers.",
+      "what_happens_here": "Treated water stored and distributed to Williston; Northwest Rural Water District source is Western Area Water Supply from the Missouri River, treated at the Williston plant near Lewis and Clark Bridge.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270",
         "https://www.northwestruralwater.com/usrfiles/cp/2025-Northwest-Rural-Water.pdf"
@@ -69,10 +69,10 @@
       "kind": "service_area",
       "name": "Williston taps",
       "what_happens_here": "Homes and restaurants in Williston.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 48.1471,
+      "lon": -103.62188,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Williston, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270"
       ]
@@ -108,18 +108,15 @@
     ]
   },
   "local_knowledge": "Williston's regional plant treats muddy Missouri River water for the city and the Western Area Water Supply rural system across the oil patch.",
-  "open_questions": [
-    "Confirm ownership and operator split between City of Williston and Western Area Water Supply Authority; no seller link added because the city report presents the plant and source as its own, avoiding a reciprocal loop with WAWSA.",
-    "Confirm any emergency interconnect backup; none found in sources used."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR year 2025 opened, PWSID ND5301012 in table, fluoride addition footnote and 0.537 ppm verified. Northwest Rural 2025 report opened confirming Western Area Water Supply downstream, no seller link into Williston and no reciprocal loop. Ownership split beyond city report presentation and emergency interconnect not documented in sources opened, classified honest unknown. Filtered yes, fluoride added yes, reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

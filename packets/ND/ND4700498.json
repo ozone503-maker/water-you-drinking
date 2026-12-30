@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
       ]
@@ -40,11 +40,11 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Jamestown Water Treatment Plant",
-      "what_happens_here": "Treatment with fluoride addition; hardness reduction reported by the city. Checker to confirm full step list from plant records.",
+      "what_happens_here": "Groundwater treatment plant. Full step list not stated in 2025 report opened; fluoride status is disputed, see fluoride notes.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
       ]
@@ -57,7 +57,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
       ]
@@ -67,10 +67,10 @@
       "kind": "service_area",
       "name": "Jamestown taps",
       "what_happens_here": "Homes and restaurants in Jamestown.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 46.91032,
+      "lon": -98.70854,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Jamestown, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
       ]
@@ -79,21 +79,21 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Groundwater treatment",
-      "Fluoridation",
-      "Disinfection"
+      "Groundwater treatment"
     ],
     "filtered": "unknown",
-    "notes": "Report confirms treatment and fluoride addition but the sources used do not list filtration or softening steps; filtered left unknown rather than guessed.",
+    "notes": "2025 report confirms groundwater treatment but does not list filtration or softening steps in text opened. Filtered stays unknown rather than guessed from weak secondary sources.",
     "sources": [
       "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Report states water is treated with fluoride addition as part of treatment.",
+    "added": "unknown",
+    "notes": "BLOCKED conflict: July 2, 2025 local news reported council approved fluoride removal, superintendent said plant was still feeding fluoride then and would stop sometime in August 2025. City 2025 report still states water is treated with fluoride addition. No official council minute, utility confirmation of stop, restart, or reversal found in sources opened, including July 7, 2025 council minutes with no fluoride item found.",
     "sources": [
-      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId=",
+      "https://theucnow.com/2025/07/02/jamestown-removing-fluoride-from-city-water-in-august/",
+      "https://www.jamestownnd.gov/AgendaCenter/ViewFile/Minutes/_07072025-242"
     ]
   },
   "recycled_water_local": {
@@ -105,15 +105,16 @@
   },
   "local_knowledge": "Jamestown drinks James River Valley aquifer water from city wells, one of only two groundwater systems in the ND core ten.",
   "open_questions": [
-    "Confirm treatment steps and whether the plant filters or softens; filtered is unknown in this build.",
-    "Confirm well count and any James River or Pipestem Reservoir emergency source; none documented in sources used."
+    "BLOCKER ND4700498: resolve fluoride status conflict between August 2025 reported stop and 2025 CCR fluoride-addition sentence with utility or official council record before checking.",
+    "Confirm treatment steps and whether plant filters or softens; filtered unknown.",
+    "Confirm well count and any James River or Pipestem emergency source; none documented in sources opened."
   ],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "BLOCKED, stays built. CCR year 2025 opened. Fluoride conflict unresolved: August 2025 stop reported with superintendent quotes versus 2025 CCR fluoride-addition sentence, no official resolution found. Fluoride set unknown, filtered unknown. Reuse none from Jamestown Aquifer groundwater. Needs utility or Claude confirmation before checked.",
     "claude_check": "",
     "claude_checked_on": "",
     "status": "built"
