@@ -2,11 +2,11 @@
   "pwsid": "RI1592021",
   "system_name": "Pawtucket Water Supply Board",
   "state": "RI",
-  "city_or_area": "Pawtucket, Central Falls and Valley Falls section of Cumberland",
+  "city_or_area": "Pawtucket, Central Falls and Valley Falls section of Cumberland, plus wholesale water to the Town of Cumberland",
   "population_served": 98130,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed; the WSSMP executive summary gives the same direct service population, approximately 98,130.",
   "epa_source_type": "Surface water",
-  "utility_website": "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+  "utility_website": "https://www.pwsb.org/your-water/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -38,63 +38,76 @@
       "step": 3,
       "kind": "well_field",
       "name": "Abbott Run wells",
-      "what_happens_here": "Eight active groundwater wells in the watershed supplement the surface supply; exact well locations are not pinned.",
+      "what_happens_here": "Eight groundwater wells in the Abbott Run aquifer supplement the surface supply in parallel, feeding the raw water intake at Happy Hollow Pond. Exact well locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf",
+        "https://www.pwsb.org/your-water/"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
       "name": "Pawtucket water treatment facility, 87 Branch Street",
-      "what_happens_here": "Raw water pumped from Happy Hollow Pond is treated at the facility completed in 2008, designed for 25 million gallons per day.",
+      "what_happens_here": "Raw water is pumped from Happy Hollow Pond through a raw water pipeline to the treatment facility at 87 Branch Street, commissioned in 2008 and designed for 25 million gallons per day.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf",
+        "https://www.pwsb.org/source-water/"
       ]
     },
     {
       "step": 5,
       "kind": "storage",
       "name": "Finished-water storage tanks",
-      "what_happens_here": "Finished water is stored in tanks before high-lift pumping into distribution.",
+      "what_happens_here": "Finished water is stored in a clearwell and storage tank at the plant, with two distribution storage tanks on the west side of the system in Lincoln, before high-lift pumping into distribution.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/"
+        "https://www.pwsb.org/source-water/",
+        "https://www.pwsb.org/your-water/",
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "service_area",
       "name": "Pawtucket area taps",
-      "what_happens_here": "Direct service covers Pawtucket, Central Falls and the Valley Falls section of Cumberland, about 98,130 people.",
+      "what_happens_here": "Direct service covers Pawtucket, Central Falls and the Valley Falls section of Cumberland, about 98,130 people, plus wholesale water to the Town of Cumberland.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+        "https://www.pwsb.org/your-water/",
         "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Emergency well pumping direct to distribution",
-      "when_used": "Emergency only; well water is normally treated at the purification facility.",
+      "name": "Emergency well pumping direct to distribution (2013 description)",
+      "when_used": "Emergency only as described in a 2013 Pawtucket bid document; well water is normally treated at the purification facility. Checker 2026-12-29: current practice not confirmed in newer opened official sources, so this is date-qualified, not stated as current fact.",
       "sources": [
         "https://purchasing.ri.gov/rivip/externalbids/municipalities/pawtucketbids/13-027a1.pdf"
+      ]
+    },
+    {
+      "name": "Emergency interconnections to neighboring systems",
+      "when_used": "Emergency use only per the WSSMP executive summary; neighbor names and capacities were not retrieved from opened pages and are not claimed here.",
+      "sources": [
+        "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation",
+      "Coagulation and flocculation",
       "Up-flow clarification",
       "Granular activated carbon filtration",
       "Ultraviolet disinfection",
@@ -104,39 +117,41 @@
       "Orthophosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Up-flow clarifiers, deep-bed granular activated carbon filters and UV, then chlorine, lime, fluoride and orthophosphate in finished water.",
+    "notes": "Up-flow clarifiers, deep-bed granular activated carbon filters and UV, then hypochlorite, hydrated lime, fluoride and orthophosphate in finished water. Chemical list is not claimed as a strict addition sequence.",
     "sources": [
-      "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/"
+      "https://www.pwsb.org/source-water/",
+      "http://www.wrb.ri.gov/documents/PWSB%20%20WSSMP%20Executive%20Summary.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "All finished water entering distribution gets fluoride; the 2025 report lists fluoride 0.51 to 0.79 ppm.",
+    "notes": "Pawtucket Water adds fluoride to its treated water to prevent tooth decay; the 2025 CCR lists fluoride 0.51 to 0.79 ppm.",
     "sources": [
-      "https://careers.newwa.org/profile/pawtucket-water-supply-board/1534430/",
-      "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf"
+      "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
+      "https://www.pwsb.org/source-water/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: the 2025 CCR describes surface water and groundwater from the Abbott Run watershed, four reservoirs and eight wells, with no reuse source. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "http://www.pwsb.org/wp-content/uploads/2026/05/CCR_2025.pdf",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "Pawtucket drinks its own Abbott Run watershed, reservoirs plus wells, not Providence water.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded.",
-    "Checker to confirm current active well count."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown, well locations not pinned.",
+    "Emergency direct well pumping currency and emergency interconnection names and capacities not confirmed in opened official sources; honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus pwsb.org source-water and your-water pages (7 links). CCR year used: 2025. Verified identity, EPA population, no normal seller, treatment, filtered yes, fluoride yes. Fixed: utility website changed from CCR PDF to pwsb.org your-water page, replaced undated careers profile everywhere with utility pages, added wholesale Cumberland, wells reworded as parallel supplement feeding Happy Hollow intake, eight wells confirmed current, raw water pipeline and Lincoln tanks added, reuse sources. Backup decision: emergency well pumping date-qualified to its 2013 source and generic emergency interconnections added from WSSMP. Remaining final blockers: coordinates null (honest unknown); whether emergency direct well pumping is still current practice and interconnection names and capacities are honest unknowns.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

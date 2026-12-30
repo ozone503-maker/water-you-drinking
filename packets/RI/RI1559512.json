@@ -6,15 +6,15 @@
   "population_served": 35298,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://westerlyri.gov/ArchiveCenter/ViewFile/Item/95",
+  "utility_website": "https://westerlyri.gov/190/Billing",
   "special": "",
   "buys_water_from": [],
   "chain": [
     {
       "step": 1,
       "kind": "aquifer",
-      "name": "Pawcatuck River aquifer system: Ashaway, Westerly and Bradford aquifers",
-      "what_happens_here": "Groundwater is the sole source of raw water; the Lower Pawcatuck basin aquifers are treated as a single groundwater reservoir.",
+      "name": "Lower Pawcatuck subbasin groundwater: Westerly and Bradford reservoirs",
+      "what_happens_here": "Groundwater is the sole source of raw water. Town wells use the Westerly and Bradford reservoirs in the Lower Pawcatuck basin; Ashaway is part of the grouped basin aquifers in state analysis and is not stated as a current town supply reservoir.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -26,11 +26,12 @@
       "step": 2,
       "kind": "well_field",
       "name": "White Rock, Bradford and Aguntaug Swamp well fields",
-      "what_happens_here": "Eleven active groundwater wells and seven well stations, primarily in White Rock with additional capacity in Bradford and Aguntaug Swamp; exact well locations are not pinned.",
+      "what_happens_here": "Twelve gravel-packed wells at seven well fields in the Pawcatuck River Aquifer Region per the reporting year 2024 CCR, including White Rock, Bradford and Aguntaug Swamp areas. Active versus inactive split is not stated in that CCR, and exact well locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId=",
         "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
       ]
     },
@@ -38,19 +39,20 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Well-station treatment",
-      "what_happens_here": "Well water receives pH adjustment, corrosion-control treatment and mixed-oxidant disinfection including chlorine before distribution.",
+      "what_happens_here": "Well water receives potassium hydroxide pH adjustment, blended polyphosphate corrosion inhibitor, and Miox mixed oxidant disinfection including chlorine before distribution.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
+        "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf",
+        "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId="
       ]
     },
     {
       "step": 4,
       "kind": "storage",
-      "name": "Six storage facilities",
-      "what_happens_here": "Six storage facilities hold a combined 5.0 million gallons.",
+      "name": "Storage tanks",
+      "what_happens_here": "Six storage facilities totaling 5.0 million gallons was the June 30, 2012 configuration in the plan. Ledward Avenue Tank was later removed and demolished in 2017, so current facility count and combined capacity are not confirmed in opened sources.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -62,7 +64,7 @@
       "step": 5,
       "kind": "service_area",
       "name": "Westerly and Pawcatuck taps",
-      "what_happens_here": "The system serves Westerly and the nearby Pawcatuck section of Stonington, Connecticut, through about 206 miles of water main.",
+      "what_happens_here": "The system serves Westerly and the Pawcatuck section of Stonington, Connecticut, including majority of Pawcatuck and part of Wequetequock. About 206 miles of main was the 2012 plan figure.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -73,8 +75,15 @@
   ],
   "backup_sources": [
     {
-      "name": "Inactive groundwater well",
-      "when_used": "One inactive well is held alongside eleven active wells in the plan inventory.",
+      "name": "No emergency interconnections; Richmond tanker mutual support",
+      "when_used": "The plan finds no emergency connections with neighboring utilities. An intermunicipal agreement with Richmond provides mutual support by tanker truck during water emergencies, with no physical connection. Currency of that agreement is an open question.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
+      ]
+    },
+    {
+      "name": "Inactive groundwater well (2012 inventory)",
+      "when_used": "One inactive well was listed alongside eleven active wells in the June 30, 2012 plan inventory; current active split is not stated in the 2024 CCR.",
       "sources": [
         "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
       ]
@@ -82,43 +91,45 @@
   ],
   "treatment_local": {
     "steps": [
-      "pH adjustment",
-      "Corrosion-control treatment",
-      "Mixed-oxidant disinfection including chlorine"
+      "Potassium hydroxide pH adjustment",
+      "Blended polyphosphate corrosion inhibitor",
+      "Miox mixed oxidant disinfection including chlorine"
     ],
     "filtered": "no",
     "notes": "Groundwater well treatment is chemical adjustment and disinfection; no filtration plant is described for the well fields.",
     "sources": [
-      "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf"
+      "https://wrb.ri.gov/work_programs_wssmp/westerly%20wssmp%20executive%20summary%20with%20revisions%2012-8-2021.pdf",
+      "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId="
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Fluoride in the town report is listed at 0.011 ppm from erosion of natural deposits, not a water additive, so Westerly does not add fluoride locally.",
+    "notes": "Fluoride sampled in 2023 at 0.17 ppm, range ND to 0.17, typical source erosion of natural deposits in the reporting year 2024 CCR, with no fluoride chemical in the treatment list, so added is no. Checker note: an advocacy listing calling Westerly fluoridated conflicts with the town CCR and does not control.",
     "sources": [
-      "https://westerlyri.gov/ArchiveCenter/ViewFile/Item/95"
+      "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId="
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: sole raw water source is Pawcatuck aquifer groundwater from twelve wells, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://westerlyri.gov/DocumentCenter/View/3658/Water-Quality-Report----Updated5292025?bidId=",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "Westerly drinks Pawcatuck aquifer groundwater from White Rock and neighboring well fields, with no added fluoride.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded.",
-    "Checker to confirm current active well count and treatment chemicals from the latest CCR."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+    "Current active versus inactive well split, current storage facility count and capacity after Ledward demolition, and whether Richmond tanker agreement remains current are not confirmed in opened sources; honest unknowns."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus 2024 CCR and RI Health fluoridation page (5 links). CCR year used: reporting year 2024, latest found. Verified identity, EPA population, groundwater sole source, no seller, filtered no, fluoride no, Pawcatuck service. Fixed: Ashaway qualified out of current supply, well count updated to twelve wells at seven fields with active split unresolved, treatment chemicals named exactly, fluoride source replaced from 2018 CCR to 2024 CCR, storage and mileage dated to 2012 with Ledward demolition noted, Richmond tanker backup and no interconnections added, utility website changed from 2018 CCR archive to town billing page, reuse sources. Remaining final blockers: coordinates null (honest unknown); current active well split, current storage count and capacity, and Richmond agreement currency are honest unknowns.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
