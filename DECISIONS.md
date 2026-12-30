@@ -107,7 +107,7 @@ A blocker turns into an error the moment the status says it should be gone, so s
 
 A dead link is something the checker catches by opening it. The validator can't tell whether a page supports a fact, so it never claims to.
 
-**Test cases** (`python3 tests/test_rules.py`, 22 cases, all passing): buyer of a fluoridating seller, blend with local wells (fluoride and filtered both partly), two sellers that disagree, missing seller (unknown answer and final blocker), seller loop (error, and lookup doesn't hang), emergency-only purchase, unknown seller blocks a clean no, buyer adding its own fluoride, bad enum, fact block with no source, estimated coordinates, built straight to final, pin on an unpublished intake, old field name, filename mismatch, builder checking its own work, leftover template text, and a clean packet with no errors.
+**Test cases** (`python3 tests/test_rules.py`, 26 cases, all passing): buyer of a fluoridating seller, blend with local wells (fluoride and filtered both partly), two sellers that disagree, missing seller (unknown answer and final blocker), seller loop (error, and lookup doesn't hang), emergency-only purchase, unknown seller blocks a clean no, buyer adding its own fluoride, bad enum, fact block with no source, estimated coordinates, built straight to final, pin on an unpublished intake, old field name, filename mismatch, builder checking its own work, leftover template text, and a clean packet with no errors.
 
 ## 4. Claim protocol
 
@@ -159,3 +159,9 @@ Decided: 500 built by January 1 (Jessie, Dec 29). Still open:
 2. **Who merges state pull requests:** you, or Claude for pull requests that only touch `packets/` and pass the validator? I suggest Claude merges packet-only pull requests and you merge anything that touches scripts or briefs.
 3. **DC:** add DC Water as an extra so restaurants in DC are covered? I recommend yes.
 4. **Bases and campuses:** keep them, tagged special (my pick), or swap in the rank 11 spares?
+
+## Dec 29 (HST), 10:40pm: filtered can be `partly`
+
+`treatment_local.filtered` now also takes `partly`, for a system whose own water is filtered in part and not in part (San Antonio: Edwards wells get disinfection only, brackish wells get reverse osmosis). Say which parts in `notes`. Water bought from a seller is counted in the seller's packet, not the buyer's local answer.
+
+Suppliers with no PWSID (irrigation districts, private raw-water contracts) aren't sellers. Record them as source steps in the chain, with a note.

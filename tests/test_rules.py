@@ -123,5 +123,9 @@ w = world(p); check("leftover template text is an error", "template_text" in cod
 good = packet("ZZ0000029"); w = world(good)
 check("clean built packet has no errors", [x for x in wyd.validate_packet(w["ZZ0000029"][0], good, w) if x.level == "error"], [])
 
+p = packet("ZZ0000031", filt="partly"); w = world(p)
+check("local filtered partly is allowed", "bad_enum" in codes(p, w), False)
+check("own water partly filtered shows partly at the tap", wyd.effective("ZZ0000031", w)["filtered"], "partly")
+
 print(f"\n{fails} failed")
 sys.exit(1 if fails else 0)
