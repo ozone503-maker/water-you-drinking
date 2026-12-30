@@ -1,0 +1,131 @@
+{
+  "pwsid": "ID4010016",
+  "system_name": "Veolia Water Idaho",
+  "state": "ID",
+  "city_or_area": "Boise and Eagle area, Ada County",
+  "population_served": 264978,
+  "population_note": "264,978 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://mywater.veolia.us",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Boise River watershed snowpack",
+      "what_happens_here": "Snowmelt in the upper Boise River watershed feeds the river system above Boise. The Corps and Bureau of Reclamation operate Lucky Peak, Arrowrock and Anderson Ranch dams as a system for flood control and irrigation storage, and river flow into town rises as the snowpack melts.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.nww.usace.army.mil/Media/News-Releases/Article/1822155/19-038-seasonal-runoff-forecasted-to-increase-river-flows-corps-ready-to-assist/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lucky Peak, Arrowrock and Anderson Ranch reservoirs",
+      "what_happens_here": "The three upstream reservoirs store snowmelt and release it down the Boise River. Lucky Peak is the lowest of the three, just east of Boise.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.nww.usace.army.mil/Media/News-Releases/Article/1822155/19-038-seasonal-runoff-forecasted-to-increase-river-flows-corps-ready-to-assist/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Boise River",
+      "what_happens_here": "About 30 percent of Veolia supply is Boise River surface water, taken in for treatment at the Marden and Columbia plants. This river leg runs in parallel with the well leg below.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Marden and Columbia Water Treatment Plants",
+      "what_happens_here": "Marden uses direct filtration with dual-media filters and pH adjustment to reduce corrosion. Columbia uses ultrafiltration membranes. Chlorine is added at both plants before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "81 wells in Boise and Eagle",
+      "what_happens_here": "About 70 percent of supply is groundwater from 81 wells in Boise and Eagle. Well water gets small amounts of chlorine, and very low doses of polyphosphate at 13 wells to keep water clear. This leg runs in parallel with the river leg.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Boise and Eagle area taps",
+      "what_happens_here": "River water and well water are blended through the service territory, so the mix in a given glass depends on which sources feed that pressure zone. Veolia is a private investor-owned utility, not the city, which is unusual for a city this size.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Marden: direct filtration, dual-media filters",
+      "Marden: pH adjustment for corrosion control",
+      "Columbia: ultrafiltration membranes",
+      "Chlorine disinfection at both plants and at wells",
+      "Polyphosphate at 13 wells"
+    ],
+    "filtered": "yes",
+    "notes": "The river share is filtered at Marden and Columbia. The well share, about 70 percent, is disinfected with chlorine and not filtered, so filtered yes describes the plant leg, not every glass.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Veolia does not add fluoride. It occurs naturally, averaging 0.4 ppm across all sources in 2025, with one source sample at 3 ppm above the secondary standard but not a violation. Sources are blended through the territory.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named in the 2025 report are wells and the Boise River. No potable reuse project is named, so this is none for intentional reuse. See the open question on incidental upstream discharges.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-04/idccr2025.pdf"
+    ]
+  },
+  "local_knowledge": "Two glasses in one city: roughly 70 percent deep well water, 30 percent snowmelt river water filtered at two plants, blended by pressure zone. Hardness swings widely by zone because the two sources differ.",
+  "open_questions": [
+    "Checker: confirm the current service territory towns and pressure-zone blending description from Veolia directly.",
+    "Checker and Claude: rule on incidental treated wastewater discharges upstream on the Boise River versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design.",
+    "Checker: confirm whether any emergency interconnect purchases exist. None listed in buys_water_from, to avoid seller loops without a normal-supply source."
+  ],
+  "review": {
+    "built_by": "Muse builder ID",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
