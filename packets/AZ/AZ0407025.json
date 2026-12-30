@@ -1,0 +1,166 @@
+{
+  "pwsid": "AZ0407025",
+  "system_name": "City of Phoenix",
+  "state": "AZ",
+  "city_or_area": "Phoenix",
+  "population_served": 1695000,
+  "population_note": "EPA master list number kept exactly. Phoenix reports tap water delivered to approximately 1.7 million residents in its water quality report.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Salt River and Verde River watersheds",
+      "what_happens_here": "Snowpack and runoff in the Salt and Verde watersheds are Phoenix primary untreated surface water sources, with the Colorado River. About 97 to 99 percent of Phoenix water in the report year came from surface water that mostly started as snowpack.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Colorado River, Lake Pleasant and Agua Fria River",
+      "what_happens_here": "Colorado River water reaches Phoenix through the Central Arizona Project. Some Agua Fria River water mixes with Colorado River water stored in Lake Pleasant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Salt River Project canals and Central Arizona Project aqueduct",
+      "what_happens_here": "Salt and Verde water is delivered through the Salt River Project canal network. Colorado River water is delivered through the Central Arizona Project aqueduct. Phoenix takes raw water from those canals and treats it to the tap.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf",
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Phoenix five water treatment plants",
+      "what_happens_here": "24th Street, Deer Valley and Val Vista treat Salt River Project water, with Val Vista shared with Mesa. Union Hills and Lake Pleasant treat Colorado River water. Plants use pretreatment, coagulation and flocculation, filtration including granular activated carbon media, then chlorine disinfection and storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html",
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "City of Phoenix groundwater wells",
+      "what_happens_here": "About 20 city operated groundwater wells supplied roughly the remaining 2 percent in the report year and support areas far from treatment plants and underground storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf",
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Treated water reservoirs and distribution storage",
+      "what_happens_here": "Treated water is stored in large reservoirs before entering the distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Phoenix taps",
+      "what_happens_here": "City distribution delivers treated surface water blended with a small well share to Phoenix homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for AZ0407025; no pin",
+      "sources": [
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf",
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wells and underground storage",
+      "when_used": "Used to supplement surface water, serve areas far from plants, and draw on water stored underground when river supplies are tight.",
+      "sources": [
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html",
+        "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf"
+      ]
+    },
+    {
+      "name": "Pure Water Phoenix advanced purification, future",
+      "when_used": "Not a current normal supply. The first facility at Cave Creek Road is under construction, with a demonstration period recharging purified water to groundwater before any direct distribution.",
+      "sources": [
+        "https://www.phoenix.gov/administration/departments/waterservices/water-quality/advanced-purified-water.html",
+        "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/cave-creek-plant.html"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Screening and presedimentation",
+      "Coagulation, flocculation and sedimentation with a coagulant such as ferric chloride",
+      "Filtration, including granular activated carbon and other media",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "This system filters surface water at five plants. Well water enters distribution as a small blend.",
+    "sources": [
+      "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf",
+      "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Phoenix adds a small quantity of fluoride during treatment to prevent tooth decay.",
+    "sources": [
+      "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Phoenix recycles most wastewater for agriculture, energy, irrigation, wetland use and aquifer recharge, so reclaimed water recharged to groundwater is indirect reuse. Pure Water Phoenix advanced purification for direct drinking supply is planned and under construction, not yet the normal glass.",
+    "sources": [
+      "https://www.phoenix.gov/administration/departments/waterservices/water-quality/advanced-purified-water.html",
+      "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/cave-creek-plant.html"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Phoenix is a canal city, Salt and Verde water through SRP, Colorado water through CAP, five plants, a small well blend, and Pure Water Phoenix coming next.",
+  "open_questions": [
+    "Checker: confirm the Val Vista operating split with Mesa and whether any treated water purchase, rather than shared plant capacity, should be listed as a seller.",
+    "Checker: confirm Pure Water Phoenix Cave Creek status and dates at check time. Builder found construction and a planned demonstration recharge period, not direct distribution.",
+    "Emergency interconnects with neighboring systems were not found in the CCR or infrastructure pages tried. Checker to confirm from ADEQ or EPA SDWIS facility records."
+  ],
+  "review": {
+    "built_by": "Muse builder AZ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

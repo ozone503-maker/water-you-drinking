@@ -1,0 +1,167 @@
+{
+  "pwsid": "AZ0407090",
+  "system_name": "City of Chandler",
+  "state": "AZ",
+  "city_or_area": "Chandler",
+  "population_served": 247328,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.chandleraz.gov/residents/water",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AZ0407100",
+      "name": "City of Tempe",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA SDWIS based listing says Chandler also buys water from Tempe City Of, while Chandler CCR lists Pecos, wells and Santan Vista as its three sources and no Tempe share. Builder records this as an emergency interconnect pending checker confirmation, with no share percent published in sources found.",
+      "sources": [
+        "https://www.thewatermap.com/water/az/chandler/2024",
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Salt River, Verde River and Colorado River",
+      "what_happens_here": "Chandler drinking water supplies primarily come from the Salt, Verde and Colorado Rivers, with underground stored water for shortage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.chandleraz.gov/residents/water",
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Consolidated Canal and Central Arizona Project",
+      "what_happens_here": "Pecos plant receives Salt River, Verde River, CAP Colorado River and SRP well water transported through the Consolidated Canal.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Pecos Water Treatment Plant",
+      "what_happens_here": "Pecos, also called the Surface Water Treatment Plant in city FAQs, provides the majority of Chandler water, about 60 percent in the FAQ. Fluoride is added at this plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf",
+        "https://www.chandleraz.gov/residents/water/water-quality/faqs"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Santan Vista Water Treatment Plant",
+      "what_happens_here": "Chandler and Gilbert jointly own Santan Vista in Gilbert. It can treat and distribute up to 24 million gallons per day of CAP Colorado River water to each city, about 20 percent of Chandler supply in the FAQ, using ballasted flocculation, filtration, ozone and sodium hypochlorite.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf",
+        "https://www.chandleraz.gov/residents/water/water-quality/faqs",
+        "https://www.gilbertaz.gov/home/showpublisheddocument/54483/639183476630708025"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "Chandler groundwater wells",
+      "what_happens_here": "28 wells supplied groundwater from aquifers under Chandler during 2024. Groundwater is disinfected with chlorine before distribution. City water page says approximately 32 wells, so count varies by year and status.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf",
+        "https://www.chandleraz.gov/residents/water"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Chandler taps",
+      "what_happens_here": "Chandler has a single zone distribution system blending Pecos, Santan Vista and well water across the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for AZ0407090; no pin",
+      "sources": [
+        "https://www.chandleraz.gov/residents/water/water-quality/faqs",
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wells and decades of underground stored water",
+      "when_used": "Wells add resiliency in shortage and Chandler says it has several decades of water stored underground that can be recovered during a surface water shortage.",
+      "sources": [
+        "https://www.chandleraz.gov/residents/water"
+      ]
+    },
+    {
+      "name": "Tempe interconnect",
+      "when_used": "Recorded as emergency pending checker confirmation. See buys_water_from note.",
+      "sources": [
+        "https://www.thewatermap.com/water/az/chandler/2024",
+        "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface water treatment at Pecos Water Treatment Plant",
+      "Ballasted flocculation, filtration, ozone and sodium hypochlorite at Santan Vista",
+      "Chlorine disinfection of ground and surface water",
+      "Fluoride addition at the Surface Water Treatment Plant"
+    ],
+    "filtered": "yes",
+    "notes": "This system filters surface water, including at Santan Vista, and chlorinates wells. Checker to confirm Pecos unit processes from a city process page.",
+    "sources": [
+      "https://www.chandleraz.gov/sites/default/files/departments/water/City-of-Chandler-2024-Drinking-Water-Quality-Consumer-Confidence-Report.pdf",
+      "https://www.chandleraz.gov/residents/water/water-quality/faqs",
+      "https://www.gilbertaz.gov/home/showpublisheddocument/54483/639183476630708025"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at the Surface Water Treatment Plant to maintain about 0.7 to 1.0 parts per million there. Groundwater receives no additional fluoride and naturally averages about 0.9 parts per million, per city FAQ.",
+    "sources": [
+      "https://www.chandleraz.gov/residents/water/water-quality/faqs"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Chandler reclamation facilities provide reclaimed water for direct nonpotable use and aquifer recharge through basins and injection wells, replenishing groundwater pumped during peak demand. That recharge to the supply aquifer is indirect reuse in this packet.",
+    "sources": [
+      "https://www.chandleraz.gov/residents/water",
+      "https://www.chandleraz.gov/residents/water/water-conservation/reclaimed-water"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Chandler is Pecos first, Santan Vista second, wells underneath, and every indoor drop recycled to parks, lakes and recharge basins.",
+  "open_questions": [
+    "Checker: confirm the Tempe interconnect direction, terms and share type. SDWIS based sources list Chandler buying from Tempe and selling to Tempe, which would be a loop if both packets listed each other, so Tempe packet does not list Chandler.",
+    "Checker: confirm Pecos unit treatment processes and any granular activated carbon or chlorine dioxide upgrades in service.",
+    "Checker: confirm current active well count, 28 in 2024 CCR versus approximately 32 on the city water page."
+  ],
+  "review": {
+    "built_by": "Muse builder AZ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
