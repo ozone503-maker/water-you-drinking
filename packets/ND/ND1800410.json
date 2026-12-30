@@ -18,10 +18,11 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf",
-        "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+        "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+        "https://www.grandforksgov.com/government/city-departments/public-works/public-works-water/drinking-water-quality"
       ]
     },
     {
@@ -32,24 +33,25 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf",
-        "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+        "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+        "https://www.grandforksgov.com/government/city-departments/public-works/public-works-water/drinking-water-quality"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Grand Forks Regional Water Treatment Plant",
-      "what_happens_here": "Pre-ozonation, lime-soda ash softening with coagulation, flocculation and sedimentation, rapid sand filtration and ultrafiltration, reverse osmosis for inorganics, fluoridation, chloramine residual. RO concentrate discharges to the Red River under permit.",
+      "what_happens_here": "Parallel trains after rapid mix, flocculation and inclined plate sedimentation: one portion through ultrafiltration then reverse osmosis, the other through dual lime softening, recarbonation, ozonation and biological activated carbon filtration, then combined for disinfection. Fluoridation and chloramine residual. RO concentrate discharges to the Red River under permit.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
-        "https://windowwashingguide.com/states/north-dakota/grand-forks",
-        "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+        "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+        "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
       ]
     },
     {
@@ -60,7 +62,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
       ]
@@ -70,10 +72,10 @@
       "kind": "service_area",
       "name": "Grand Forks taps",
       "what_happens_here": "Homes and restaurants in Grand Forks.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 47.92433,
+      "lon": -97.03173,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Grand Forks, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
       ]
@@ -90,18 +92,17 @@
   ],
   "treatment_local": {
     "steps": [
-      "Pre-ozonation",
-      "Lime-soda ash softening",
-      "Coagulation, flocculation and sedimentation",
-      "Rapid sand filtration and ultrafiltration",
-      "Reverse osmosis (partial)",
+      "Rapid mix, flocculation and inclined plate sedimentation",
+      "Ultrafiltration and reverse osmosis (membrane portion)",
+      "Lime softening, recarbonation, ozonation and biological activated carbon filtration (non-membrane portion)",
+      "Fluoridation",
       "Chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "Regional plant opened 2021, built for wide swings in Red River quality, parallel conventional and membrane trains.",
+    "notes": "ND DEQ permit fact sheet parallel-train description. Rapid sand filtration and pre-ozonation removed as unsourced, weak source removed.",
     "sources": [
-      "https://windowwashingguide.com/states/north-dakota/grand-forks",
-      "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+      "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+      "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
     ]
   },
   "fluoride_local": {
@@ -119,19 +120,16 @@
       "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
     ]
   },
-  "local_knowledge": "Grand Forks blends two rivers and runs both sand filters and membranes because Red River quality swings hard with season and flood.",
-  "open_questions": [
-    "Confirm wholesale customers of the regional plant, if any, and whether Grand Forks Air Force Base is a consecutive system.",
-    "Confirm RO share of flow at check time."
-  ],
+  "local_knowledge": "Grand Forks blends two rivers and runs membrane and lime softening with biological activated carbon trains because Red River quality swings hard with season and flood.",
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "City page titled 2025 Drinking Water Quality Report opened and confirms two-river source and blending; fluoride addition sentence verified in opened 2024 CCR. Treatment rebuilt from ND DEQ permit fact sheet, weak source removed. Grand Forks AFB is separate PWSID ND1800413, no seller link belongs here. Actual RO share of flow not published, capacities only, classified honest unknown. Filtered yes, fluoride added yes, reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

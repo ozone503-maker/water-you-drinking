@@ -14,11 +14,11 @@
       "step": 1,
       "kind": "river",
       "name": "Red River of the North",
-      "what_happens_here": "Primary source. Intake and pump station east of the treatment plant near the Midtown Dam.",
+      "what_happens_here": "Primary source historically, with senior Red River water rights.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
       ]
@@ -27,11 +27,11 @@
       "step": 2,
       "kind": "river",
       "name": "Sheyenne River",
-      "what_happens_here": "Alternate and blending source, intake between West Fargo and Horace, historically used about 30 percent of the time.",
+      "what_happens_here": "Alternate and blending source for supply redundancy, water quality goals and treatment cost; city can access up to 16 MGD from the Sheyenne.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
         "https://fargond.gov/city-government/departments/water-treatment/about"
@@ -41,14 +41,15 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Fargo Regional Water Treatment Plant",
-      "what_happens_here": "Parallel 30 MGD lime softening plant and 15 MGD membrane plant: presedimentation, lime and soda ash softening, ozone, dual media filtration, ultrafiltration and reverse osmosis on the membrane train, chloramine residual.",
+      "what_happens_here": "Parallel lime softening and membrane softening treatment, ozone disinfection, filtration, and chloramine residual before distribution. West Fargo report describes 30 MGD lime softening, ozone, chlorine disinfection and filtration plant plus 15 MGD membrane softening plant.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://www.fargond.gov/city-government/departments/water-treatment/about/treatment-process",
-        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+        "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
       ]
     },
     {
@@ -59,7 +60,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
       "sources": [
         "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
       ]
@@ -69,10 +70,10 @@
       "kind": "service_area",
       "name": "Fargo taps",
       "what_happens_here": "Homes and restaurants in Fargo; West Fargo inherits this packet through its seller link.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 46.87591,
+      "lon": -96.78176,
+      "coords_quality": "geocoded",
+      "coords_from": "Geocoded public city/service-area name: Fargo, North Dakota. City pin only, not an intake or well.",
       "sources": [
         "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
       ]
@@ -89,26 +90,27 @@
     },
     {
       "name": "Red River Valley Water Supply Project",
-      "when_used": "Planned Missouri River import to supplement Red River Basin supply in severe drought; not in the current glass.",
+      "when_used": "Planned Missouri River import to supplement Red River Basin supply in severe drought. December 2026 project update: 47.9 miles of 125-mile pipeline installed, about six more years of construction, not flowing and not in the current glass.",
       "sources": [
-        "https://fargond.gov/city-government/departments/water-treatment/about"
+        "https://fargond.gov/city-government/departments/water-treatment/about",
+        "https://rrvwsp.com/2026/12/16/2026-construction-wraps-up-focus-turns-to-2027-legislative-session/"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Presedimentation",
-      "Lime and soda ash softening",
+      "Lime softening",
+      "Membrane softening (parallel train)",
       "Ozone disinfection",
-      "Dual media filtration",
-      "Ultrafiltration and reverse osmosis (membrane train)",
+      "Filtration",
       "Chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "Two parallel trains, conventional lime softening and membrane, blended to target hardness about 120 mg/L.",
+    "notes": "City treatment page: softening, ozone disinfection, filtration, chloramine. Parallel membrane train described in West Fargo 2025 report. Unsourced presedimentation and train detail trimmed.",
     "sources": [
       "https://www.fargond.gov/city-government/departments/water-treatment/about/treatment-process",
-      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
     ]
   },
   "fluoride_local": {
@@ -120,25 +122,22 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse in the current glass: supply is Red and Sheyenne river water plus Lake Ashtabula drought storage. The planned Missouri River import is river water, not recycled water.",
+    "notes": "No potable reuse project in the current glass: Red and Sheyenne river water plus Lake Ashtabula drought storage. Planned Missouri River import is river water, not recycled water. Ordinary upstream wastewater is de facto only.",
     "sources": [
       "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
       "https://fargond.gov/city-government/departments/water-treatment/about"
     ]
   },
   "local_knowledge": "Fargo softens hard prairie river water two ways at once, lime and membranes, and sells finished water to West Fargo.",
-  "open_questions": [
-    "Confirm current Red versus Sheyenne share and membrane train share at check time.",
-    "Confirm Red River Valley Water Supply Project status; planned only until Missouri River water actually flows."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder ND",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ND 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Latest official Fargo report opened was 2024, plus current city about and treatment pages and West Fargo 2025 report for plant description. Current Red versus Sheyenne share and membrane train share are not published in sources opened, classified honest unknown and not needed for table answers. RRVWSP confirmed under construction December 2026, not flowing. Filtered yes, fluoride added yes, reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
