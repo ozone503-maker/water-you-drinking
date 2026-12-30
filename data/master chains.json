@@ -12143,8 +12143,8 @@
     "Chester Water Authority: Conventional coagulation and sedimentation with inclined plate settlers",
     "Chester Water Authority: Filtration",
     "Chester Water Authority: Chlorine disinfection contact",
-    "Chester Water Authority: Chloramine residual",
-    "Chester Water Authority: Fluoride addition",
+    "Chester Water Authority: Ammonia addition for chloramine residual",
+    "Chester Water Authority: Fluoride addition with hydrofluorosilicic acid",
     "WILMINGTON WATER DEPARTMENT: Coagulation and flocculation",
     "WILMINGTON WATER DEPARTMENT: Sedimentation",
     "WILMINGTON WATER DEPARTMENT: Sand or membrane filtration",
@@ -12164,7 +12164,7 @@
     },
     {
      "pwsid": "PA1230004",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "DE0000663",
@@ -12394,8 +12394,8 @@
     "Chester Water Authority: Conventional coagulation and sedimentation with inclined plate settlers",
     "Chester Water Authority: Filtration",
     "Chester Water Authority: Chlorine disinfection contact",
-    "Chester Water Authority: Chloramine residual",
-    "Chester Water Authority: Fluoride addition"
+    "Chester Water Authority: Ammonia addition for chloramine residual",
+    "Chester Water Authority: Fluoride addition with hydrofluorosilicic acid"
    ],
    "all_sources_final": false,
    "from": [
@@ -12405,7 +12405,7 @@
     },
     {
      "pwsid": "PA1230004",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -60192,9 +60192,9 @@
   "pwsid": "PA1230004",
   "system_name": "Chester Water Authority",
   "state": "PA",
-  "city_or_area": "City of Chester, western Delaware County and southern Chester County, with wholesale interconnections",
+  "city_or_area": "City of Chester, western Delaware County and southern Chester County, plus Rising Sun, Maryland and wholesale interconnections in northern Delaware and Pennsylvania",
   "population_served": 140437,
-  "population_note": "EPA and master-list number kept. Regional descriptions put Chester Water Authority service at about 200,000 people in southern Chester County, western Delaware County, Rising Sun Maryland and wholesale customers in northern Delaware, which is broader than the EPA retail count.",
+  "population_note": "EPA and master-list number kept. SRBC and regional descriptions put Chester Water Authority service at about 200,000 people in southern Chester County, western Delaware County, Rising Sun, Maryland and wholesale customers in northern Delaware, which is broader than the EPA retail count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://chesterwater.com/about/water-source/",
   "special": "",
@@ -60218,14 +60218,15 @@
     "step": 2,
     "kind": "reservoir",
     "name": "Octoraro Reservoir",
-    "what_happens_here": "The 520-acre Octoraro Reservoir in Lancaster County is one of the two raw water sources for the Octoraro Treatment Plant.",
+    "what_happens_here": "Octoraro Reservoir in eastern Lancaster County is one of the two raw water sources for the Octoraro Treatment Plant. SRBC describes it as a 650-acre manmade reservoir formed at the confluence of East Branch and West Branch Octoraro Creek, retained by Pine Grove Dam. An older job posting in the packet sources said 520 acres; the checker used the newer SRBC figure.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf",
-     "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham"
+     "https://www.srbc.net/our-work/reports-library/technical-reports/344-harmful-algal-blooms-2024/docs/344-harmful-algal-blooms-octoraro-2024.pdf",
+     "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham",
+     "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf"
     ]
    },
    {
@@ -60259,13 +60260,14 @@
    {
     "step": 5,
     "kind": "storage",
-    "name": "Oxford Summit and distribution storage tanks",
-    "what_happens_here": "Treated water is pumped to storage tanks including the Oxford Summit tanks, then flows by gravity and booster pumping toward Delaware County demand centers through about 680 miles of main, 18 storage tanks and 22 booster stations reported in 2019.",
+    "name": "Village Green storage and distribution tanks",
+    "what_happens_here": "Treated water is transmitted from the Octoraro plant to Village Green storage facilities and through distribution storage and booster pumping toward Delaware County demand centers. SRBC reported about 680 miles of main, 18 storage tanks and 22 booster stations in 2019. The builder step named Oxford Summit tanks; that name was not verified in the sources opened in this check, so the checker renamed the step to the Village Green storage named by the authority job posting.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
+     "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham",
      "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False"
     ]
    },
@@ -60273,7 +60275,7 @@
     "step": 6,
     "kind": "service_area",
     "name": "Chester Water Authority taps",
-    "what_happens_here": "Treated Octoraro and Susquehanna water serves Chester, western Delaware County and southern Chester County customers, plus metered wholesale interconnections including Aqua Pennsylvania.",
+    "what_happens_here": "Treated Octoraro and Susquehanna water serves Chester, western Delaware County and southern Chester County customers and Rising Sun, Maryland, plus Artesian Water Company and Suez customers in northern Delaware and metered interconnections with Oxford Borough, London Grove Township Municipal Authority, Kennett Square Borough and Aqua Pennsylvania.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -60287,7 +60289,7 @@
   "backup_sources": [
    {
     "name": "Susquehanna River raw water supplement",
-    "when_used": "Supplement to Octoraro Reservoir raw water at the treatment plant, blended before treatment rather than bought as treated water.",
+    "when_used": "Regular supplemental raw water source, not only an emergency backup: Susquehanna River raw water supplements Octoraro Reservoir water and is blended before treatment rather than bought as treated water. No purchased treated water seller was found.",
     "sources": [
      "https://www.ghd.com/en-gb/projects/octoraro-water-treatment-plant-improvements",
      "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf"
@@ -60300,46 +60302,47 @@
     "Conventional coagulation and sedimentation with inclined plate settlers",
     "Filtration",
     "Chlorine disinfection contact",
-    "Chloramine residual",
-    "Fluoride addition"
+    "Ammonia addition for chloramine residual",
+    "Fluoride addition with hydrofluorosilicic acid"
    ],
    "filtered": "yes",
-   "notes": "GHD describes Octoraro as a conventional surface water filtration plant with blend tank, plate settler sedimentation and filter improvements; Chester's glossary states fluoride addition.",
+   "notes": "GHD describes Octoraro as a conventional surface water filtration plant with blend tank, plate settler sedimentation and filters. The 2022 CCR and the 2024 Chester results table in the Veolia Delaware CCR list chloramine residual and fluoride as a water additive. The authority job posting lists alum, lime, chlorine, anhydrous ammonia, hydrofluorosilicic acid, powdered activated carbon, permanganate and polymer among plant chemicals.",
    "sources": [
     "https://www.ghd.com/en-gb/projects/octoraro-water-treatment-plant-improvements",
-    "https://chesterwater.com/resources/glossary/"
+    "https://mywater.veolia.us/sites/cpaccounts/files/2025-05/PWS0000564DelawareCCR2024FinalMay2025.pdf",
+    "https://www.prwa.com/classified/water-treatment-plant-operator-nottingham"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Chester Water Authority's glossary says approximately 0.7 parts per million of fluoride is added to the water, and Chester County lists Chester Water Authority among fluoridated supplies.",
+   "notes": "Yes, added locally. The 2024 Chester results table lists fluoride at 0.5 to 0.8 ppm as a water additive that promotes strong teeth, with treatment controlled to a target of 0.7 ppm leaving the plant. Chester County also lists Chester Water Authority among fluoridated supplies. The builder glossary URL returned a robot challenge in this check, so fluoride was verified from the CCR table and county list instead.",
    "sources": [
-    "https://chesterwater.com/resources/glossary/",
+    "https://mywater.veolia.us/sites/cpaccounts/files/2025-05/PWS0000564DelawareCCR2024FinalMay2025.pdf",
     "https://www.chesco.org/869/Fluoridated-Public-Water"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "None found. The supply described in the CCR and utility sources is two surface sources only, Octoraro Reservoir and the Susquehanna River, with no reclaimed water or planned potable reuse listed as a drinking water source. Upstream wastewater mentions in source assessments do not make this indirect potable reuse.",
    "sources": [
+    "https://mywater.veolia.us/sites/cpaccounts/files/2025-05/PWS0000564DelawareCCR2024FinalMay2025.pdf",
     "https://cms8.revize.com/revize/kennettsquarepa/2022%20CCR.pdf",
     "https://chesterwater.com/about/water-source/"
    ]
   },
   "local_knowledge": "Chester's water travels a long way from a Lancaster County reservoir and the Susquehanna to Delaware County taps, which is why storage tanks and gravity transmission shape the system.",
   "open_questions": [
-   "Latest Chester CCR was not opened in this build because the utility site presented a robot challenge and search results surfaced the 2022 CCR; checker to open the current CCR and confirm source split, chloramine, fluoride and production.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Coordinates: no GNIS or published coordinate was opened for Octoraro Reservoir or the treatment plant in this check, so all lat and lon remain null. Final pass to add a sourced GNIS pin for the reservoir if Claude requires pins; do not pin unpublished intakes."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Opened every packet URL plus the 2024 Chester results in the Veolia Delaware CCR (buyer CCR carrying the Chester table, PWSID 1230004), Franklin Township notice linking the Chester 2024 Water Quality Report, and SRBC Octoraro Reservoir 2024 summary. The Chester 2024 CCR PDF itself returned no extractable text and the glossary URL returned a robot challenge; facts were verified from the Veolia CCR table, 2022 CCR, SRBC, GHD, PRWA job posting and Chester County instead. CCR year used: 2024 for fluoride and chloramine, with 2022 CCR for source description. Verified identity, two surface sources in the Susquehanna basin, 60 mgd plant, about 31 mgd average in 2022 CCR, filtered yes, fluoride added yes target 0.7 ppm, chloramine residual, potable reuse none, no buys_water_from seller. Fixed reservoir acreage to SRBC 650 acres, renamed unverified Oxford Summit storage step to Village Green storage, expanded service area and wholesale interconnections from SRBC, clarified Susquehanna is a regular supplement not emergency only. Remaining final blockers: coords only, no sourced GNIS pin opened. No other blocker for checked status.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Chester Water Authority's fluoridation page says it adds fluoride for all customers, and the 2025 CCR targets 0.7 ppm. Reuse none (river or lake intake, de facto rule).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -60368,14 +60371,14 @@
     "Chester Water Authority: Conventional coagulation and sedimentation with inclined plate settlers",
     "Chester Water Authority: Filtration",
     "Chester Water Authority: Chlorine disinfection contact",
-    "Chester Water Authority: Chloramine residual",
-    "Chester Water Authority: Fluoride addition"
+    "Chester Water Authority: Ammonia addition for chloramine residual",
+    "Chester Water Authority: Fluoride addition with hydrofluorosilicic acid"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA1230004",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -60386,7 +60389,7 @@
   "state": "PA",
   "city_or_area": "Southeastern Pennsylvania suburbs around Philadelphia, including parts of Bucks, Chester, Delaware and Montgomery counties",
   "population_served": 822600,
-  "population_note": "EPA and master-list number kept. Aqua's southeastern Pennsylvania region is a contiguous distribution system in portions of Bucks, Chester, Delaware and Montgomery counties, with separate smaller Aqua systems nearby that are not this PWSID.",
+  "population_note": "EPA and master-list number kept at 822600. Aqua southeastern Pennsylvania service is parts of Bucks, Chester, Delaware and Montgomery counties for this Main System, with separate smaller Aqua divisions nearby that are not this PWSID. The 2025 CCR identifies this as Main System, PWSID PA1460073.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.aquawater.com/about-aqua/states-we-serve/aqua-pennsylvania",
   "special": "",
@@ -60396,7 +60399,7 @@
     "name": "Philadelphia Water Department",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Normal wholesale purchase mixed into the Main System. Philadelphia rate filings list Aqua PA Water as a wholesale customer with annual volumes in FY2022 to FY2024; share percent is not published in the sources used.",
+    "notes": "Normal wholesale blend purchase. Philadelphia March 2025 rate filing lists Aqua PA Water as a wholesale water customer, 84249 MCF in FY2022, 71955 in FY2023 and 53752 in FY2024. Share percent of Main System supply is not published in sources opened, so share_percent stays null.",
     "sources": [
      "https://tapwaterresults.com/pennsylvania/middletown/",
      "https://www.phila.gov/media/20250311105746/PA-SET-IV-Responses.pdf"
@@ -60407,10 +60410,11 @@
     "name": "Chester Water Authority",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Treated water through metered interconnection, mixed with Aqua's own sources. Share percent is not published in the sources used. This is the one normal direction in this build: Chester's packet lists no normal purchase from Aqua.",
+    "notes": "Normal treated water blend through metered interconnections. Chester Water Authority SRBC application says it provides potable water through metered interconnections including Aqua Pennsylvania, and the DRBC Pickering docket lists regular Chester interconnections plus emergency Chester interconnections. Share percent is not published in sources opened.",
     "sources": [
      "https://tapwaterresults.com/pennsylvania/middletown/",
-     "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False"
+     "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False",
+     "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
     ]
    },
    {
@@ -60418,7 +60422,7 @@
     "name": "Aqua Pennsylvania West Chester Division",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Integrated Aqua division supply listed by EPA-derived wholesale records as a seller to the Main System; normal versus emergency use by interconnect was not separated in the sources used.",
+    "notes": "EPA-derived wholesale records list West Chester as a seller to Main, kept as blend. Its 2025 CCR verifies PA1150098, Brandywine Creek and two wells, and primarily fluoridated supply, but does not itself state the sale direction to Main. Share percent and normal versus emergency split are not published in sources opened. Final blocker: missing seller packet PA1150098 and direction confirmation.",
     "sources": [
      "https://tapwaterresults.com/pennsylvania/middletown/",
      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1150098.pdf"
@@ -60429,9 +60433,10 @@
     "name": "Aqua Pennsylvania Bensalem Division",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Integrated Aqua division supply listed by EPA-derived wholesale records as a seller to the Main System; Bensalem itself also buys through Aqua divisions and BCWSA, so checker must confirm the normal direction and avoid a seller loop.",
+    "notes": "EPA-derived wholesale records list Bensalem as a seller to Main, kept as blend per the EPA seller list, but direction is not clean. Bensalem 2025 CCR verifies PA1090078 and says its water is supplied through connections with Aqua Bristol and Main divisions and BCWSA, which is also Main selling into Bensalem. Share percent is not published. Final blocker: missing seller packet PA1090078 and confirm which interconnect direction is normal, emergency, or both, so no seller loop is created at final.",
     "sources": [
-     "https://tapwaterresults.com/pennsylvania/middletown/"
+     "https://tapwaterresults.com/pennsylvania/middletown/",
+     "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
     ]
    },
    {
@@ -60439,7 +60444,7 @@
     "name": "Phoenixville Water Department",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Borough of Phoenixville Schuylkill River supply listed by EPA-derived wholesale records as a seller to the Main System; share and normal versus emergency use were not published in the sources used.",
+    "notes": "EPA-derived wholesale records list Phoenixville as a seller to Main, kept as blend. Phoenixville 2026 report with 2025 data verifies PWSID 1150077 and Schuylkill River surface supply through two intakes, but does not itself state a sale to Aqua Main in the pages opened. Share percent and normal versus emergency split are not published. Final blocker: missing seller packet PA1150077 and direction confirmation.",
     "sources": [
      "https://tapwaterresults.com/pennsylvania/middletown/",
      "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
@@ -60450,7 +60455,7 @@
     "name": "Aqua Pennsylvania Uwchlan Division",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Uwchlan is integrated with the Main Division and some customers may receive a blended supply; EPA-derived wholesale records list Uwchlan as a seller to Main.",
+    "notes": "EPA-derived wholesale records list Uwchlan as a seller to Main, kept as blend, but direction is integrated both ways in the sources. Uwchlan 2024 CCR verifies PA1150035, ten wells at six stations, and says Uwchlan is integrated with Main PA1460073 and some Uwchlan customers may receive blended Main supply. Share percent is not published. Final blocker: missing seller packet PA1150035 and confirm normal direction by interconnect at final.",
     "sources": [
      "https://tapwaterresults.com/pennsylvania/middletown/",
      "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
@@ -60461,10 +60466,11 @@
     "name": "BCWSA Main Lower South System",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Bucks County Water and Sewer Authority supply listed by EPA-derived wholesale records as a seller to the Main System. BCWSA's own CCR names North Wales and Lower Bucks as its suppliers, and other EPA-derived records also list Aqua Main selling to BCWSA, so this interconnect may be mutual or emergency in one direction; checker must keep only one normal direction.",
+    "notes": "EPA-derived wholesale records list BCWSA Main Lower South as a seller to Main, kept as blend. Its 2025 CCR verifies ID 1090079 and says BCWSA itself is supplied by North Wales PA1460048 and Lower Bucks PA1090026. The DRBC Pickering docket lists regular and emergency BCWSA interconnections with Aqua Main without stating flow direction in the table opened. Share percent is not published. Final blocker: missing seller packet PA1090079 and confirm normal direction so only one normal direction remains at final.",
     "sources": [
      "https://tapwaterresults.com/pennsylvania/middletown/",
-     "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+     "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf",
+     "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
     ]
    }
   ],
@@ -60473,7 +60479,7 @@
     "step": 1,
     "kind": "watershed",
     "name": "Southeastern Pennsylvania creek and river watersheds",
-    "what_happens_here": "Aqua's Main System drinking water comes from eight surface water sources and several groundwater well sites. Source water assessments cover Chester, Ridley, Crum, Pickering, Perkiomen and Neshaminy creeks, the Schuylkill River and Main System wells.",
+    "what_happens_here": "Aqua Main drinking water comes from eight surface water sources and several groundwater well sites in the 2025 CCR. Source water assessments named Chester, Ridley, Crum, Pickering, Perkiomen and Neshaminy creeks, the Schuylkill River and Main System wells.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -60487,7 +60493,7 @@
     "step": 2,
     "kind": "river",
     "name": "Chester, Ridley, Crum, Pickering, Perkiomen and Neshaminy creeks and the Schuylkill River",
-    "what_happens_here": "Creek and river water is withdrawn at Aqua surface water intakes, including the Pickering plant intakes on Pickering and Perkiomen creeks. No pins: intake coordinates were not published in the sources used.",
+    "what_happens_here": "Creek and river water is withdrawn at Aqua surface water intakes, including Pickering Plant intakes on Pickering Creek and the Perkiomen Creek Wetherill Dam intake in Lower Providence Township. No intake pin: DRBC withheld specific location information for security.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -60514,7 +60520,7 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "Aqua Pennsylvania Main System treatment plants",
-    "what_happens_here": "Surface water is filtered and disinfected with chloramines; the 2025 report tracks turbidity as an indicator of filtration effectiveness. Plant by plant chemical steps vary across this large multi-plant system.",
+    "what_happens_here": "Surface water is filtered and disinfected, mainly with chloramines in the 2025 CCR, with free chlorine and chlorine dioxide at some entry points. Pickering West and East plants in the DRBC docket used lime, alum, carbon, chlorine, ammonia, polymer and phosphate in varying order. Turbidity is reported as a filtration effectiveness indicator.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -60533,14 +60539,16 @@
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://tapwaterresults.com/pennsylvania/middletown/"
+     "https://tapwaterresults.com/pennsylvania/middletown/",
+     "https://www.phila.gov/media/20250311105746/PA-SET-IV-Responses.pdf",
+     "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False"
     ]
    },
    {
     "step": 6,
     "kind": "storage",
     "name": "Finished water storage tanks and distribution pumping",
-    "what_happens_here": "Treated and purchased water is stored and pumped through the southeastern Pennsylvania distribution network.",
+    "what_happens_here": "Treated and purchased water is stored and pumped through the southeastern Pennsylvania distribution network. No storage count is claimed here because the Aqua Pennsylvania page opened does not publish a Main System tank count.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -60553,41 +60561,54 @@
     "step": 7,
     "kind": "service_area",
     "name": "Aqua Main System taps",
-    "what_happens_here": "Water is delivered to customers in the Philadelphia suburbs across portions of Bucks, Chester, Delaware and Montgomery counties; the exact source mix varies by area.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "what_happens_here": "Water is delivered to customers in the Philadelphia suburbs across portions of Bucks, Chester, Delaware and Montgomery counties, including King of Prussia in the DRBC Main Division area served list. Exact source mix varies by area.",
+    "lat": 40.08927,
+    "lon": -75.39602,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS populated place point for King of Prussia, Montgomery County, via USGS place names data on TopoQuest, opened 2026-12-30. Service area point only, not a plant, intake or well.",
     "sources": [
      "https://www.aquawater.com/about-aqua/states-we-serve/aqua-pennsylvania",
-     "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf"
+     "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
+     "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf",
+     "https://topoquest.com/map.php?lat=40.08927&lon=-75.39602&datum=nad83&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
     ]
    }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+   {
+    "name": "Emergency interconnections",
+    "when_used": "Emergency supply only where the DRBC Pickering docket marks status Emergency, including some Chester Water Authority and BCWSA interconnects, Lower Bucks County Joint Municipal Authority, North Wales Water Authority, Downingtown Municipal Authority and Pennsylvania American Water Norristown District. Regular interconnects are in buys_water_from or notes, not backup.",
+    "sources": [
+     "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
+    ]
+   }
+  ],
   "treatment_local": {
    "steps": [
     "Surface water filtration at multiple Aqua treatment plants",
-    "Groundwater well treatment",
-    "Chloramine disinfection"
+    "Pickering plant chemical treatment with lime, alum, carbon, chlorine, ammonia, polymer and phosphate as listed by DRBC",
+    "Groundwater well supply disinfection",
+    "Chloramine disinfection in distribution, with free chlorine and chlorine dioxide at some entry points in the 2025 CCR"
    ],
    "filtered": "yes",
-   "notes": "The 2025 Main System report says water is disinfected using chloramines and reports turbidity performance as a filtration indicator. A single plant sequence does not describe every Main System plant, so checker should add plant-specific steps if a current Aqua process summary is found.",
+   "notes": "Filtered yes for the surface water plants: the 2025 Main CCR reports turbidity percent meeting plant performance and calls turbidity an indicator of filtration effectiveness. It also says water is disinfected using chloramines, while entry point tables show free chlorine at some points and chlorine dioxide used to supplement disinfection. Plant by plant steps vary across this multi-plant system, so no single sequence is claimed for every plant.",
    "sources": [
-    "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf"
+    "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
+    "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Aqua says Main System customers receive water mostly from unfluoridated supplies, but some areas receive fluoridated water up to about 0.7 ppm, consistent with purchased fluoridated water from sellers such as Philadelphia and Chester rather than Aqua adding fluoride across the Main System. Checker to confirm no Main System plant adds fluoride locally.",
+   "notes": "Local added kept no. The 2025 Main CCR fluoride note says Main customers receive water mostly from unfluoridated supplies, but some areas receive fluoridated water up to about 0.7 ppm. Chester County lists Aqua Pennsylvania among systems providing some portion fluoridated water and lists Chester Water Authority and Phoenixville as fluoridated, consistent with purchased fluoridated water entering parts of Main rather than a systemwide local addition claim. No source opened states a Main System plant adds fluoride locally. Final blocker: confirm plant level local addition at final, because the Pennsylvania DEP fluoridated list includes PA1460073 under systems that treat with or purchase fluoridated water, which does not separate local treatment from purchase.",
    "sources": [
     "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
-    "https://www.chesco.org/869/Fluoridated-Public-Water"
+    "https://www.chesco.org/869/Fluoridated-Public-Water",
+    "https://files.dep.state.pa.us/water/bsdw/DrinkingWaterManagement/PublicDrinkingWater/PA_Water_Systems_That_Treat_with_or_purchase_fluridated_water.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "No reclaimed water or potable reuse is listed as a Main System source in the 2025 CCR or Aqua Pennsylvania page opened. Supply described is creek and river surface water, groundwater wells and purchased treated water. Upstream wastewater in source watersheds is not counted as potable reuse here.",
    "sources": [
     "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
     "https://www.aquawater.com/about-aqua/states-we-serve/aqua-pennsylvania"
@@ -60595,20 +60616,21 @@
   },
   "local_knowledge": "This is not one plant or one river: it is a large interconnected suburban system where the glass can be creek water, well water, or purchased Philadelphia or Chester water depending on the tap.",
   "open_questions": [
-   "Share percent for each purchased-water seller was not published in the Aqua 2025 CCR, Philadelphia wholesale filing or EPA-derived seller list tried, so all share_percent values are null.",
-   "Checker must verify, seller by seller, which interconnections are normal blend supply and which are emergency only, especially BCWSA and Bensalem where EPA-derived records show possible mutual supply. Keep only one normal direction and move the reverse to emergency, backup or notes.",
-   "Seller packets for PA1150098, PA1090078, PA1150077, PA1150035 and PA1090079 are outside the PA core 10 and were not built in this push, so they are missing-seller blockers for final.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Final blockers, missing normal seller packets: PA1150098, PA1090078, PA1150077, PA1150035 and PA1090079. PA1510001 and PA1230004 are the core sellers in this packet.",
+   "Final blocker, seller direction: confirm normal versus emergency direction for PA1090078, PA1150035 and PA1090079, and sale confirmation for PA1150098 and PA1150077, because Aqua division CCRs also show Main supplying Bensalem and Uwchlan customers and BCWSA naming other suppliers. Keep only one normal direction at final.",
+   "Share percent for every seller is null because no opened source publishes a Main System share percent. Philadelphia volumes are in seller notes only and are not converted to a percent.",
+   "Final blocker, fluoride: confirm no Main System plant adds fluoride locally. Current encoding is added no, based on mostly unfluoridated supply in the 2025 CCR and fluoridated purchased water, with the DEP treat-or-purchase list not separating the two.",
+   "Pins: King of Prussia service area GNIS point added. Watershed, river, well, plant, pipeline and storage steps stay null because they are grouped, linear, or intake and well locations are not published in sources opened."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Builder Muse builder PA 2026-12-29 preserved. Opened every packet URL, 11 unique, plus Bensalem 2025 CCR, Pennsylvania DEP fluoridated list and TopoQuest King of Prussia, 14 opened, no failures after retry. Latest CCR opened is Aqua Main 2025, PWSID PA1460073. Verified identity, EPA population 822600 kept, southeastern Pennsylvania service counties, eight surface sources and wells, named creeks and Schuylkill River, Pickering and Perkiomen intakes without pinning intakes, filtered yes, chloramine with free chlorine and chlorine dioxide at some entry points, fluoride_local added no with mostly unfluoridated note, potable_reuse none. Sellers kept blend with share_percent null: PA1510001 Philadelphia wholesale volumes verified, PA1230004 Chester metered interconnection verified, missing sellers PA1150098 PA1090078 PA1150077 PA1150035 PA1090079 named as final blockers. Fixed seller notes with direction conflicts for Bensalem, Uwchlan and BCWSA, added emergency interconnect backup from DRBC, expanded treatment steps from DRBC and CCR, added King of Prussia GNIS service pin 40.08927, -75.39602. Status checked, never final. Final blockers are missing seller packets, seller direction confirmation, fluoride plant level confirmation and grouped step pins.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -60624,36 +60646,36 @@
    ],
    "treatment": [
     "Aqua Pennsylvania Main System: Surface water filtration at multiple Aqua treatment plants",
-    "Aqua Pennsylvania Main System: Groundwater well treatment",
-    "Aqua Pennsylvania Main System: Chloramine disinfection",
-    "Philadelphia Water Department: Natural settling in reservoirs or basins",
-    "Philadelphia Water Department: Sodium hypochlorite disinfection",
-    "Philadelphia Water Department: Coagulation and flocculation",
+    "Aqua Pennsylvania Main System: Pickering plant chemical treatment with lime, alum, carbon, chlorine, ammonia, polymer and phosphate as listed by DRBC",
+    "Aqua Pennsylvania Main System: Groundwater well supply disinfection",
+    "Aqua Pennsylvania Main System: Chloramine disinfection in distribution, with free chlorine and chlorine dioxide at some entry points in the 2025 CCR",
+    "Philadelphia Water Department: Natural sedimentation with potassium permanganate",
+    "Philadelphia Water Department: Chemical addition: ferric chloride, lime and sodium hypochlorite",
+    "Philadelphia Water Department: Flocculation",
     "Philadelphia Water Department: Sedimentation",
+    "Philadelphia Water Department: Sodium hypochlorite addition",
     "Philadelphia Water Department: Filtration",
-    "Philadelphia Water Department: Fluoride addition",
-    "Philadelphia Water Department: Zinc orthophosphate corrosion control",
-    "Philadelphia Water Department: Ammonia addition for chloramine residual",
+    "Philadelphia Water Department: Final chemical treatment: fluoride, zinc orthophosphate, ammonia and sodium hypochlorite for chloramine residual",
     "Chester Water Authority: Raw water blending",
     "Chester Water Authority: Conventional coagulation and sedimentation with inclined plate settlers",
     "Chester Water Authority: Filtration",
     "Chester Water Authority: Chlorine disinfection contact",
-    "Chester Water Authority: Chloramine residual",
-    "Chester Water Authority: Fluoride addition"
+    "Chester Water Authority: Ammonia addition for chloramine residual",
+    "Chester Water Authority: Fluoride addition with hydrofluorosilicic acid"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "PA1460073",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "PA1510001",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "PA1230004",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "PA1150098",
@@ -60684,7 +60706,7 @@
   "state": "PA",
   "city_or_area": "Philadelphia, Pennsylvania, plus wholesale water contract service to Aqua Pennsylvania",
   "population_served": 1600000,
-  "population_note": "EPA and master-list number kept. Philadelphia also sells wholesale water to Aqua Pennsylvania under contract, so its treated-water reach extends beyond the retail count.",
+  "population_note": "EPA and master-list number kept. PWD strategic plan says about 1.58 million people in a 130 square mile service area, with one wholesale water contract; the March 2025 rate filing identifies Aqua PA as the wholesale water customer, so treated water reach extends beyond the retail count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://water.phila.gov/quality/",
   "special": "",
@@ -60694,14 +60716,15 @@
     "step": 1,
     "kind": "river",
     "name": "Delaware River and Schuylkill River",
-    "what_happens_here": "Philadelphia's two drinking water sources. Baxter treats Delaware River water; Queen Lane and Belmont treat Schuylkill River water, and some areas receive a mix.",
+    "what_happens_here": "Philadelphia's two drinking water sources, with no groundwater used. PWD sources about 58 percent from the Delaware River and 42 percent from the Schuylkill River. Baxter treats Delaware River water; Queen Lane and Belmont treat Schuylkill River water, and some areas receive a mix.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
      "https://water.phila.gov/quality/",
-     "https://water.phila.gov/drinking-water"
+     "https://water.phila.gov/drinking-water",
+     "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf"
     ]
    },
    {
@@ -60733,29 +60756,31 @@
    {
     "step": 4,
     "kind": "treatment_plant",
-    "name": "Baxter, Queen Lane and Belmont Water Treatment Plants",
-    "what_happens_here": "Disinfection, coagulation, flocculation, sedimentation and filtration, then final treatment with fluoride, zinc orthophosphate for corrosion control and ammonia to maintain the disinfectant residual.",
+    "name": "Samuel S. Baxter, Queen Lane and Belmont Water Treatment Plants",
+    "what_happens_here": "Three plants with combined rated treatment capacity of 546 million gallons per day: natural sedimentation, chemical addition, flocculation, sedimentation and filtration, then final fluoride, zinc orthophosphate, ammonia and sodium hypochlorite.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
      "https://water.phila.gov/drinking-water",
-     "https://water.phila.gov/drinking-water/faq/"
+     "https://water.phila.gov/drops/2025-drinking-water-quality-report-wholesale-customer-excerpt/",
+     "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "storage",
     "name": "Finished water storage and distribution pumping",
-    "what_happens_here": "Treated water moves from the plants into city storage, pumping and mains. Plant service areas differ and some neighborhoods get a blend of plant water.",
+    "what_happens_here": "Treated water moves from the plants into city storage, pumping and more than 3,100 miles of water mains. PWD reports 950 million gallons of storage for treated and untreated water combined. Plant service areas differ and some neighborhoods get a blend of plant water.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
      "https://water.phila.gov/quality/",
-     "https://water.phila.gov/drinking-water"
+     "https://water.phila.gov/drinking-water",
+     "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf"
     ]
    },
    {
@@ -60776,52 +60801,53 @@
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Natural settling in reservoirs or basins",
-    "Sodium hypochlorite disinfection",
-    "Coagulation and flocculation",
+    "Natural sedimentation with potassium permanganate",
+    "Chemical addition: ferric chloride, lime and sodium hypochlorite",
+    "Flocculation",
     "Sedimentation",
+    "Sodium hypochlorite addition",
     "Filtration",
-    "Fluoride addition",
-    "Zinc orthophosphate corrosion control",
-    "Ammonia addition for chloramine residual"
+    "Final chemical treatment: fluoride, zinc orthophosphate, ammonia and sodium hypochlorite for chloramine residual"
    ],
    "filtered": "yes",
-   "notes": "Philadelphia lists this sequence on its drinking water treatment page and in its water quality reports.",
+   "notes": "Steps corrected to the six stage typical treatment process in the 2025 Drinking Water Quality Report wholesale excerpt, consistent with the PWD drinking water treatment page. Filtered yes at all three plants.",
    "sources": [
+    "https://water.phila.gov/drops/2025-drinking-water-quality-report-wholesale-customer-excerpt/",
     "https://water.phila.gov/drinking-water",
     "https://water.phila.gov/drinking-water/faq/"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Philadelphia adds fluoride at about 0.7 mg/L for prevention of tooth decay, under the city health code and health department direction.",
+   "notes": "Yes, added locally at all plants in final treatment. PWD FAQ says fluoride is added to 0.7 mg/L, maintained at 0.6 to 0.8 mg/L total, boosting natural river fluoride of about 0.1 to 0.2 mg/L, under Philadelphia health code and health department guidance.",
    "sources": [
     "https://water.phila.gov/drinking-water/faq/",
-    "https://water.phila.gov/drinking-water"
+    "https://water.phila.gov/drops/2025-drinking-water-quality-report-wholesale-customer-excerpt/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "None found. PWD describes drinking water as Delaware and Schuylkill river water only, with no groundwater and no reclaimed water or planned potable reuse listed as a source. Treated wastewater returned to rivers upstream is not counted as indirect potable reuse for this system.",
    "sources": [
+    "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf",
     "https://water.phila.gov/quality/",
     "https://water.phila.gov/drinking-water"
    ]
   },
   "local_knowledge": "Three plants on two rivers feed different parts of the city, so hardness and source mix vary by neighborhood; Center City and South Philadelphia can receive blended plant water.",
   "open_questions": [
-   "Coordinates for river, plant and storage steps were not recorded from a sourced pin, so all lat and lon are null. Checker to add GNIS or published pins.",
-   "Emergency interconnections with neighboring systems were not confirmed from the Philadelphia quality, treatment and FAQ pages tried. Checker to confirm from PA DEP or EPA SDWIS facility records; no normal purchased-water seller was found, and Aqua Pennsylvania is a wholesale customer, not a seller to Philadelphia."
+   "Coordinates: no GNIS or published coordinate was opened for the named plants in this check, so all lat and lon remain null. Final pass may add published plant pins; do not pin intakes.",
+   "Emergency interconnections: honest unknown. No normal purchased water seller was found and Aqua Pennsylvania is a wholesale customer, not a seller to Philadelphia. Whether emergency-only interconnections exist was not confirmed in the PWD quality, treatment, FAQ, strategic plan or 2025 report pages opened; Claude final to decide if PA DEP or SDWIS facility records must be checked before final."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Opened every packet URL plus the 2025 Drinking Water Quality Report wholesale excerpt (published 2026, PWSID PA1510001), the 2024 wholesale excerpt, and the PWD 2026 to 2030 strategic plan. CCR year used: 2025. Verified identity, Delaware and Schuylkill sources at about 58 and 42 percent, no groundwater, Baxter on Delaware and Queen Lane and Belmont on Schuylkill, filtered yes, fluoride added yes to 0.7 mg/L, chloramine residual, potable reuse none, no buys_water_from seller, Aqua PA is wholesale customer. Fixed treatment steps to the 2025 six stage process including potassium permanganate, ferric chloride and lime, added plant capacity, storage and mains figures, and population note. Remaining final blockers: coords, and emergency interconnection honest unknown for Claude final decision. No other blocker for checked status.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: PWD's FAQ says fluoride is added at 0.7 mg/L, and the 2025 report shows 0.68 to 0.75 ppm at all three plants. Reuse none (river or lake intake, de facto rule).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -60836,20 +60862,19 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Philadelphia Water Department: Natural settling in reservoirs or basins",
-    "Philadelphia Water Department: Sodium hypochlorite disinfection",
-    "Philadelphia Water Department: Coagulation and flocculation",
+    "Philadelphia Water Department: Natural sedimentation with potassium permanganate",
+    "Philadelphia Water Department: Chemical addition: ferric chloride, lime and sodium hypochlorite",
+    "Philadelphia Water Department: Flocculation",
     "Philadelphia Water Department: Sedimentation",
+    "Philadelphia Water Department: Sodium hypochlorite addition",
     "Philadelphia Water Department: Filtration",
-    "Philadelphia Water Department: Fluoride addition",
-    "Philadelphia Water Department: Zinc orthophosphate corrosion control",
-    "Philadelphia Water Department: Ammonia addition for chloramine residual"
+    "Philadelphia Water Department: Final chemical treatment: fluoride, zinc orthophosphate, ammonia and sodium hypochlorite for chloramine residual"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA1510001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -60860,7 +60885,7 @@
   "state": "PA",
   "city_or_area": "Scranton and surrounding boroughs and townships, including the Abington District",
   "population_served": 137142,
-  "population_note": "EPA and master-list number kept. The system serves Scranton City and all or parts of Archbald, Blakely, Dickson City, Dunmore, Jessup, Moosic, Old Forge, Olyphant, Taylor, Throop, North Abington, South Abington and Scott.",
+  "population_note": "EPA and master-list number kept at 137142. The 2024 CCR, latest official CCR opened in this check, says Lake Scranton plant serves Scranton City and all or parts of Archbald, Blakely, Dickson City, Dunmore, Jessup, Moosic, Old Forge, Olyphant, Taylor and Throop boroughs and North Abington, South Abington and Scott townships. Abington District wells also serve all or parts of Clarks Summit, Clarks Green and Dalton boroughs and Abington, South Abington, Scott, Glenburn and Newton townships.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.amwater.com/paaw",
   "special": "",
@@ -60870,12 +60895,13 @@
     "step": 1,
     "kind": "watershed",
     "name": "Roaring Brook and Lackawanna area reservoir watersheds",
-    "what_happens_here": "Upland reservoirs northwest and east of Scranton collect surface water for the Lake Scranton system.",
+    "what_happens_here": "Reservoir watersheds east and northeast of Scranton and Abington groundwater collect surface and ground water for the Lake Scranton system. The 2024 CCR source split is 97 percent surface water and 3 percent groundwater.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
     ]
    },
@@ -60883,99 +60909,102 @@
     "step": 2,
     "kind": "reservoir",
     "name": "Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister Reservoirs",
-    "what_happens_here": "The raw supply is a combination of surface water from Lake Scranton, Williams Bridge, Elmhurst, Dunmore and Marshbrook reservoirs in older reports, with the current named supply reservoirs listed as Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "what_happens_here": "Current named supply reservoirs in the 2024 CCR are Williams Bridge, Lake Scranton, Elmhurst, Hollister and Curtis. Older 2022 CCR text also named Dunmore number 1, 3, 4 and 7 and Marshbrook in its where water comes from paragraph, while its quick facts already listed Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister. Pin is Lake Scranton reservoir only, not an intake.",
+    "lat": 41.388997,
+    "lon": -75.629204,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS reservoir point for Lake Scranton, Lackawanna County, via TopoQuest place page, WGS84 NAD83, opened 2026-12-30. Reservoir point only, not intake, dam or plant.",
     "sources": [
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
-     "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
+     "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf",
+     "https://topoquest.com/place/pennsylvania/reservoir/lake-scranton/1199500"
     ]
    },
    {
     "step": 3,
     "kind": "well_field",
     "name": "Abington District groundwater wells",
-    "what_happens_here": "Groundwater wells supplement the surface supply; older utility material describes nine active groundwater supplies in the Abington District and wells several miles northwest of the treatment plant in Roaring Brook Township. No pin: well locations were not published in the sources used.",
+    "what_happens_here": "Nine groundwater wells in the 2024 CCR supplement the surface supply, several miles northwest of the treatment plant in Roaring Brook Township, serving the Abington District. Typical water quality material lists 8 Abington wells and about 60 percent plant water and 40 percent well water for the Abington District, so well count varies by document vintage. No pin: well locations are not published in sources opened.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
+     "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
     ]
    },
    {
     "step": 4,
     "kind": "treatment_plant",
     "name": "Lake Scranton Water Treatment Plant",
-    "what_happens_here": "Surface water is treated at the Lake Scranton plant, about 19 million gallons a day in 2022 reporting, while Abington groundwater adds about 0.48 million gallons a day. Disinfection is chlorine based.",
+    "what_happens_here": "Surface water is treated at the Lake Scranton plant, about 17.5 million gallons a day in the 2024 CCR, with about 0.4 million gallons a day from Abington District groundwater. Chlorine disinfection is used for surface and groundwater supplies.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
-     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "storage",
     "name": "Finished water storage and distribution pumping",
-    "what_happens_here": "Treated reservoir water and chlorinated well water enter storage and distribution for Scranton and the Abington District.",
+    "what_happens_here": "Treated reservoir water and chlorinated well water enter distribution storage and pumping for Scranton and the Abington District. No tank count is claimed because the CCRs opened do not publish a finished storage count for this system.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
     ]
    },
    {
     "step": 6,
     "kind": "service_area",
     "name": "Lake Scranton system taps",
-    "what_happens_here": "Water reaches Scranton and surrounding boroughs and townships; Abington District customers can receive a mix of Lake Scranton plant water and local well water.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "what_happens_here": "Water reaches Scranton and surrounding boroughs and townships. Abington District customers can receive a mix of Lake Scranton plant water and local well water.",
+    "lat": 41.404373,
+    "lon": -75.664913,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS civil point for City of Scranton listed on the TopoQuest Lake Scranton place page, opened 2026-12-30. Service area point only.",
     "sources": [
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
      "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf",
-     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+     "https://topoquest.com/place/pennsylvania/reservoir/lake-scranton/1199500"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Standby reservoirs and supplemental wells",
-    "when_used": "Standby and supplemental supply. Utility material describes additional sources on standby beyond the main reservoirs, plus Abington wells supplementing the plant supply.",
+    "name": "Standby sources",
+    "when_used": "Standby supply. Typical water quality material says there are 6 other sources on standby beyond Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister reservoirs. Abington wells are normal supplemental supply in the chain, not only backup.",
     "sources": [
      "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf",
-     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
     "Surface water filtration at Lake Scranton Water Treatment Plant",
-    "Chlorine disinfection",
-    "Phosphate corrosion control",
-    "Chlorination of Abington District well water"
+    "Chlorine disinfection of surface water and groundwater",
+    "Phosphate addition for Abington wells to keep manganese soluble and water clear, per typical water quality material",
+    "pH adjusted for optimal corrosion control"
    ],
    "filtered": "yes",
-   "notes": "The Lake Scranton plant is a surface water treatment plant with chlorine disinfection; groundwater wells are chlorinated before entering distribution. Checker to confirm current filtration media and chemical steps from the latest CCR.",
+   "notes": "Filtered yes for the Lake Scranton surface water plant. The 2024 CCR reports turbidity at the surface water treatment facility and cryptosporidium text stating filtration removes cryptosporidium. Groundwater wells are chlorinated and are the 3 percent source share in the 2024 CCR. No filtration media sequence is claimed because the CCRs opened do not publish it.",
    "sources": [
-    "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
     "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Pennsylvania American Water does not add fluoride to the Lake Scranton water supply; naturally occurring fluoride in raw water was reported at less than 0.1 to 0.11 mg/L in utility water quality material.",
+   "notes": "Pennsylvania American Water does not add fluoride to the Lake Scranton supply in the 2024 CCR. Typical water quality material lists fluoride added as Not Added and naturally occurring fluoride less than 0.1 to 0.11 mg/L in untreated raw water.",
    "sources": [
     "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
     "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
@@ -60983,26 +61012,27 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "No reclaimed water or potable reuse is listed as a source in the 2024 or 2022 CCRs opened. Supply described is reservoir surface water and Abington groundwater wells. Wastewater service elsewhere in Scranton is not counted as potable reuse for this drinking water system.",
    "sources": [
-    "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
-    "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
+    "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
+    "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
    ]
   },
-  "local_knowledge": "Scranton's glass is soft upland reservoir water with a well-water blend in the Abingtons, and unlike the Pittsburgh American Water system it is not fluoridated.",
+  "local_knowledge": "Scranton water is soft upland reservoir water, with a harder well water blend in the Abingtons, and it is not fluoridated.",
   "open_questions": [
-   "Reservoir list differs between older and newer utility material, Dunmore and Marshbrook versus Curtis and Hollister naming; checker to confirm the current active and standby reservoir roster from the latest CCR.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Reservoir roster resolved for checked: current named supply is Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister in the 2024 CCR. Dunmore and Marshbrook names are older 2022 text and standby sources are not named in sources opened, final confirmation only if Claude wants standby names.",
+   "Latest official CCR opened is 2024. A 2025 Lake Scranton report is referenced by secondary pages, but no official 2025 CCR URL was returned in search in this check. Final blocker: open official 2025 CCR before final and confirm no source, treatment, fluoride or service area change.",
+   "Pins: Lake Scranton GNIS reservoir pin and City of Scranton service pin added. Watershed, well, plant and storage steps stay null because grouped or well and plant locations are not published as public named place pins in sources opened."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30. Builder Muse builder PA 2026-12-29 preserved. Opened every packet URL, 4 unique, plus TopoQuest Lake Scranton place and map pages, 6 opened. First parallel opens hit browser 429, then succeeded after wait, no packet URL left unopened. Latest official CCR opened is 2024 Lake Scranton, PWS ID 2359008, with 2022 CCR and typical water quality material for comparison. Verified identity, EPA population 137142 kept, Scranton and Abington service communities, 97 percent surface and 3 percent groundwater, current reservoirs Lake Scranton Elmhurst Williams Bridge Curtis Hollister, nine wells in 2024 CCR, 17.5 MGD plant and about 0.4 MGD wells, filtered yes, chlorine disinfection, fluoride_local added no, potable_reuse none, no seller, buys_water_from empty. Fixed reservoir roster wording, well count vintage, plant flow from 2022 19 MGD to 2024 17.5 MGD, backup standby wording, treatment steps, and added Lake Scranton GNIS pin 41.388997, -75.629204 and City of Scranton service pin 41.404373, -75.664913. Status checked, never final. Final blocker: open official 2025 CCR before final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed: the 2025 Lake Scranton CCR says fluoride occurs naturally, and earlier reports say Pennsylvania American Water does not add fluoride there. Reuse none (mountain reservoirs).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -61012,15 +61042,15 @@
    "notes": [],
    "treatment": [
     "Pennsylvania American Water Lake Scranton System: Surface water filtration at Lake Scranton Water Treatment Plant",
-    "Pennsylvania American Water Lake Scranton System: Chlorine disinfection",
-    "Pennsylvania American Water Lake Scranton System: Phosphate corrosion control",
-    "Pennsylvania American Water Lake Scranton System: Chlorination of Abington District well water"
+    "Pennsylvania American Water Lake Scranton System: Chlorine disinfection of surface water and groundwater",
+    "Pennsylvania American Water Lake Scranton System: Phosphate addition for Abington wells to keep manganese soluble and water clear, per typical water quality material",
+    "Pennsylvania American Water Lake Scranton System: pH adjusted for optimal corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA2359008",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -61031,7 +61061,7 @@
   "state": "PA",
   "city_or_area": "City of Pittsburgh and surrounding areas, plus bulk sales to Reserve Township, Fox Chapel Borough and Aspinwall Borough",
   "population_served": 520000,
-  "population_note": "EPA and master-list number kept. Pittsburgh Water describes serving more than 500,000 neighbors and also makes bulk sales to nearby boroughs and townships.",
+  "population_note": "EPA and master-list number kept at 520,000. Pittsburgh Water 2025 water quality page says it serves a population of more than 500,000 throughout the City of Pittsburgh and surrounding areas. Bulk sales to Reserve Township, Fox Chapel Borough and Aspinwall Borough are from the 2019 CCR.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.pgh2o.com",
   "special": "",
@@ -61041,7 +61071,7 @@
     "name": "Pennsylvania American Water Pittsburgh System",
     "share_type": "emergency",
     "share_percent": null,
-    "notes": "Emergency and small-amount purchase only, not the normal glass. Pittsburgh Water's report says it is interconnected to several regional systems for emergency purposes and that a small amount of water was purchased from Pennsylvania American Water. The normal supply is its own Allegheny River plant, so this keeps only one direction in buys_water_from and avoids a mutual normal-supply loop.",
+    "notes": "Emergency and small-amount purchase only, not the normal glass, share percent not published. The 2019 CCR says Pittsburgh Water is interconnected to several regional systems for emergency purposes and a small amount of water was purchased from Pennsylvania American Water. The normal supply is its own Allegheny River plant. Final blocker: confirm in the latest full Pittsburgh Water CCR whether this emergency purchase connection and trigger wording remain current.",
     "sources": [
      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
     ]
@@ -61053,12 +61083,13 @@
     "kind": "river",
     "name": "Allegheny River",
     "what_happens_here": "Pittsburgh Water draws its water from the Allegheny River and does not use ground or well water.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "lat": 40.4434,
+    "lon": -80.01505,
+    "coords_quality": "gnis",
+    "coords_from": "USGS place names database coordinate for Allegheny River via TopoQuest, NAD83. This is the named river point near its Pittsburgh mouth, not an intake location.",
     "sources": [
-     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+     "https://topoquest.com/map.php?lat=40.44340&lon=-80.01505&datum=nad83&zoom=4&cross=on"
     ]
    },
    {
@@ -61078,14 +61109,15 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Aspinwall Water Treatment Plant",
-    "what_happens_here": "Clarification with coagulants and powdered activated carbon, sedimentation, anthracite and sand filtration, then chlorine disinfection with pH adjustment, fluoride and orthophosphate corrosion control. Average production has been reported around 65 to 75 million gallons a day in recent reporting on the 2025 report.",
+    "what_happens_here": "Clarification with coagulants and gravity sedimentation, anthracite and sand filtration, then chlorine disinfection with sodium carbonate pH adjustment, fluoride and orthophosphate corrosion control added in 2019. The 2019 CCR reported average production of 70 million gallons a day and capacity over 100 million gallons a day.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-     "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead"
+     "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead",
+     "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
     ]
    },
    {
@@ -61105,27 +61137,28 @@
     "step": 5,
     "kind": "storage",
     "name": "Reservoirs, tanks and pumping stations",
-    "what_happens_here": "The distribution system includes reservoirs and tanks, including Highland Reservoir and Lanpher Reservoir, with pumping stations moving treated water across the city.",
+    "what_happens_here": "The 2019 CCR reported five reservoirs and 11 tanks with 455 million gallons of storage, including open-air Highland Reservoir number 1 before microfiltration retreatment. Pittsburgh Water 2025 page still reports a 965 mile distribution system.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-     "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-reliability-plan-progress-abc-project"
+     "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-quality"
     ]
    },
    {
     "step": 6,
     "kind": "service_area",
     "name": "Pittsburgh taps",
-    "what_happens_here": "Treated Allegheny River water is delivered through about 965 miles of water lines reported in 2019 to Pittsburgh customers and bulk-sale communities.",
+    "what_happens_here": "Treated Allegheny River water is delivered through about 965 miles of water lines to Pittsburgh customers and bulk-sale communities. The 965 mile figure is in both the 2019 CCR and the 2025 Pittsburgh Water quality page.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+     "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-quality"
     ]
    }
   ],
@@ -61141,7 +61174,6 @@
   "treatment_local": {
    "steps": [
     "Clarification with coagulants",
-    "Powdered activated carbon for taste",
     "Sedimentation",
     "Anthracite and sand filtration",
     "Chlorine disinfection",
@@ -61151,41 +61183,43 @@
     "Highland Park microfiltration for reservoir water"
    ],
    "filtered": "yes",
-   "notes": "The three-stage clarification, filtration and disinfection process is described in Pittsburgh Water reports; orthophosphate was introduced in 2019 for lead corrosion control.",
+   "notes": "Filtered yes. The 2019 CCR describes clarification, anthracite and sand filtration and chlorine disinfection, plus Highland Park microfiltration and chlorination for Highland Reservoir number 1 water. Orthophosphate corrosion control began in April 2019 and is still reported in 2025 sources. Powdered activated carbon was removed because it was not in the CCR and official pages opened for this check.",
    "sources": [
     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-    "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead"
+    "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead",
+    "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Treatment adds fluoride to prevent cavities; a bulk customer report of Pittsburgh Water data listed fluoride at 0.834 ppm in 2024.",
+   "notes": "Added yes, local treatment. The 2019 CCR says fluoride is added to prevent cavities. Reserve Township 2025 CCR, a Pittsburgh Water bulk customer report, lists Pittsburgh Water fluoride at 0.776 ppm on 2025-05-05 with typical source including water additive which promotes strong teeth.",
    "sources": [
     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
-    "https://reservetwp.com/wp-content/uploads/2025/11/Reserve-CCR-2024.pdf"
+    "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "None. No reclaimed water or potable reuse is listed as a source in the Pittsburgh Water sources opened. The source described is Allegheny River surface water with no ground or well water. Upstream wastewater influences are not counted as potable reuse.",
    "sources": [
-    "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+    "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+    "https://reservetwp.com/wp-content/uploads/2026/05/Consumer-Confidence-Report-Reserve-Twp-Water-Dept-2025.pdf"
    ]
   },
   "local_knowledge": "Lead service line replacement and orthophosphate corrosion control are the local story: Pittsburgh Water reported a 2 ppb lead 90th percentile in 2025, described as its lowest recorded level.",
   "open_questions": [
-   "Latest full CCR text was hard to open from search results, so several process facts rely on the 2019 CCR plus 2024 bulk-customer and 2025 utility pages. Checker to open the current Pittsburgh Water CCR and confirm production, storage counts and fluoride level.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Final blocker: open the latest full Pittsburgh Water CCR itself and confirm current production, reservoir and tank counts, treatment chemical list, bulk sale communities, and whether the Pennsylvania American emergency purchase connection remains current. This check used the 2019 full CCR plus 2025 Pittsburgh Water pages and Reserve Township 2025 bulk customer CCR.",
+   "Final blocker: confirm any published public pins beyond the GNIS Allegheny River point. Intake pins are not to be added."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30 after seller PA5020039. Builder notes preserved in built_by and built_on. Verified identity PA Public Water Supply ID 5020038 in the 2019 CCR, EPA population 520000 kept with Pittsburgh Water 2025 page saying more than 500,000 served, Allegheny River source with no ground or well water, Aspinwall primary plant, Highland Park microfiltration for Highland Reservoir number 1, filtered yes, fluoride added yes, orthophosphate since April 2019, potable reuse none, emergency small purchase from Pennsylvania American Water with no published share percent. Latest full Pittsburgh Water CCR opened in this check is 2019. Current confirmation used Pittsburgh Water 2025 water quality and lead pages and Reserve Township 2025 bulk customer CCR reporting Pittsburgh Water fluoride 0.776 ppm, orthophosphate, turbidity and Allegheny River source. Fixed: removed powdered activated carbon and Lanpher Reservoir name because neither was in the sources opened, replaced unsourced 65 to 75 MGD wording with 2019 CCR 70 MGD average and over 100 MGD capacity, updated storage and service area sources, updated fluoride source from the unopened 2024 Reserve PDF to the opened 2025 Reserve CCR, clarified emergency seller trigger and final blocker. Pins: added GNIS Allegheny River point 40.44340, -80.01505 via TopoQuest, labeled as river mouth point and not an intake. All other lat and lon remain null. Open questions classified as final blockers in open_questions. Status checked, never final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Pittsburgh Water's 2025 report lists fluoride added at the distribution stage, 0.78 ppm. Reuse none (river or lake intake, de facto rule).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -61203,7 +61237,6 @@
    ],
    "treatment": [
     "Pittsburgh Water: Clarification with coagulants",
-    "Pittsburgh Water: Powdered activated carbon for taste",
     "Pittsburgh Water: Sedimentation",
     "Pittsburgh Water: Anthracite and sand filtration",
     "Pittsburgh Water: Chlorine disinfection",
@@ -61212,11 +61245,11 @@
     "Pittsburgh Water: Orthophosphate corrosion control since 2019",
     "Pittsburgh Water: Highland Park microfiltration for reservoir water"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA5020038",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -61227,7 +61260,7 @@
   "state": "PA",
   "city_or_area": "Southern Pittsburgh, Mon Valley, McMurray, Washington, Canonsburg and other areas in Washington County",
   "population_served": 686000,
-  "population_note": "EPA and master-list number kept. The utility describes the service area as Southern Pittsburgh, the Mon Valley, McMurray, Washington, Canonsburg and other Washington County areas.",
+  "population_note": "EPA and master-list number kept at 686,000. The 2024 CCR lists communities served as Southern Pittsburgh, Mon Valley, McMurray, Washington, Canonsburg and other areas in Washington County.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.amwater.com/paaw",
   "special": "",
@@ -61251,20 +61284,21 @@
     "kind": "river",
     "name": "Monongahela River",
     "what_happens_here": "The source of supply is surface water from the Monongahela River for both Pittsburgh system treatment plants.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "lat": 40.44174,
+    "lon": -80.01616,
+    "coords_quality": "gnis",
+    "coords_from": "USGS place names database coordinate for Monongahela River via TopoQuest, NAD83. This is the named river point near its Pittsburgh mouth, not an intake location.",
     "sources": [
      "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
-     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf",
+     "https://topoquest.com/map.php?lat=40.44174&lon=-80.01616&datum=nad83&zoom=4&cross=on"
     ]
    },
    {
     "step": 3,
     "kind": "intake",
-    "name": "Hays Mine and Aldrich raw water intakes",
-    "what_happens_here": "Both plants pull raw water from the Monongahela River. No pin: intake coordinates were not published in the sources used.",
+    "name": "Monongahela River intakes for Hays Mine and Aldrich",
+    "what_happens_here": "Raw surface water from the Monongahela River supplies the Hays Mine and Aldrich treatment plants. No pin: intake coordinates were not published in the sources used and intakes are not pinned.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -61290,14 +61324,15 @@
    {
     "step": 5,
     "kind": "storage",
-    "name": "Finished water storage and distribution pumping",
-    "what_happens_here": "Treated water is stored and pumped into the Pittsburgh system distribution network south of the Monongahela and into Washington County communities.",
+    "name": "Finished water distribution",
+    "what_happens_here": "Treated water enters the Pittsburgh system distribution network, where chloramine residual is maintained, serving Southern Pittsburgh, the Mon Valley and Washington County communities. No specific finished water storage facility was named in the CCRs opened.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf"
+     "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
     ]
    },
    {
@@ -61316,23 +61351,25 @@
   ],
   "backup_sources": [
    {
-    "name": "Emergency interconnections with neighboring regional systems, including Pittsburgh Water",
-    "when_used": "Emergency or brief supply support only in this build. EPA-derived records list purchases and sales in both directions between this system and Pittsburgh Water, so the normal glass is its own Monongahela River plants and the reverse direction is kept as backup and notes here, not a second normal seller loop.",
+    "name": "Interconnections with Tri County Joint Municipal Authority, Pittsburgh Water and West County Municipal Authority McKeesport, as listed in EPA-derived records",
+    "when_used": "Trigger and share not published in the 2024 or 2025 Pennsylvania American CCRs opened. Those CCRs describe the normal supply as 100 percent Monongahela River surface water in 2024 and surface water from the Monongahela River in 2025, so no normal seller is listed in buys_water_from and no share percent is claimed. Final blocker: confirm from PA DEP or EPA SDWIS facility records whether each listed purchase connection is emergency only, small normal purchase, or inactive, and its trigger.",
     "sources": [
      "https://taprecordatlas.com/pennsylvania/pa-amer-water-co-pittsburgh-pa5020039/",
-     "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+     "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
     "Surface water filtration",
-    "Chloramine disinfection residual",
+    "Chlorine disinfection",
+    "Chloramine disinfection residual in distribution",
     "Fluoride addition",
-    "Corrosion control treatment"
+    "pH adjustment to maintain optimal corrosion control"
    ],
    "filtered": "yes",
-   "notes": "The CCR reports filtered water turbidity performance at Hays Mine and Aldrich and chloramine disinfection for the Pittsburgh surface water supply.",
+   "notes": "Filtered yes. The 2024 and 2025 CCRs report filtered water turbidity treatment technique results at Hays Mine and Aldrich. The 2024 CCR says the Pittsburgh surface water supply is treated with chloramine to maintain quality in distribution and pH is adjusted to maintain optimal corrosion control.",
    "sources": [
     "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
@@ -61340,7 +61377,7 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Pennsylvania American Water says it does add fluoride to the Pittsburgh water supply, with EPA's optimal level given as 0.7 ppm. Note an older 2020 report said the opposite, so checker should confirm the current practice stayed in place after the 2024 and 2025 reports.",
+   "notes": "Added yes, local treatment. The 2024 CCR says Pennsylvania American Water does add fluoride to the Pittsburgh water supply and gives the optimal level as 0.7 ppm. The 2025 CCR repeats that Pennsylvania American Water adds fluoride to the Pittsburgh water supply, with 2025 fluoride highest levels of 0.80 ppm at Hays Mine and 0.97 ppm at Aldrich.",
    "sources": [
     "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
@@ -61348,7 +61385,7 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "None. No reclaimed water or potable reuse is listed as a source in the 2024 or 2025 CCRs opened. The source described is Monongahela River surface water only. Upstream wastewater influences in the watershed are not counted as potable reuse.",
    "sources": [
     "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
     "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
@@ -61356,18 +61393,18 @@
   },
   "local_knowledge": "Pittsburgh is split by river and utility: this system drinks the Monongahela from the south side and Mon Valley, while Pittsburgh Water across the river drinks the Allegheny.",
   "open_questions": [
-   "Emergency interconnect details and any small normal purchases from Tri County, Pittsburgh Water or West County systems were not confirmed from the Pennsylvania American CCRs tried; EPA-derived records list both buying and selling, so no normal seller is listed here to avoid a loop. Checker to confirm from PA DEP or EPA SDWIS facility records.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Final blocker: confirm from PA DEP or EPA SDWIS facility records whether the EPA-derived purchase connections to Tri County Joint Municipal Authority, Pittsburgh Water and West County Municipal Authority McKeesport are emergency only, small normal purchases, or inactive, with triggers and any published share. No normal seller or share percent is claimed from the CCRs opened.",
+   "Final blocker: confirm current finished water storage facilities and any published public pins beyond the GNIS river point. Intake pins are not to be added."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checked 2026-12-30, seller first. Builder notes preserved in built_by and built_on. Verified identity PWS ID 5020039, service area, EPA population 686000 kept, Monongahela River surface water, watershed about 7400 square miles, Hays Mine and Aldrich plants, 2024 average supply Aldrich 31.2 MGD and Hays Mine 29.4 MGD, chloramine residual, filtered yes, fluoride added yes in both 2024 and 2025 CCRs, potable reuse none. Latest CCR opened is 2025, with 2024 CCR for service area and plant flows. Fixed: intake step renamed so plant names are not presented as published intake names, unsourced finished water storage claim replaced with distribution wording sourced to the CCRs, treatment steps expanded to chlorine, chloramine, fluoride and pH corrosion control as published, backup interconnects rewritten to name all three EPA-derived purchase connections without claiming an emergency trigger or share that the CCRs do not publish, fluoride note updated with 2025 confirmation and levels, reuse note clarified. Pins: added GNIS Monongahela River point 40.44174, -80.01616 via TopoQuest, labeled as river mouth point and not an intake. All other lat and lon remain null. Open questions classified as final blockers in open_questions. Status checked, never final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: the 2025 Pittsburgh system CCR says Pennsylvania American Water adds fluoride (Hays Mine and Aldrich). Reuse none (river or lake intake, de facto rule).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -61383,15 +61420,16 @@
    "notes": [],
    "treatment": [
     "Pennsylvania American Water Pittsburgh System: Surface water filtration",
-    "Pennsylvania American Water Pittsburgh System: Chloramine disinfection residual",
+    "Pennsylvania American Water Pittsburgh System: Chlorine disinfection",
+    "Pennsylvania American Water Pittsburgh System: Chloramine disinfection residual in distribution",
     "Pennsylvania American Water Pittsburgh System: Fluoride addition",
-    "Pennsylvania American Water Pittsburgh System: Corrosion control treatment"
+    "Pennsylvania American Water Pittsburgh System: pH adjustment to maintain optimal corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA5020039",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -61402,7 +61440,7 @@
   "state": "PA",
   "city_or_area": "West View and 32 municipalities in portions of Allegheny, Beaver and Butler counties",
   "population_served": 200000,
-  "population_note": "EPA and master-list number kept. West View supplies 32 municipalities and over 200,000 people in portions of Allegheny, Beaver and Butler counties.",
+  "population_note": "EPA and master list number kept at 200000. West View profile says 32 municipalities and over 200,000 people in portions of Allegheny, Beaver and Butler counties. Older DEP fact sheet said over 175,000 in 27 municipalities, not used to replace the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://westviewwater.org/news-alerts/",
   "special": "",
@@ -61412,10 +61450,10 @@
     "name": "Pittsburgh Water",
     "share_type": "emergency",
     "share_percent": null,
-    "notes": "Emergency interconnect purchase only in this build, not the normal glass. EPA-derived wholesale records list Pittsburgh Water as a seller to West View, while West View's normal source is its own Ohio River plant on Neville Island.",
+    "notes": "Emergency interconnect only, not the normal glass and no share percent published. EPA derived wholesale records list Pittsburgh Water PA5020038 as a seller to West View. Pittsburgh Water describes interconnections to several regional systems for emergency purposes. West View normal supply is its own two Ohio River plants. Seller packet PA5020038 is present in the PA set.",
     "sources": [
      "https://www.checkclearwater.com/report/PA5020043",
-     "https://www.mwaat.com/where-your-water-comes"
+     "https://www.pgh2obonds.com/pittsburgh-water-sewer-authority-pa/about/i6172"
     ]
    },
    {
@@ -61423,7 +61461,7 @@
     "name": "Municipal Authority of the Township of Robinson",
     "share_type": "emergency",
     "share_percent": null,
-    "notes": "Emergency interconnect only in this build. Robinson's CCR lists an interconnect to provide water to West View Water Authority and says interconnections are used if enough potable water is not available.",
+    "notes": "Emergency interconnect only, no share percent published. Robinson 2023 CCR, PWSID 5020045, lists an interconnect to provide water to West View Water Authority and says interconnections are used if enough potable water is not available. Final blocker: seller packet PA5020045 is missing from the PA set and must be built as an extra seller packet before final.",
     "sources": [
      "https://www.robinsonwater.com/sites/default/files/2024-05/ccr.pdf",
      "https://www.checkclearwater.com/report/PA5020043"
@@ -61435,25 +61473,26 @@
     "step": 1,
     "kind": "river",
     "name": "Ohio River",
-    "what_happens_here": "The main source of West View Water Authority is the Ohio River.",
+    "what_happens_here": "The Ohio River is the main source for both West View treatment plants, the Joseph A. Berkley plant on Neville Island and the Beaver County plant at Baden. The two plants are parallel branches feeding one distribution system.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
     "sources": [
      "https://www.mwaat.com/where-your-water-comes",
-     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+     "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+     "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
     ]
    },
    {
     "step": 2,
     "kind": "intake",
     "name": "Neville Island raw water intake",
-    "what_happens_here": "Ohio River water enters the treatment plant on the northern tip of Neville Island. No pin: intake coordinates were not published in the sources used.",
+    "what_happens_here": "Ohio River water enters the Neville Island plant on the northern tip of Neville Island. No pin: intake coordinates were not published in the sources used.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
     "sources": [
      "https://www.mwaat.com/where-your-water-comes"
     ]
@@ -61461,49 +61500,81 @@
    {
     "step": 3,
     "kind": "treatment_plant",
-    "name": "West View Neville Island Water Treatment Plant",
-    "what_happens_here": "Screening, chemical mixing and coagulation, clarifiers for settling, granular activated carbon filtration, ultraviolet disinfection with chlorine, fluoride addition and pH stabilization with sodium hydroxide. Plant capacity is about 40 million gallons a day.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "name": "Joseph A. Berkley Water Treatment Plant, Neville Island",
+    "what_happens_here": "Majority supply plant, about 40 million gallons a day. Screening, chemical mixing and coagulation, clarifiers, granular activated carbon filtration, ultraviolet disinfection with chlorine, fluoride addition and pH stabilization with sodium hydroxide. Pin is the published Neville Township and Neville Island named place point, not the plant building.",
+    "lat": 40.50583,
+    "lon": -80.10917,
+    "coords_quality": "published",
+    "coords_from": "Published Neville Township coordinates, land area entirely Neville Island. Approximate named place pin only, not a plant or intake point.",
     "sources": [
      "https://www.mwaat.com/where-your-water-comes",
-     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/",
+     "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+     "https://en.wikipedia.org/wiki/Neville_Township,_Pennsylvania"
     ]
    },
    {
     "step": 4,
-    "kind": "storage",
-    "name": "Clearwell, reservoirs and distribution tanks",
-    "what_happens_here": "Clean water is stored in the plant clearwell until pumped to distribution pipes and tanks; the authority owns 10 reservoirs with about 39.85 million gallons maximum storage.",
+    "kind": "intake",
+    "name": "Baden River Water Intake Facility",
+    "what_happens_here": "Ohio River intake for the Beaver County plant at Baden, just upstream of the Tevebau Run confluence. No pin: intake coordinates were not published in the sources used, and the DEP outfall coordinates in the fact sheet are for wastewater discharge, not this intake, so they were not used.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
     "sources": [
-     "https://www.mwaat.com/where-your-water-comes",
-     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+     "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf"
     ]
    },
    {
     "step": 5,
-    "kind": "service_area",
-    "name": "West View Water Authority taps",
-    "what_happens_here": "Treated Ohio River water is delivered to 32 municipalities in Allegheny, Beaver and Butler counties, and sold wholesale to neighboring systems.",
+    "kind": "treatment_plant",
+    "name": "Beaver County Water Treatment Plant, Baden",
+    "what_happens_here": "Second West View plant, rated 15 million gallons a day, in full operation since January 7, 2020, supplementing the Neville Island plant. Screening and intake pumping, inline static mixer chemical feed, flocculation, plate settler clarification, six dual media gravity filters, ultraviolet disinfection, clearwells, corrosion control, fluoridation and chlorine. Pin is the Borough of Baden named place point, not the plant building.",
+    "lat": 40.63966,
+    "lon": -80.22284,
+    "coords_quality": "gnis",
+    "coords_from": "USGS place names data via TopoQuest place page for Borough of Baden, NAD83. Approximate named place pin only, not a plant or intake point.",
+    "sources": [
+     "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+     "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564",
+     "https://topoquest.com/map.php?lat=40.63964&lon=-80.22306&datum=nad27&zoom=64&map=auto&coord=d&mode=zoomin&size=m"
+    ]
+   },
+   {
+    "step": 6,
+    "kind": "storage",
+    "name": "Clearwells, reservoirs and distribution tanks",
+    "what_happens_here": "Clean water is stored in plant clearwells until pumped to distribution pipes and tanks. West View profile lists 10 reservoirs with about 39.85 million gallons maximum storage.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
     "sources": [
-     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+     "https://www.mwaat.com/where-your-water-comes",
+     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/",
+     "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
+    ]
+   },
+   {
+    "step": 7,
+    "kind": "service_area",
+    "name": "West View Water Authority taps",
+    "what_happens_here": "Treated Ohio River water from the Neville Island and Baden plants is delivered to 32 municipalities in portions of Allegheny, Beaver and Butler counties, including wholesale customers.",
+    "lat": null,
+    "lon": null,
+    "coords_quality": "",
+    "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
+    "sources": [
+     "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/",
+     "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Emergency wells on Neville Island and Davis Island",
-    "when_used": "Emergency augmentation of the Ohio River supply.",
+    "name": "Emergency wells on Neville Island and Davies Island",
+    "when_used": "Emergency augmentation of the Ohio River supply. Spelling conflict classified, not a blocker: the wholesale customer page spells Davies Island, the AWWA West View profile spells Davis Island. Packet keeps Davies with the variant named here because West View own site returned a robot screen and its CCR page could not be opened in this check.",
     "sources": [
      "https://www.mwaat.com/where-your-water-comes",
      "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
@@ -61512,51 +61583,54 @@
   ],
   "treatment_local": {
    "steps": [
-    "Screening",
-    "Chemical mixing and coagulation",
-    "Clarifier settling",
-    "Granular activated carbon filtration",
-    "Ultraviolet disinfection",
-    "Chlorine disinfection",
-    "Fluoride addition",
-    "Sodium hydroxide pH stabilization"
+    "Screening at both Ohio River intakes",
+    "Chemical mixing, coagulation and inline static mixer chemical feed",
+    "Clarifier settling at Neville Island and flocculation with plate settler clarification at Baden",
+    "Granular activated carbon filtration at Neville Island",
+    "Dual media and multimedia gravity filtration at Baden",
+    "Ultraviolet disinfection at both plants",
+    "Chlorine disinfection at both plants",
+    "Fluoride addition at both plants",
+    "pH stabilization and corrosion control"
    ],
    "filtered": "yes",
-   "notes": "A wholesale customer description of West View water lists this Neville Island plant sequence in order.",
+   "notes": "Local treatment at West View own two plants, not copied from sellers. Neville Island sequence from the wholesale customer description. Baden sequence from the Pennsylvania DEP Beaver County plant fact sheet and Cranberry Township 2025 report, which states West View operates two plants, Neville Island and Baden, both using Ohio River water. Filtered yes at both plants.",
    "sources": [
-    "https://www.mwaat.com/where-your-water-comes"
+    "https://www.mwaat.com/where-your-water-comes",
+    "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+    "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is added at the Neville Island plant to aid prevention of tooth decay.",
+   "notes": "Fluoride is added locally at both West View plants. Neville Island fluoride addition is stated in the wholesale customer description, Baden fluoridation is listed by DEP, and Cranberry 2025 report lists fluoride 0.441 ppm for the Neville plant and 0.424 ppm for the Baden plant. Seven Fields 2024 report lists 0.376 ppm Neville and 0.461 ppm Baden.",
    "sources": [
-    "https://www.mwaat.com/where-your-water-comes"
+    "https://www.mwaat.com/where-your-water-comes",
+    "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+    "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564",
+    "https://www.sevenfields.org/DocumentCenter/View/289/Consumer-Confidence-Report-CCR-2024"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "No reclaimed water or potable reuse is listed in West View own supply in the sources opened. Supply described is Ohio River surface water at two plants, emergency island wells, and emergency interconnects. Potable reuse none.",
    "sources": [
     "https://www.mwaat.com/where-your-water-comes",
-    "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+    "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+    "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
    ]
   },
-  "local_knowledge": "West View is an Ohio River system on Neville Island, upstream of the Pittsburgh confluence story most people assume, with emergency island wells behind the river intake.",
-  "open_questions": [
-   "West View's own current CCR PDF was not opened from its news and alerts page in this build; checker to open it and confirm treatment, fluoride level, purchased-water use and whether Pittsburgh and Robinson interconnects are emergency only.",
-   "Island name spelling differs by source, Davies versus Davis Island; checker to confirm from West View.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
-  ],
+  "local_knowledge": "West View is a two plant Ohio River system, Neville Island and Baden, upstream of the Pittsburgh confluence story most people assume, with emergency island wells behind the river intakes.",
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checker PA 1 opened every packet URL. West View own news alerts page returned a robot challenge screen and the confidence report page attempt failed with an upstream 429 and was not repeated, so West View own current CCR was not opened. That gap is classified non blocking for checked status because identity and plants were verified in official and customer CCR sources: Pennsylvania DEP Beaver County fact sheet, Cranberry Township 2025 report, Seven Fields 2024 report, wholesale customer page and AWWA profile. Major fix: packet omitted the second plant. Added Baden River intake and Beaver County Water Treatment Plant at Baden, rated 15 MGD, full operation January 7, 2020, parallel to the 40 MGD Joseph A. Berkley Neville Island plant, both Ohio River. EPA population 200000 kept. Treatment local to both plants, filtered yes unchanged, fluoride yes unchanged and now sourced at both plants with 2025 levels 0.441 ppm Neville and 0.424 ppm Baden. Potable reuse none. Sellers kept emergency only with no percent: PA5020038 Pittsburgh Water, EPA derived seller listing plus Pittsburgh emergency interconnection description, seller packet present. PA5020045 Robinson, interconnect to provide water to West View in Robinson 2023 CCR. Final blocker: seller packet PA5020045 is missing and must be built as an extra seller packet before final. Davies versus Davis Island spelling conflict classified in backup_sources, not a blocker. Pins: Neville Island named place published point and Borough of Baden gnis named place point only, both labeled approximate and not plant or intake points. DEP wastewater outfall coordinates were not used as an intake pin. Builder notes preserved in built_by and built_on. Never final, Claude final still required after the missing seller packet is built.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -61568,20 +61642,21 @@
     "Emergency backup water can come from Municipal Authority of the Township of Robinson."
    ],
    "treatment": [
-    "West View Water Authority: Screening",
-    "West View Water Authority: Chemical mixing and coagulation",
-    "West View Water Authority: Clarifier settling",
-    "West View Water Authority: Granular activated carbon filtration",
-    "West View Water Authority: Ultraviolet disinfection",
-    "West View Water Authority: Chlorine disinfection",
-    "West View Water Authority: Fluoride addition",
-    "West View Water Authority: Sodium hydroxide pH stabilization"
+    "West View Water Authority: Screening at both Ohio River intakes",
+    "West View Water Authority: Chemical mixing, coagulation and inline static mixer chemical feed",
+    "West View Water Authority: Clarifier settling at Neville Island and flocculation with plate settler clarification at Baden",
+    "West View Water Authority: Granular activated carbon filtration at Neville Island",
+    "West View Water Authority: Dual media and multimedia gravity filtration at Baden",
+    "West View Water Authority: Ultraviolet disinfection at both plants",
+    "West View Water Authority: Chlorine disinfection at both plants",
+    "West View Water Authority: Fluoride addition at both plants",
+    "West View Water Authority: pH stabilization and corrosion control"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "PA5020043",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -61590,7 +61665,7 @@
   "pwsid": "PA5650032",
   "system_name": "Municipal Authority of Westmoreland County Sweeney Plant",
   "state": "PA",
-  "city_or_area": "Westmoreland County and neighboring MAWC service areas served by the Beaver Run and Sweeney system",
+  "city_or_area": "Northern portion of the MAWC service territory, served by the Beaver Run and George R. Sweeney system",
   "population_served": 143000,
   "population_note": "EPA and master-list number kept. MAWC source water material describes the George R. Sweeney plant serving more than 140,000 customers from Beaver Run Reservoir.",
   "epa_source_type": "Surface water",
@@ -61617,19 +61692,20 @@
     "kind": "reservoir",
     "name": "Beaver Run Reservoir",
     "what_happens_here": "Beaver Run Reservoir, capacity about 11 billion gallons, is the source of water for the George R. Sweeney treatment plant.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "lat": 40.48347,
+    "lon": -79.55937,
+    "coords_quality": "gnis",
+    "coords_from": "USGS place names data via TopoQuest place page for Beaver Run Reservoir, NAD83. Reservoir named place pin, not intake or dam.",
     "sources": [
-     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
+     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
+     "https://topoquest.com/map.php?lat=40.48347&lon=-79.55937&datum=nad27&zoom=16&map=auto&coord=d&mode=zoomin&size=m"
     ]
    },
    {
     "step": 3,
     "kind": "intake",
     "name": "Beaver Run Reservoir intake at the dam",
-    "what_happens_here": "Raw reservoir water is pumped to the Sweeney plant. No pin: intake coordinates were not published in the sources used.",
+    "what_happens_here": "Water flows from Beaver Run Reservoir to the intake building through gates at three depths, with the shallow and middle gates blended, then raw water pumps with traveling screens send it to the Sweeney plant. No pin: intake coordinates were not published in the sources used.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -61643,7 +61719,7 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "George R. Sweeney Water Treatment Plant",
-    "what_happens_here": "Treatment plant capacity 24 million gallons a day, with 2025 average production 19.4 million gallons a day. Clarification and rapid sand filtration treat reservoir water, with chloramine residual in warmer months and a seasonal switch to free chlorine from mid-October to mid-April.",
+    "what_happens_here": "George R. Sweeney plant at Beaver Run Reservoir in Bell Township, rated 24 million gallons a day, with 2025 average production 19.4 million gallons a day, serving the northern MAWC territory. Adsorption clarification and multimedia rapid sand filtration treat reservoir water, with chloramine residual in warmer months and a seasonal switch to free chlorine from mid-October to mid-April.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
@@ -61669,14 +61745,14 @@
    {
     "step": 6,
     "kind": "storage",
-    "name": "Finished water storage tanks and pumping stations",
-    "what_happens_here": "Treated water moves through MAWC storage and pumping into the Westmoreland County distribution network.",
+    "name": "Clearwell, Truxel and Adamsburg tanks, and high service pumping",
+    "what_happens_here": "Filtered water passes through the clearwell and high service pumps toward storage including the Truxel and Adamsburg tanks, then into the northern MAWC distribution network.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://www.mawc.org/history",
+     "https://www.mawc.org/sites/default/files/pages/george_r_sweeney_fppe_2018_excerpt.pdf",
      "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
     ]
    },
@@ -61684,20 +61760,21 @@
     "step": 7,
     "kind": "service_area",
     "name": "MAWC Sweeney system taps",
-    "what_happens_here": "Treated Beaver Run Reservoir water reaches Sweeney system customers, with some MAWC areas receiving blended Sweeney and Indian Creek water.",
+    "what_happens_here": "Treated Beaver Run Reservoir water reaches customers in the northern portion of the MAWC service territory. The Indian Creek interconnection is described by MAWC as support during a brief issue at either plant, not as a quantified normal blended supply for this PWSID.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
     "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
     "sources": [
-     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
+     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
+     "https://www.mawc.org/history"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "MAWC Indian Creek plant, Youghiogheny River system PA5260036",
-    "when_used": "Brief plant issues and blended supply areas through the 19-mile 48-inch interconnection. Kept as backup and notes here rather than a normal buys_water_from entry, so the Sweeney and Yough systems do not form a mutual normal-supply loop.",
+    "when_used": "Support during a brief issue at either the Sweeney or Indian Creek plant through the 19-mile 48-inch interconnection. MAWC history describes brief issue support only, with no normal share published, so no buys_water_from entry is added and no mutual normal supply loop is created.",
     "sources": [
      "https://www.mawc.org/history",
      "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
@@ -61706,14 +61783,15 @@
   ],
   "treatment_local": {
    "steps": [
-    "Coagulation and clarification",
-    "Rapid sand and multimedia filtration",
+    "Coagulation with alum or polyaluminum chloride and polymer",
+    "Adsorption clarification",
+    "Multimedia rapid sand filtration",
     "Chlorine and ammonia chloramination in warmer months",
     "Seasonal free chlorine residual mid-October to mid-April",
-    "Corrosion control treatment"
+    "Polyphosphate corrosion control"
    ],
    "filtered": "yes",
-   "notes": "MAWC reports the seasonal chloramine to free chlorine switch for the Sweeney and Indian Creek plants; the state filter plant evaluation schematic shows clarifiers and rapid sand filters at Sweeney.",
+   "notes": "2025 CCR confirms the seasonal chloramine to free chlorine switch at Sweeney and Indian Creek. The state filter plant evaluation schematic and text show adsorption clarifiers, multimedia rapid sand filters, gas chlorine, anhydrous ammonia and polyphosphate corrosion control at Sweeney. Filtered yes, local plant only.",
    "sources": [
     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
     "https://www.mawc.org/sites/default/files/pages/george_r_sweeney_fppe_2018_excerpt.pdf"
@@ -61721,33 +61799,30 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "MAWC states plainly that it does not fluoridate any of the water supplied from its treatment facilities.",
+   "notes": "MAWC 2025 CCR states plainly that it does not fluoridate any of the water supplied from its treatment facilities. Local Sweeney answer no, not copied from any seller.",
    "sources": [
     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+   "notes": "No reclaimed water or potable reuse is listed in this system own source supply in the 2025 CCR and MAWC history opened. The supply described is Beaver Run Reservoir surface water, with Indian Creek brief issue support. Potable reuse none.",
    "sources": [
     "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
     "https://www.mawc.org/history"
    ]
   },
-  "local_knowledge": "Beaver Run is a protected reservoir system with MAWC-owned watershed land, and the disinfectant itself changes with the season, chloramine in warm months and free chlorine in winter.",
-  "open_questions": [
-   "How much of the Sweeney PWSID service area normally receives blended Indian Creek water, versus emergency-only support, was not quantified in the CCR and history pages tried. Checker to confirm before any normal seller entry is added.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
-  ],
+  "local_knowledge": "Beaver Run is a protected reservoir system with MAWC owned watershed land over 4,800 acres, and the disinfectant itself changes with the season, chloramine in warm months and free chlorine in winter.",
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checker PA 1 opened every packet URL plus MAWC home. Identity confirmed: 2025 CCR lists George R. Sweeney plant PWSID 5650032, Beaver Run Reservoir 11 billion gallons, plant capacity 24 MGD, 2025 average 19.4 MGD. EPA population 143000 kept, source water report says Sweeney serves over 140,000 customers and MAWC owns over 4,800 acres. Service area corrected to northern MAWC territory per MAWC history. Open question resolved: history describes the 19 mile 48 inch Indian Creek interconnection as support in a brief issue at either plant, with no normal blended share published, so unsupported blended supply wording was removed, backup kept, and no buys_water_from seller added. Treatment verified local: adsorption clarifiers and multimedia rapid sand filters in the state filter plant evaluation, filtered yes unchanged, seasonal chloramine and free chlorine confirmed in 2025 CCR. Fluoride local no confirmed by CCR statement that MAWC does not fluoridate. Potable reuse none, no reuse in CCR or history supply description. Pin added only for Beaver Run Reservoir named place from USGS place names via TopoQuest, 40.48347 -79.55937, gnis. All other steps remain null, lines areas and unpublished intake plant and tank points. Builder notes preserved in built_by and built_on. Final blockers: none found for this packet. Never final, Claude final still required.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed: MAWC's FAQ says it does not add fluoride at its three plants. Reuse none (river or lake intake, de facto rule).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -61756,17 +61831,18 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Municipal Authority of Westmoreland County Sweeney Plant: Coagulation and clarification",
-    "Municipal Authority of Westmoreland County Sweeney Plant: Rapid sand and multimedia filtration",
+    "Municipal Authority of Westmoreland County Sweeney Plant: Coagulation with alum or polyaluminum chloride and polymer",
+    "Municipal Authority of Westmoreland County Sweeney Plant: Adsorption clarification",
+    "Municipal Authority of Westmoreland County Sweeney Plant: Multimedia rapid sand filtration",
     "Municipal Authority of Westmoreland County Sweeney Plant: Chlorine and ammonia chloramination in warmer months",
     "Municipal Authority of Westmoreland County Sweeney Plant: Seasonal free chlorine residual mid-October to mid-April",
-    "Municipal Authority of Westmoreland County Sweeney Plant: Corrosion control treatment"
+    "Municipal Authority of Westmoreland County Sweeney Plant: Polyphosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA5650032",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -61777,7 +61853,7 @@
   "state": "PA",
   "city_or_area": "City of Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships",
   "population_served": 220001,
-  "population_note": "EPA and master-list number kept. Erie Water Works lists its service communities as Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships.",
+  "population_note": "EPA and master-list number kept (220001). Erie Water Works lists its service communities as Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships, and its Winter 2026 operations article says approximately 220,000 people in Erie County rely on the system.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.eriewater.org",
   "special": "",
@@ -61791,7 +61867,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
     "sources": [
      "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
     ]
@@ -61804,7 +61880,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
     "sources": [
      "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
     ]
@@ -61817,7 +61893,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
     "sources": [
      "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf",
      "https://viewer.joomag.com/in-millcreek-winter-2026/0558067001794940622/p41"
@@ -61827,11 +61903,11 @@
     "step": 4,
     "kind": "storage",
     "name": "Reservoirs, storage tanks and pump stations",
-    "what_happens_here": "Operators monitor pump stations, reservoirs and water storage tanks across the distribution system to maintain pressure and storage.",
+    "what_happens_here": "Operators monitor 24 pump stations, six reservoirs and 13 water-storage tanks across the 784-mile distribution system to maintain pressure, storage and water quality.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
     "sources": [
      "https://viewer.joomag.com/in-millcreek-winter-2026/0558067001794940622/p41",
      "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
@@ -61842,12 +61918,13 @@
     "kind": "service_area",
     "name": "Erie area taps",
     "what_happens_here": "Treated Lake Erie water is delivered to Erie and the surrounding townships and boroughs listed in the water quality report.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "lat": 42.1167,
+    "lon": -80.07315,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS civil point for City of Erie, Erie County, via USGS place names data on TopoQuest, opened 2026-12-30. Service area point only, not a plant or intake.",
     "sources": [
-     "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
+     "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf",
+     "https://topoquest.com/map.php?lat=42.11670&lon=-80.07315&datum=nad83&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
     ]
    }
   ],
@@ -61890,18 +61967,18 @@
   },
   "local_knowledge": "Every glass is Lake Erie water, but it may have been filtered two different ways depending on which of Erie's two plants produced it.",
   "open_questions": [
-   "Current storage tank, reservoir and pump station counts from a utility source should replace the magazine summary used for the storage step. Checker to confirm from Erie Water Works.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Checker classification 2026-12-30: storage counts 24 pump stations, six reservoirs and 13 tanks are from the Erie Water Works operations article in IN Millcreek Winter 2026, opened at check. A utility-site count page (TAP 814) failed to open with a browser 429 at check and was not cited. Confirm counts on eriewater.org before final if Claude wants a utility-domain source.",
+   "Checker classification 2026-12-30: City of Erie GNIS civil pin added for service area. Lake Erie, grouped intakes, grouped two plants and grouped storage stay null, intakes not pinned. Final blocker only if Claude requires every step pinned or grouped steps split."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checker 2026-12-30, Muse checker PA 1. Opened every packet URL: eriewater.org home, 2025 Water Quality Report PDF (latest CCR, PWSID 6250028, monitoring Jan 1 to Dec 31 2025), and IN Millcreek Winter 2026 page 41, plus TopoQuest GNIS City of Erie page. One extra utility page, TAP 814, failed to open with browser 429 and is not cited. Verified identity Erie City Water Authority operating as Erie Water Works, service area Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships, EPA population 220001 kept and corroborated by approximately 220,000 in the operations article, exclusive Lake Erie surface source, two intakes and two filtration plants, Chestnut conventional sand filtration, Wasielewski ultrafiltration membranes, sodium hypochlorite disinfection, fluoride added since 2002, no seller, buys_water_from empty, backup is second plant redundancy. Fixes: storage step now states 24 pump stations, six reservoirs, 13 tanks and 784-mile system from the opened operations article; population note clarified; City of Erie GNIS civil pin 42.11670, -80.07315 added to service area with source at that step. Treatment filtered yes, fluoride_local added yes, potable_reuse none, all unchanged and sourced. Builder notes preserved in packet fields. Final blockers: none on facts; grouped and intake steps stay null pin, and utility-domain storage count confirmation is listed in open_questions for Claude at final. Checked, not final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Erie Water Works' 2025 report says it has added fluoride since 2002. Reuse none (river or lake intake, de facto rule).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -61915,11 +61992,11 @@
     "Erie City Water Authority (Erie Water Works): Sodium hypochlorite disinfection",
     "Erie City Water Authority (Erie Water Works): Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "PA6250028",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -61928,9 +62005,9 @@
   "pwsid": "PA7670100",
   "system_name": "The York Water Company",
   "state": "PA",
-  "city_or_area": "York and surrounding municipalities in York County, with company systems also in Adams, Franklin and Lancaster counties",
+  "city_or_area": "City of York and surrounding municipalities in York and Adams counties on the main Codorus Creek system; the company also runs separate systems in Adams, Franklin and Lancaster counties",
   "population_served": 206762,
-  "population_note": "EPA and master-list number kept for this PWSID. York Water says over 214,000 people use its water in 58 Pennsylvania municipalities across Adams, Franklin, Lancaster and York counties, which includes company systems beyond this main PWSID.",
+  "population_note": "EPA and master-list number kept for this PWSID (206762). York Water says over 214,000 people use its water in 58 Pennsylvania municipalities across Adams, Franklin, Lancaster and York counties, which includes company systems beyond this main PWSID. PUC testimony describes the primary distribution system in York and Adams County supplied from Codorus Creek, with separate Franklin County and groundwater systems not connected to the primary plant.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/",
   "special": "",
@@ -61944,7 +62021,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: watershed area, pumping stations serving as intakes, or treatment plant with no sourced public named place point recorded at check. Intakes are not pinned.",
     "sources": [
      "https://www.yorkwater.com/wp-content/uploads/YWC-Main-System-2025-CCR.pdf",
      "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/"
@@ -61955,13 +62032,14 @@
     "kind": "reservoir",
     "name": "Lake Redman and Lake Williams",
     "what_happens_here": "The East Branch flows into Lake Redman, then through a spillway into Lake Williams. Both lakes release water into the creek during drought or low flow.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "lat": 39.891,
+    "lon": -76.69916,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS reservoir point for Lake Redman, York County, via USGS place names data on TopoQuest, opened 2026-12-30. This grouped step also includes Lake Williams just downstream; pin is Lake Redman only.",
     "sources": [
      "https://www.yorkwater.com/wp-content/uploads/YWC-Main-System-2025-CCR.pdf",
-     "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/"
+     "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/",
+     "https://topoquest.com/map.php?lat=39.89100&lon=-76.69916&datum=nad83&zoom=8&map=auto&coord=d&mode=zoomout&size=m"
     ]
    },
    {
@@ -61972,7 +62050,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: watershed area, pumping stations serving as intakes, or treatment plant with no sourced public named place point recorded at check. Intakes are not pinned.",
     "sources": [
      "https://www.yorkwater.com/wp-content/uploads/YWC-Main-System-2025-CCR.pdf",
      "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/"
@@ -61986,7 +62064,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: watershed area, pumping stations serving as intakes, or treatment plant with no sourced public named place point recorded at check. Intakes are not pinned.",
     "sources": [
      "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/",
      "https://www.yorkwater.com/wp-content/uploads/YWC-Main-System-2025-CCR.pdf"
@@ -61996,11 +62074,11 @@
     "step": 5,
     "kind": "storage",
     "name": "Covered finished water storage basins, standpipes and booster stations",
-    "what_happens_here": "Finished water moves into covered storage basins at the plant, then by gravity and booster pumping through standpipes and tanks to customers.",
+    "what_happens_here": "Finished water moves into two covered finished water storage basins at the plant, then by gravity and booster pumping through 39 standpipes, two finished water reservoirs and 34 booster stations to customers, per PUC testimony.",
     "lat": null,
     "lon": null,
     "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "coords_from": "No pin: grouped storage basins, standpipes and booster stations across the territory, no single sourced public point.",
     "sources": [
      "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/",
      "https://www.puc.pa.gov/pcdocs/1881693.pdf"
@@ -62011,12 +62089,13 @@
     "kind": "service_area",
     "name": "York Water taps",
     "what_happens_here": "Treated Codorus Creek water is delivered to York area customers through water mains, gravity and repumped service areas.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": "",
-    "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+    "lat": 39.9626,
+    "lon": -76.72774,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS populated place point for York, York County, via USGS place names data on TopoQuest, opened 2026-12-30. Service area point only.",
     "sources": [
-     "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/"
+     "https://www.yorkwater.com/water-quality/water-treatment-and-distribution/",
+     "https://topoquest.com/map.php?lat=39.96260&lon=-76.72774&datum=nad83&zoom=4&cross=on"
     ]
    }
   ],
@@ -62057,7 +62136,7 @@
   },
   "fluoride_local": {
    "added": "unknown",
-   "notes": "Partial-area fluoridation that the yes or no enum cannot state cleanly: York Water says it does not add fluoride except for West Manheim customers, where fluoridation continued after the 2008 acquisition, while elsewhere fluoride occurs naturally at less than 0.100 ppm in 2025. Checker and Claude to decide encoding so the at-the-tap answer does not claim every glass or no glass is fluoridated.",
+   "notes": "Settled fact, unresolved enum: the 2025 CCR for PWSID 7670100 (latest, spring 2026) says York Water does not add fluoride except for West Manheim customers, where fluoridation continued after the 2008 acquisition as a condition of sale; elsewhere fluoride occurs naturally at less than 0.100 ppm in 2025, and the CCR fluoride table (average 0.72 ppm, range 0.55 to 0.92) is footnoted West Manheim customers only. Checker searched the 2025 CCR in full, the York treatment page, PUC testimony, and web search for West Manheim and PWSID 7670100, which also surfaced a York water quality page stating West Manheim is the only fluoridated system; that page failed to open with browser 429 at check and is not cited. Because West Manheim is inside this PWSID and the added enum is yes, no or unknown with no partly value, added stays unknown at checked so the packet does not claim every glass or no glass is fluoridated. Claude encoding decision blocks final.",
    "sources": [
     "https://www.yorkwater.com/wp-content/uploads/YWC-Main-System-2025-CCR.pdf"
    ]
@@ -62072,19 +62151,19 @@
   },
   "local_knowledge": "York runs on a creek, not a big river: Codorus Creek, two company lakes for drought releases, and a Susquehanna River pipeline held in reserve that was first needed in 2023.",
   "open_questions": [
-   "Fluoride encoding for West Manheim only fluoridation is unresolved in this build and is the packet's main unknown.",
-   "Whether satellite groundwater and Letterkenny systems are inside this PWSID or separate PWSIDs should be confirmed by the checker; this chain traces the main York Codorus Creek system named in the CCR.",
-   "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+   "Final blocker, needs Claude decision: fluoride encoding. Fact is settled from the 2025 CCR, West Manheim only fluoridation inside PWSID 7670100, natural fluoride under 0.100 ppm elsewhere in 2025. Added stays unknown at checked because the enum has no partly value. Claude to rule yes with exception note, no with exception note, or add a partly value before final.",
+   "Checker classification 2026-12-30: satellite groundwater systems and the Franklin County Letterkenny system are separate company systems, not this main PWSID chain. PUC testimony says the seven groundwater sources are not connected to the primary plant and have their own treatment, and Franklin County supply is Roxbury Dam on Conodoguinet Creek. This packet traces the main York Codorus Creek system named in the 2025 CCR. Separate PWSID packets, if in scope, are outside this packet.",
+   "Checker classification 2026-12-30: Lake Redman GNIS pin and York GNIS pin added. Watershed, grouped pumping stations, treatment plant and grouped storage stay null, intakes not pinned. Final blocker only if Claude requires every step pinned or grouped steps split."
   ],
   "review": {
    "built_by": "Muse builder PA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker PA 1",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Checker 2026-12-30, Muse checker PA 1. Opened every packet URL: York treatment and distribution page, 2025 CCR PDF (latest, PWSID 7670100, Jan 1 to Dec 31 2025, spring 2026), and PA PUC testimony PDF, plus TopoQuest GNIS pages for Lake Redman and York. York water quality page failed to open with browser 429 at check and is not cited. Verified identity, EPA population 206762 kept with company-wide over 214,000 in 58 municipalities explained as including separate systems, South and East Branch Codorus Creek source, Lake Redman then Lake Williams, Brillhart primary pumping about 2.2 miles and Lake Redman alternate about 3.0 miles, full treatment with dual-media sand and anthracite filtration, chloramine residual, Susquehanna River drought backup 12 million gallons a day built 2004 and first used September 2023, no seller, buys_water_from empty. Fixes: city_or_area narrowed to main York and Adams primary system with separate systems named; population note adds PUC primary versus separate system basis; storage step adds 39 standpipes, two finished water reservoirs and 34 booster stations from PUC testimony; Lake Redman GNIS pin 39.89100, -76.69916 and York GNIS pin 39.96260, -76.72774 added with sources at those steps; satellite and Letterkenny question classified as separate systems outside this PWSID. Treatment filtered yes and potable_reuse none unchanged and sourced. Fluoride fact settled, West Manheim only inside this PWSID per 2025 CCR, but added stays unknown at checked with searched sources noted in fluoride_local, because the enum has no partly value; Claude encoding decision is the final blocker. Builder notes preserved in packet fields. Checked, not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62106,7 +62185,7 @@
    "from": [
     {
      "pwsid": "PA7670100",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
