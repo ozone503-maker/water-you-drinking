@@ -1,24 +1,16 @@
 {
   "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "NY2701047",
-      "name": "Monroe County Water Authority (MCWA)",
-      "share_type": "blend",
-      "share_percent": null,
-      "notes": "Rochester purchases MCWA Lake Ontario water pumped into city distribution at Mt. Read Boulevard pump station; some areas receive Hemlock water, Lake Ontario water or a mixture depending on season.",
-      "sources": [
-        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
-        "https://www.cityofrochester.gov/2025-water-quality-report"
-      ]
-    }
-  ],
+  "buys_water_from": [],
   "backup_sources": [
     {
-      "name": "MCWA Lake Ontario water at Mt. Read Boulevard pump station",
-      "when_used": "Supplemental blended supply; some city areas receive Lake Ontario water or a mixture depending on season. Also listed in buys_water_from.",
+      "name": "MCWA Lake Ontario water at Mt. Read Boulevard pump station (exchange agreement zone supply, not emergency)",
+      "when_used": "Normal seasonal zone supply, not emergency-only: Rochester purchases MCWA Lake Ontario water pumped into city distribution at Mt. Read Boulevard pump station, and some city areas receive Hemlock water, Lake Ontario water or a mixture depending on season. This direction is intentionally not in buys_water_from: MCWA lists Rochester as a normal blend seller (Rochester purchases are MCWA other major source under the 2011 exchange agreement, with MCWA net purchases from the City in 2025 and 2024), and DECISIONS.md makes a mutual normal-supply seller loop an error. Keeping both directions as normal sellers would loop, and no source supports calling the Rochester purchase emergency, so it is preserved here, in the chain and in open_questions with sources instead.",
       "sources": [
-        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/2026.03.03-Packet-Audit-Committee-Meeting.pdf",
+        "https://www.mcwa.com/my-water/my-water-where-your-water-comes-from/"
       ]
     }
   ],
@@ -82,24 +74,28 @@
       "step": 4,
       "kind": "pipeline",
       "name": "Gravity pipelines to Rochester",
-      "what_happens_here": "Treated Hemlock water flows to the city by gravity through three large pipelines, with wholesale sales along the way.",
+      "what_happens_here": "Treated Hemlock water flows to the city by gravity through three large pipelines, with wholesale sales along the way, including to MCWA, whose packet lists Rochester as a normal blend seller.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
       "sources": [
-        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report"
       ]
     },
     {
       "step": 5,
       "kind": "storage",
       "name": "Rush, Cobbs Hill and Highland Park reservoirs",
-      "what_happens_here": "Treated water is stored in city reservoirs before distribution; MCWA Lake Ontario water enters at Mt. Read Boulevard pump station.",
+      "what_happens_here": "Treated water is stored in city reservoirs before distribution; MCWA Lake Ontario water also enters at Mt. Read Boulevard pump station under the exchange agreement, and some city areas receive Hemlock water, Lake Ontario water or a mixture depending on season. That purchased-water direction is recorded in backup_sources, not buys_water_from, to avoid a mutual normal-supply seller loop with MCWA (see open_questions).",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
       "sources": [
-        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/2026.03.03-Packet-Audit-Committee-Meeting.pdf"
       ]
     },
     {
@@ -141,12 +137,13 @@
     "potable_reuse": "none",
     "notes": "Rochester sources listed are Hemlock and Canadice lakes plus purchased MCWA Lake Ontario water; no potable reuse source is listed.",
     "sources": [
-      "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+      "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+      "https://www.cityofrochester.gov/2025-water-quality-report"
     ]
   },
   "open_questions": [
-    "Rochester buys from MCWA and MCWA buys from Rochester in different supply zones. That is real, but it creates a seller loop in the packet model; checker and Claude need a zone or loop ruling.",
-    "Get MCWA purchase percentage or seasonal share if Rochester publishes it.",
+    "Mutual exchange resolved for the packet model, checker to confirm: Rochester buys MCWA Lake Ontario water for some city areas depending on season, and MCWA buys Rochester Hemlock and Canadice water as its other major source, with MCWA reporting net purchases from the City in 2025 ($2,156,808) and 2024 ($1,901,205). Only MCWA buys Rochester (NY2701047) is kept as a normal-supply buys_water_from link; the Rochester purchase is preserved in backup_sources and the chain, not labeled emergency, because no source calls it emergency-only.",
+    "Get MCWA purchase percentage, gross exchange volumes each direction, or seasonal share if Rochester or MCWA publishes them.",
     "Pin Hemlock plant and city reservoirs from published or GNIS coordinates."
   ]
 }

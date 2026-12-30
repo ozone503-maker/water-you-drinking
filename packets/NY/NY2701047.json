@@ -6,10 +6,14 @@
       "name": "Rochester City",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "MCWA purchases Rochester water sourced from Hemlock Lake for part of its supply area; boundaries between supply areas change daily as sources are managed.",
+      "notes": "MCWA purchases Rochester water sourced from Hemlock and Canadice Lakes for part of its supply area under the 2011 exchange agreement with the City; MCWA calls Rochester purchases its other major source after Lake Ontario, and its audited statements report net purchases from the City in 2025 ($2,156,808) and 2024 ($1,901,205) after offsetting City consumption of MCWA water, so this is the normal-supply direction kept in buys_water_from. Boundaries between supply areas change daily as sources are managed. The reverse flow (Rochester purchases MCWA Lake Ontario water for some city areas) is real normal zone supply, not emergency, and is preserved in the Rochester packet backup_sources, chain and open_questions instead of a second normal-supply buys_water_from link, which would be a seller loop.",
       "sources": [
         "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
-        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
+        "https://www.mcwa.com/my-water/my-water-where-your-water-comes-from/",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/2026.03.03-Packet-Audit-Committee-Meeting.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report"
       ]
     },
     {
@@ -27,10 +31,12 @@
   "backup_sources": [
     {
       "name": "Rochester and ECWA interconnections",
-      "when_used": "Purchased water supplements MCWA production and supply-area boundaries shift daily; also listed in buys_water_from as blend, not emergency-only.",
+      "when_used": "Purchased Rochester and ECWA water supplements MCWA production in normal supply and supply-area boundaries shift daily; Rochester is listed in buys_water_from as blend, not emergency-only. No emergency-only Rochester supply is sourced here.",
       "sources": [
         "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
-        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf"
+        "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
+        "https://www.mcwa.com/my-water/my-water-where-your-water-comes-from/",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf"
       ]
     }
   ],
@@ -96,12 +102,14 @@
       "step": 4,
       "kind": "storage",
       "name": "MCWA storage and transmission system",
-      "what_happens_here": "Boundaries between Lake Ontario, Corfu, Rochester and ECWA supply areas change daily as MCWA manages sources to optimize delivery.",
+      "what_happens_here": "Boundaries between Lake Ontario, Corfu, Rochester and ECWA supply areas change daily as MCWA manages sources to optimize delivery. Rochester Hemlock and Canadice water enters MCWA supply areas under the exchange agreement; MCWA Lake Ontario water also flows the other way into some Rochester city areas (see Rochester packet), but only the MCWA-buys-Rochester direction is modeled as a normal-supply seller link to avoid a loop.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
       "sources": [
-        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf"
+        "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
+        "https://www.mcwa.com/my-water/my-water-where-your-water-comes-from/",
+        "https://www.cityofrochester.gov/2025-water-quality-report"
       ]
     },
     {
@@ -148,8 +156,8 @@
     ]
   },
   "open_questions": [
-    "MCWA buys from Rochester and Rochester buys from MCWA in different supply zones. That is real, but it creates a seller loop in the packet model; checker and Claude need a zone or loop ruling.",
-    "Get purchased-water percentages for Rochester and ECWA if MCWA publishes them.",
+    "Mutual exchange resolved for the packet model, checker to confirm: MCWA buys Rochester Hemlock and Canadice water (other major source, net purchases from the City in 2024 and 2025) and Rochester buys MCWA Lake Ontario water for some city areas depending on season. Only MCWA buys Rochester is kept as a normal-supply buys_water_from link; the Rochester direction is preserved in NY2704518 backup_sources, chain and open_questions, not labeled emergency, because no source calls it emergency-only.",
+    "Get purchased-water percentages or gross exchange volumes each direction for Rochester and ECWA if MCWA or Rochester publishes them.",
     "Pin Shoremont, Webster and Corfu plants from published or GNIS coordinates."
   ]
 }
