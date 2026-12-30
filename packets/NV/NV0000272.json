@@ -1,0 +1,113 @@
+{
+  "pwsid": "NV0000272",
+  "system_name": "City of Elko",
+  "state": "NV",
+  "city_or_area": "Elko, Nevada",
+  "population_served": 23000,
+  "population_note": "23,000 is the EPA master list number, kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.elkocity.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Elko Segment of the Humboldt River Basin aquifer",
+      "what_happens_here": "City water comes from wells pumping the underground aquifer called the Elko Segment of the Humboldt River Basin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "17 city wells",
+      "what_happens_here": "Seventeen wells pump directly to the distribution system and tanks. The city reports no water treatment facilities and about 185 miles of distribution lines. No pins for wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf",
+        "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Distribution tanks and mains",
+      "what_happens_here": "Wells pump to the distribution system and then to tanks, with one pumping station and a booster station coming online in city project records.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Elko taps",
+      "what_happens_here": "Homes and businesses in Elko.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Multiple wells across the basin",
+      "when_used": "Seventeen wells spread production across the aquifer, so individual wells can be rested or repaired while others carry demand.",
+      "sources": [
+        "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf",
+        "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Well chlorination",
+      "Distribution storage and pumping"
+    ],
+    "filtered": "no",
+    "notes": "The city reports 17 wells and no water treatment facilities in modernization records, and state facility records list well gas chlorinators. No filtration plant in sources used.",
+    "sources": [
+      "https://cms4files.revize.com/elko/Addendum%20No.%201%20-Water%20System%20Moderniozation%20Project%20Phase%202%20-%20Asset%20Mana....pdf?t=202505061410200&t=202505061410200",
+      "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride addition found. The 2025 report lists fluoride at 0.225 ppm, non-detect to 0.225, far below fluoridated systems; the typical source column is boilerplate. Checker to confirm an explicit city statement.",
+    "sources": [
+      "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is Humboldt River Basin groundwater wells only. No potable reuse.",
+    "sources": [
+      "https://www.elkocity.com/Elko%202025%20CCR%20Final%20JK%20draft%20.pdf"
+    ]
+  },
+  "local_knowledge": "Seventeen wells into the Humboldt River Basin aquifer, chlorinated and pumped to tanks. No treatment plant, no river intake.",
+  "open_questions": [
+    "Checker: confirm an explicit current city statement that no fluoride is added, and confirm well chlorination is the only treatment step."
+  ],
+  "review": {
+    "built_by": "Muse builder NV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
