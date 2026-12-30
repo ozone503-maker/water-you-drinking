@@ -1,0 +1,151 @@
+{
+  "pwsid": "CO0101150",
+  "system_name": "City of Thornton",
+  "state": "CO",
+  "city_or_area": "Thornton, Colorado",
+  "population_served": 226465,
+  "population_note": "226,465 is EPA's number in the master list. No different utility retail count is cited in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.thorntonco.gov/city-services/water/water-treatment",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Mountain snowmelt in the South Platte, Clear Creek and Cache la Poudre basins",
+      "what_happens_here": "Thornton drinking water starts as snowmelt in the mountains. The city holds water rights in the South Platte River, Clear Creek and Cache la Poudre River, covering almost 6,000 square miles of watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://gocot.net/waterquality"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "South Platte River and Clear Creek diversions",
+      "what_happens_here": "South Platte water is diverted north of Denver and stored in reservoirs before treatment. Most Clear Creek water is stored in Standley Lake, with a smaller portion diverted into reservoirs in Thornton.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://gocot.net/waterquality"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Standley Lake and East and West Gravel Lakes",
+      "what_happens_here": "Thornton Water Treatment Plant treats Standley Lake and East Gravel Lakes water. Standley Lake water flows by gravity; East Gravel Lakes water is pumped uphill over several miles.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.thorntonco.gov/city-services/water/water-treatment"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Wes Brown Water Treatment Plant",
+      "what_happens_here": "The 50 million gallon a day Wes Brown plant uses ultrafiltration membranes to remove suspended solids down to 0.04 microns.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.thorntonco.gov/city-services/water/water-treatment"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Thornton Water Treatment Plant",
+      "what_happens_here": "The 20 million gallon a day plant opened in 2020 uses oxidation, flocculation, sedimentation, ozone, granular activated carbon biofilters, disinfection converted to chloramines, and pH adjustment for corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.thorntonco.gov/city-services/water/water-treatment"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Distribution tanks and nearly 650 miles of pipe",
+      "what_happens_here": "Chloramine residual protects water through distribution tanks and nearly 650 miles of pipes to customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.thorntonco.gov/city-services/water/water-treatment"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Thornton taps",
+      "what_happens_here": "Treated water from the two plants serves Thornton homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.thorntonco.gov/city-services/water/water-treatment",
+        "https://gocot.net/waterquality"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Cache la Poudre Water Supply and Storage Company water and 70-mile pipeline",
+      "when_used": "Future supply: Thornton bought Cache la Poudre basin water rights in the 1980s; a 70-mile pipeline to bring that water to Thornton is expected operational by 2028, so it is not the usual glass in this build.",
+      "sources": [
+        "https://gocot.net/waterquality"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Wes Brown: ultrafiltration membranes",
+      "Thornton plant: oxidation, flocculation, sedimentation, ozone, granular activated carbon biofilters",
+      "Disinfection converted to chloramines",
+      "pH adjustment for corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "City water treatment page describes both plants. EPA records also list chloramines, coagulation, filtration and ozonation processes.",
+    "sources": [
+      "https://www.thorntonco.gov/city-services/water/water-treatment",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0101150"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Thornton report fluoride row says Thornton does not fluoridate; reported fluoride was 0.6 to 0.9 ppm from natural deposits.",
+    "sources": [
+      "https://gocot.net/waterquality"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking sources named are South Platte, Clear Creek and planned Cache la Poudre surface water stored in Standley Lake and gravel lakes. No potable reuse source is named among drinking sources in the report checked.",
+    "sources": [
+      "https://gocot.net/waterquality"
+    ]
+  },
+  "local_knowledge": "Snowmelt rights in three basins, stored in Standley Lake and gravel lakes, then split between a membrane plant and a newer ozone and biofilter plant.",
+  "open_questions": [
+    "Checker: confirm West Gravel Lakes source split for Wes Brown in current report year and whether any wells are in regular drinking supply.",
+    "Checker: add GNIS coordinates for Standley Lake and gravel lakes."
+  ],
+  "review": {
+    "built_by": "Muse builder CO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

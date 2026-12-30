@@ -1,0 +1,150 @@
+{
+  "pwsid": "CO0101170",
+  "system_name": "City of Westminster",
+  "state": "CO",
+  "city_or_area": "Westminster and Federal Heights, Colorado and nearby unincorporated areas",
+  "population_served": 202078,
+  "population_note": "202,078 is EPA's number in the master list. No different utility retail count is cited in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.westminsterco.gov/636/Water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Eastern slope Rocky Mountain snow along Clear Creek",
+      "what_happens_here": "Westminster water begins as snow on the eastern slope of the Rocky Mountains along Clear Creek.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Clear Creek and canal system",
+      "what_happens_here": "Snowmelt runs off to Clear Creek and into one of three canals that divert water to Standley Lake through a complex canal system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Standley Lake",
+      "what_happens_here": "Standley Lake stores up to 14 billion gallons. Half belongs to Westminster and half is reserved for Thornton, Northglenn and other entities. Westminster storage is enough for about one year of city customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Semper Water Treatment Facility",
+      "what_happens_here": "Semper treats about 65 percent of city water annually, 44 million gallons a day capacity, with direct filtration through sand and anthracite and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Northwest Water Treatment Facility",
+      "what_happens_here": "Northwest treats the remaining 35 percent, 15 million gallons a day capacity, using microfiltration membrane filtration and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Potable water storage tanks",
+      "what_happens_here": "Cleaned and filtered water is pumped to potable storage tanks, then flows by gravity through over 550 miles of water lines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Westminster taps",
+      "what_happens_here": "Water is delivered to Westminster residents and businesses, and the facilities also serve Federal Heights and nearby unincorporated customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency reroute around Standley Lake",
+      "when_used": "In an emergency, Westminster and partner communities can reroute contaminated water around Standley Lake until the issue is resolved.",
+      "sources": [
+        "https://www.westminsterco.gov/DocumentCenter/View/6666"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation, flocculation and sedimentation",
+      "Semper: sand and anthracite media filtration",
+      "Northwest: microfiltration membrane",
+      "Chlorine disinfection, chloramines in distribution",
+      "Lime added for corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Four treatment steps and plant table in Westminster 2026 water quality report.",
+    "sources": [
+      "https://www.westminsterco.gov/DocumentCenter/View/6666"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Westminster FAQ in its 2026 report: the city does not add fluoride; water contains naturally occurring fluoride from erosion of natural deposits.",
+    "sources": [
+      "https://www.westminsterco.gov/DocumentCenter/View/6666"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking origin story in the report is Clear Creek snowmelt to Standley Lake to Semper and Northwest treatment. No potable reuse source is named among drinking sources in the report checked.",
+    "sources": [
+      "https://www.westminsterco.gov/DocumentCenter/View/6666"
+    ]
+  },
+  "local_knowledge": "One lake does the heavy lifting: Clear Creek snowmelt canal-fed into Standley Lake, a year of storage, then two plants, one sand and anthracite, one membrane.",
+  "open_questions": [
+    "Checker: confirm Federal Heights and unincorporated service is wholesale or retail for population note, and add GNIS coordinates for Standley Lake.",
+    "Checker: new Westminster Boulevard drinking water facility is under construction for 2029; confirm it is not yet in service at check time."
+  ],
+  "review": {
+    "built_by": "Muse builder CO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "pwsid": "CO0130001",
+  "system_name": "City of Arvada",
+  "state": "CO",
+  "city_or_area": "Arvada, Colorado",
+  "population_served": 171610,
+  "population_note": "171,610 is EPA's number in the master list. No different utility retail count is cited in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.arvadaco.gov/459/Water-Quality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CO0116001",
+      "name": "Denver Water Board",
+      "share_type": "blend",
+      "share_percent": 75,
+      "notes": "About 75 percent is Denver Water North System raw water delivered from Ralston Reservoir to Arvada treatment facilities; remaining 25 percent is Clear Creek water to Arvada Reservoir. Arvada treats the water itself, so this is a raw water seller relationship, not finished Denver tap water.",
+      "sources": [
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "High-country snowmelt in Fraser River and South Boulder Creek basins",
+      "what_happens_here": "North System source water is high-country snowmelt collected from Fraser River and South Boulder Creek basins.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Gross Reservoir then Ralston Reservoir",
+      "what_happens_here": "North System water is transported to Gross Reservoir then to Ralston Reservoir, and delivered from Ralston Reservoir to Arvada treatment facilities. This is the primary year-round source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Clear Creek canals to Arvada Reservoir",
+      "what_happens_here": "The remaining 25 percent of Arvada supply is diverted from Clear Creek through canals to Arvada Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Ralston Water Treatment Plant",
+      "what_happens_here": "Ralston is Arvada's primary treatment plant. The city treats and delivers over six billion gallons using Ralston and Arvada plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/459/Water-Quality"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Arvada Water Treatment Plant",
+      "what_happens_here": "Arvada plant is used during higher demand season, usually May to October.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/459/Water-Quality"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Storage tanks and pressurized pipes",
+      "what_happens_here": "From treatment facilities, water flows through pressurized pipes to storage tanks and buildings throughout the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/459/Water-Quality"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Arvada taps",
+      "what_happens_here": "Arvada treated North System and Clear Creek water serves city customers with free chlorine residual.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://www.arvadaco.gov/m/faq?cat=75",
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Clear Creek and Arvada Reservoir seasonal supply",
+      "when_used": "Arvada plant runs in higher demand season, usually May to October, treating the Clear Creek share stored in Arvada Reservoir.",
+      "sources": [
+        "https://www.arvadaco.gov/459/Water-Quality",
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Treatment at Ralston and Arvada water treatment plants to federal and state standards",
+      "Free chlorine disinfection, maintained around 1.0 mg/L in the system",
+      "Fluoride addition to about 0.7 mg/L"
+    ],
+    "filtered": "yes",
+    "notes": "City water quality page names two treatment plants; FAQ documents free chlorine and fluoride addition. Checker to add plant filtration process details from current report.",
+    "sources": [
+      "https://www.arvadaco.gov/459/Water-Quality",
+      "https://www.arvadaco.gov/m/faq?cat=75"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Arvada FAQ: a 1967 community referendum required addition of fluoride; city tries to maintain about 0.7 mg/L. Source water fluoride is naturally very low.",
+    "sources": [
+      "https://www.arvadaco.gov/m/faq?cat=75"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking sources named are Denver Water North System surface water and Clear Creek surface water. No potable reuse source is named among drinking sources in the report checked.",
+    "sources": [
+      "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+    ]
+  },
+  "local_knowledge": "Mostly Denver's mountain water, but Arvada's own treatment: Fraser and South Boulder Creek snowmelt through Gross and Ralston, plus a Clear Creek quarter, finished with free chlorine and fluoride in Arvada plants.",
+  "open_questions": [
+    "Checker: confirm buys_water_from treatment for raw water seller: Denver packet fluoride and treatment should not be inherited as finished water because Arvada treats raw North System water itself. Flag for Claude final rules.",
+    "Checker: add filtration process steps and GNIS coordinates for Gross, Ralston and Arvada reservoirs."
+  ],
+  "review": {
+    "built_by": "Muse builder CO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

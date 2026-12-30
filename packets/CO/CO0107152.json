@@ -1,0 +1,152 @@
+{
+  "pwsid": "CO0107152",
+  "system_name": "City of Boulder",
+  "state": "CO",
+  "city_or_area": "Boulder, Colorado",
+  "population_served": 166080,
+  "population_note": "166,080 is EPA's number in the master list. No different utility retail count is cited in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://bouldercolorado.gov/services/water-treatment",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "High elevation Boulder Creek watershed snowmelt",
+      "what_happens_here": "Boulder drinking water comes from high-quality, high-elevation sources: Barker Reservoir, North Boulder Creek, Carter Lake and Boulder Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Barker Reservoir and Silver Lake Reservoir",
+      "what_happens_here": "Betasso plant treats water from Barker and Silver Reservoirs, fed by Middle Boulder Creek and North Boulder Creek.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Middle Boulder Creek and North Boulder Creek",
+      "what_happens_here": "Creek water feeds Barker and Silver reservoirs for Betasso treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Carter Lake and Boulder Reservoir via Colorado-Big Thompson",
+      "what_happens_here": "Boulder Reservoir plant treats water from Carter Lake, part of the Colorado-Big Thompson system operated by Northern Colorado Water Conservancy District.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Betasso Water Treatment Plant",
+      "what_happens_here": "Betasso in the foothills west of Boulder treats Barker and Silver reservoir water with coagulation, sedimentation basins, filtration, chlorine, lime and carbon dioxide for alkalinity and pH.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "Boulder Reservoir Water Treatment Plant, 63rd Street",
+      "what_happens_here": "Boulder Reservoir plant treats Carter Lake water with coagulation, dissolved air flotation, filtration and chlorine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Boulder taps",
+      "what_happens_here": "Water is delivered through 450 miles of pipeline to homes and businesses in the 26 square mile service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Carter Lake and Boulder Reservoir Colorado-Big Thompson supply",
+      "when_used": "Second source system alongside Boulder Creek watershed supply; source reaching a home may vary seasonally according to the city report summary checked.",
+      "sources": [
+        "https://bouldercolorado.gov/services/water-report",
+        "https://bouldercolorado.gov/services/water-treatment"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation with aluminum sulfate, plus polymer at Boulder Reservoir plant",
+      "Sedimentation at Betasso; dissolved air flotation at Boulder Reservoir plant",
+      "Filtration",
+      "Chlorine disinfection and residual",
+      "Lime and carbon dioxide at Betasso for alkalinity and pH"
+    ],
+    "filtered": "yes",
+    "notes": "City water treatment page describes both plants and process steps.",
+    "sources": [
+      "https://bouldercolorado.gov/services/water-treatment"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Boulder has fluoridated since 1969 after a ballot measure directed the utility to add fluoride; target concentration maintained at 0.7 mg/L under federal and state guidance.",
+    "sources": [
+      "https://bouldercolorado.gov/services/water-treatment"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking sources named are Barker Reservoir, North Boulder Creek, Carter Lake and Boulder Reservoir. No potable reuse source is named among drinking sources in the report and treatment pages checked.",
+    "sources": [
+      "https://bouldercolorado.gov/services/water-report",
+      "https://bouldercolorado.gov/services/water-treatment"
+    ]
+  },
+  "local_knowledge": "Two mountain systems: Boulder Creek water through Betasso, and Colorado-Big Thompson water from Carter Lake through the 63rd Street plant, fluoridated since a 1969 vote.",
+  "open_questions": [
+    "Checker: confirm current source shares between Betasso and 63rd Street and whether Silver Lake and Arapahoe Glacier names belong in chain.",
+    "Checker: add GNIS coordinates for Barker Reservoir, Carter Lake and Boulder Reservoir."
+  ],
+  "review": {
+    "built_by": "Muse builder CO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "pwsid": "CO0135291",
+  "system_name": "City of Fort Collins",
+  "state": "CO",
+  "city_or_area": "Fort Collins, Colorado",
+  "population_served": 179901,
+  "population_note": "179,901 is EPA's number in the master list. No different utility retail count is cited in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.fcgov.com/utilities",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CO0135292",
+      "name": "Fort Collins-Loveland Water District",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Fort Collins treatment facility produces nearly all water it distributes; customers may occasionally receive a blend of Fort Collins Utilities water and Soldier Canyon Filter Plant water associated with Fort Collins-Loveland Water District. Both use Horsetooth Reservoir and Cache la Poudre River sources.",
+      "sources": [
+        "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf",
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Mountain rain and snow northwest of Fort Collins and on the Western Slope",
+      "what_happens_here": "Poudre River water begins as rain and snow in mountains on the eastern slope of the Continental Divide northwest of Fort Collins. Horsetooth water is delivered from the Colorado River Basin on the western slope via the Colorado-Big Thompson Project.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Upper Cache la Poudre River",
+      "what_happens_here": "One of two drinking sources is the upper Cache la Poudre River, with Poudre River and Pleasant Valley intakes named in the report source list.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins",
+        "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Horsetooth Reservoir",
+      "what_happens_here": "The second source is Horsetooth Reservoir, fed by Colorado-Big Thompson water from the Colorado River Basin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "intake",
+      "name": "Poudre River, Pleasant Valley and Horsetooth Reservoir intakes",
+      "what_happens_here": "Report source list names Pleasant Valley Intake, Poudre River Intake and Horsetooth Reservoir Intake as surface water intakes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: intake locations not published in sources checked.",
+      "sources": [
+        "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Fort Collins Water Treatment Facility",
+      "what_happens_here": "Utilities owns an 87 million gallon a day drinking water treatment facility in northwest Fort Collins, with multiple treatment trains, filters and storage reservoirs. It produces nearly all water distributed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Treated water storage reservoirs",
+      "what_happens_here": "The facility has four storage reservoirs among its reliability systems before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Fort Collins taps",
+      "what_happens_here": "Treated Poudre and Horsetooth water, occasionally blended with Soldier Canyon water, serves Fort Collins customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Soldier Canyon Filter Plant blend via Fort Collins-Loveland Water District",
+      "when_used": "Occasional blend when customers receive water treated by both Fort Collins Utilities and Soldier Canyon Filter Plant; both plants use Horsetooth and Poudre sources.",
+      "sources": [
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins",
+        "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Treatment trains with filters at Fort Collins Water Treatment Facility",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Calcium and corrosion control management"
+    ],
+    "filtered": "yes",
+    "notes": "City records describe filters, chlorine, fluoride addition and corrosion control. Checker to replace with current plant process list from latest report.",
+    "sources": [
+      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Utilities adds fluoride as directed by City Council and customers, resulting in 0.60 to 0.75 mg/L in treated water in city reports; natural level cited as 0.15 mg/L.",
+    "sources": [
+      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking sources named are Cache la Poudre River and Horsetooth Reservoir via Colorado-Big Thompson. No potable reuse source is named among drinking sources in the reports checked.",
+    "sources": [
+      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins",
+      "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf"
+    ]
+  },
+  "local_knowledge": "Half local river, half imported Western Slope water: Poudre River snowmelt plus Horsetooth Reservoir, treated at the city plant with fluoride added.",
+  "open_questions": [
+    "Checker: Fort Collins-Loveland Water District CO0135292 needs its own extra seller packet before final; task scope was 10 core only. Confirm whether occasional blend is blend or emergency share_type.",
+    "Checker: get current Fort Collins report directly from fcgov.com and confirm treatment steps and fluoride range for latest year."
+  ],
+  "review": {
+    "built_by": "Muse builder CO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
