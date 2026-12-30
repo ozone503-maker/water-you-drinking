@@ -4,7 +4,7 @@
   "state": "AL",
   "city_or_area": "Birmingham and parts of Jefferson, Shelby, St. Clair, Blount and Walker counties",
   "population_served": 653322,
-  "population_note": "EPA master list number kept exactly. Utility material describes service across five counties and other reports cite about 770,000 people; that count is not substituted here.",
+  "population_note": "EPA master list number kept exactly. Utility material describes service across Jefferson, Shelby, St. Clair, Blount and Walker counties. A larger regional count in builder notes was removed because no opened source in this pass supported it.",
   "epa_source_type": "Surface water",
   "utility_website": "https://caw-al.gov/education/",
   "special": "",
@@ -99,7 +99,7 @@
   "backup_sources": [
     {
       "name": "Alternate river and reservoir sources",
-      "when_used": "Plants can draw on Inland Lake, Lake Purdy and either Warrior fork depending on conditions; checker to confirm drought operating rules.",
+      "when_used": "Plants can draw on Inland Lake, Lake Purdy and either Warrior fork depending on conditions. Drought operating rules were not in the sources opened.",
       "sources": [
         "https://caw-al.gov/education/"
       ]
@@ -122,32 +122,30 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Central Alabama Water announced March 20, 2026 it is no longer adding fluoride; natural fluoride in source water is about 0.1 mg/L. Some plants had stopped earlier, checker to confirm current plant by plant status.",
+    "notes": "Central Alabama Water announced March 20, 2026 that it is no longer adding fluoride. Plant stop dates reported from CAW records: Putnam Jan 7, 2023, Carson Aug 23, 2023, Western March 18, 2024, with Shades Mountain the last functioning fluoridation system before the March 2026 stop. A Jefferson County judge later ruled CAW may continue ending fluoridation after notice. Naturally occurring fluoride in source water is not added fluoride.",
     "sources": [
       "https://caw-al.gov/central-alabama-water-discontinues-adding-fluoride-to-drinking-water/",
-      "https://caw-al.gov/fluoride/"
+      "https://gray-wbrc-prod.gtv-cdn.com/2026/03/30/judge-orders-central-alabama-water-restore-fluoride-drinking-water/",
+      "https://nnpa.org/an-absolute-shame-judge-rules-central-alabama-water-can-end-fluoridating-water/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse source is named; supply is Warrior and Cahaba surface water. Upstream treated wastewater returns were not counted as this system own reuse in this build.",
+    "notes": "No planned potable reuse project aimed at this drinking supply was named. Supply is Warrior and Cahaba surface water. Upstream treated wastewater returns, if any, are de facto reuse and are classified none under the Dec 30 decision.",
     "sources": [
       "https://caw-al.gov/education/"
     ]
   },
   "local_knowledge": "Glass story: Warrior forks and Cahaba River water held in Inland Lake and Lake Purdy, treated at Carson, Putnam, Shades Mountain or Western. Fluoride addition ended in 2026.",
-  "open_questions": [
-    "Checker: confirm whether upstream wastewater returns should make recycled_water_local indirect.",
-    "Checker: confirm fluoride stop dates by plant, some reportedly stopped in 2023 to 2024."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder AL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AL 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against CAW education page and March 20, 2026 fluoride discontinuation release, plus WBRC and NNPA court reporting opened for plant stop dates and the later ruling. Verified identity, master population 653322, surface water type, Warrior and Cahaba sources, Inland Lake and Lake Purdy, four plants, about 110 MGD average, treatment steps and filtration, five county service area and 4150 plus miles of mains. Removed the CAW fluoride FAQ link that failed to open and removed the unsupported natural level and regional population count. Fluoride no, filtered yes, reuse none under the de facto rule. No final blockers named.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
