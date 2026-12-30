@@ -1,131 +1,130 @@
 {
-  "pwsid": "MI0001480",
-  "system_name": "Clinton Township",
-  "state": "MI",
-  "city_or_area": "Clinton Township, Michigan",
-  "population_served": 100513,
-  "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
-  "epa_source_type": "Surface water",
-  "utility_website": "https://www.clintontownship.com/",
-  "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "MI0002838",
-      "name": "Great Lakes Water Authority",
-      "share_type": "blend",
-      "share_percent": null,
-      "notes": "Clinton Township receives its water supply from GLWA and the City of Mount Clemens, so GLWA is a blend seller, not the only one. GLWA results in its report combine the Northeast and Lake Huron plants; Mount Clemens water comes from Lake St. Clair. No published share split was found, so share_percent is null for both sellers. Share percent not published in the sources used, so share_percent is null.",
-      "sources": [
-        "https://www.clintontownship.com/Archive.aspx?ADID=163",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-      ]
-    },
-    {
-      "pwsid": "MI0004510",
-      "name": "City of Mount Clemens",
-      "share_type": "blend",
-      "share_percent": null,
-      "notes": "Second seller: Mount Clemens Lake St. Clair water blends with GLWA supply in Clinton Township. No published share split was found, so share_percent is null.",
-      "sources": [
-        "https://www.clintontownship.com/Archive.aspx?ADID=163",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0004510"
-      ]
-    }
-  ],
-  "chain": [
-    {
-      "step": 1,
-      "kind": "pipeline",
-      "name": "GLWA and Mount Clemens supply to Clinton Township",
-      "what_happens_here": "Township supply arrives from two sellers: GLWA Northeast and Lake Huron plant water, and Mount Clemens Lake St. Clair water.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://www.clintontownship.com/Archive.aspx?ADID=163"
-      ]
-    },
-    {
-      "step": 2,
-      "kind": "storage",
-      "name": "18 Mile Road ground tank and ground storage pump station",
-      "what_happens_here": "EPA SDWIS lists a township ground storage pump station and the 18 Mile Road ground tank in the distribution system.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480"
-      ]
-    },
-    {
-      "step": 3,
-      "kind": "pipeline",
-      "name": "Clinton Township water mains",
-      "what_happens_here": "The township operates a system of water mains carrying purchased water to each home's service line.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://www.clintontownship.com/Archive.aspx?ADID=163"
-      ]
-    },
-    {
-      "step": 4,
-      "kind": "service_area",
-      "name": "Clinton Township taps",
-      "what_happens_here": "Blended purchased water from GLWA and Mount Clemens is distributed to township homes and businesses.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://www.clintontownship.com/Archive.aspx?ADID=163"
-      ]
-    }
-  ],
-  "backup_sources": [],
-  "treatment_local": {
-    "steps": [
-      "Distribution of purchased finished water through local mains"
-    ],
-    "filtered": "n/a",
-    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
-    "sources": [
-      "https://www.clintontownship.com/Archive.aspx?ADID=163",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480"
-    ]
+ "pwsid": "MI0001480",
+ "system_name": "Clinton Township",
+ "state": "MI",
+ "city_or_area": "Clinton Township, Michigan",
+ "population_served": 100513,
+ "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
+ "epa_source_type": "Surface water",
+ "utility_website": "https://www.clintontownship.com/",
+ "special": "",
+ "buys_water_from": [
+  {
+   "pwsid": "MI0002838",
+   "name": "Great Lakes Water Authority",
+   "share_type": "blend",
+   "share_percent": null,
+   "notes": "Clinton Township receives its water supply from GLWA and the City of Mount Clemens, so GLWA is a blend seller, not the only one. GLWA results in its report combine the Northeast and Lake Huron plants; Mount Clemens water comes from Lake St. Clair. No published share split was found, so share_percent is null for both sellers. Share percent not published in the sources used, so share_percent is null.",
+   "sources": [
+    "https://www.clintontownship.com/Archive.aspx?ADID=163",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+   ]
   },
-  "fluoride_local": {
-    "added": "no",
-    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
-    "sources": [
-      "https://www.clintontownship.com/Archive.aspx?ADID=163",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
-    "sources": [
-      "https://www.clintontownship.com/Archive.aspx?ADID=163"
-    ]
-  },
-  "local_knowledge": "Two sellers, two lakes and a river: GLWA water blended with Mount Clemens Lake St. Clair water, and only the GLWA side is fluoridated.",
-  "open_questions": [
-    "Pin public named places from GNIS or published coordinates; seller intakes stay unpinned unless GLWA publishes them.",
-    "Confirm any local booster chlorination, storage or emergency interconnection not described in the report used.",
-    "Backup or emergency source beyond seller plant redundancy was not found in the sources used; checker to confirm.",
-    "Find a published GLWA versus Mount Clemens share split or service-area map; until then both sellers stay blend with null percent, and at-the-tap fluoride is partly because GLWA fluoridates and Mount Clemens does not."
-  ],
-  "review": {
-    "built_by": "Muse builder MI",
-    "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
-    "claude_check": "",
-    "claude_checked_on": "",
-    "status": "built"
+  {
+   "pwsid": "MI0004510",
+   "name": "City of Mount Clemens",
+   "share_type": "blend",
+   "share_percent": null,
+   "notes": "Second seller: Mount Clemens Lake St. Clair water blends with GLWA supply in Clinton Township. No published share split was found, so share_percent is null.",
+   "sources": [
+    "https://www.clintontownship.com/Archive.aspx?ADID=163",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0004510"
+   ]
   }
+ ],
+ "chain": [
+  {
+   "step": 1,
+   "kind": "pipeline",
+   "name": "GLWA and Mount Clemens supply to Clinton Township",
+   "what_happens_here": "Township supply arrives from two sellers: GLWA Northeast and Lake Huron plant water, and Mount Clemens Lake St. Clair water.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://www.clintontownship.com/Archive.aspx?ADID=163"
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "storage",
+   "name": "18 Mile Road ground tank and ground storage pump station",
+   "what_happens_here": "EPA SDWIS lists a township ground storage pump station and the 18 Mile Road ground tank in the distribution system.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480"
+   ]
+  },
+  {
+   "step": 3,
+   "kind": "pipeline",
+   "name": "Clinton Township water mains",
+   "what_happens_here": "The township operates a system of water mains carrying purchased water to each home's service line.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://www.clintontownship.com/Archive.aspx?ADID=163"
+   ]
+  },
+  {
+   "step": 4,
+   "kind": "service_area",
+   "name": "Clinton Township taps",
+   "what_happens_here": "Blended purchased water from GLWA and Mount Clemens is distributed to township homes and businesses.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://www.clintontownship.com/Archive.aspx?ADID=163"
+   ]
+  }
+ ],
+ "backup_sources": [],
+ "treatment_local": {
+  "steps": [
+   "Distribution of purchased finished water through local mains"
+  ],
+  "filtered": "n/a",
+  "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+  "sources": [
+   "https://www.clintontownship.com/Archive.aspx?ADID=163",
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480"
+  ]
+ },
+ "fluoride_local": {
+  "added": "no",
+  "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+  "sources": [
+   "https://www.clintontownship.com/Archive.aspx?ADID=163",
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001480",
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+  ]
+ },
+ "recycled_water_local": {
+  "potable_reuse": "none",
+  "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+  "sources": [
+   "https://www.clintontownship.com/Archive.aspx?ADID=163"
+  ]
+ },
+ "local_knowledge": "Two sellers, two lakes and a river: GLWA water blended with Mount Clemens Lake St. Clair water, and only the GLWA side is fluoridated.",
+ "open_questions": [
+  "Checker 2026-12-30: pins left null, no GNIS/published coordinates added in this pass; null pins do not block final per Claude notes, intakes/wells stay unpinned.",
+  "No local booster chlorination, emergency interconnection or backup beyond seller redundancy was described in report/EPA sources checked, except storage named in chain where EPA lists it; honest unknown, not a check blocker.",
+  "No published GLWA versus Mount Clemens share split or service-area map found in 2025 report; both blend percent null stands, honest unknown, not a validator final blocker by itself."
+ ],
+ "review": {
+  "built_by": "Muse builder MI",
+  "built_on": "2026-12-29",
+  "checked_by": "Muse checker MI 2",
+  "checked_on": "2026-12-30",
+  "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 blend, MI0004510 blend, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Clinton receives GLWA plus Mount Clemens blend, no published share split found, both percent null; at-tap fluoride partly because GLWA fluoridates and Mount Clemens does not, local added no. CCR year 2025 report, 2024 tables. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
+  "claude_check": "",
+  "claude_checked_on": "",
+  "status": "checked"
+ }
 }

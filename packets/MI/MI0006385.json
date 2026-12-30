@@ -1,108 +1,107 @@
 {
-  "pwsid": "MI0006385",
-  "system_name": "City of Sterling Heights",
-  "state": "MI",
-  "city_or_area": "Sterling Heights, Michigan",
-  "population_served": 127000,
-  "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
-  "epa_source_type": "Surface water",
-  "utility_website": "https://www.sterlingheights.gov/",
-  "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "MI0002838",
-      "name": "Great Lakes Water Authority",
-      "share_type": "all",
-      "share_percent": null,
-      "notes": "Sterling Heights purchases all of its drinking water from GLWA; its report describes source water from the lower Lake Huron watershed and GLWA treatment, and the city operates the distribution mains. Share percent not published in the sources used, so share_percent is null.",
-      "sources": [
-        "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006385",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-      ]
-    }
-  ],
-  "chain": [
-    {
-      "step": 1,
-      "kind": "pipeline",
-      "name": "GLWA Lake Huron supply to Sterling Heights",
-      "what_happens_here": "Source water comes from the lower Lake Huron watershed through GLWA treatment and transmission to the city.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022"
-      ]
-    },
-    {
-      "step": 2,
-      "kind": "pipeline",
-      "name": "Sterling Heights water mains",
-      "what_happens_here": "The city operates the system of water mains carrying purchased water to customers.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022"
-      ]
-    },
-    {
-      "step": 3,
-      "kind": "service_area",
-      "name": "Sterling Heights taps",
-      "what_happens_here": "Purchased finished Lake Huron water is distributed to Sterling Heights homes and businesses.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-      "sources": [
-        "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022"
-      ]
-    }
-  ],
-  "backup_sources": [],
-  "treatment_local": {
-    "steps": [
-      "Distribution of purchased finished water through local mains"
-    ],
-    "filtered": "n/a",
-    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
-    "sources": [
-      "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006385"
-    ]
-  },
-  "fluoride_local": {
-    "added": "no",
-    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
-    "sources": [
-      "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006385",
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
-    "sources": [
-      "https://www.sterlingheights.gov/DocumentCenter/View/16013/Water-Report-2022"
-    ]
-  },
-  "local_knowledge": "Unlike the Detroit River suburbs, Sterling Heights drinks lower Lake Huron water through GLWA.",
-  "open_questions": [
-    "Pin public named places from GNIS or published coordinates; seller intakes stay unpinned unless GLWA publishes them.",
-    "Confirm any local booster chlorination, storage or emergency interconnection not described in the report used.",
-    "Backup or emergency source beyond seller plant redundancy was not found in the sources used; checker to confirm.",
-    "Replace the 2022 report source with the city's latest water quality report and confirm whether Northeast plant water also reaches the city."
-  ],
-  "review": {
-    "built_by": "Muse builder MI",
-    "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
-    "claude_check": "",
-    "claude_checked_on": "",
-    "status": "built"
+ "pwsid": "MI0006385",
+ "system_name": "City of Sterling Heights",
+ "state": "MI",
+ "city_or_area": "Sterling Heights, Michigan",
+ "population_served": 127000,
+ "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
+ "epa_source_type": "Surface water",
+ "utility_website": "https://www.sterlingheights.gov/",
+ "special": "",
+ "buys_water_from": [
+  {
+   "pwsid": "MI0002838",
+   "name": "Great Lakes Water Authority",
+   "share_type": "all",
+   "share_percent": null,
+   "notes": "Sterling Heights purchases all of its drinking water from GLWA; its report describes source water from the lower Lake Huron watershed and GLWA treatment, and the city operates the distribution mains. Share percent not published in the sources used, so share_percent is null.",
+   "sources": [
+    "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006385",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+   ]
   }
+ ],
+ "chain": [
+  {
+   "step": 1,
+   "kind": "pipeline",
+   "name": "GLWA Lake Huron supply to Sterling Heights",
+   "what_happens_here": "Source water comes from the lower Lake Huron watershed through GLWA treatment and transmission to the city.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025"
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "pipeline",
+   "name": "Sterling Heights water mains",
+   "what_happens_here": "The city operates the system of water mains carrying purchased water to customers.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025"
+   ]
+  },
+  {
+   "step": 3,
+   "kind": "service_area",
+   "name": "Sterling Heights taps",
+   "what_happens_here": "Purchased finished Lake Huron water is distributed to Sterling Heights homes and businesses.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+   "sources": [
+    "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025"
+   ]
+  }
+ ],
+ "backup_sources": [],
+ "treatment_local": {
+  "steps": [
+   "Distribution of purchased finished water through local mains"
+  ],
+  "filtered": "n/a",
+  "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+  "sources": [
+   "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025",
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006385"
+  ]
+ },
+ "fluoride_local": {
+  "added": "no",
+  "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+  "sources": [
+   "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025",
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006385",
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+  ]
+ },
+ "recycled_water_local": {
+  "potable_reuse": "none",
+  "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+  "sources": [
+   "https://www.sterlingheights.gov/DocumentCenter/View/18839/Water-Quality-Report-2025"
+  ]
+ },
+ "local_knowledge": "Unlike the Detroit River suburbs, Sterling Heights drinks lower Lake Huron water through GLWA.",
+ "open_questions": [
+  "Checker 2026-12-30: pins left null, no GNIS/published coordinates added in this pass; null pins do not block final per Claude notes, intakes/wells stay unpinned.",
+  "No local booster chlorination, emergency interconnection or backup beyond seller redundancy was described in report/EPA sources checked, except storage named in chain where EPA lists it; honest unknown, not a check blocker.",
+  "Whether GLWA Northeast plant water also reaches Sterling Heights remains unconfirmed; chain claims only lower Lake Huron watershed supply from city reports. Honest unknown, not a check blocker."
+ ],
+ "review": {
+  "built_by": "Muse builder MI",
+  "built_on": "2026-12-29",
+  "checked_by": "Muse checker MI 2",
+  "checked_on": "2026-12-30",
+  "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Sterling Heights GLWA all, lower Lake Huron watershed source; replaced 2022 report source with city 2025 report (fluoride 0.58 sampled 2025-02-11), 2022 report also opened and says fluoride is added by GLWA. Northeast plant water reaching city remains unconfirmed and is not claimed in chain. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
+  "claude_check": "",
+  "claude_checked_on": "",
+  "status": "checked"
+ }
 }
