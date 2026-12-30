@@ -1,0 +1,160 @@
+{
+  "pwsid": "HI0000400",
+  "system_name": "LIHUE-KAPAA (Kauai Department of Water)",
+  "state": "HI",
+  "city_or_area": "Lihue, Hanamaulu, Puhi, Wailua, Kapaa, Kauai",
+  "population_served": 34854,
+  "population_note": "EPA/master list population 34854 kept as is. EPA type Surface water; Kauai CCR says mostly groundwater plus Grove Farm surface plant for parts of Lihue/Kapaa.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.kauaiwater.org/water-quality/",
+  "special": "EPA lists Surface water; utility says mostly groundwater with surface blend. Grove Farm privately owns Waiahi plant supplying DOW.",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Mount Waiamea / Kauai mountain watersheds and Wailua River headwaters",
+      "what_happens_here": "Rain filters through ground into aquifers; Grove Farm plant receives water from upper reaches of Wailua River / Kapaia Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
+        "https://www.grovefarm.com/initiatives/sustainable-water"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Kauai aquifers tapped by wells and tunnels",
+      "what_happens_here": "Groundwater quality very good, no treatment except disinfection free chlorine. Tunnels tap mountain formations.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Puhi, Kilohana, Kalepa, Hanamaulu, Kapaa Homesteads, Nonou, Wailua Homesteads wells; Garlinghouse, Makaleha, Moalepe tunnels",
+      "what_happens_here": "Named sources across Puhi, Lihue-Hanamaulu and Wailua-Kapaa areas in CCR.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Kapaia Reservoir",
+      "what_happens_here": "Grove Farm raw water from Kapaia Reservoir, collected via ditch/reservoir system, to Waiahi plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.grovefarm.com/initiatives/sustainable-water"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Grove Farm Waiahi Surface Water Treatment Plant: ultrafiltration + chlorine",
+      "what_happens_here": "Ultrafiltration membrane removes silt/pathogens/bacteria, disinfected, delivered to Puhi, Lihue, Hanamaulu, Wailua, Kapaa. Plant owned by Grove Farm, operated under DOW agreement; DOW pays production expenses. No separate PWSID found, so treated as chain source not buys_water_from.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
+        "https://www.grovefarm.com/initiatives/sustainable-water"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "DOW tanks (Puhi and others)",
+      "what_happens_here": "All water chlorinated and pumped to distribution or stored in tanks.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Lihue-Kapaa taps",
+      "what_happens_here": "Kauai DOW system; source is groundwater wells plus surface plant across nine island systems, this is Lihue-Kapaa.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/water-quality/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wells/tunnels",
+      "when_used": "Most of supply; surface plant serves parts of Lihue and Kapaa and can carry more when wells are down, share not published in CCR excerpt.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Groundwater: free chlorine disinfection only",
+      "Surface: ultrafiltration at Waiahi SWTP",
+      "Chlorine disinfection before distribution, 0.1 to 0.5 ppm range per DOW FAQ"
+    ],
+    "filtered": "yes",
+    "notes": "Filtered yes for surface portion; groundwater portion unfiltered except disinfection.",
+    "sources": [
+      "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
+      "https://www.kauaiwater.org/water-quality/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Kauai DOW FAQ: Do you add fluoride? No.",
+    "sources": [
+      "https://www.kauaiwater.org/water-quality/",
+      "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB727_.HTM"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown: no potable reuse found in Kauai DOW CCR/FAQ checked; non-potable irrigation from Grove Farm systems is separate.",
+    "sources": [
+      "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
+      "https://www.grovefarm.com/initiatives/sustainable-water"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Kauai only surface treatment plant is privately built by Grove Farm on old sugar ditch/reservoir infrastructure, a public-private arrangement locals debate as selling water.",
+  "open_questions": [
+    "Waiahi SWTP share percent of Lihue-Kapaa supply and whether Grove Farm has its own PWSID for buys_water_from. Tried CCR, Grove Farm, DOW pages; production about 2.4 mgd average per Grove Farm, total system demand not given.",
+    "Tank list beyond Puhi, coordinates: not in sources checked."
+  ],
+  "review": {
+    "built_by": "Muse builder HI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

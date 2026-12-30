@@ -1,0 +1,144 @@
+{
+  "pwsid": "HI0000212",
+  "system_name": "WAILUKU (County of Maui Department of Water Supply)",
+  "state": "HI",
+  "city_or_area": "Central/South Maui: Kahului, Kihei, Maalaea, Makena, Paia, Wailea, Waihee, Waiehu, Wailuku",
+  "population_served": 74511,
+  "population_note": "EPA/master list population 74511 kept as is. Note EPA type says Surface water but Maui 2025 report says 92% groundwater, 8% surface in 2025.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.mauicounty.gov/247/Water-Quality-Report",
+  "special": "EPA lists Surface water; utility 2025 mix is mostly groundwater (92%).",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "West Maui Mountains / Iao watershed",
+      "what_happens_here": "Central Maui groundwater is from Iao Aquifer under West Maui Mountains, naturally filtered by lava rock; small filtered surface amount added at Iao plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.mauicounty.gov/FAQ/Topic?mobile=ON&topic=64"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Iao, Waihee and Kahului aquifers",
+      "what_happens_here": "12 pumping wells and 1 tunnel in Iao aquifer, 5 wells in Waihee aquifer, 3 wells in Kahului aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.mauicounty.gov/DocumentCenter/View/162602"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Iao Stream via Iao-Waikapu Ditch",
+      "what_happens_here": "Surface portion enters Iao Treatment Plant from Iao-Waikapu Ditch intake.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.mauicounty.gov/DocumentCenter/View/162602"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Iao Treatment Plant",
+      "what_happens_here": "Membrane filters remove particles larger than 0.04 micron, then chlorine disinfection and clearwell contact time. Wells are chlorinated before control tanks.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.mauicounty.gov/DocumentCenter/View/162602"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Control tanks and clearwell",
+      "what_happens_here": "Well water chlorinated prior to respective control tanks; surface water to clearwell before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.mauicounty.gov/DocumentCenter/View/162602"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Central/South Maui taps",
+      "what_happens_here": "Serves Kahului, Kihei, Maalaea, Makena, Paia, Wailea, Waihee, Waiehu and Wailuku per report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.mauicounty.gov/DocumentCenter/View/162602",
+        "https://www.mauicounty.gov/247/Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wells (Iao/Waihee/Kahului)",
+      "when_used": "Main supply, 92% in 2025; surface Iao plant is 8%. Wells carry system when ditch flow is low.",
+      "sources": [
+        "https://www.mauicounty.gov/DocumentCenter/View/162602"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Well chlorination before control tanks",
+      "Iao plant: membrane microfiltration 0.04 micron",
+      "Chlorine disinfection (hypochlorite)",
+      "Clearwell contact time"
+    ],
+    "filtered": "yes",
+    "notes": "Surface portion is membrane filtered; groundwater portion is chlorinated only per report. Filtered yes because part of glass is filtered surface water.",
+    "sources": [
+      "https://www.mauicounty.gov/DocumentCenter/View/162602"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Maui DWS water is not fluoridated and never has been; fluoride present is natural from erosion of natural deposits.",
+    "sources": [
+      "https://www.mauicounty.gov/DocumentCenter/View/162602"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Maui R-1 recycled wastewater is not for human consumption; used for irrigation at parks, golf courses, hotels and condos. No potable reuse into drinking supply in sources checked.",
+    "sources": [
+      "https://mauinow.com/2024/09/25/council-resolution-urges-prioritized-recycled-wastewater-use-for-new-housing/"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Central Maui depends on Iao Aquifer; Kihei/Wailea growth at the dry south end is fed from Wailuku side sources, with R-1 recycled water offsetting irrigation demand in Kihei.",
+  "open_questions": [
+    "2025 mix 92/8 may shift yearly; checker update with newest CCR when checking.",
+    "Named well list beyond aquifer counts, tank names, coordinates: not in report excerpts checked."
+  ],
+  "review": {
+    "built_by": "Muse builder HI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
