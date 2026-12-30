@@ -17,7 +17,7 @@
       "notes": "Lake Chesdin water treated by the Appomattox River Water Authority; county allocation 66.54 mgd, received an average of 23.2 mgd in 2025, the largest of its three supplies. Percent not published, recorded null.",
       "sources": [
         "https://www.chesterfield.gov/DocumentCenter/View/909",
-        "https://arwava.org/wp-content/uploads/2026/02/2025-ARWA-CCR-FINAL.pdf"
+        "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
       ]
     },
     {
@@ -65,7 +65,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://arwava.org/water-treatment/"
+        "https://www.chesterfield.gov/DocumentCenter/View/909",
+        "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
       ]
     },
     {
@@ -77,7 +78,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://arwava.org/water-treatment/"
+        "https://www.chesterfield.gov/DocumentCenter/View/909",
+        "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
       ]
     },
     {
@@ -139,10 +141,10 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Chesterfield is among the Richmond area utilities that add fluoride; its sellers also fluoridate, Appomattox River Water Authority adding fluoride for tooth decay protection after filtration.",
+    "notes": "Checker correction 2026-12-30: secondary source replaced. Chesterfield 2025 report fluoride table by source: Appomattox River Water Authority 0.93 ppm, Addison Evans 0.94 ppm, Richmond 3.86 ppm in the April 2025 pump incident period, with typical source including water additive promoting strong teeth. Addison Evans is the county own Swift Creek plant, so local added fluoride is yes; both sellers also fluoridate.",
     "sources": [
-      "https://rivercitywaterpros.com/your-local-water/",
-      "https://arwava.org/water-treatment/"
+      "https://www.chesterfield.gov/DocumentCenter/View/909",
+      "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
     ]
   },
   "recycled_water_local": {
@@ -154,17 +156,17 @@
   },
   "local_knowledge": "Chesterfield drinks from three directions at once: its own Swift Creek reservoir, Lake Chesdin to the south, and Richmond's James River plant to the north.",
   "open_questions": [
-    "Seller VA4041035 has no packet yet, a final blocker. Fluoride local yes rests on a secondary comparison plus seller practice; checker should confirm in the county report table.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packet VA4041035 (Appomattox River Water Authority) blocks final. Same state seller, but missing sellers need a builder session per Claude QC notes, not the checker building then checking its own packet.",
+    "Coordinates still need sourced pins for Swift Creek Reservoir, Lake Chesdin and named plants; null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder VA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checker: opened every builder link. Both Appomattox River Water Authority links returned firewall Unauthorized Access and were replaced with Chesterfield 2025 report (DocumentCenter 909, PWSID VA4041845) and Dinwiddie County Water Authority 2025 CCR describing ARWA Lake Chesdin treatment: coagulation, flocculation, settling, sand and anthracite filtration, chlorine, lime, chloramines and fluoride. River City Water Pros secondary removed. Three sources confirmed: Swift Creek Addison Evans 12 mgd capacity, 8.4 mgd average 2025; ARWA allocation 66.54 mgd, received 23.2 mgd average; Richmond contract ensures 32 mgd, received 8.8 mgd average; 40.4 mgd delivered average. Sellers blend, percent null, no percent calculated from mgd. Fluoride local yes confirmed in county table. Filtered yes for own Swift Creek leg, majority purchased treated, noted. Reuse none. Coordinates left null; null pins do not block final. Final blockers: missing seller packet VA4041035 Appomattox River Water Authority, sellers not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

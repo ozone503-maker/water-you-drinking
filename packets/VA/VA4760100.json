@@ -2,9 +2,9 @@
   "pwsid": "VA4760100",
   "system_name": "City of Richmond",
   "state": "VA",
-  "city_or_area": "Richmond and wholesale Henrico, Chesterfield, Hanover",
+  "city_or_area": "Richmond, plus wholesale Henrico, Chesterfield and Hanover counties",
   "population_served": 233655,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained. Richmond 2025 Consumer Confidence Report: plant capacity 132 mgd, treated an average of 64.2 mgd in 2025 and distributed to about 75,000 connections, with wholesale supply to parts of Henrico, Chesterfield, Hanover, Goochland and Powhatan.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.rva.gov",
   "special": "",
@@ -19,43 +19,45 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+        "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "intake",
       "name": "Richmond Water Treatment Plant intake",
-      "what_happens_here": "Plant built on the banks of the James River in 1924, enlarged repeatedly, capacity up to 132 mgd.",
+      "what_happens_here": "Plant built on the banks of the James River in 1924, enlarged repeatedly, capacity up to 132 mgd. Intake and feeder channel locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+        "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf",
+        "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Richmond Water Treatment Plant",
-      "what_happens_here": "Settling basins remove large and medium particles, filtration removes small to minute particles, chemicals buffer water and provide dental protection, chloramine disinfection.",
+      "what_happens_here": "Potassium permanganate oxidation, coagulation, flocculation and sedimentation basins, filtration, then final chemicals for buffering, corrosion control, fluoride and chloramine disinfection.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+        "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf",
+        "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "City distribution and wholesale connections",
-      "what_happens_here": "About 64.4 mgd treated on average in 2024 for city connections plus wholesale supply to Henrico, Chesterfield and Hanover, and indirectly Goochland, Powhatan and Ashland.",
+      "what_happens_here": "About 64.2 mgd treated on average in 2025 for city connections plus wholesale supply to Henrico, Chesterfield and Hanover, and indirectly Goochland, Powhatan and Ashland.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf",
+        "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf",
         "https://rva.gov/mayors-office/water-richmond-response-resilience"
       ]
     },
@@ -68,60 +70,64 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://rva.gov/mayors-office/water-richmond-response-resilience"
+        "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Regional wholesale interconnections",
-      "when_used": "Richmond supplies Henrico, Chesterfield and Hanover by wholesale contract, and those counties' own plants and sources provide regional backup when Richmond's plant is down, as the January 2025 outage showed.",
+      "name": "Alternate James River and Kanawha Canal intakes; regional interconnections",
+      "when_used": "Alternate intakes can be used at low river flow. Richmond has no second river or reservoir source; when its plant is down, neighboring counties own plants and sources are the regional backup, as the January 2025 outage showed. That is wholesale dependence, not a Richmond backup source.",
       "sources": [
-        "https://rva.gov/mayors-office/water-richmond-response-resilience"
+        "https://rva.gov/mayors-office/water-richmond-response-resilience",
+        "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Settling basins",
+      "Potassium permanganate oxidation",
+      "Coagulation and flocculation",
+      "Sedimentation basins",
       "Filtration",
       "Chemical buffering and corrosion control",
       "Fluoride addition",
       "Chloramine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Conventional surface water treatment on the James River at a plant dating to 1924, capacity 132 mgd.",
+    "notes": "Conventional surface water treatment on the James River at a plant dating to 1924, capacity 132 mgd. Treatment steps sourced to the city auditor wholesale contracts report process description and the 2025 Consumer Confidence Report.",
     "sources": [
-      "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+      "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf",
+      "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride added for dental health, target 0.7 mg/L; an April 2025 fluoride pump incident briefly raised levels and was flushed back below thresholds.",
+    "notes": "Fluoride added for dental health, target 0.7 mg/L. Feed had been offline for repairs after the January 6, 2025 incident; a new pump installed April 23, 2025 briefly raised plant fluoride to 2.67 mg/L for about five hours, then levels returned to 0.4 to 0.7 mg/L at the plant by April 28.",
     "sources": [
-      "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf",
+      "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf",
       "https://rva.gov/press-releases-and-announcements-public-utilities/news/installation-new-pump-led-increased"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in the James River supply found in sources read.",
+    "notes": "No deliberate potable reuse project in the James River supply found in sources read. Upstream wastewater discharge is not counted as deliberate reuse for this supply.",
     "sources": [
-      "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+      "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
     ]
   },
   "local_knowledge": "One 1924 plant on the James River carries the whole region: Richmond plus wholesale water for Henrico, Chesterfield and Hanover, which is why its January 2025 outage emptied taps in four localities.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Coordinates still need sourced pins for public named places; intake left unpinned, null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder VA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checker: opened every builder link plus Richmond 2025 Consumer Confidence Report and the city auditor wholesale contracts report for the treatment process the CCR graphic does not extract. Updated 2024 figures to 2025 report (64.2 mgd average, about 75,000 connections). Fluoride yes confirmed with the April 2025 pump incident and prior offline feed dated in packet. Backup reframed honestly: alternate intakes and regional interconnections, no second source. Filtered yes, reuse none. Coordinates left null, intake not pinned; null pins do not block final. Final blockers: none for this packet itself.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

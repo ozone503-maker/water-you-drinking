@@ -14,10 +14,9 @@
       "name": "City of Richmond",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Henrico customers receive water from both the county plant and Richmond's plant, both drawing the James River; recent reporting put purchased Richmond water at an average of about 11 mgd against about 28 mgd from Henrico's own facility. Percent not published, recorded null.",
+      "notes": "Henrico customers receive water from both the county plant and Richmond plant, both drawing the James River. Henrico 2025 report, fiscal 2025: over 25 mgd from the county facility and 13 mgd from Richmond. Percent not published, recorded null; mgd averages are not converted to a share percent.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
-        "https://missionrealty.com/richmond-henrico-chesterfield-tap-water-source-water-quality-report-compared/"
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
       ]
     }
   ],
@@ -26,41 +25,52 @@
       "step": 1,
       "kind": "river",
       "name": "James River",
-      "what_happens_here": "Surface water source for both Henrico's and Richmond's treatment facilities.",
+      "what_happens_here": "Surface water source for both Henrico and Richmond treatment facilities.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
       ]
     },
     {
       "step": 2,
-      "kind": "treatment_plant",
-      "name": "Henrico County Water Treatment Facility",
-      "what_happens_here": "County plant operating since April 2004, capacity up to 80 mgd, with ozonation and granular activated carbon filtration.",
+      "kind": "reservoir",
+      "name": "Cobbs Creek Reservoir (Virgil R. Hazelett Reservoir)",
+      "what_happens_here": "14.8 billion gallon Henrico impoundment in Cumberland County. Filled from the James River in wetter months and releases water back to the James River in drier months and drought; the river is the conveyance to Henrico and Richmond intakes, there is no pipeline to the Henrico plant. Construction substantially complete November 2024, filling from May 2024, expected fully operational 2025.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+        "https://henrico.gov/projects/cobbs-creek-reservoir/"
       ]
     },
     {
       "step": 3,
-      "kind": "pipeline",
-      "name": "City of Richmond finished water connections",
-      "what_happens_here": "Purchased Richmond James River water blends with county production; Henrico is Richmond's largest wholesale customer under a long term agreement.",
+      "kind": "treatment_plant",
+      "name": "Henrico County Water Treatment Facility",
+      "what_happens_here": "County plant operating since April 2004, capacity up to 80 mgd. Coagulant, rapid mix, flocculation, sedimentation, intermediate ozonation, deep bed granular activated carbon filtration, chloramines and fluoride added to filtered water, corrosion inhibitor.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
-        "https://rva.gov/mayors-office/water-richmond-response-resilience"
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
       ]
     },
     {
       "step": 4,
+      "kind": "pipeline",
+      "name": "City of Richmond finished water connections",
+      "what_happens_here": "Purchased Richmond James River water blends with county production. Fiscal 2025 averages: over 25 mgd county facility, 13 mgd Richmond.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "storage",
       "name": "County distribution and storage",
       "what_happens_here": "Finished water pumped into distribution across Henrico County.",
@@ -68,11 +78,11 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
       ]
     },
     {
-      "step": 5,
+      "step": 6,
       "kind": "service_area",
       "name": "Henrico County taps",
       "what_happens_here": "County homes and businesses around Richmond.",
@@ -80,61 +90,64 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Dual James River plants",
-      "when_used": "Henrico's own 80 mgd facility and purchased Richmond water back each other up; the county built its plant to end sole reliance on Richmond while keeping the wholesale contract.",
+      "name": "Cobbs Creek Reservoir drought augmentation and dual James River plants",
+      "when_used": "Cobbs Creek releases stored James River water back to the river in drier months and drought or near drought, supporting Henrico withdrawal. Henrico own 80 mgd facility and purchased Richmond water also back each other up.",
       "sources": [
-        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
-        "https://rva.gov/mayors-office/water-richmond-response-resilience"
+        "https://henrico.gov/projects/cobbs-creek-reservoir/",
+        "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation and clarification",
-      "Ozonation",
-      "Granular activated carbon filtration",
+      "Coagulant and rapid mix",
+      "Flocculation",
+      "Sedimentation",
+      "Intermediate ozonation primary disinfection",
+      "Deep bed granular activated carbon filtration",
       "Chloramine secondary disinfection",
-      "Fluoride addition",
+      "Fluoride addition to filtered water",
       "Corrosion inhibitor"
     ],
     "filtered": "yes",
-    "notes": "Henrico filters its own James River water; Richmond share arrives treated.",
+    "notes": "Henrico filters its own James River water; Richmond share arrives treated. Steps per Henrico 2025 report.",
     "sources": [
-      "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Chloramines and fluoride are added to the filtered water, fluoride to promote strong teeth.",
+    "notes": "Chloramines and fluoride are added to the filtered water. Henrico 2025 report fluoride table: Henrico 0.80 ppm, Richmond 0.20 ppm. The 2024 report table showed Henrico fluoride non detect while its text said fluoride added; 2025 text plus table resolves yes.",
     "sources": [
-      "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in the James River supply found in sources read.",
+    "notes": "No deliberate potable reuse project in the James River supply found in sources read. Cobbs Creek is stored river water, not reclaimed wastewater.",
     "sources": [
-      "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf",
+      "https://henrico.gov/projects/cobbs-creek-reservoir/"
     ]
   },
   "local_knowledge": "Henrico and Richmond drink the same river through two different plants, and Henrico still buys a big slice from the city it built its own plant to depend on less.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Coordinates still need sourced pins for Cobbs Creek Reservoir and the county plant; null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder VA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checker: opened every builder link plus Henrico 2025 report and Cobbs Creek Reservoir project page. Replaced 2019 CCR and Mission Realty secondary with Henrico 2025 report (fiscal 2025). Seller Richmond blend kept, percent null; builder mgd figures updated to over 25 mgd county and 13 mgd Richmond, not converted to percent. Major omission fixed: Cobbs Creek Reservoir added as drought augmentation step and backup source, with river conveyance stated plainly. Fluoride yes and filtered yes confirmed; 2024 non detect table anomaly noted and resolved by 2025 report. Reuse none. Coordinates left null; null pins do not block final. Final blockers: seller VA4760100 not final yet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

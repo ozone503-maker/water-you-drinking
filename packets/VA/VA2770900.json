@@ -2,138 +2,168 @@
   "pwsid": "VA2770900",
   "system_name": "Western Virginia Water Authority",
   "state": "VA",
-  "city_or_area": "Roanoke, Roanoke County, Franklin County, Botetourt County, Vinton and Boones Mill",
+  "city_or_area": "Roanoke, Roanoke County and Vinton (Roanoke area system VA2770900)",
   "population_served": 182700,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained for VA2770900, the Roanoke area system. The Authority also operates separate Franklin County, Botetourt County and other community systems with their own PWSIDs, for example Smith Mountain Lake Westlake PWSID 5067244 in the 2025 report; those are not this packet.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.westernvawater.org",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "VA2775300",
+      "name": "City of Salem",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Checker correction 2026-12-30: Authority contracts with the City of Salem to purchase water for Robin Hood Park and other areas around West Main Street and Riverside Drive in Roanoke County, per 2025 report Roanoke area section. Salem source is Roanoke River and three groundwater wells, filtered, chlorinated and fluoridated. Small pocket, no published share percent. Seller packet does not exist yet.",
+      "sources": [
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
       "kind": "reservoir",
       "name": "Carvins Cove Reservoir",
-      "what_happens_here": "630 acre reservoir in an 11,200 acre natural reserve in Botetourt County, also fed by tunnels carrying overflow from Tinker and Catawba Creeks; 6.42 billion gallons at full pond.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "what_happens_here": "630 acre reservoir in a natural reserve in Botetourt County, also fed by tunnels carrying overflow from Tinker and Catawba Creeks; 6.42 billion gallons at full pond. Average production 9.80 mgd in 2025.",
+      "lat": 37.36944,
+      "lon": -79.95778,
+      "coords_from": "Published coordinates for Carvins Cove Reservoir dam station, NSF Public Access Repository dataset record.",
       "sources": [
-        "https://www.westernvawater.org/water/water-sources-and-treatment"
-      ]
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000",
+        "https://www.westernvawater.org/water/water-sources-and-treatment",
+        "https://par.nsf.gov/biblio/10523394-time-series-high-frequency-meteorological-data-carvins-cove-reservoir-virginia-usa"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 2,
       "kind": "river",
       "name": "Roanoke River to Spring Hollow Reservoir",
-      "what_happens_here": "Roanoke River water pumped into the 3.2 billion gallon side stream Spring Hollow storage reservoir.",
+      "what_happens_here": "Roanoke River water pumped into the 3.2 billion gallon side stream Spring Hollow storage reservoir. Average production 4.87 mgd in 2025; standby wells may supplement in an emergency.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000",
         "https://www.westernvawater.org/water/water-sources-and-treatment"
       ]
     },
     {
       "step": 3,
       "kind": "spring",
-      "name": "Crystal Spring",
-      "what_happens_here": "Authority's oldest source, flowing at the base of Mill Mountain in southern Roanoke, plus Muse Spring and supplemental wells; five surface sources in total.",
+      "name": "Crystal Spring and Muse Spring",
+      "what_happens_here": "Crystal Spring flows at the base of Mill Mountain in southern Roanoke, 3.99 mgd in 2025. Muse Spring and Garden City Well No. 3 are treated at the Muse Spring ultrafiltration facility and tie into distribution serving eastern Roanoke southeast of downtown.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.westernvawater.org/water/water-sources-and-treatment"
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
       ]
     },
     {
       "step": 4,
-      "kind": "treatment_plant",
-      "name": "Carvins Cove, Spring Hollow and Crystal Spring treatment facilities",
-      "what_happens_here": "Oxygen and chlorine dioxide oxidation, aeration, flocculation and settling, gravel sand and carbon filtration, chlorine disinfection, fluoride and orthophosphate; Crystal Spring uses ultrafiltration finer than 0.01 micron.",
+      "kind": "well_field",
+      "name": "Vinton and Roanoke area wells",
+      "what_happens_here": "Over 20 wells maintained in the Roanoke area, many inactive backup. Vinton downtown gets a blend of Craig Avenue well, Carvins Cove and Muse Spring; other Vinton customers get groundwater from named wells with chlorination only. Well locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.westernvawater.org/water/water-sources-and-treatment"
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
       ]
     },
     {
       "step": 5,
-      "kind": "storage",
-      "name": "Regional distribution",
-      "what_happens_here": "Treated water across more than 1,300 miles of mains in the Roanoke Valley service area.",
+      "kind": "treatment_plant",
+      "name": "Carvins Cove, Spring Hollow, Crystal Spring and Muse Spring treatment facilities",
+      "what_happens_here": "Carvins Cove: oxygenation, sodium permanganate, aeration, ferric sulfate coagulation, settling, sand and anthracite filtration, chlorine, fluoride, pH and orthophosphate. Spring Hollow: reservoir oxygenation, hypochlorite and permanganate, upflow clarification, filtration, chlorine, fluoridation, orthophosphate, granular activated carbon for PFAS. Crystal and Muse: ultrafiltration finer than 0.01 micron, chlorine and fluoride. Wells: chlorination only.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.westernvawater.org/water/water-sources-and-treatment"
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
       ]
     },
     {
       "step": 6,
-      "kind": "service_area",
-      "name": "Western Virginia Water Authority taps",
-      "what_happens_here": "City of Roanoke and surrounding counties and towns.",
+      "kind": "storage",
+      "name": "Regional distribution",
+      "what_happens_here": "Treated water through Roanoke area distribution, storage tanks and booster stations.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.westernvawater.org/water/water-sources-and-treatment"
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Western Virginia Water Authority Roanoke area taps",
+      "what_happens_here": "City of Roanoke, Roanoke County and Vinton customers in this PWSID. Franklin and Botetourt community systems are separate PWSIDs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Five surface sources plus springs and wells",
-      "when_used": "Carvins Cove, Spring Hollow, Crystal Spring, Muse Spring and supplemental wells let the Authority shift production between sources as levels and quality dictate.",
+      "name": "Standby and inactive wells; multiple surface and spring sources",
+      "when_used": "Many Roanoke area wells are inactive and can offer additional supply if needed; Spring Hollow standby wells may supplement in an emergency. Production shifts between Carvins Cove, Spring Hollow, Crystal Spring, Muse Spring and wells as levels and quality dictate. Roanoke River pumping to Spring Hollow was suspended August 2022 to July 2023 over HFPO-DA and has resumed after non detect river tests since May 2023.",
       "sources": [
-        "https://www.westernvawater.org/water/water-sources-and-treatment"
+        "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Oxygenation and chlorine dioxide oxidation",
-      "Aeration",
-      "Flocculation and settling",
-      "Gravel, sand and carbon filtration; ultrafiltration at Crystal Spring",
+      "Oxygenation and permanganate oxidation at reservoir plants",
+      "Aeration, coagulation and settling or upflow clarification",
+      "Sand and anthracite filtration; granular activated carbon at Spring Hollow",
+      "Ultrafiltration at Crystal Spring and Muse Spring",
       "Chlorine disinfection",
-      "Fluoride addition",
-      "Orthophosphate corrosion control"
+      "Fluoride addition at surface and spring plants",
+      "Orthophosphate corrosion control at surface and spring plants",
+      "Chlorination only at Vinton and Roanoke area wells"
     ],
-    "filtered": "yes",
-    "notes": "Treatment varies by source, from conventional reservoir treatment to membrane ultrafiltration for Crystal Spring.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: filtered changed from yes to partly. Reservoir and spring water is filtered, but Vinton and Roanoke area well pockets receive chlorination only with no filtration step in the 2025 report.",
     "sources": [
-      "https://www.westernvawater.org/water/water-sources-and-treatment"
+      "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride added at Carvins Cove, Spring Hollow and Crystal Spring facilities to promote strong teeth.",
+    "notes": "Fluoride added at Carvins Cove, Spring Hollow, Crystal Spring and Muse Spring facilities. 2025 report averages: Carvins Cove 0.7 ppm, Crystal Spring 0.6, Spring Hollow 0.72, Muse Spring 0.7. Well pockets are not fluoridated; well fluoride 0.24 to 0.85 ppm in the 2025 report table is naturally occurring, so not every tap gets added fluoride.",
     "sources": [
-      "https://www.westernvawater.org/water/water-sources-and-treatment"
+      "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No deliberate potable reuse project in the reservoir, spring or well supplies found in sources read.",
     "sources": [
+      "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000",
       "https://www.westernvawater.org/water/water-sources-and-treatment"
     ]
   },
-  "local_knowledge": "Roanoke water is mountain water with options: a protected cove reservoir, Roanoke River water banked in Spring Hollow, and a spring at the foot of Mill Mountain filtered through membranes.",
+  "local_knowledge": "Roanoke water is mountain water with options: a protected cove reservoir, Roanoke River water banked in Spring Hollow, springs at Mill Mountain and Muse filtered through membranes, and well pockets in Vinton that only get chlorine.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packet VA2775300 (City of Salem) blocks final. Builder session needed; note Salem also buys from Western Virginia for other areas, so the builder and Claude must handle the two way purchase without a seller loop.",
+    "Coordinates still need sourced pins for Spring Hollow Reservoir and named plants; wells not pinned, null pins do not block final."
   ],
   "review": {
     "built_by": "Muse builder VA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checker: opened builder source page and homepage, plus Authority 2025 water quality report (2025 data) and NSF Carvins Cove dataset record for a published pin. Major scope correction: VA2770900 is the Roanoke area system; Franklin County Smith Mountain Lake, Botetourt well systems and Boones Mill are separate PWSIDs in the same report and were removed from city_or_area and chain. Added Muse Spring, Vinton and Roanoke area wells, and a missing seller the builder missed: City of Salem VA2775300 blend for Robin Hood Park and West Main Street and Riverside Drive areas. Filtered corrected yes to partly because well pockets get chlorination only. Fluoride yes kept for surface and spring plants, with well pocket natural fluoride noted plainly. Reuse none. One published coordinate added for Carvins Cove Reservoir; wells and grouped steps stay null. Final blockers: missing seller packet VA2775300 City of Salem, seller not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
