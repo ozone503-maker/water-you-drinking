@@ -1,0 +1,121 @@
+{
+  "pwsid": "OH5703512",
+  "system_name": "Dayton Public Water System",
+  "state": "OH",
+  "city_or_area": "Dayton, Montgomery County and part of Greene County",
+  "population_served": 141407,
+  "population_note": "EPA/master-list number kept for Dayton retail. City says it treats and pumps drinking water to over 400,000 people in Montgomery County including wholesale customers such as Montgomery County, wider than the EPA retail count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.daytonohio.gov/371/Testing-Treatment-Taste",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Great Miami Buried Valley Aquifer",
+      "what_happens_here": "Sole-source buried sand and gravel aquifer, groundwater influenced by surface water, recharged by rain, surface water and recharge ponds.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF",
+        "https://www.mcohio.org/357/Our-Water-Source"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Miami and Mad River well fields",
+      "what_happens_here": "About 110 production wells pump groundwater to the two treatment plants. No pin: well locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.daytonohio.gov/371/Testing-Treatment-Taste"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Miami and Ottawa water treatment plants",
+      "what_happens_here": "Each plant rated 96 million gallons per day; lime, fluoride and chlorine used, rapid sand filtration is the final step.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.daytonohio.gov/371/Testing-Treatment-Taste"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Treated water storage facilities",
+      "what_happens_here": "Dayton reports 16 treated water storage facilities with 88 million gallons total capacity.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.daytonohio.gov/371/Testing-Treatment-Taste"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Dayton area taps",
+      "what_happens_here": "Retail delivery in Dayton and wholesale delivery to Montgomery County and other customers. One normal direction only in this build: Montgomery County buys from Dayton, not the reverse.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.daytonohio.gov/371/Testing-Treatment-Taste"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening",
+      "Fluoride addition",
+      "Chlorine disinfection",
+      "Rapid sand filtration as final step"
+    ],
+    "filtered": "yes",
+    "notes": "City treatment page sequence; checker to add carbon dioxide pH adjustment if confirmed in current city CCR.",
+    "sources": [
+      "https://www.daytonohio.gov/371/Testing-Treatment-Taste"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "City treatment page lists fluoride among treatment chemicals; Dayton CCR tables report about 0.89 to 0.95 ppm by plant.",
+    "sources": [
+      "https://www.daytonohio.gov/371/Testing-Treatment-Taste",
+      "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources describe aquifer recharge by rain, surface water and manmade recharge ponds, with no potable wastewater reuse program listed. Checker to confirm recharge ponds are not treated wastewater.",
+    "sources": [
+      "https://www.mcohio.org/357/Our-Water-Source",
+      "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF"
+    ]
+  },
+  "local_knowledge": "Dayton drinks from one of the great buried valley aquifers, a trillion-gallon sole source under the Miami and Mad rivers, lime-softened at two big plants.",
+  "open_questions": [
+    "Confirm recharge pond water type for recycled_water_local none finding.",
+    "Backup source beyond two well fields and two plants was not found; checker to confirm emergency interconnections.",
+    "Pin plants from published coordinates; well fields stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

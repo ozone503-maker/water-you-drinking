@@ -1,0 +1,128 @@
+{
+  "pwsid": "OH1302212",
+  "system_name": "Clermont Public Water System",
+  "state": "OH",
+  "city_or_area": "Clermont County, Ohio",
+  "population_served": 133059,
+  "population_note": "EPA/master-list number kept. Batavia Village system was combined into Clermont County system in October 2024 per 2025 CCR, after the master list count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "William H. Harsha Lake",
+      "what_happens_here": "Reservoir on the East Fork Little Miami River supplying the Bob McEwen plant; also a flood-control lake.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf",
+        "https://www.epa.gov/sciencematters/local-partnership-works-improve-watershed-health"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Little Miami River Aquifer and Ohio River Valley Aquifer",
+      "what_happens_here": "Sand and gravel aquifers supplying MGS wells near Miamiville and PUB wells near New Palestine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "MGS and PUB well fields",
+      "what_happens_here": "Wells draw from the two river valley aquifers. No pin: well locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Bob McEwen, MGS and PUB treatment plants",
+      "what_happens_here": "Three plants pump into one common distribution system: McEwen treats Harsha Lake surface water, MGS and PUB treat aquifer well water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Clermont County taps",
+      "what_happens_here": "Common distribution delivery across Clermont County, including former Batavia Village customers since October 2024.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnections with neighboring systems",
+      "when_used": "Emergency only. Secondary summary reports seven emergency interconnections including Greater Cincinnati Water Works, unused in 2024; not listed as a normal seller, so no seller loop and no normal-supply share. Checker to confirm from county CCR or Ohio EPA source and add emergency buys only with PWSIDs.",
+      "sources": [
+        "https://crackedbuckeye.com/water/OH1302212/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Granular activated carbon filtration at Bob McEwen plant",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "GAC filtration at McEwen from county CCR excerpts; MGS and PUB well plant sequences to be itemized by checker from 2025 CCR.",
+    "sources": [
+      "https://wrd.clermontcountyohio.gov/media/2024/10/2023-batavia-ccr.pdf",
+      "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "County CCR fluoride about 1.03 ppm in 2023, listed as water additive which promotes strong teeth.",
+    "sources": [
+      "https://wrd.clermontcountyohio.gov/media/2024/10/2023-batavia-ccr.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Harsha Lake and two river valley aquifers and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+    ]
+  },
+  "local_knowledge": "One county, three unlike sources in one pipe network: a flood-control lake plus Little Miami and Ohio River valley well fields.",
+  "open_questions": [
+    "Itemize MGS and PUB treatment steps from 2025 CCR.",
+    "Confirm emergency interconnections from primary source; keep emergency only, never normal supply.",
+    "Pin Harsha Lake and plants from GNIS or published coordinates; wells stay unpinned.",
+    "Settle recycled_water_local classification for Harsha Lake and aquifer sources."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

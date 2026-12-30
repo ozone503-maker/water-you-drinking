@@ -1,0 +1,134 @@
+{
+  "pwsid": "OH3102612",
+  "system_name": "Cincinnati Public Water System",
+  "state": "OH",
+  "city_or_area": "Cincinnati and Hamilton County area",
+  "population_served": 800000,
+  "population_note": "EPA/master-list number kept. Greater Cincinnati Water Works also sells wholesale to neighboring communities, so regional reach is wider than the EPA count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River",
+      "what_happens_here": "Main source, about 88 percent of supply, treated at the Richard Miller plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf",
+        "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Great Miami Aquifer",
+      "what_happens_here": "Buried sand and gravel aquifer supplying the Charles M. Bolton wellfield, about 12 percent of supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Charles M. Bolton wellfield",
+      "what_happens_here": "Wells in the Great Miami Aquifer in southern Butler County feed the Bolton plant. No pin: well locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Richard Miller and Charles M. Bolton treatment plants",
+      "what_happens_here": "Miller treats Ohio River water with granular activated carbon among its barriers; Bolton treats aquifer groundwater. Water from both plants mixes in an open distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Cincinnati area taps",
+      "what_happens_here": "Mixed Miller and Bolton water delivered through GCWW mains and wholesale to neighboring systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Stored water during Ohio River pollution events",
+      "when_used": "When a spill or pollution slug passes, GCWW can turn off the river intake and use stored water until it passes, per its source protection description in buyer CCRs.",
+      "sources": [
+        "https://www.norwoodohio.gov/DocumentCenter/View/3154"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Presettling and settling",
+      "Coagulation and final settling",
+      "Sand and gravel filtration",
+      "Granular activated carbon at Miller",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Miller sequence from GCWW treatment description reproduced in buyer CCR; GAC is a daily treatment step at Miller. Bolton sequence to be itemized by checker.",
+    "sources": [
+      "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+      "https://www.norwoodohio.gov/DocumentCenter/View/3154"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride added to protect teeth as required by Ohio law; 2025 levels about 0.88 ppm Miller and 0.86 ppm Bolton in buyer CCR tables.",
+    "sources": [
+      "https://readingohio.org/documents/embeds/CCR-2025.pdf",
+      "https://www.tapwaterinfo.com/bfwc.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Ohio River and Great Miami Aquifer sources and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+      "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+    ]
+  },
+  "local_knowledge": "Two unlike sources in one glass: Ohio River water through carbon at Miller, aquifer well water from Bolton, mixed in the mains.",
+  "open_questions": [
+    "Itemize Bolton plant treatment steps from GCWW sources.",
+    "Pin Ohio River intake area, Miller and Bolton plants from published or GNIS coordinates; wells stay unpinned.",
+    "Settle recycled_water_local classification for Ohio River and Great Miami Aquifer sources."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

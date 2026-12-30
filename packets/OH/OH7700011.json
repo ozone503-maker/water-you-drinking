@@ -1,0 +1,134 @@
+{
+  "pwsid": "OH7700011",
+  "system_name": "Akron City PWS",
+  "state": "OH",
+  "city_or_area": "Akron and surrounding Summit County communities",
+  "population_served": 280000,
+  "population_note": "EPA/master-list number kept. City plant page describes pumping to approximately 300,000 customers, close to the EPA count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Upper Cuyahoga River watershed",
+      "what_happens_here": "Surface water from the Upper Cuyahoga River, stored in three impounding reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water Supply Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Wendell R. LaDue and East Branch reservoirs",
+      "what_happens_here": "Upstream reservoirs in Geauga County store and release water to supplement Lake Rockwell.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water Supply Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Rockwell",
+      "what_happens_here": "Impoundment in Portage County north of Kent; Akron water is taken from Lake Rockwell to the nearby treatment plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water Supply Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Lake Rockwell water treatment plant",
+      "what_happens_here": "Screens, sodium permanganate oxidation, alum coagulation, settling basins, rapid sand filters, then final chemicals including fluoride and sodium hypochlorite.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Force mains to Akron",
+      "what_happens_here": "Finished water pumped about 11 miles to Akron through three force mains to equalizing reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water Supply Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Akron area taps",
+      "what_happens_here": "Distribution to Akron homes and businesses and surrounding customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Intake screens",
+      "Sodium permanganate oxidation",
+      "Alum coagulation and settling",
+      "Rapid sand filtration",
+      "Zinc orthophosphate corrosion control",
+      "Fluoride addition",
+      "Sodium hypochlorite disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Sequence from city water plant division page.",
+    "sources": [
+      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "City plant page: fluoride as hydrofluorosilicic acid is added to reduce tooth decay, required under Ohio Rule 3745-82-04.",
+    "sources": [
+      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Upper Cuyahoga reservoirs as the source and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+    ]
+  },
+  "local_knowledge": "Akron drinks from a protected upper Cuyahoga reservoir chain it has owned for a century, treated at Lake Rockwell and pumped 11 miles into town.",
+  "open_questions": [
+    "Replace 2007 CCR source with latest Akron CCR and confirm reservoir and force-main details still current.",
+    "Backup source beyond LaDue and East Branch releases was not found; checker to confirm.",
+    "Pin reservoirs and plant from GNIS or published coordinates.",
+    "Settle recycled_water_local classification for upper Cuyahoga sources."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "pwsid": "OH1801212",
+  "system_name": "Cleveland Public Water System",
+  "state": "OH",
+  "city_or_area": "Cleveland and retail suburbs in Cuyahoga County area",
+  "population_served": 1308955,
+  "population_note": "EPA/master-list number kept. Cleveland Water reports retail service to 70 communities plus wholesale and emergency-backup communities, wider than the EPA retail count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.clevelandwater.com/your-water/water-treatment",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Erie, Central Basin",
+      "what_happens_here": "Sole source. Four intakes pull water from Lake Erie Central Basin, spread over about 15 miles and 3 to 5 miles offshore.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.clevelandwater.com/2024WQR"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Four offshore Lake Erie intakes",
+      "what_happens_here": "Intakes send lake water to the four treatment plants. No pin: intake locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.clevelandwater.com/2024WQR"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Baldwin, Crown, Garrett A. Morgan and Nottingham plants",
+      "what_happens_here": "Four interconnected plants run conventional treatment: coagulation, flocculation, sedimentation, filtration, disinfection and finishing.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.clevelandwater.com/your-water/water-treatment",
+        "https://www.clevelandwater.com/2024WQR"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Tanks, towers and pump stations",
+      "what_happens_here": "Finished water moves through pump stations and storage to four elevation pressure zones. Checker to itemize from utility sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.clevelandwater.com/2024WQR"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Cleveland area taps",
+      "what_happens_here": "Retail delivery to Cleveland and suburban communities, plus wholesale to other cities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.clevelandwater.com/2024WQR"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
+      "Finishing chemicals including fluoride and corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional treatment at all four plants per utility treatment page and 2024 water quality report.",
+    "sources": [
+      "https://www.clevelandwater.com/your-water/water-treatment",
+      "https://www.clevelandwater.com/2024WQR"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "2024 report lists hydrofluosilicic acid, fluoride, among treatment chemicals added to promote dental health.",
+    "sources": [
+      "https://www.clevelandwater.com/2024WQR"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Lake Erie as the sole source and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.clevelandwater.com/2024WQR",
+      "https://www.clevelandwater.com/your-water/water-treatment"
+    ]
+  },
+  "local_knowledge": "Four lake intakes miles offshore feed four plants ringing the city, Baldwin and Morgan in town, Nottingham east, Crown in Westlake.",
+  "open_questions": [
+    "Backup or emergency source beyond four-plant redundancy was not found on utility pages used; checker to confirm.",
+    "Pin Lake Erie plants from GNIS or published coordinates; intakes stay unpinned.",
+    "Settle recycled_water_local classification for Lake Erie at Cleveland."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
