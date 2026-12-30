@@ -14,10 +14,11 @@
       "name": "Town of Minden",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Regional intertie water delivered through the Douglas County and Minden system is blended with Carson City groundwater. City utility updates list a 5 MGD source from the Town of Minden, also serving Douglas County and Indian Hills GID. No current percentage published in sources used.",
+      "notes": "Regional intertie water delivered through the Douglas County and Minden system is blended with Carson City groundwater. City utility updates list a 5 MGD source from the Town of Minden, also serving Douglas County and Indian Hills GID. No current percentage published in sources used. Checker 2026-12-30: seller NV0000168 Town of Minden confirmed active community system, Douglas County, groundwater, in state NDWIS; Heybourne Booster delivers high volumes north to East Valley, Indian Hills GID, North County and Carson City. No packet exists for NV0000168 yet; missing seller packet is the final blocker for Carson City. No direct normal flow evidence found for Douglas County East Valley NV0002216 or North County NV0000977 selling to Carson City, so no extra sellers added and no loop created.",
       "sources": [
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
-        "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf"
+        "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf",
+        "https://ndwis.ndep.nv.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=295969&tinwsys_st_code=NV&tinwsf_is_number=1220274&tinwsf_st_code=NV&wsf_id=PF02&wsf_name=HEYBOURNE%20BOOSTER%20STN"
       ]
     }
   ],
@@ -29,36 +30,39 @@
       "what_happens_here": "Creek, lake and river sources on the Sierra east slope plus valley aquifers supply the capital city.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: watershed area, not a single public point.",
       "sources": [
         "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf",
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
       "kind": "lake",
       "name": "Marlette Lake and Hobart Reservoir",
       "what_happens_here": "The historic Marlette Lake Water System, with Hobart Reservoir and east slope spring catchments, sells water to Carson City and Storey County.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 39.17369,
+      "lon": -119.90164,
+      "coords_from": "USGS GNIS pin for Marlette Lake reservoir via TopoQuest place names, checked 2026-12-30. Pin lands on Marlette Lake; Hobart Reservoir is grouped in this step.",
       "sources": [
         "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf"
-      ]
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 3,
       "kind": "river",
       "name": "Ash Creek, Kings Creek and Carson River induction wells",
-      "what_happens_here": "Ash and Kings Canyon creek water and two Carson River induction wells make up the surface share, about 25 percent with Marlette-Hobart in city utility updates.",
+      "what_happens_here": "Ash and Kings Canyon creek water and two Carson River induction wells make up the surface share, about 25 percent with Marlette-Hobart in city utility updates. Checker note 2026-12-30: while Quill is offline this surface share is not being treated for delivery; the city relies on wells and intertie water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: river reach, not a single public point.",
       "sources": [
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
         "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -67,11 +71,12 @@
       "what_happens_here": "About 75 percent of supply is groundwater from city wells in Eagle, Carson and Dayton valleys, blended at many sites for arsenic, manganese and uranium.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
         "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -80,24 +85,26 @@
       "what_happens_here": "City reports list 21 active and 9 inactive production wells. No pins for individual wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000",
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 6,
       "kind": "treatment_plant",
       "name": "Quill Water Treatment Plant",
-      "what_happens_here": "Quill treats Kings Creek, Ash Creek and Marlette-Hobart surface water. It was out of service during a rebuild that began in January 2025, moving to packaged clarification, mixed media filtration and ultraviolet disinfection at 4 MGD expandable to 6 MGD.",
+      "what_happens_here": "Quill treats Kings Creek, Ash Creek and Marlette-Hobart surface water. It was out of service during a rebuild that began in January 2025, moving to packaged clarification, mixed media filtration and ultraviolet disinfection at 4 MGD expandable to 6 MGD. Checker update 2026-12-30: city page says Quill is currently not treating any water; return date not confirmed in official sources opened.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped treatment plants in one step.",
       "sources": [
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
         "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 7,
@@ -106,11 +113,12 @@
       "what_happens_here": "Groundwater imports through regional interties blend with city wells. Emergency intertie with Lyon County at Highway 50 is kept in backup sources to avoid reciprocal seller loops.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.leg.state.nv.us/Division/Research/Documents/RTTL_2019_AB240_Sec1_2023.pdf",
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 8,
@@ -119,10 +127,11 @@
       "what_happens_here": "Treated and blended water moves through 16 pressure zones, 13 booster stations and 16 storage tanks.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 9,
@@ -131,10 +140,11 @@
       "what_happens_here": "Homes and businesses across Carson City.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -161,8 +171,8 @@
       "Groundwater blending for arsenic, manganese and uranium",
       "Storage and booster pumping"
     ],
-    "filtered": "yes",
-    "notes": "Surface water is filtered at Quill, though the plant was offline for rebuild in 2025. Most supply is groundwater that is disinfected and blended rather than filtered, so checker should confirm whether filtered should stay yes for the usual glass once Quill returns.",
+    "filtered": "no",
+    "notes": "Surface water is filtered at Quill, though the plant was offline for rebuild in 2025. Most supply is groundwater that is disinfected and blended rather than filtered, so checker should confirm whether filtered should stay yes for the usual glass once Quill returns. Checker correction 2026-12-30: filtered changed from yes to no for today. Quill was not used in 2025 and the city upgrades page says the plant is currently not treating any water during rebuild; current supply is disinfected and blended groundwater plus Minden intertie water. When Quill returns with packaged clarification and mixed media filtration, filtered becomes partly, since most supply is unfiltered groundwater.",
     "sources": [
       "https://carsoncity.granicus.com/services/legistar/download/pdf/4000746/2026_0402-Carson_City_Utility_Manager_UFOC_Update.pdf",
       "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
@@ -170,7 +180,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride addition found. The city report lists fluoride near 0.11 ppm from natural deposits, well below fluoridated systems.",
+    "notes": "No fluoride addition found. The city report lists fluoride near 0.11 ppm from natural deposits, well below fluoridated systems. Checker 2026-12-30: city 2026 water quality report fluoride 0.11 ppm average, range 0.05 to 0.42, typical source natural deposits. Added stays no.",
     "sources": [
       "https://www.carsoncity.gov/home/showpublisheddocument/91076/638815945775930000"
     ]
@@ -185,17 +195,18 @@
   },
   "local_knowledge": "A capital city blend: Sierra creeks and Marlette Lake on the west side, valley wells and Minden intertie water on the east, blended to manage arsenic and uranium.",
   "open_questions": [
-    "Checker: confirm Quill return to service date and final treatment train, and whether filtered yes fits while it is offline.",
-    "Checker: confirm current Minden intertie share and whether Douglas County Carson Valley NV0002216 or North County NV0000977 should also be listed without creating a reciprocal loop. Carson City also sells water back into the regional system, so normal seller links need care."
+    "Final blocker: seller packet NV0000168 Town of Minden does not exist yet; build and check it before Carson City can go final.",
+    "Final pass: Quill Water Treatment Plant return to service date; filtered is no while offline, partly when surface filtration resumes.",
+    "Final pass: published Minden share percent not found; share_percent stays null until published."
   ],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Carson City 2026 water quality report (population 60,266, fluoride 0.11 ppm natural), April 2026 utility update and state NDWIS. Marlette Lake GNIS pin added. Filtered corrected yes to no while Quill is offline and not treating; partly when Quill returns. Seller NV0000168 Town of Minden is real and current but has no packet; that missing seller packet blocks final, named here and in open questions. Checker did not build the Minden packet, independence rule. Reuse none stands: city reuse is non-potable irrigation. Final blockers: missing seller packet NV0000168, Quill return date unconfirmed.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

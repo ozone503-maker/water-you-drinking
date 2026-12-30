@@ -29,11 +29,12 @@
       "what_happens_here": "District wells tap a deep aquifer under the valley for about 10 percent of supply, more in hot summer months.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
         "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -42,11 +43,12 @@
       "what_happens_here": "Well water is naturally filtered underground and is treated with chlorine as it enters distribution. No pins: individual well locations are not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://www.lvvwd.com/water-quality/testing-treatment/index.html",
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -55,11 +57,12 @@
       "what_happens_here": "About 90 percent arrives as treated Lake Mead water from the Southern Nevada Water System seller packet.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
         "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -68,10 +71,11 @@
       "what_happens_here": "Treated surface water and well water blend in district storage and distribution across metropolitan Las Vegas.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -80,10 +84,11 @@
       "what_happens_here": "Homes, restaurants and resorts in Las Vegas and parts of unincorporated Clark County served by the district.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -99,10 +104,11 @@
   "treatment_local": {
     "steps": [
       "Chlorine disinfection of district well water",
-      "Distribution storage and pumping"
+      "Distribution storage and pumping",
+      "Ultraviolet disinfection at wells as needed"
     ],
     "filtered": "no",
-    "notes": "Local field only: district well water is chlorinated, not filtered, because it is naturally filtered underground. The Lake Mead portion is ozonated and filtered by the SNWA seller, so the glass is partly filtered.",
+    "notes": "Local field only: district well water is chlorinated, not filtered, because it is naturally filtered underground. The Lake Mead portion is ozonated and filtered by the SNWA seller, so the glass is partly filtered. Checker 2026-12-30: UV step added from LVVWD 2026 water quality report (2025 data), groundwater gets chlorine and UV as needed.",
     "sources": [
       "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
     ]
@@ -125,16 +131,16 @@
   },
   "local_knowledge": "Ninety percent Lake Mead, ten percent deep valley wells, and the indoor water loops back to the lake. Very hard water is the local tell.",
   "open_questions": [
-    "Checker: confirm current well count and whether any wells now use ultraviolet treatment that should be listed."
+    "Final pass: current LVVWD supply well count; the 66 well figure found is from a 2003 source assessment and is dated."
   ],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against LVVWD 2026 water quality report (2025 data): about 90 percent Lake Mead through SNWA seller NV0000289, about 10 percent deep aquifer wells mainly April to October peak, up to about 25 percent daily in summer. Share percent 90 is published, kept. Fluoride no local stands: mandate covers SNWA surface supply, not wells; distribution averaged about 0.65 ppm in 2025 from the seller blend. Reuse none local, indirect inherited from SNWA. Well count: reports index cites 66 supply wells from a 2003 source assessment, dated, not presented as current count. Final blocker: seller NV0000289 not yet final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

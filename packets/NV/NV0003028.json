@@ -28,10 +28,11 @@
       "what_happens_here": "Base well water originates from the Las Vegas Valley aquifer.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -40,10 +41,11 @@
       "what_happens_here": "Two base wells supply about 5 percent of drinking water and are chlorinated by the 99th Civil Engineer Squadron before mixing with SNWA water. No pins for wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -52,10 +54,11 @@
       "what_happens_here": "About 95 percent arrives as treated Lake Mead water from the Southern Nevada Water System seller packet.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -64,10 +67,11 @@
       "what_happens_here": "SNWA water and chlorinated well water mix in base reservoirs and distribution, with additional chlorination during distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -76,10 +80,11 @@
       "what_happens_here": "Homes, workplaces and facilities on Nellis Air Force Base.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.nellis.af.mil/Portals/104/%28SIGNED%29%20NAFB%20Consumer%20Confidence%20Report%20CY2025_CAO%2026%20May%201%201_1.pdf"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -118,17 +123,15 @@
     ]
   },
   "local_knowledge": "A military glass of Lake Mead water, topped up with two base wells and extra chlorine in distribution.",
-  "open_questions": [
-    "Checker: confirm the 2025 TTHM violation and copper or lead exceedances do not change source, treatment or seller facts in this packet."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Nellis CY2025 CCR dated 2026-06-15: about 95 percent SNWA Colorado River water, about 5 percent two Air Force wells chlorinated by 99th CES, share_percent 95 published and kept. Builder question resolved: 2025 TTHM violation 2026-143114 and copper action level exceedance do not change source, treatment or seller facts. Fluoride no local stands: state law fluoridation applies to SNWA supply, not base wells; finished water about 0.70 mg/L. Final blocker: seller NV0000289 not yet final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

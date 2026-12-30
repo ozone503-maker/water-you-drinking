@@ -29,11 +29,12 @@
       "what_happens_here": "North Las Vegas holds permanent groundwater rights and operates production wells in the valley aquifer.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: aquifer area, not a single public point.",
       "sources": [
         "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en",
         "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 2,
@@ -42,10 +43,11 @@
       "what_happens_here": "State permit records list 5 production wells, more than 1,100 miles of pipeline, 20 reservoirs and tanks storing over 80 million gallons, and 10 pumping stations. No pins for wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: individual well locations are not published here.",
       "sources": [
         "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 3,
@@ -54,11 +56,12 @@
       "what_happens_here": "Treated Lake Mead water arrives from the Southern Nevada Water System seller packet and blends with city well water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: pipeline route, not a single public point.",
       "sources": [
         "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
         "https://www.snwa.com/water-quality/reports/index.html"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 4,
@@ -67,10 +70,11 @@
       "what_happens_here": "Blended water is stored in city reservoirs and tanks before distribution, including the Apex Industrial Park system.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped tanks and distribution network.",
       "sources": [
         "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-      ]
+      ],
+      "coords_quality": ""
     },
     {
       "step": 5,
@@ -79,11 +83,12 @@
       "what_happens_here": "Homes and businesses in North Las Vegas, including Apex Industrial Park.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: service area, not a single public point.",
       "sources": [
         "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
         "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
-      ]
+      ],
+      "coords_quality": ""
     }
   ],
   "backup_sources": [
@@ -125,17 +130,17 @@
   },
   "local_knowledge": "Same Lake Mead glass as Las Vegas, blended with the city own wells and run by the city own utility.",
   "open_questions": [
-    "Checker: find a current published SNWA versus city well percentage for North Las Vegas and add share_percent if the city publishes it.",
-    "Checker: confirm the current production well count; state permit fact sheet lists 5."
+    "Final pass: reconcile city production well count, 5 in NDEP permit fact sheet versus 4 in NDEP 2025 compliance list.",
+    "Final pass: published SNWA versus city well share percent not found; share_percent stays null until published."
   ],
   "review": {
     "built_by": "Muse builder NV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. City water quality page (2025 standards met or exceeded) confirms SNWA partnership for treatment and delivery; no direct official 2026 CCR PDF surfaced, so fluoride and source facts rest on the city page, NDEP fact sheet and state NDWIS samples. NDWIS 2025 samples: city well fluoride 0.14 to 0.15 mg/L, SNWA entry point about 0.70 mg/L, supporting fluoride no local and seller fluoridation. Well count conflict classified: NDEP permit fact sheet lists 5 production wells, the NDEP 2025 compliance list shows 4; chain keeps production wells without a hard current count. No published SNWA versus well share percent found, share_percent stays null. Filtered no local stands: no city filtration plant in sources, SNWA treats the surface leg. Website kept as the verified city water quality URL including its locale parameter. Final blocker: seller NV0000289 not yet final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
