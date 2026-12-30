@@ -73493,160 +73493,197 @@
   "pwsid": "VA2770900",
   "system_name": "Western Virginia Water Authority",
   "state": "VA",
-  "city_or_area": "Roanoke, Roanoke County, Franklin County, Botetourt County, Vinton and Boones Mill",
+  "city_or_area": "Roanoke, Roanoke County and Vinton (Roanoke area system VA2770900)",
   "population_served": 182700,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained for VA2770900, the Roanoke area system. The Authority also operates separate Franklin County, Botetourt County and other community systems with their own PWSIDs, for example Smith Mountain Lake Westlake PWSID 5067244 in the 2025 report; those are not this packet.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.westernvawater.org",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+   {
+    "pwsid": "VA2775300",
+    "name": "City of Salem",
+    "share_type": "blend",
+    "share_percent": null,
+    "notes": "Checker correction 2026-12-30: Authority contracts with the City of Salem to purchase water for Robin Hood Park and other areas around West Main Street and Riverside Drive in Roanoke County, per 2025 report Roanoke area section. Salem source is Roanoke River and three groundwater wells, filtered, chlorinated and fluoridated. Small pocket, no published share percent. Seller packet does not exist yet.",
+    "sources": [
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
+    ]
+   }
+  ],
   "chain": [
    {
     "step": 1,
     "kind": "reservoir",
     "name": "Carvins Cove Reservoir",
-    "what_happens_here": "630 acre reservoir in an 11,200 acre natural reserve in Botetourt County, also fed by tunnels carrying overflow from Tinker and Catawba Creeks; 6.42 billion gallons at full pond.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+    "what_happens_here": "630 acre reservoir in a natural reserve in Botetourt County, also fed by tunnels carrying overflow from Tinker and Catawba Creeks; 6.42 billion gallons at full pond. Average production 9.80 mgd in 2025.",
+    "lat": 37.36944,
+    "lon": -79.95778,
+    "coords_from": "Published coordinates for Carvins Cove Reservoir dam station, NSF Public Access Repository dataset record.",
     "sources": [
-     "https://www.westernvawater.org/water/water-sources-and-treatment"
-    ]
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000",
+     "https://www.westernvawater.org/water/water-sources-and-treatment",
+     "https://par.nsf.gov/biblio/10523394-time-series-high-frequency-meteorological-data-carvins-cove-reservoir-virginia-usa"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 2,
     "kind": "river",
     "name": "Roanoke River to Spring Hollow Reservoir",
-    "what_happens_here": "Roanoke River water pumped into the 3.2 billion gallon side stream Spring Hollow storage reservoir.",
+    "what_happens_here": "Roanoke River water pumped into the 3.2 billion gallon side stream Spring Hollow storage reservoir. Average production 4.87 mgd in 2025; standby wells may supplement in an emergency.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000",
      "https://www.westernvawater.org/water/water-sources-and-treatment"
     ]
    },
    {
     "step": 3,
     "kind": "spring",
-    "name": "Crystal Spring",
-    "what_happens_here": "Authority's oldest source, flowing at the base of Mill Mountain in southern Roanoke, plus Muse Spring and supplemental wells; five surface sources in total.",
+    "name": "Crystal Spring and Muse Spring",
+    "what_happens_here": "Crystal Spring flows at the base of Mill Mountain in southern Roanoke, 3.99 mgd in 2025. Muse Spring and Garden City Well No. 3 are treated at the Muse Spring ultrafiltration facility and tie into distribution serving eastern Roanoke southeast of downtown.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.westernvawater.org/water/water-sources-and-treatment"
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
    },
    {
     "step": 4,
-    "kind": "treatment_plant",
-    "name": "Carvins Cove, Spring Hollow and Crystal Spring treatment facilities",
-    "what_happens_here": "Oxygen and chlorine dioxide oxidation, aeration, flocculation and settling, gravel sand and carbon filtration, chlorine disinfection, fluoride and orthophosphate; Crystal Spring uses ultrafiltration finer than 0.01 micron.",
+    "kind": "well_field",
+    "name": "Vinton and Roanoke area wells",
+    "what_happens_here": "Over 20 wells maintained in the Roanoke area, many inactive backup. Vinton downtown gets a blend of Craig Avenue well, Carvins Cove and Muse Spring; other Vinton customers get groundwater from named wells with chlorination only. Well locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.westernvawater.org/water/water-sources-and-treatment"
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
    },
    {
     "step": 5,
-    "kind": "storage",
-    "name": "Regional distribution",
-    "what_happens_here": "Treated water across more than 1,300 miles of mains in the Roanoke Valley service area.",
+    "kind": "treatment_plant",
+    "name": "Carvins Cove, Spring Hollow, Crystal Spring and Muse Spring treatment facilities",
+    "what_happens_here": "Carvins Cove: oxygenation, sodium permanganate, aeration, ferric sulfate coagulation, settling, sand and anthracite filtration, chlorine, fluoride, pH and orthophosphate. Spring Hollow: reservoir oxygenation, hypochlorite and permanganate, upflow clarification, filtration, chlorine, fluoridation, orthophosphate, granular activated carbon for PFAS. Crystal and Muse: ultrafiltration finer than 0.01 micron, chlorine and fluoride. Wells: chlorination only.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.westernvawater.org/water/water-sources-and-treatment"
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
    },
    {
     "step": 6,
-    "kind": "service_area",
-    "name": "Western Virginia Water Authority taps",
-    "what_happens_here": "City of Roanoke and surrounding counties and towns.",
+    "kind": "storage",
+    "name": "Regional distribution",
+    "what_happens_here": "Treated water through Roanoke area distribution, storage tanks and booster stations.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.westernvawater.org/water/water-sources-and-treatment"
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
+    ]
+   },
+   {
+    "step": 7,
+    "kind": "service_area",
+    "name": "Western Virginia Water Authority Roanoke area taps",
+    "what_happens_here": "City of Roanoke, Roanoke County and Vinton customers in this PWSID. Franklin and Botetourt community systems are separate PWSIDs.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+    "sources": [
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Five surface sources plus springs and wells",
-    "when_used": "Carvins Cove, Spring Hollow, Crystal Spring, Muse Spring and supplemental wells let the Authority shift production between sources as levels and quality dictate.",
+    "name": "Standby and inactive wells; multiple surface and spring sources",
+    "when_used": "Many Roanoke area wells are inactive and can offer additional supply if needed; Spring Hollow standby wells may supplement in an emergency. Production shifts between Carvins Cove, Spring Hollow, Crystal Spring, Muse Spring and wells as levels and quality dictate. Roanoke River pumping to Spring Hollow was suspended August 2022 to July 2023 over HFPO-DA and has resumed after non detect river tests since May 2023.",
     "sources": [
-     "https://www.westernvawater.org/water/water-sources-and-treatment"
+     "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Oxygenation and chlorine dioxide oxidation",
-    "Aeration",
-    "Flocculation and settling",
-    "Gravel, sand and carbon filtration; ultrafiltration at Crystal Spring",
+    "Oxygenation and permanganate oxidation at reservoir plants",
+    "Aeration, coagulation and settling or upflow clarification",
+    "Sand and anthracite filtration; granular activated carbon at Spring Hollow",
+    "Ultrafiltration at Crystal Spring and Muse Spring",
     "Chlorine disinfection",
-    "Fluoride addition",
-    "Orthophosphate corrosion control"
+    "Fluoride addition at surface and spring plants",
+    "Orthophosphate corrosion control at surface and spring plants",
+    "Chlorination only at Vinton and Roanoke area wells"
    ],
-   "filtered": "yes",
-   "notes": "Treatment varies by source, from conventional reservoir treatment to membrane ultrafiltration for Crystal Spring.",
+   "filtered": "partly",
+   "notes": "Checker correction 2026-12-30: filtered changed from yes to partly. Reservoir and spring water is filtered, but Vinton and Roanoke area well pockets receive chlorination only with no filtration step in the 2025 report.",
    "sources": [
-    "https://www.westernvawater.org/water/water-sources-and-treatment"
+    "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride added at Carvins Cove, Spring Hollow and Crystal Spring facilities to promote strong teeth.",
+   "notes": "Fluoride added at Carvins Cove, Spring Hollow, Crystal Spring and Muse Spring facilities. 2025 report averages: Carvins Cove 0.7 ppm, Crystal Spring 0.6, Spring Hollow 0.72, Muse Spring 0.7. Well pockets are not fluoridated; well fluoride 0.24 to 0.85 ppm in the 2025 report table is naturally occurring, so not every tap gets added fluoride.",
    "sources": [
-    "https://www.westernvawater.org/water/water-sources-and-treatment"
+    "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "No deliberate potable reuse project in the reservoir, spring or well supplies found in sources read.",
    "sources": [
+    "https://www.westernvawater.org/home/showpublisheddocument/14750/639213559401500000",
     "https://www.westernvawater.org/water/water-sources-and-treatment"
    ]
   },
-  "local_knowledge": "Roanoke water is mountain water with options: a protected cove reservoir, Roanoke River water banked in Spring Hollow, and a spring at the foot of Mill Mountain filtered through membranes.",
+  "local_knowledge": "Roanoke water is mountain water with options: a protected cove reservoir, Roanoke River water banked in Spring Hollow, springs at Mill Mountain and Muse filtered through membranes, and well pockets in Vinton that only get chlorine.",
   "open_questions": [
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Missing seller packet VA2775300 (City of Salem) blocks final. Builder session needed; note Salem also buys from Western Virginia for other areas, so the builder and Claude must handle the two way purchase without a seller loop.",
+   "Coordinates still need sourced pins for Spring Hollow Reservoir and named plants; wells not pinned, null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened builder source page and homepage, plus Authority 2025 water quality report (2025 data) and NSF Carvins Cove dataset record for a published pin. Major scope correction: VA2770900 is the Roanoke area system; Franklin County Smith Mountain Lake, Botetourt well systems and Boones Mill are separate PWSIDs in the same report and were removed from city_or_area and chain. Added Muse Spring, Vinton and Roanoke area wells, and a missing seller the builder missed: City of Salem VA2775300 blend for Robin Hood Park and West Main Street and Riverside Drive areas. Filtered corrected yes to partly because well pockets get chlorination only. Fluoride yes kept for surface and spring plants, with well pocket natural fluoride noted plainly. Reuse none. One published coordinate added for Carvins Cove Reservoir; wells and grouped steps stay null. Final blockers: missing seller packet VA2775300 City of Salem, seller not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "none",
-   "filtered": "yes",
-   "notes": [],
+   "potable_reuse": "unknown",
+   "filtered": "partly",
+   "notes": [
+    "VA2775300 hasn't been traced yet"
+   ],
    "treatment": [
-    "Western Virginia Water Authority: Oxygenation and chlorine dioxide oxidation",
-    "Western Virginia Water Authority: Aeration",
-    "Western Virginia Water Authority: Flocculation and settling",
-    "Western Virginia Water Authority: Gravel, sand and carbon filtration; ultrafiltration at Crystal Spring",
+    "Western Virginia Water Authority: Oxygenation and permanganate oxidation at reservoir plants",
+    "Western Virginia Water Authority: Aeration, coagulation and settling or upflow clarification",
+    "Western Virginia Water Authority: Sand and anthracite filtration; granular activated carbon at Spring Hollow",
+    "Western Virginia Water Authority: Ultrafiltration at Crystal Spring and Muse Spring",
     "Western Virginia Water Authority: Chlorine disinfection",
-    "Western Virginia Water Authority: Fluoride addition",
-    "Western Virginia Water Authority: Orthophosphate corrosion control"
+    "Western Virginia Water Authority: Fluoride addition at surface and spring plants",
+    "Western Virginia Water Authority: Orthophosphate corrosion control at surface and spring plants",
+    "Western Virginia Water Authority: Chlorination only at Vinton and Roanoke area wells"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "VA2770900",
-     "status": "built"
+     "status": "checked"
+    },
+    {
+     "pwsid": "VA2775300",
+     "status": "missing"
     }
    ]
   }
@@ -73720,7 +73757,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+     "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024",
+     "https://media.defense.gov/2024/Jun/27/2003493349/-1/-1/0/2023%20LANGLEY%20AFB%20ANNUAL%20WATER%20QUALITY%20REPORT%20(CCR)-FINAL.PDF"
     ]
    },
    {
@@ -73741,7 +73779,8 @@
     "name": "Chickahominy River transfers and brackish groundwater wells",
     "when_used": "Chickahominy River water supplements Diascund Creek Reservoir as weather patterns dictate; brackish Lee Hall wells provide a small second source treated by reverse osmosis.",
     "sources": [
-     "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+     "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024",
+     "https://media.defense.gov/2024/Jun/27/2003493349/-1/-1/0/2023%20LANGLEY%20AFB%20ANNUAL%20WATER%20QUALITY%20REPORT%20(CCR)-FINAL.PDF"
     ]
    }
   ],
@@ -73761,7 +73800,8 @@
    "filtered": "yes",
    "notes": "Full conventional surface water treatment with ozone at two plants, plus membrane treatment for the small brackish groundwater stream.",
    "sources": [
-    "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+    "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024",
+    "https://media.defense.gov/2024/Jun/27/2003493349/-1/-1/0/2023%20LANGLEY%20AFB%20ANNUAL%20WATER%20QUALITY%20REPORT%20(CCR)-FINAL.PDF"
    ]
   },
   "fluoride_local": {
@@ -73773,25 +73813,26 @@
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "No deliberate potable reuse in the current Diascund and Chickahominy supply. HRSD is building its first full scale SWIFT facility at the James River Treatment Plant in Newport News to recharge the Potomac Aquifer with drinking water quality treated wastewater; that aquifer is not Waterworks' current source, so this is planned regional reuse, not today's glass.",
+   "notes": "No deliberate potable reuse in the current Diascund and Chickahominy supply. HRSD is building its first full scale SWIFT facility at the James River Treatment Plant in Newport News to recharge the Potomac Aquifer with drinking water quality treated wastewater. Waterworks does pump very small amounts of brackish deep groundwater at Lee Hall, treated by reverse osmosis, so planned is kept rather than none; it is not today usual glass, which is reservoir surface water.",
    "sources": [
-    "https://www.hrsd.com/node/1563"
+    "https://www.hrsd.com/node/1563",
+    "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024",
+    "https://media.defense.gov/2024/Jun/27/2003493349/-1/-1/0/2023%20LANGLEY%20AFB%20ANNUAL%20WATER%20QUALITY%20REPORT%20(CCR)-FINAL.PDF"
    ]
   },
   "local_knowledge": "Peninsula water is stored rain: Diascund Creek and the Chickahominy fill five reservoirs, and a little salty well water gets reverse osmosis at Lee Hall before blending in.",
   "open_questions": [
-   "Checker should confirm planned versus none for recycled_water_local: SWIFT recharges an aquifer Waterworks does not currently drink from.",
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Coordinates still need sourced pins for Diascund Creek Reservoir and named plants; wells not pinned, null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link plus Langley AFB 2023 CCR describing Newport News Waterworks treatment and Lee Hall brackish reverse osmosis. Builder DocumentCenter report now serves the combined report summarizing 2025 test results despite the 2024 slug; fluoride yes at 0.7 mg/L target, filtered yes, chain order and five reservoirs and two plants confirmed. Reuse open question resolved as planned, not none: SWIFT is a real named HRSD project in Newport News recharging the Potomac Aquifer and Waterworks has a small brackish deep well stream, but today glass is Diascund and Chickahominy surface water, noted in packet. Coordinates left null; null pins do not block final. Final blockers: none for this packet itself.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in the 2025 Newport News Waterworks report (fluoride added after filtration, 0.73 to 0.77 ppm). Reuse planned: HRSD SWIFT (checker's evidence, not reopened). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -73811,11 +73852,11 @@
     "Newport News Waterworks: Chloramine secondary disinfection",
     "Newport News Waterworks: Reverse osmosis for brackish well water"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "VA3700500",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -73826,7 +73867,7 @@
   "state": "VA",
   "city_or_area": "Norfolk and wholesale customers including Virginia Beach",
   "population_served": 234220,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained. Norfolk 2026 Consumer Confidence Report (2025 data) says the Department of Utilities provides water to approximately 1 million people in Norfolk, Hampton Roads and local Naval and Coast Guard installations, counting wholesale customers such as Virginia Beach.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.norfolk.gov",
   "special": "",
@@ -73836,13 +73877,13 @@
     "step": 1,
     "kind": "reservoir",
     "name": "Western Branch, Lake Prince and Lake Burnt Mills reservoirs",
-    "what_happens_here": "Primary raw water reservoirs in Suffolk and Isle of Wight County; Lake Prince also receives Virginia Beach's Lake Gaston pipeline water.",
+    "what_happens_here": "Primary raw water reservoirs in Suffolk and Isle of Wight County; Lake Prince also receives Virginia Beach Lake Gaston pipeline water.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g==",
-     "https://virginiabeach.gov/connect/blog/2026-water-quality-report"
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026",
+     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
     ]
    },
    {
@@ -73854,33 +73895,34 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.norfolk.gov/DocumentCenter/View/70663/2024-Water-Quality-Report-",
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026",
      "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
     ]
    },
    {
     "step": 3,
     "kind": "river",
-    "name": "Blackwater and Nottoway Rivers",
-    "what_happens_here": "Pump overs supplement the lakes during extended dry periods; two rivers plus four deep wells round out raw sources.",
+    "name": "Blackwater and Nottoway Rivers, plus four deep wells",
+    "what_happens_here": "River pump overs and deep wells supplement the lakes during extended dry periods; two rivers plus four deep wells round out raw sources.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.norfolk.gov/DocumentCenter/View/70663/2024-Water-Quality-Report-",
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026",
      "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
     ]
    },
    {
     "step": 4,
     "kind": "treatment_plant",
-    "name": "Moores Bridges and 37th Street Water Treatment Plants",
-    "what_happens_here": "Treatment chemicals clump particles to settle, water is filtered, then disinfected with chloramines; Moores Bridges also treats Virginia Beach's Lake Gaston water.",
+    "name": "Moores Bridges and Kristen M. Lentz (37th Street) Water Treatment Plants",
+    "what_happens_here": "Treatment chemicals clump particles to settle, water is filtered, then disinfected with chloramines and fluoridated; Moores Bridges serves east Norfolk and Virginia Beach, Lentz serves west Norfolk and the Naval Base.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.norfolk.gov/DocumentCenter/View/70663/2024-Water-Quality-Report-",
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026",
+     "https://www.norfolk.gov/657/Water-Quality-Reports",
      "https://media.defense.gov/2026/May/08/2003928533/-1/-1/0/NAS%20OCEANA_2025%20CCR%20.PDF"
     ]
    },
@@ -73888,12 +73930,12 @@
     "step": 5,
     "kind": "storage",
     "name": "Distribution and wholesale delivery",
-    "what_happens_here": "Finished water to Norfolk taps and wholesale to Virginia Beach and other customers.",
+    "what_happens_here": "Finished water to Norfolk taps and wholesale to Virginia Beach and other Hampton Roads customers.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://virginiabeach.gov/connect/blog/2026-water-quality-report"
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026"
     ]
    },
    {
@@ -73905,7 +73947,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.norfolk.gov/DocumentCenter/View/70663/2024-Water-Quality-Report-"
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026"
     ]
    }
   ],
@@ -73914,7 +73956,8 @@
     "name": "Deep wells and Blackwater, Nottoway pump overs",
     "when_used": "During extended dry periods the lakes are supplemented with deep well water and pump overs from the Blackwater and Nottoway Rivers west of the lakes.",
     "sources": [
-     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g==",
+     "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026"
     ]
    }
   ],
@@ -73926,42 +73969,41 @@
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Two Norfolk plants filter and disinfect reservoir, river and well raw water.",
+   "notes": "Two Norfolk plants filter and disinfect reservoir, river and well raw water. Moores Bridges and Kristen M. Lentz (37th Street) are the two plants named in the 2026 report and reports page.",
    "sources": [
-    "https://www.norfolk.gov/DocumentCenter/View/70663/2024-Water-Quality-Report-",
-    "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+    "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026",
+    "https://www.norfolk.gov/657/Water-Quality-Reports",
+    "https://media.defense.gov/2026/May/08/2003928533/-1/-1/0/NAS%20OCEANA_2025%20CCR%20.PDF"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride added to prevent tooth decay, reported in Norfolk and Virginia Beach finished water tables.",
+   "notes": "Fluoride added to prevent tooth decay. Norfolk 2026 Consumer Confidence Report, 2025 data: range 0.1 to 1.0 ppm, average 0.3 ppm, highest 0.64 ppm.",
    "sources": [
-    "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g==",
-    "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
+    "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "No deliberate potable reuse in today's reservoir supply. HRSD SWIFT facilities under construction will recharge the Potomac Aquifer with drinking water quality treated wastewater; Norfolk's deep wells are a supplement, so checker should confirm planned versus none for the current glass.",
+   "notes": "No deliberate potable reuse in today reservoir supply. HRSD SWIFT facilities under construction will recharge the Potomac Aquifer with drinking water quality treated wastewater, and Norfolk four deep wells are a dry period supplement from that regional aquifer system, so planned is kept for this system. It is not today usual glass, which is reservoir water.",
    "sources": [
     "https://www.hrsd.com/node/1481",
-    "https://www.norfolk.gov/DocumentCenter/View/70663/2024-Water-Quality-Report-"
+    "https://www.norfolk.gov/DocumentCenter/View/112961/Consumer-Confidence-Report-2026"
    ]
   },
   "local_knowledge": "Norfolk is the water banker of South Hampton Roads: eight reservoirs, two rivers and deep wells, and it treats Virginia Beach's Lake Gaston water on top of its own.",
   "open_questions": [
-   "Checker should confirm planned versus none for recycled_water_local, SWIFT aquifer recharge versus current surface supply.",
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Coordinates still need sourced pins for named reservoirs and plants; grouped steps left null, which does not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link plus Norfolk 2026 Consumer Confidence Report (2025 data), Norfolk water quality reports page and NAS Oceana 2025 CCR. Replaced 2024 report with 2026 report for fluoride, sources and plant names; corrected 37th Street plant name to Kristen M. Lentz (37th Street). Fluoride yes and filtered yes confirmed. Reuse open question resolved as planned: SWIFT is a real named HRSD project recharging the Potomac Aquifer and Norfolk deep wells supplement supply in dry periods, but today glass is reservoir water, noted in packet. Population note added for the approximately 1 million regional count; EPA number kept. Coordinates: no sourced GNIS or published pin added, grouped reservoir and lake steps stay null; null pins do not block final. Final blockers: none for this packet itself; buyers wait on this packet reaching final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in Norfolk's 2025 CCR ('Added to prevent tooth decay'). Reuse planned: HRSD SWIFT aquifer recharge reaches the Potomac Aquifer that Norfolk's dry-period wells draw on (checker's evidence, not reopened). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -73981,11 +74023,11 @@
     "City of Norfolk: Chloramine disinfection",
     "City of Norfolk: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "VA3710100",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -73996,7 +74038,7 @@
   "state": "VA",
   "city_or_area": "Virginia Beach",
   "population_served": 437994,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained. Virginia Beach 2026 Water Quality Report (2025 data) reports about 137,000 account holders.",
   "epa_source_type": "Surface water",
   "utility_website": "https://virginiabeach.gov",
   "special": "",
@@ -74008,8 +74050,7 @@
     "share_percent": null,
     "notes": "Virginia Beach water is surface water treated at Norfolk's Moores Bridges Water Treatment Plant and pumped into Virginia Beach distribution; the city rechlorinates and distributes it.",
     "sources": [
-     "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf",
-     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+     "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
     ]
    }
   ],
@@ -74094,7 +74135,8 @@
     "name": "Norfolk in town lakes, deep wells and river pump overs",
     "when_used": "During extended dry periods Norfolk supplements its lakes with deep wells and pump overs from the Blackwater and Nottoway Rivers, and in town lakes in Norfolk and Virginia Beach supplement supply.",
     "sources": [
-     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+     "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g==",
+     "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
     ]
    }
   ],
@@ -74125,17 +74167,17 @@
   },
   "local_knowledge": "Virginia Beach has almost no fresh water of its own, so its glass travels 76 miles from Lake Gaston and gets treated by Norfolk before it reaches the beach.",
   "open_questions": [
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Coordinates still need sourced pins for Lake Gaston, Lake Prince and Moores Bridges plant; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link. Virginia Beach 2026 Water Quality Report (2025 data) confirms Lake Gaston in Brunswick County, 76 mile pipeline to Lake Prince in Suffolk owned and operated by Norfolk, Moores Bridges filtering and disinfection, then Virginia Beach distribution and rechlorination. Seller Norfolk all, filtered n/a local, fluoride local no all confirmed; fluoride in finished water is added upstream by Norfolk, table range 0.1 to 0.8 ppm, average 0.3, highest 0.61. Reuse none kept: SWIFT aquifer recharge does not feed the Lake Gaston supply. Population note added for about 137,000 account holders; EPA number kept. Coordinates left null; null pins do not block final. Final blockers: seller VA3710100 not final yet.",
+   "claude_check": "Claude final pass: validator clean. Buys all its water from Norfolk (now final). At the tap: fluoride yes, reuse planned, filtered yes.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -74150,15 +74192,15 @@
     "City of Norfolk: Chloramine disinfection",
     "City of Norfolk: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "VA3810900",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "VA3710100",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -74182,7 +74224,7 @@
     "notes": "Lake Chesdin water treated by the Appomattox River Water Authority; county allocation 66.54 mgd, received an average of 23.2 mgd in 2025, the largest of its three supplies. Percent not published, recorded null.",
     "sources": [
      "https://www.chesterfield.gov/DocumentCenter/View/909",
-     "https://arwava.org/wp-content/uploads/2026/02/2025-ARWA-CCR-FINAL.pdf"
+     "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
     ]
    },
    {
@@ -74230,7 +74272,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://arwava.org/water-treatment/"
+     "https://www.chesterfield.gov/DocumentCenter/View/909",
+     "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
     ]
    },
    {
@@ -74242,7 +74285,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://arwava.org/water-treatment/"
+     "https://www.chesterfield.gov/DocumentCenter/View/909",
+     "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
     ]
    },
    {
@@ -74304,10 +74348,10 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Chesterfield is among the Richmond area utilities that add fluoride; its sellers also fluoridate, Appomattox River Water Authority adding fluoride for tooth decay protection after filtration.",
+   "notes": "Checker correction 2026-12-30: secondary source replaced. Chesterfield 2025 report fluoride table by source: Appomattox River Water Authority 0.93 ppm, Addison Evans 0.94 ppm, Richmond 3.86 ppm in the April 2025 pump incident period, with typical source including water additive promoting strong teeth. Addison Evans is the county own Swift Creek plant, so local added fluoride is yes; both sellers also fluoridate.",
    "sources": [
-    "https://rivercitywaterpros.com/your-local-water/",
-    "https://arwava.org/water-treatment/"
+    "https://www.chesterfield.gov/DocumentCenter/View/909",
+    "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
    ]
   },
   "recycled_water_local": {
@@ -74319,18 +74363,18 @@
   },
   "local_knowledge": "Chesterfield drinks from three directions at once: its own Swift Creek reservoir, Lake Chesdin to the south, and Richmond's James River plant to the north.",
   "open_questions": [
-   "Seller VA4041035 has no packet yet, a final blocker. Fluoride local yes rests on a secondary comparison plus seller practice; checker should confirm in the county report table.",
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Missing seller packet VA4041035 (Appomattox River Water Authority) blocks final. Same state seller, but missing sellers need a builder session per Claude QC notes, not the checker building then checking its own packet.",
+   "Coordinates still need sourced pins for Swift Creek Reservoir, Lake Chesdin and named plants; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link. Both Appomattox River Water Authority links returned firewall Unauthorized Access and were replaced with Chesterfield 2025 report (DocumentCenter 909, PWSID VA4041845) and Dinwiddie County Water Authority 2025 CCR describing ARWA Lake Chesdin treatment: coagulation, flocculation, settling, sand and anthracite filtration, chlorine, lime, chloramines and fluoride. River City Water Pros secondary removed. Three sources confirmed: Swift Creek Addison Evans 12 mgd capacity, 8.4 mgd average 2025; ARWA allocation 66.54 mgd, received 23.2 mgd average; Richmond contract ensures 32 mgd, received 8.8 mgd average; 40.4 mgd delivered average. Sellers blend, percent null, no percent calculated from mgd. Fluoride local yes confirmed in county table. Filtered yes for own Swift Creek leg, majority purchased treated, noted. Reuse none. Coordinates left null; null pins do not block final. Final blockers: missing seller packet VA4041035 Appomattox River Water Authority, sellers not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -74343,7 +74387,9 @@
    "treatment": [
     "Chesterfield County Central Water System: Conventional treatment at Addison Evans on Swift Creek Reservoir",
     "Chesterfield County Central Water System: Purchased finished water from Appomattox River Water Authority and Richmond",
-    "City of Richmond: Settling basins",
+    "City of Richmond: Potassium permanganate oxidation",
+    "City of Richmond: Coagulation and flocculation",
+    "City of Richmond: Sedimentation basins",
     "City of Richmond: Filtration",
     "City of Richmond: Chemical buffering and corrosion control",
     "City of Richmond: Fluoride addition",
@@ -74353,7 +74399,7 @@
    "from": [
     {
      "pwsid": "VA4041845",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "VA4041035",
@@ -74361,7 +74407,7 @@
     },
     {
      "pwsid": "VA4760100",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -74382,10 +74428,9 @@
     "name": "City of Richmond",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Henrico customers receive water from both the county plant and Richmond's plant, both drawing the James River; recent reporting put purchased Richmond water at an average of about 11 mgd against about 28 mgd from Henrico's own facility. Percent not published, recorded null.",
+    "notes": "Henrico customers receive water from both the county plant and Richmond plant, both drawing the James River. Henrico 2025 report, fiscal 2025: over 25 mgd from the county facility and 13 mgd from Richmond. Percent not published, recorded null; mgd averages are not converted to a share percent.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
-     "https://missionrealty.com/richmond-henrico-chesterfield-tap-water-source-water-quality-report-compared/"
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
    }
   ],
@@ -74394,41 +74439,52 @@
     "step": 1,
     "kind": "river",
     "name": "James River",
-    "what_happens_here": "Surface water source for both Henrico's and Richmond's treatment facilities.",
+    "what_happens_here": "Surface water source for both Henrico and Richmond treatment facilities.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
    },
    {
     "step": 2,
-    "kind": "treatment_plant",
-    "name": "Henrico County Water Treatment Facility",
-    "what_happens_here": "County plant operating since April 2004, capacity up to 80 mgd, with ozonation and granular activated carbon filtration.",
+    "kind": "reservoir",
+    "name": "Cobbs Creek Reservoir (Virgil R. Hazelett Reservoir)",
+    "what_happens_here": "14.8 billion gallon Henrico impoundment in Cumberland County. Filled from the James River in wetter months and releases water back to the James River in drier months and drought; the river is the conveyance to Henrico and Richmond intakes, there is no pipeline to the Henrico plant. Construction substantially complete November 2024, filling from May 2024, expected fully operational 2025.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+     "https://henrico.gov/projects/cobbs-creek-reservoir/"
     ]
    },
    {
     "step": 3,
-    "kind": "pipeline",
-    "name": "City of Richmond finished water connections",
-    "what_happens_here": "Purchased Richmond James River water blends with county production; Henrico is Richmond's largest wholesale customer under a long term agreement.",
+    "kind": "treatment_plant",
+    "name": "Henrico County Water Treatment Facility",
+    "what_happens_here": "County plant operating since April 2004, capacity up to 80 mgd. Coagulant, rapid mix, flocculation, sedimentation, intermediate ozonation, deep bed granular activated carbon filtration, chloramines and fluoride added to filtered water, corrosion inhibitor.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
-     "https://rva.gov/mayors-office/water-richmond-response-resilience"
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
    },
    {
     "step": 4,
+    "kind": "pipeline",
+    "name": "City of Richmond finished water connections",
+    "what_happens_here": "Purchased Richmond James River water blends with county production. Fiscal 2025 averages: over 25 mgd county facility, 13 mgd Richmond.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+    "sources": [
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
+    ]
+   },
+   {
+    "step": 5,
     "kind": "storage",
     "name": "County distribution and storage",
     "what_happens_here": "Finished water pumped into distribution across Henrico County.",
@@ -74436,11 +74492,11 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
    },
    {
-    "step": 5,
+    "step": 6,
     "kind": "service_area",
     "name": "Henrico County taps",
     "what_happens_here": "County homes and businesses around Richmond.",
@@ -74448,62 +74504,65 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Dual James River plants",
-    "when_used": "Henrico's own 80 mgd facility and purchased Richmond water back each other up; the county built its plant to end sole reliance on Richmond while keeping the wholesale contract.",
+    "name": "Cobbs Creek Reservoir drought augmentation and dual James River plants",
+    "when_used": "Cobbs Creek releases stored James River water back to the river in drier months and drought or near drought, supporting Henrico withdrawal. Henrico own 80 mgd facility and purchased Richmond water also back each other up.",
     "sources": [
-     "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
-     "https://rva.gov/mayors-office/water-richmond-response-resilience"
+     "https://henrico.gov/projects/cobbs-creek-reservoir/",
+     "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Coagulation and clarification",
-    "Ozonation",
-    "Granular activated carbon filtration",
+    "Coagulant and rapid mix",
+    "Flocculation",
+    "Sedimentation",
+    "Intermediate ozonation primary disinfection",
+    "Deep bed granular activated carbon filtration",
     "Chloramine secondary disinfection",
-    "Fluoride addition",
+    "Fluoride addition to filtered water",
     "Corrosion inhibitor"
    ],
    "filtered": "yes",
-   "notes": "Henrico filters its own James River water; Richmond share arrives treated.",
+   "notes": "Henrico filters its own James River water; Richmond share arrives treated. Steps per Henrico 2025 report.",
    "sources": [
-    "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+    "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Chloramines and fluoride are added to the filtered water, fluoride to promote strong teeth.",
+   "notes": "Chloramines and fluoride are added to the filtered water. Henrico 2025 report fluoride table: Henrico 0.80 ppm, Richmond 0.20 ppm. The 2024 report table showed Henrico fluoride non detect while its text said fluoride added; 2025 text plus table resolves yes.",
    "sources": [
-    "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+    "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No deliberate potable reuse project in the James River supply found in sources read.",
+   "notes": "No deliberate potable reuse project in the James River supply found in sources read. Cobbs Creek is stored river water, not reclaimed wastewater.",
    "sources": [
-    "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+    "https://henrico.gov/assets/Henrico_Water_Report_2025.pdf",
+    "https://henrico.gov/projects/cobbs-creek-reservoir/"
    ]
   },
   "local_knowledge": "Henrico and Richmond drink the same river through two different plants, and Henrico still buys a big slice from the city it built its own plant to depend on less.",
   "open_questions": [
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Coordinates still need sourced pins for Cobbs Creek Reservoir and the county plant; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link plus Henrico 2025 report and Cobbs Creek Reservoir project page. Replaced 2019 CCR and Mission Realty secondary with Henrico 2025 report (fiscal 2025). Seller Richmond blend kept, percent null; builder mgd figures updated to over 25 mgd county and 13 mgd Richmond, not converted to percent. Major omission fixed: Cobbs Creek Reservoir added as drought augmentation step and backup source, with river conveyance stated plainly. Fluoride yes and filtered yes confirmed; 2024 non detect table anomaly noted and resolved by 2025 report. Reuse none. Coordinates left null; null pins do not block final. Final blockers: seller VA4760100 not final yet.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -74512,13 +74571,17 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Henrico County Water System: Coagulation and clarification",
-    "Henrico County Water System: Ozonation",
-    "Henrico County Water System: Granular activated carbon filtration",
+    "Henrico County Water System: Coagulant and rapid mix",
+    "Henrico County Water System: Flocculation",
+    "Henrico County Water System: Sedimentation",
+    "Henrico County Water System: Intermediate ozonation primary disinfection",
+    "Henrico County Water System: Deep bed granular activated carbon filtration",
     "Henrico County Water System: Chloramine secondary disinfection",
-    "Henrico County Water System: Fluoride addition",
+    "Henrico County Water System: Fluoride addition to filtered water",
     "Henrico County Water System: Corrosion inhibitor",
-    "City of Richmond: Settling basins",
+    "City of Richmond: Potassium permanganate oxidation",
+    "City of Richmond: Coagulation and flocculation",
+    "City of Richmond: Sedimentation basins",
     "City of Richmond: Filtration",
     "City of Richmond: Chemical buffering and corrosion control",
     "City of Richmond: Fluoride addition",
@@ -74528,11 +74591,11 @@
    "from": [
     {
      "pwsid": "VA4087125",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "VA4760100",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -74541,9 +74604,9 @@
   "pwsid": "VA4760100",
   "system_name": "City of Richmond",
   "state": "VA",
-  "city_or_area": "Richmond and wholesale Henrico, Chesterfield, Hanover",
+  "city_or_area": "Richmond, plus wholesale Henrico, Chesterfield and Hanover counties",
   "population_served": 233655,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained. Richmond 2025 Consumer Confidence Report: plant capacity 132 mgd, treated an average of 64.2 mgd in 2025 and distributed to about 75,000 connections, with wholesale supply to parts of Henrico, Chesterfield, Hanover, Goochland and Powhatan.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.rva.gov",
   "special": "",
@@ -74558,43 +74621,45 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+     "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
     ]
    },
    {
     "step": 2,
     "kind": "intake",
     "name": "Richmond Water Treatment Plant intake",
-    "what_happens_here": "Plant built on the banks of the James River in 1924, enlarged repeatedly, capacity up to 132 mgd.",
+    "what_happens_here": "Plant built on the banks of the James River in 1924, enlarged repeatedly, capacity up to 132 mgd. Intake and feeder channel locations are not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+     "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf",
+     "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Richmond Water Treatment Plant",
-    "what_happens_here": "Settling basins remove large and medium particles, filtration removes small to minute particles, chemicals buffer water and provide dental protection, chloramine disinfection.",
+    "what_happens_here": "Potassium permanganate oxidation, coagulation, flocculation and sedimentation basins, filtration, then final chemicals for buffering, corrosion control, fluoride and chloramine disinfection.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+     "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf",
+     "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
     ]
    },
    {
     "step": 4,
     "kind": "storage",
     "name": "City distribution and wholesale connections",
-    "what_happens_here": "About 64.4 mgd treated on average in 2024 for city connections plus wholesale supply to Henrico, Chesterfield and Hanover, and indirectly Goochland, Powhatan and Ashland.",
+    "what_happens_here": "About 64.2 mgd treated on average in 2025 for city connections plus wholesale supply to Henrico, Chesterfield and Hanover, and indirectly Goochland, Powhatan and Ashland.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf",
+     "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf",
      "https://rva.gov/mayors-office/water-richmond-response-resilience"
     ]
    },
@@ -74607,61 +74672,65 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://rva.gov/mayors-office/water-richmond-response-resilience"
+     "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Regional wholesale interconnections",
-    "when_used": "Richmond supplies Henrico, Chesterfield and Hanover by wholesale contract, and those counties' own plants and sources provide regional backup when Richmond's plant is down, as the January 2025 outage showed.",
+    "name": "Alternate James River and Kanawha Canal intakes; regional interconnections",
+    "when_used": "Alternate intakes can be used at low river flow. Richmond has no second river or reservoir source; when its plant is down, neighboring counties own plants and sources are the regional backup, as the January 2025 outage showed. That is wholesale dependence, not a Richmond backup source.",
     "sources": [
-     "https://rva.gov/mayors-office/water-richmond-response-resilience"
+     "https://rva.gov/mayors-office/water-richmond-response-resilience",
+     "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Settling basins",
+    "Potassium permanganate oxidation",
+    "Coagulation and flocculation",
+    "Sedimentation basins",
     "Filtration",
     "Chemical buffering and corrosion control",
     "Fluoride addition",
     "Chloramine disinfection"
    ],
    "filtered": "yes",
-   "notes": "Conventional surface water treatment on the James River at a plant dating to 1924, capacity 132 mgd.",
+   "notes": "Conventional surface water treatment on the James River at a plant dating to 1924, capacity 132 mgd. Treatment steps sourced to the city auditor wholesale contracts report process description and the 2025 Consumer Confidence Report.",
    "sources": [
-    "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+    "http://www.rva.gov/sites/default/files/2020-12/2021-08%20DPU%20Wholesale%20Water%20Contracts%20audit.pdf",
+    "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride added for dental health, target 0.7 mg/L; an April 2025 fluoride pump incident briefly raised levels and was flushed back below thresholds.",
+   "notes": "Fluoride added for dental health, target 0.7 mg/L. Feed had been offline for repairs after the January 6, 2025 incident; a new pump installed April 23, 2025 briefly raised plant fluoride to 2.67 mg/L for about five hours, then levels returned to 0.4 to 0.7 mg/L at the plant by April 28.",
    "sources": [
-    "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf",
+    "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf",
     "https://rva.gov/press-releases-and-announcements-public-utilities/news/installation-new-pump-led-increased"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No deliberate potable reuse project in the James River supply found in sources read.",
+   "notes": "No deliberate potable reuse project in the James River supply found in sources read. Upstream wastewater discharge is not counted as deliberate reuse for this supply.",
    "sources": [
-    "http://rva.gov/sites/default/files/2025-04/2024%20ccr%204.25.pdf"
+    "https://rva.gov/sites/default/files/2026-05/Consumer%20Confidence%20Report%202025%20-%20May_0.pdf"
    ]
   },
   "local_knowledge": "One 1924 plant on the James River carries the whole region: Richmond plus wholesale water for Henrico, Chesterfield and Hanover, which is why its January 2025 outage emptied taps in four localities.",
   "open_questions": [
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Coordinates still need sourced pins for public named places; intake left unpinned, null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link plus Richmond 2025 Consumer Confidence Report and the city auditor wholesale contracts report for the treatment process the CCR graphic does not extract. Updated 2024 figures to 2025 report (64.2 mgd average, about 75,000 connections). Fluoride yes confirmed with the April 2025 pump incident and prior offline feed dated in packet. Backup reframed honestly: alternate intakes and regional interconnections, no second source. Filtered yes, reuse none. Coordinates left null, intake not pinned; null pins do not block final. Final blockers: none for this packet itself.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Richmond DPU's May 2025 release says fluoride is again being added after the January flood repair, targeting 0.7 mg/L. Reuse none (James River intake, de facto rule). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -74681,17 +74750,19 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "City of Richmond: Settling basins",
+    "City of Richmond: Potassium permanganate oxidation",
+    "City of Richmond: Coagulation and flocculation",
+    "City of Richmond: Sedimentation basins",
     "City of Richmond: Filtration",
     "City of Richmond: Chemical buffering and corrosion control",
     "City of Richmond: Fluoride addition",
     "City of Richmond: Chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "VA4760100",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -74712,9 +74783,9 @@
     "name": "Washington Aqueduct Division, U.S. Army Corps of Engineers",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Arlington purchases its water from the Washington Aqueduct; most of the county is treated at Dalecarlia. Recorded blend because the Willston pressure zone is supplied through Fairfax Water.",
+    "notes": "Arlington purchases water from the Washington Aqueduct, treated at Dalecarlia on MacArthur Boulevard for most of the county. Recorded blend because the Willston pressure zone is supplied through Fairfax Water.",
     "sources": [
-     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
+     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
      "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
     ]
    },
@@ -74723,10 +74794,11 @@
     "name": "Fairfax County Water Authority (Fairfax Water)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Willston pressure zone exception: Arlington buys that zone's water from Fairfax Water, reported separately in the Willston report. No published share percent recorded.",
+    "notes": "Willston pressure zone exception: Arlington purchases water for the Willston Pressure Zone from Fairfax Water, a consecutive system with its own sampling, about 2,000 citizens or about 1 percent of residents per Arlington water page. Share percent left null rather than deriving the Aqueduct share.",
     "sources": [
+     "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water/Water-Quality-Reports",
      "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
-     "https://taptested.com/guides/fairfax-water-vs-loudoun-water-vs-arlington/"
+     "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water"
     ]
    }
   ],
@@ -74740,8 +74812,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
-     "https://www.dcwater.com/sites/default/files/2018_dcwater_water_quality_report.pdf"
+     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
+     "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
     ]
    },
    {
@@ -74753,8 +74825,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
-     "https://www.dcwater.com/sites/default/files/2018_dcwater_water_quality_report.pdf"
+     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
+     "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
     ]
    },
    {
@@ -74766,7 +74838,8 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
+     "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
     ]
    },
    {
@@ -74778,6 +74851,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water/Water-Quality-Reports",
      "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
     ]
    },
@@ -74790,6 +74864,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water/Water-Quality-Reports",
      "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
     ]
    }
@@ -74800,7 +74875,7 @@
     "when_used": "Dalecarlia and McMillan plants both treat Potomac water for Aqueduct wholesale customers, and the Willston zone's Fairfax Water connection gives Arlington a second finished water path.",
     "sources": [
      "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/",
-     "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+     "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water/Water-Quality-Reports"
     ]
    }
   ],
@@ -74811,38 +74886,40 @@
    "filtered": "n/a",
    "notes": "Arlington buys finished water and distributes it; filtration happens at the sellers' plants.",
    "sources": [
-    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
+    "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water/Water-Quality-Reports"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Arlington does not add fluoride locally; finished water reports about 0.7 ppm added upstream by the Washington Aqueduct and Fairfax Water. Seller packets carry the yes.",
+   "notes": "Arlington does not add fluoride locally. Arlington main 2025 report fluoride 0.7 ppm, source includes water additive promoting strong teeth, added upstream by the Washington Aqueduct; Willston finished water also about 0.7 ppm via Fairfax Water. Seller packets carry the yes.",
    "sources": [
-    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
-    "https://www.dcwater.com/sites/default/files/2018_dcwater_water_quality_report.pdf"
+    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
+    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No local potable reuse; Potomac River supply treated by sellers, with no deliberate reuse project in Arlington's own system found in sources read.",
+   "notes": "No local potable reuse; Potomac River supply treated by sellers, with no deliberate reuse project in Arlington own system found in sources read. Fairfax Water Occoquan indirect reuse is counted in the Fairfax seller packet for the Willston share, not copied into Arlington local.",
    "sources": [
-    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+    "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_arlington-county_final.pdf",
+    "https://www.arlingtonva.us/Government/Programs/Water-Utilities/Water/Water-Quality-Reports"
    ]
   },
   "local_knowledge": "Arlington is a distribution county: Army Corps treated Potomac water from Dalecarlia fills its pipes, except one pressure zone that drinks Fairfax Water instead.",
   "open_questions": [
-   "Seller DC0000001 has no packet yet, a final blocker. Willston share percent not published in sources read.",
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Missing seller packet DC0000001 (Washington Aqueduct Division) blocks final. Builder session needed; checker does not build it.",
+   "Coordinates still need sourced pins for Dalecarlia plant; intakes not pinned, null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link plus Arlington main 2025 report and official water quality reports page. TapTested secondary replaced: reports page confirms Arlington purchases Willston Pressure Zone water from Fairfax Water as a consecutive system, and main 2025 report confirms most of the county purchases Washington Aqueduct water treated at Dalecarlia. DC Water 2018 report no longer needed for local answers. Sellers blend and blend kept, percent null. Fluoride local no, filtered n/a, reuse local none confirmed, with Fairfax indirect reuse left in the seller packet. Coordinates left null; null pins do not block final. Final blockers: missing seller packet DC0000001 Washington Aqueduct, sellers not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -74858,8 +74935,8 @@
     "Fairfax County Water Authority (Fairfax Water): Coagulation",
     "Fairfax County Water Authority (Fairfax Water): Sedimentation",
     "Fairfax County Water Authority (Fairfax Water): Ozone (Corbalis and Griffith)",
-    "Fairfax County Water Authority (Fairfax Water): Activated carbon and sand filtration",
-    "Fairfax County Water Authority (Fairfax Water): Chlorine disinfection, chloramine residual in distribution",
+    "Fairfax County Water Authority (Fairfax Water): Carbon and sand filtration",
+    "Fairfax County Water Authority (Fairfax Water): Chlorine disinfection, chloramine residual most of the year, free chlorine during spring flushing",
     "Fairfax County Water Authority (Fairfax Water): Corrosion inhibitor",
     "Fairfax County Water Authority (Fairfax Water): Fluoride addition"
    ],
@@ -74867,7 +74944,7 @@
    "from": [
     {
      "pwsid": "VA6013010",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "DC0000001",
@@ -74875,7 +74952,7 @@
     },
     {
      "pwsid": "VA6059501",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "DC0000001",
@@ -74890,7 +74967,7 @@
   "state": "VA",
   "city_or_area": "Fairfax County and Northern Virginia wholesale",
   "population_served": 1121613,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained. Fairfax Water 2026 Consumer Confidence Report (2025 data) says it delivers water to more than 2.2 million people in Northern Virginia, counting wholesale customers; homepage says more than two million residents.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.fairfaxwater.org",
   "special": "",
@@ -74900,9 +74977,9 @@
     "name": "Washington Aqueduct Division, U.S. Army Corps of Engineers",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "A smaller part of the Fairfax Water service area receives Potomac River water treated at the Washington Aqueduct Dalecarlia and McMillan plants; Fairfax Water's own Corbalis and Griffith plants supply the rest of its interconnected system. No published share percent recorded.",
+    "notes": "Part of the Fairfax Water service area typically receives Potomac River water treated at the Washington Aqueduct Dalecarlia and McMillan plants; borders may change. Fairfax Water own Corbalis and Griffith plants supply the rest of its interconnected system. No published share percent recorded.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf",
      "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
     ]
    }
@@ -74912,49 +74989,50 @@
     "step": 1,
     "kind": "river",
     "name": "Potomac River",
-    "what_happens_here": "Raw water for the James J. Corbalis Jr. plant at the northern end of Fairfax County, and for the Washington Aqueduct plants serving part of the area.",
+    "what_happens_here": "Raw water for the James J. Corbalis Jr. plant, and for the Washington Aqueduct plants serving part of the area.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf"
     ]
    },
    {
     "step": 2,
     "kind": "reservoir",
     "name": "Occoquan Reservoir",
-    "what_happens_here": "Fed by the Occoquan River and Bull Run; supplies the Frederick P. Griffith Jr. plant on the southern border of Fairfax County. Highly treated reclaimed water from the Upper Occoquan Service Authority returns to this watershed.",
+    "what_happens_here": "Fed by the Occoquan River and Bull Run; supplies the Frederick P. Griffith Jr. plant. Highly treated reclaimed water from the Upper Occoquan Service Authority returns to this watershed, up to 90 percent of reservoir inflow in drought.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
-     "https://pubs.acs.org/doi/abs/10.1021/acs.est.2c01555"
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf",
+     "https://www.pwcva.gov/assets/2026-10/Sustainability%20Commission%20Recommedations%20To%20Oppose%20Significant%20Diversion%20From%20the%20Occoquan%20Watershed%20For%20Consumptive%20Use%20Res%20No%2026-019.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Corbalis and Griffith Water Treatment Plants",
-    "what_happens_here": "Coagulation and sedimentation, ozone at Fairfax Water's own plants, activated carbon and sand filtration, chlorine disinfection, corrosion inhibitor and fluoride.",
+    "what_happens_here": "Coagulants and sedimentation, ozone at Fairfax Water own plants, carbon and sand filtration, chlorine disinfection with chloramine residual most of the year and free chlorine in spring flushing, corrosion inhibitor and fluoride. Powdered activated carbon and potassium permanganate may be added.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf",
+     "https://www.fairfaxwater.org/current/free_chlorine.htm"
     ]
    },
    {
     "step": 4,
     "kind": "pipeline",
-    "name": "Washington Aqueduct finished-water connections",
-    "what_happens_here": "Dalecarlia and McMillan treated Potomac water feeds the same interconnected distribution system.",
+    "name": "Washington Aqueduct finished water connections",
+    "what_happens_here": "Dalecarlia and McMillan treated Potomac water feeds the same interconnected distribution system for part of the service area.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf",
      "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
     ]
    },
@@ -74967,7 +75045,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf"
     ]
    },
    {
@@ -74979,16 +75057,16 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.fairfaxcounty.gov/news/node/252"
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Two primary sources plus Washington Aqueduct supply",
-    "when_used": "Potomac River and Occoquan Reservoir plants at opposite ends of the county feed an interconnected system, with Aqueduct plants as a further supply, so one source or plant can back up another.",
+    "when_used": "Potomac River and Occoquan Reservoir plants feed an interconnected system, with Aqueduct plants as a further supply, so one source or plant can back up another.",
     "sources": [
-     "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+     "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf"
     ]
    }
   ],
@@ -74997,46 +75075,48 @@
     "Coagulation",
     "Sedimentation",
     "Ozone (Corbalis and Griffith)",
-    "Activated carbon and sand filtration",
-    "Chlorine disinfection, chloramine residual in distribution",
+    "Carbon and sand filtration",
+    "Chlorine disinfection, chloramine residual most of the year, free chlorine during spring flushing",
     "Corrosion inhibitor",
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Fairfax Water treats its own Potomac and Occoquan water at Corbalis and Griffith; the Aqueduct share is treated by the Army Corps.",
+   "notes": "Fairfax Water treats its own Potomac and Occoquan water at Corbalis and Griffith; the Aqueduct share is treated by the Army Corps and counted in the seller packet once it exists.",
    "sources": [
-    "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+    "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf",
+    "https://www.fairfaxwater.org/current/free_chlorine.htm"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is added at Fairfax Water's plants to protect teeth; finished water reported around 0.6 ppm in recent reports.",
+   "notes": "Fluoride is added at Fairfax Water plants. 2026 Consumer Confidence Report, 2025 data, finished water about 0.6 ppm.",
    "sources": [
-    "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
-    "https://www.fairfaxcounty.gov/news/node/252"
+    "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "indirect",
-   "notes": "The Occoquan Reservoir is a deliberate indirect potable reuse system: highly treated reclaimed water from the Upper Occoquan Service Authority is returned to Bull Run and the Occoquan watershed, then withdrawn and treated again at Griffith. The Potomac supply is not a deliberate reuse project.",
+   "notes": "The Occoquan Reservoir is a deliberate indirect potable reuse system: highly treated reclaimed water from the Upper Occoquan Service Authority is returned to Bull Run and the Occoquan watershed, then withdrawn and treated again at Griffith. Prince William County 2026 resolution calls it the Occoquan Reservoir indirect potable reuse system and notes UOSA effluent can be up to 90 percent of inflow in drought. The Potomac supply is not a deliberate reuse project.",
    "sources": [
-    "https://pubs.acs.org/doi/abs/10.1021/acs.est.2c01555"
+    "https://www.pwcva.gov/assets/2026-10/Sustainability%20Commission%20Recommedations%20To%20Oppose%20Significant%20Diversion%20From%20the%20Occoquan%20Watershed%20For%20Consumptive%20Use%20Res%20No%2026-019.pdf",
+    "https://www.fairfaxwater.org/sites/default/files/ccr/2026%20CCR.pdf"
    ]
   },
   "local_knowledge": "Virginia's biggest water utility runs on two rivers at opposite ends of Fairfax County, and the southern one, the Occoquan, is the nation's first large scale indirect potable reuse reservoir.",
   "open_questions": [
-   "Share percent for Washington Aqueduct finished water was not found in the sources read; recorded as blend with null percent. Seller DC0000001 has no packet yet, a final blocker.",
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Missing seller packet DC0000001 (Washington Aqueduct Division) blocks final. Builder session needed; checker does not build it.",
+   "Washington Aqueduct share percent not published in sources read; blend with null percent.",
+   "Coordinates still need sourced pins for named reservoirs and plants; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened builder links; ACS abstract link failed to open and was replaced, not retried, with Prince William County 2026 official resolution naming the Occoquan indirect potable reuse system, plus Fairfax Water 2026 Consumer Confidence Report (2025 data) replacing the 2018 CCR. Fluoride yes, filtered yes, reuse indirect all confirmed. Disinfectant wording corrected: chloramine residual most of the year, free chlorine during spring flushing, per Fairfax Water flushing page. Population note added for more than 2.2 million regional count; EPA number kept. Seller DC0000001 blend kept, percent null, no published percent found. Coordinates left null; null pins do not block final. Final blockers: missing seller packet DC0000001 Washington Aqueduct, and seller not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [
    {
@@ -75061,8 +75141,8 @@
     "Fairfax County Water Authority (Fairfax Water): Coagulation",
     "Fairfax County Water Authority (Fairfax Water): Sedimentation",
     "Fairfax County Water Authority (Fairfax Water): Ozone (Corbalis and Griffith)",
-    "Fairfax County Water Authority (Fairfax Water): Activated carbon and sand filtration",
-    "Fairfax County Water Authority (Fairfax Water): Chlorine disinfection, chloramine residual in distribution",
+    "Fairfax County Water Authority (Fairfax Water): Carbon and sand filtration",
+    "Fairfax County Water Authority (Fairfax Water): Chlorine disinfection, chloramine residual most of the year, free chlorine during spring flushing",
     "Fairfax County Water Authority (Fairfax Water): Corrosion inhibitor",
     "Fairfax County Water Authority (Fairfax Water): Fluoride addition"
    ],
@@ -75070,7 +75150,7 @@
    "from": [
     {
      "pwsid": "VA6059501",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "DC0000001",
@@ -75095,9 +75175,9 @@
     "name": "Fairfax County Water Authority (Fairfax Water)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Wholesale purchaser from Fairfax Water: Potomac River water fully treated by Fairfax Water at Corbalis blends with Loudoun Water's own Trap Rock production. No published share percent recorded.",
+    "notes": "Wholesale purchaser from Fairfax Water: Potomac River water fully treated by Fairfax Water at Corbalis blends with Loudoun Water own Trap Rock production. 2025 Central report Table Two lists both Fairfax Water Corbalis and Loudoun Trap Rock finished water. No current published share percent in the 2025 report, recorded null; a 2021 trade article said about 60 percent from Fairfax then, not used as a current share.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
     ]
    }
   ],
@@ -75111,7 +75191,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
     ]
    },
    {
@@ -75123,6 +75203,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf",
      "https://www.loudounwater.org/news/trap-rock-water-treatment-facility-grand-opening"
     ]
    },
@@ -75135,7 +75216,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
     ]
    },
    {
@@ -75147,7 +75228,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
     ]
    },
    {
@@ -75159,7 +75240,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
     ]
    },
    {
@@ -75171,17 +75252,17 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "Goose Creek reservoirs and quarry water bank",
-    "when_used": "Goose Creek with Beaverdam and Goose Creek reservoirs supplements the Potomac as needed; retired quarries are being developed as raw water storage for drought and emergencies under the Potomac Water Supply Program.",
+    "name": "Goose Creek reservoirs; Milestone Reservoir quarry storage planned",
+    "when_used": "Goose Creek with Beaverdam and Goose Creek reservoirs supplements the Potomac as needed and can be fully treated by Loudoun Water. Retired quarry raw water storage is not operational yet: Milestone Reservoir will be ready in 2028 per Loudoun Water Statement of Policy revised June 11, 2026, so it is future drought and emergency storage, not today supply.",
     "sources": [
-     "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf",
-     "https://www.tpomag.com/editorial/2021/09/sustainable-practices-have-set-up-this-utility-for-long-term-success"
+     "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf",
+     "https://loudounwater.org/sites/default/files/2026-07/Statement%20of%20Policy%20June%2011%202026.pdf"
     ]
    }
   ],
@@ -75199,36 +75280,36 @@
    "notes": "Trap Rock treats Potomac water locally; the Fairfax Water share arrives fully treated.",
    "sources": [
     "https://www.loudounwater.org/news/trap-rock-water-treatment-facility-grand-opening",
-    "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+    "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Trap Rock finished water reports fluoride around 0.61 ppm, and Fairfax Corbalis water around 0.6 ppm, both added for dental health.",
+   "notes": "Loudoun 2025 Central System report Table Two fluoride: Trap Rock 0.61 ppm, Fairfax Water Corbalis 0.6 ppm, typical source water additive promoting strong teeth. Trap Rock is Loudoun own plant, so local added fluoride is yes.",
    "sources": [
-    "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+    "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No deliberate potable reuse in the Potomac or Goose Creek supplies found in sources read; Loudoun reclaimed water is non potable reuse, not drinking supply.",
+   "notes": "No deliberate potable reuse in the Potomac or Goose Creek supplies. Loudoun reclaimed water is a growing non potable system, not drinking supply, per 2025 Central report. Fairfax Water Occoquan indirect reuse is counted in the Fairfax seller packet, not copied into Loudoun local.",
    "sources": [
-    "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+    "https://www.loudounwater.org/sites/default/files/2026-05/2025CentralCCR.pdf"
    ]
   },
   "local_knowledge": "Loudoun used to buy all its water; since Trap Rock opened in 2019 it treats Potomac water itself and buys the rest from Fairfax, with Goose Creek reservoirs as the backup.",
   "open_questions": [
-   "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+   "Coordinates still need sourced pins for Beaverdam Reservoir, Goose Creek Reservoir and Trap Rock plant; null pins do not block final."
   ],
   "review": {
    "built_by": "Muse builder VA",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker VA 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checker: opened every builder link plus Loudoun 2025 Central System report replacing the 2021 CCR. Sources confirmed: Potomac River main source augmented by upstream reservoirs through shared supply agreement, Goose Creek as needed fed by Beaverdam and Goose Creek reservoirs that refill each other, Potomac water fully treated by Loudoun and wholesaler Fairfax Water. Trap Rock treatment steps confirmed from grand opening page and 2025 report fluoride table. Seller Fairfax blend kept, percent null; 2021 about 60 percent trade figure noted but not used as current share. Quarry water bank corrected to planned: Milestone Reservoir ready 2028, not operational backup today. Fluoride yes, filtered yes, reuse local none. Coordinates left null; null pins do not block final. Final blockers: seller VA6059501 not final yet.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -75249,8 +75330,8 @@
     "Fairfax County Water Authority (Fairfax Water): Coagulation",
     "Fairfax County Water Authority (Fairfax Water): Sedimentation",
     "Fairfax County Water Authority (Fairfax Water): Ozone (Corbalis and Griffith)",
-    "Fairfax County Water Authority (Fairfax Water): Activated carbon and sand filtration",
-    "Fairfax County Water Authority (Fairfax Water): Chlorine disinfection, chloramine residual in distribution",
+    "Fairfax County Water Authority (Fairfax Water): Carbon and sand filtration",
+    "Fairfax County Water Authority (Fairfax Water): Chlorine disinfection, chloramine residual most of the year, free chlorine during spring flushing",
     "Fairfax County Water Authority (Fairfax Water): Corrosion inhibitor",
     "Fairfax County Water Authority (Fairfax Water): Fluoride addition"
    ],
@@ -75258,11 +75339,11 @@
    "from": [
     {
      "pwsid": "VA6107350",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "VA6059501",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "DC0000001",
