@@ -58477,11 +58477,12 @@
     "name": "Joint Water Commission",
     "share_type": "all",
     "share_percent": null,
-    "notes": "Primary and effectively all supply via JWC plant south of Forest Grove. Beaverton owns 25% share, up to 18.75 MGD treated water. ASR wells store JWC water underground for summer, not a separate seller.",
+    "notes": "Primary and effectively all supply via JWC plant south of Forest Grove. Beaverton owns 25% share, up to 18.75 MGD treated water. ASR wells store JWC water underground for summer, not a separate seller. Missing seller packet OR4100379 is a final blocker.",
     "sources": [
      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
      "https://www.beavertonoregon.gov/water-sources",
-     "https://YourWater.Oregon.gov/purch.php?pwsno=00379"
+     "https://YourWater.Oregon.gov/purch.php?pwsno=00379",
+     "https://jwcwater.org/about-us/"
     ]
    }
   ],
@@ -58517,21 +58518,22 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Joint Water Commission Water Treatment Plant",
-    "what_happens_here": "Filters upper Tualatin surface water, up to 75 MGD finished water. Sodium fluoride added after water leaves the plant, before city limits.",
+    "what_happens_here": "Filters upper Tualatin surface water. Plant capacity increased to 85 MGD in 2019. Sodium fluoride is added after water leaves the plant, before city limits.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
      "https://www.beavertonoregon.gov/water-sources",
-     "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+     "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+     "https://jwcwater.org/about-us/"
     ]
    },
    {
     "step": 4,
     "kind": "storage",
     "name": "Fern Hill Reservoirs and Beaverton terminal reservoirs",
-    "what_happens_here": "Finished water pumped half a mile to two 20 MG Fern Hill reservoirs, then about 20 miles by gravity via JWC South Transmission Line to Beaverton storage (28.25 MG in five reservoirs).",
+    "what_happens_here": "Finished water pumped about half a mile to two 20 MG Fern Hill Reservoirs, then about 20 miles by gravity through transmission lines to Beaverton, where two terminal storage reservoirs hold a combined 20 MG.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
@@ -58557,7 +58559,7 @@
   "backup_sources": [
    {
     "name": "Aquifer storage and recovery wells",
-    "when_used": "Treated JWC water injected into basalt aquifers winter/spring, recovered summer for peak demand up to about 5 to 8 MGD depending on report year, conserving river flow. Up to 450 million gallons stored.",
+    "when_used": "Treated JWC water injected into basalt aquifers in winter and spring, recovered in summer for peak demand up to 17 MGD per city water sources page, conserving Tualatin River flow.",
     "sources": [
      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
      "https://www.beavertonoregon.gov/water-sources"
@@ -58566,21 +58568,22 @@
   ],
   "treatment_local": {
    "steps": [
-    "Filtration at co-owned JWC plant",
     "Sodium fluoride addition after JWC plant before distribution"
    ],
-   "filtered": "yes",
-   "notes": "Beaverton co-owns JWC plant; its own local addition is fluoride.",
+   "filtered": "n/a",
+   "notes": "Beaverton does not filter bought JWC water locally. JWC filtration belongs in missing seller packet OR4100379.",
    "sources": [
     "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
-    "https://www.beavertonoregon.gov/water-sources"
+    "https://www.beavertonoregon.gov/water-fluoridation"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Sodium fluoride added after JWC plant, target 0.7 ppm, continuously monitored.",
+   "notes": "Sodium fluoride added after JWC plant, target 0.7 ppm, continuously monitored. Fluoridation began mid-May 2004 at 0.9 ppm target, reduced to 0.7 ppm after 2011 guidance. Temporary pause April 21 to May 29, 2025 for transmission shutdown and fluoride tank mixer replacement; current answer remains yes.",
    "sources": [
-    "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+    "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+    "https://www.beavertonoregon.gov/water-fluoridation",
+    "https://yourwater.oregon.gov/cr-detail.php?crisn=21268"
    ]
   },
   "recycled_water_local": {
@@ -58592,36 +58595,35 @@
   },
   "local_knowledge": "Coast Range reservoir water released down the Tualatin, filtered at Forest Grove, fluoridated on the way into town, summer ASR wells as underground savings.",
   "open_questions": [
-   "Willamette Water Supply System share up to 5 MGD, delivery now expected 2027. Checker add when operational.",
-   "ASR recovery capacity figures vary by report (5, 8, 17 MGD in different pages); checker pick current permitted figure."
+   "Final blocker: missing seller packet OR4100379 Joint Water Commission; builder session needed, then seller must reach final before this packet can be final.",
+   "Future update only: Willamette Water Supply System delivery expected in 2027 and was not operational at check date; a 5 MGD share was not verified in sources opened, so no share is asserted. Add when operational."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity and PWS ID OR4100081 in report, EPA population kept, JWC seller all with 25 percent ownership and up to 18.75 MGD rights, ASR seasonal trigger and reuse none against Beaverton Annual Water Quality Report reporting year 2025, water sources and fluoridation pages, JWC about page and Oregon purchaser record. Fixed: JWC capacity 75 corrected to 85 MGD, terminal storage corrected to two reservoirs combined 20 MG, ASR recovery set to city page figure up to 17 MGD, treatment_local filtered yes changed to n/a with seller inheritance removed, fluoride history and April 21 to May 29, 2025 pause dated. Remaining final blockers: missing seller packet OR4100379 and seller not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "unknown",
-   "filtered": "yes",
+   "filtered": "unknown",
    "notes": [
     "OR4100379 hasn't been traced yet"
    ],
    "treatment": [
-    "City of Beaverton: Filtration at co-owned JWC plant",
     "City of Beaverton: Sodium fluoride addition after JWC plant before distribution"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "OR4100081",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OR4100379",
@@ -58652,7 +58654,8 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    },
    {
@@ -58665,20 +58668,22 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    },
    {
     "step": 3,
     "kind": "intake",
     "name": "Bridge Creek Intake Facility",
-    "what_happens_here": "Monitors quality, temperature and levels. From intake, gravity pipe 10 miles under Skyliners Road to filtration plant. No pin published in sources used.",
+    "what_happens_here": "Monitors quality, temperature and levels. From intake, gravity pipe 10 miles under Skyliner Road to filtration plant. No pin published in sources used.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    },
    {
@@ -58692,7 +58697,8 @@
     "coords_from": "",
     "sources": [
      "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
-     "https://bendoregon.gov/departments/public-works/water-services/water-quality/"
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    },
    {
@@ -58705,7 +58711,8 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    },
    {
@@ -58718,16 +58725,18 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Deschutes Regional Aquifer wells",
-    "when_used": "Second source, pumped in summer to supplement supply and meet peak demand. Eight groundwater facilities, 20 active wells. Naturally filtered through soil, volcanic rock, sand and gravel, chlorine added when pumped.",
+    "when_used": "Second source, pumped in summer to supplement supply and meet peak demand. Eight groundwater facilities, 20 active wells. Naturally filtered through soil, volcanic rock, sand and gravel, chlorine added when pumped. Copperstone Well #1 was placed in emergency status in July 2025 for PFAS monitoring and removed from regular service.",
     "sources": [
-     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+     "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
     ]
    }
   ],
@@ -58737,57 +58746,60 @@
     "Chlorine disinfection",
     "Groundwater: chlorine disinfection only, naturally filtered"
    ],
-   "filtered": "yes",
-   "notes": "Surface portion membrane filtered; well portion naturally filtered.",
+   "filtered": "partly",
+   "notes": "Partly filtered by the city: Bridge Creek surface water is membrane filtered, well water gets chlorine only after natural aquifer filtration, which is not city filtration.",
    "sources": [
     "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
-    "https://bendoregon.gov/departments/public-works/water-services/water-quality/"
+    "https://bendoregon.gov/departments/public-works/water-services/water-quality/",
+    "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "City does not add fluoride. Small amounts occur naturally in surface and groundwater.",
+   "notes": "City does not add fluoride. Small amounts occur naturally in surface and groundwater; 2025 report lists fluoride ND to 0.2 ppm from natural deposits, most recent sample August 23, 2023.",
    "sources": [
-    "https://bendoregon.gov/departments/public-works/water-services/water-quality/"
+    "https://bendoregon.gov/departments/public-works/water-services/water-quality/",
+    "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "Drinking sources are Bend Municipal Watershed surface water and Deschutes Regional Aquifer groundwater. No potable reuse in city water pages.",
    "sources": [
-    "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/"
+    "https://bendoregon.gov/departments/public-works/water-services/education-tours/water-system-tour/",
+    "https://bendoregon.gov/departments/public-works/water-services/water-quality/annual-water-quality-consumer-confidence-report/"
    ]
   },
   "local_knowledge": "Cascade snowmelt springs west of town, membrane plant, deep volcanic aquifer wells for summer peaks in the high desert.",
   "open_questions": [
-   "Surface/groundwater split percentage not stated on city tour page used; checker add only if city publishes current split."
+   "Classified, not a blocker: no current surface and groundwater split percentage was published on the city tour, water quality or 2025 report pages opened, so no split is asserted."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity and Water System ID OR41 00100, EPA population kept, watershed and aquifer sources, summer well supplement trigger, fluoride no and reuse none against City of Bend 2025 Water Quality Report (2025 data), water system tour and water quality page. Fixed: added latest report as source, corrected Skyliner Road spelling, filtered yes changed to partly because only surface water is membrane filtered by the city, added natural fluoride range and Copperstone Well #1 emergency status. Remaining final blockers: none for this packet.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed on Bend's water quality page ('No, we don't add fluoride'). Reuse none. Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "no",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "City of Bend: Membrane filtration of Bridge Creek surface water",
     "City of Bend: Chlorine disinfection",
     "City of Bend: Groundwater: chlorine disinfection only, naturally filtered"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "OR4100100",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -58798,7 +58810,7 @@
   "state": "OR",
   "city_or_area": "Eugene, Oregon",
   "population_served": 176000,
-  "population_note": "176,000 is the EPA master list number.",
+  "population_note": "176,000 is the EPA master list number. EWEB says it provides electric and water service to approximately 200,000 people in the Eugene area.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.eweb.org",
   "special": "",
@@ -58814,7 +58826,7 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.eweb.org/documents/Reports%20and%20Publications/2024-Consumer-Confidence-Report.pdf"
+     "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/2025-consumer-confidence-report"
     ]
    },
    {
@@ -58827,7 +58839,7 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.eweb.org/documents/Reports%20and%20Publications/2024-Consumer-Confidence-Report.pdf"
+     "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/2025-consumer-confidence-report"
     ]
    },
    {
@@ -58847,13 +58859,14 @@
     "step": 4,
     "kind": "storage",
     "name": "Eugene reservoirs and distribution",
-    "what_happens_here": "Treated water pumped to reservoirs throughout Eugene and through about 800 miles of pipes.",
+    "what_happens_here": "Treated water goes to Eugene reservoirs and distribution. Hayden Bridge is EWEB's only operating treatment plant today.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.eweb.org/documents/Reports%20and%20Publications/2024-Consumer-Confidence-Report.pdf"
+     "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/2025-consumer-confidence-report",
+     "https://www.eweb.org/your-public-utility/news/eweb-balances-water-resiliency-and-financial-health-on-second-water-treatment-plant"
     ]
    },
    {
@@ -58866,7 +58879,8 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.eweb.org/documents/Reports%20and%20Publications/2024-Consumer-Confidence-Report.pdf"
+     "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/2025-consumer-confidence-report",
+     "https://www.eweb.org"
     ]
    }
   ],
@@ -58887,32 +58901,33 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "EWEB does not add fluoride. Voters repeatedly rejected or reversed fluoridation (1953, 1958, 1965, 1977). Natural fluoride detected ND to 0.057 ppm in 2024.",
+   "notes": "EWEB does not add fluoride. Vote timeline: 1953 informal vote rejected, 1958 ballot against, 1964 ballot for, 1965 special election reversed and banned, 1976 vote in favor, 1977 special election reversed and banned again. Fluoride is not in the detected table in the 2025 report.",
    "sources": [
     "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/water-quality-faqs",
-    "https://www.eweb.org/documents/Reports%20and%20Publications/2024-Consumer-Confidence-Report.pdf"
+    "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/2025-consumer-confidence-report"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "Only source is McKenzie River surface water in the consumer confidence report. No potable reuse.",
    "sources": [
-    "https://www.eweb.org/documents/Reports%20and%20Publications/2024-Consumer-Confidence-Report.pdf"
+    "https://www.eweb.org/outages-and-safety/water-safety-in-your-home-or-business/drinking-water-quality/2025-consumer-confidence-report",
+    "https://www.eweb.org/your-public-utility/news/eweb-balances-water-resiliency-and-financial-health-on-second-water-treatment-plant"
    ]
   },
   "local_knowledge": "Clear Lake spring water filtered through lava, 85 miles of McKenzie River, one plant, one source. Among the largest Northwest cities on a single drinking water source.",
   "open_questions": [
-   "No backup source built: EWEB has been developing a second treatment plant on the Willamette River upstream of Eugene/Springfield. Checker confirm status; add as backup/source only when operational. Searched EWEB 2024 CCR."
+   "Future update only, not a current source: EWEB is planning a 19.4 MGD Willamette Treatment Plant as a second source; it was not operational at check date. Add as backup or source only when operational."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population kept with EWEB approximately 200,000 area count in population_note only, Clear Lake and McKenzie River chain, Hayden Bridge treatment, fluoride no, filtered yes and reuse none against EWEB 2025 Consumer Confidence Report (2025 data), filtration page and water quality FAQs. Fixed: swapped 2024 CCR sources to 2025 CCR, completed fluoride vote timeline including 1976, removed unsourced pipe mileage. Second source status resolved: Hayden Bridge is the sole operating plant, Willamette plant is in planning at 19.4 MGD and is not a current backup. Remaining final blockers: none for this packet.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -58931,7 +58946,7 @@
    "from": [
     {
      "pwsid": "OR4100287",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -58948,14 +58963,28 @@
   "special": "",
   "buys_water_from": [
    {
+    "pwsid": "OR4100668",
+    "name": "Rockwood Water People's Utility District",
+    "share_type": "all",
+    "share_percent": null,
+    "notes": "Normal glass is Cascade groundwater. Oregon record lists Rockwood PUD as permanent seller to Gresham for Cascade wells 3, 4 and 5, and Cascade Groundwater Alliance is jointly owned and operated by Gresham and Rockwood. City says Gresham is now 100% groundwater.",
+    "sources": [
+     "https://yourwater.oregon.gov/purch.php?pwsno=00357",
+     "https://yourwater.oregon.gov/inventory.php?pwsno=00357",
+     "https://www.greshamoregon.gov/water-quality",
+     "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+    ]
+   },
+   {
     "pwsid": "OR4100657",
     "name": "Portland Water Bureau",
     "share_type": "emergency",
     "share_percent": null,
-    "notes": "Former primary supply (Bull Run and Columbia South Shore). Gresham switched to Cascade groundwater as primary, now 100% groundwater per city page, and will use Bull Run and Columbia South Shore as backup sources.",
+    "notes": "Former primary supply. Gresham switched to Cascade groundwater and will use Bull Run and Columbia South Shore as backup sources, so Portland is emergency only in normal operation.",
     "sources": [
      "https://www.greshamoregon.gov/water-quality",
-     "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+     "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+     "https://yourwater.oregon.gov/purch.php?pwsno=00357"
     ]
    }
   ],
@@ -58978,35 +59007,38 @@
     "step": 2,
     "kind": "well_field",
     "name": "Cascade well field",
-    "what_happens_here": "Jointly managed by City of Gresham and Rockwood PUD through Cascade Groundwater Alliance. Wells expanded to supply 100% groundwater, transition completed 2026.",
+    "what_happens_here": "Cascade Groundwater Alliance well field, jointly owned and operated by Gresham and Rockwood PUD. Oregon record names Rockwood as seller of record to Gresham for Cascade wells. Expanded to supply 100% groundwater in 2026.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
      "https://www.greshamoregon.gov/water-quality",
-     "https://rwpud.org/cascade-groundwater-alliance-faq/"
+     "https://rwpud.org/cascade-groundwater-alliance-faq/",
+     "https://yourwater.oregon.gov/purch.php?pwsno=00357",
+     "https://yourwater.oregon.gov/inventory.php?pwsno=00357"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Cascade Groundwater Alliance treatment facilities",
-    "what_happens_here": "Filtration removes naturally occurring iron and manganese, small free chlorine dose oxidizes iron/manganese, disinfects and maintains residual. No ammonia/chloramine.",
+    "what_happens_here": "Greensand filtration removes iron and manganese, with pre and residual hypochlorination and free chlorine, no ammonia. Treatment is counted in Rockwood seller packet.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
      "https://rwpud.org/cascade-groundwater-alliance-faq/",
-     "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+     "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+     "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
     ]
    },
    {
     "step": 4,
     "kind": "storage",
     "name": "Cascade reservoirs and Gresham storage",
-    "what_happens_here": "Cascade Reservoir #1 (4 MG) and #2 (6 MG) plus transmission pipelines to Gresham Grant Butte and other storage.",
+    "what_happens_here": "Cascade reservoirs and Gresham storage, with transmission pipelines into Gresham distribution.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
@@ -59042,20 +59074,21 @@
   ],
   "treatment_local": {
    "steps": [
-    "Iron and manganese filtration",
-    "Free chlorine oxidation and disinfection"
+    "No local treatment; distribution only"
    ],
-   "filtered": "yes",
-   "notes": "CGA filtration for iron/manganese, free chlorine not chloramine.",
+   "filtered": "n/a",
+   "notes": "Gresham treatment class is none in Oregon inventory. Cascade filtration belongs in Rockwood seller packet OR4100668, not copied here.",
    "sources": [
+    "https://yourwater.oregon.gov/inventory.php?pwsno=00357",
     "https://rwpud.org/cascade-groundwater-alliance-faq/"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "No fluoridation step in CGA treatment description. 2026 report lists fluoride among elements from natural deposits. No explicit does-not-add statement found on city pages searched.",
+   "notes": "No explicit does-not-add sentence was found on city pages opened. Answer no is based on 2026 report fluoride below 0.025 to 0.13 ppm from natural aquifer deposits and Oregon Rockwood treatment list showing greensand filtration and hypochlorination with no fluoridation process.",
    "sources": [
     "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+    "https://yourwater.oregon.gov/inventory.php?pwsno=00668",
     "https://rwpud.org/cascade-groundwater-alliance-faq/"
    ]
   },
@@ -59068,18 +59101,18 @@
   },
   "local_knowledge": "Left Portland Bull Run in 2026 for its own deep aquifer with Rockwood. Harder, more mineral water, free chlorine taste instead of chloramine.",
   "open_questions": [
-   "EPA master list still classifies source as surface water; system is now groundwater primary. Checker confirm EPA type update.",
-   "Fluoride: confirm explicit no-add statement from city; built no from natural-deposit listing and treatment description."
+   "EPA source type stays Surface water as the master list label; current primary supply is Cascade groundwater and Portland surface water is backup only.",
+   "Final blockers: sellers OR4100668 and OR4100657 must reach final before this packet can be final. Fluoride no is evidence based as noted, no explicit city sentence found."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population 73932 matches Oregon inventory, chain, Portland backup trigger and reuse none against Gresham 2026 Drinking Water Quality Report (2025 data), city water quality page and Oregon inventory and purchaser records. Fixed seller correction: added Rockwood OR4100668 as all for normal Cascade groundwater glass, kept Portland OR4100657 emergency; treatment_local filtered yes changed to n/a because Gresham treatment class is none and Cascade filtration is Rockwood seller treatment; trimmed unsourced storage capacities. Fluoride no kept with natural-deposit and state treatment-list evidence. Remaining final blockers: sellers OR4100668 and OR4100657 not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -59087,17 +59120,24 @@
    "potable_reuse": "none",
    "filtered": "yes",
    "notes": [
+    "Emergency backup water can come from Portland Water Bureau.",
     "Emergency backup water can come from Portland Water Bureau."
    ],
    "treatment": [
-    "City of Gresham: Iron and manganese filtration",
-    "City of Gresham: Free chlorine oxidation and disinfection"
+    "City of Gresham: No local treatment; distribution only",
+    "Rockwood Water People's Utility District: Greensand filtration for iron and manganese",
+    "Rockwood Water People's Utility District: Pre hypochlorination",
+    "Rockwood Water People's Utility District: Residual hypochlorination, free chlorine"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "OR4100357",
-     "status": "built"
+     "status": "checked"
+    },
+    {
+     "pwsid": "OR4100668",
+     "status": "checked"
     }
    ]
   }
@@ -59106,7 +59146,7 @@
   "pwsid": "OR4100513",
   "system_name": "Medford Water Commission",
   "state": "OR",
-  "city_or_area": "Medford and partner cities Central Point, Eagle Point, Jacksonville and Phoenix, Oregon",
+  "city_or_area": "Medford and partner cities Central Point, Eagle Point, Jacksonville and Phoenix, plus Elk City Water District, Oregon",
   "population_served": 106068,
   "population_note": "106,068 is the EPA master list number.",
   "epa_source_type": "Surface water",
@@ -59124,7 +59164,7 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+     "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf"
     ]
    },
    {
@@ -59137,7 +59177,7 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+     "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf",
      "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
     ]
    },
@@ -59145,26 +59185,26 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Big Butte Springs treatment facility",
-    "what_happens_here": "No filtration needed. Disinfection by chlorination on site, plus sodium hydroxide pH adjustment added February 2024.",
+    "what_happens_here": "No filtration. Minimal disinfection and pH adjustment on site.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+     "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf"
     ]
    },
    {
     "step": 4,
     "kind": "pipeline",
     "name": "Transmission mains to Medford",
-    "what_happens_here": "Spring water travels underground by transmission main into the distribution system, blending with Rogue River water in summer when both run.",
+    "what_happens_here": "Spring water is collected underground and travels by pipeline approximately 30 miles to Medford, blending with Rogue River water in summer when both run.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+     "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf",
      "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
     ]
    },
@@ -59178,29 +59218,29 @@
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+     "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Rogue River via Robert A. Duff Water Treatment Plant",
-    "when_used": "Supplemental surface supply in warmer summer months when water use more than triples. Ozonation, coagulation, settling, filtration, chlorination and sodium hydroxide pH adjustment at Duff plant.",
+    "when_used": "Supplemental surface supply in warmer summer months when water use more than triples. Ozonation, coagulation, filtration, chlorination and pH adjustment at the Duff plant. Duff expansion completed October 2025, capacity increased from 45 to 65 MGD.",
     "sources": [
-     "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+     "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf",
      "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Big Butte Springs: chlorination disinfection only, sodium hydroxide pH adjustment",
-    "Rogue River at Duff plant: ozonation, coagulation, settling, filtration, chlorination, sodium hydroxide"
+    "Big Butte Springs: disinfection and pH adjustment only, no filtration",
+    "Rogue River at Duff plant: ozonation, coagulation, filtration, chlorination and pH adjustment"
    ],
-   "filtered": "yes",
-   "notes": "Springs portion is unfiltered (disinfection only); Rogue River portion is filtered. Filtered yes reflects the Duff plant portion.",
+   "filtered": "partly",
+   "notes": "Partly filtered: Big Butte Springs portion is unfiltered, Rogue River Duff portion is filtered.",
    "sources": [
-    "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+    "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf",
     "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
    ]
   },
@@ -59215,39 +59255,36 @@
    "potable_reuse": "none",
    "notes": "Sources are Big Butte Springs groundwater and Rogue River surface water only. No potable reuse.",
    "sources": [
-    "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+    "https://www.phoenixoregon.gov/wp-content/uploads/2026/05/2025-Consumer-Confidence-Report.pdf"
    ]
   },
   "local_knowledge": "Winter glass is Mt. McLoughlin spring water that never saw daylight. Summer glass blends in Rogue River water as demand triples.",
-  "open_questions": [
-   "Filtered enum for springs-unfiltered plus river-filtered blend; built yes with note, checker confirm convention.",
-   "Duff plant expansion 45 to 65 MGD status at check time."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity and PWSID 41-00513 in the report, EPA population kept, Big Butte Springs primary chain, Rogue River seasonal supplement trigger, fluoride no and reuse none against Medford CCR issued June 2026 based on 2025 data, hosted by partner City of Phoenix, plus Medford FAQ. Fixed: swapped 2023-data CCR to latest report, filtered yes changed to partly because springs are unfiltered and Rogue River water is filtered, Duff treatment list updated and expansion resolved as completed October 2025 at 65 MGD. Remaining final blockers: none for this packet.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed on Medford Water's FAQ ('Medford Water does not add fluoride'). Reuse none. Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "no",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
-    "Medford Water Commission: Big Butte Springs: chlorination disinfection only, sodium hydroxide pH adjustment",
-    "Medford Water Commission: Rogue River at Duff plant: ozonation, coagulation, settling, filtration, chlorination, sodium hydroxide"
+    "Medford Water Commission: Big Butte Springs: disinfection and pH adjustment only, no filtration",
+    "Medford Water Commission: Rogue River at Duff plant: ozonation, coagulation, filtration, chlorination and pH adjustment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "OR4100513",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -59282,13 +59319,14 @@
     "kind": "lake",
     "name": "Bull Run Lake",
     "what_happens_here": "Natural lake high in the watershed, part of Portland's Bull Run supply.",
-    "lat": 45.457,
-    "lon": -121.837,
-    "coords_from": "approximate, Claude estimate, check against USGS GNIS",
+    "lat": 45.455951,
+    "lon": -121.830356,
+    "coords_from": "GNIS Bull Run Lake coordinates 45.455951, -121.830356, via USGS GNIS reference on Bull Run Lake page",
     "sources": [
-     "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download"
+     "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download",
+     "https://en.wikipedia.org/wiki/Bull_Run_Lake"
     ],
-    "coords_quality": "estimate"
+    "coords_quality": "gnis"
    },
    {
     "step": 3,
@@ -59360,19 +59398,20 @@
     "kind": "storage",
     "name": "Powell Butte Reservoirs",
     "what_happens_here": "The hub of the system. Two buried reservoirs on an extinct cinder cone, each up to 50 million gallons. Bull Run water and well water can blend here.",
-    "lat": 45.49,
-    "lon": -122.5,
-    "coords_from": "approximate, Claude estimate, check against USGS GNIS (Powell Butte)",
+    "lat": 45.487349,
+    "lon": -122.501798,
+    "coords_from": "National Geodetic Survey Powell Butte point 45.487348619, -122.501797539; buried reservoirs are at Powell Butte Nature Park",
     "sources": [
-     "https://www.portland.gov/water/about-portlands-water-system"
+     "https://www.portland.gov/water/about-portlands-water-system",
+     "https://en.wikipedia.org/wiki/Powell_Butte"
     ],
-    "coords_quality": "estimate"
+    "coords_quality": "published"
    },
    {
     "step": 9,
     "kind": "storage",
     "name": "In-town reservoirs and tanks",
-    "what_happens_here": "From Powell Butte, water goes to buried reservoirs and tanks at Kelly Butte, Washington Park, Sam Jackson and Mayfair, and straight to customers.",
+    "what_happens_here": "From Powell Butte, water goes to in-town buried reservoirs and tanks, including Kelly Butte and Washington Park, and straight to customers.",
     "lat": null,
     "lon": null,
     "coords_from": "one pin per named site, needs GNIS or utility map",
@@ -59385,22 +59424,22 @@
     "step": 10,
     "kind": "service_area",
     "name": "Portland taps",
-    "what_happens_here": "More than 2,200 miles of pipe under the city's streets deliver to homes and restaurants.",
+    "what_happens_here": "More than 2,250 miles of pipe deliver water to Portland homes and businesses and to wholesale customers.",
     "lat": null,
     "lon": null,
     "coords_from": "EPA service area polygon for OR4100657",
     "sources": [
-     "https://www.portland.gov/water/drinking-water-quality/documents/2025-water-quality-report-print-version/download"
+     "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
+     "https://www.portland.gov/water/about-portlands-water-system"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Columbia South Shore Well Field",
-    "when_used": "Summer and fall to boost Bull Run, and in place of Bull Run during muddy water events, maintenance and emergencies. 25 wells, 100 to 600 feet deep, in three aquifers, running from around I-205 by the airport to Blue Lake Park. Chlorine, ammonia and sodium hydroxide are added at the groundwater pump station, then pumps push it about five miles uphill to Powell Butte.",
+    "when_used": "Summer and fall to supplement Bull Run, and in place of Bull Run during turbidity events, maintenance and emergencies. 25 active wells in three aquifers between Portland International Airport and Blue Lake Park. Chlorine, ammonia and sodium hydroxide are added for groundwater, then water is pumped about five miles uphill to Powell Butte and blended.",
     "sources": [
-     "http://www.portland.gov/water/drinking-water-quality/documents/supplemental-water-quality-data-august-2026/download",
-     "https://www.kgw.com/article/tech/science/environment/portland-groundwater-well-field-drinking-water/283-9cadce40-1351-4ecb-a600-9f0d903ad154",
+     "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
      "https://www.portland.gov/water/about-portlands-water-system"
     ]
    }
@@ -59413,10 +59452,10 @@
     "Well water: chlorine, ammonia, sodium hydroxide at the groundwater pump station"
    ],
    "filtered": "no",
-   "filtered_note": "Bull Run water is not filtered today. A filtration facility is under construction for Cryptosporidium, due online by September 30, 2029.",
    "sources": [
     "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
-   ]
+   ],
+   "notes": "Bull Run water is not filtered today. A filtration facility is under construction for Cryptosporidium, due online by September 2029."
   },
   "fluoride_local": {
    "added": "no",
@@ -59428,27 +59467,25 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Portland's sources are Bull Run and the well field only. The bureau says it doesn't expect to need water recycling or potable reuse, even with climate change.",
+   "notes": "Portland sources in the 2026 report are Bull Run and the Columbia South Shore Well Field only. The bureau conservation plan says current supply does not warrant municipal water reuse investment. No potable reuse project.",
    "sources": [
-    "http://www.portland.gov/water/documents/portland-water-bureau-climate-action-overview/download",
+    "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
     "http://www.portland.gov/water/water-efficiency-programs/documents/water-management-and-conservation-plan/download"
    ]
   },
   "local_knowledge": "Local knowledge: rain and cloud moisture stripped by the forest, Bull Run reservoirs, conduits, Lusted Hill, then Powell Butte underground storage.",
   "open_questions": [
-   "Timothy Lake came up on the call. No Portland Water Bureau page found yet that names it as a drinking water source. Check before adding it to the chain.",
-   "Which cities buy Portland water (Tualatin Valley Water District, Gresham, Rockwood and others) will show up automatically once their packets list Portland in buys_water_from. Each buyer packet needs its own source for that.",
-   "Pin coordinates for both dams and the in-town reservoirs from USGS GNIS, and swap the two estimated pins for GNIS values."
+   "Future update: Bull Run filtration due online by September 2029; update treatment_local.filtered then. Grouped dam and in-town reservoir steps stay without pins, null pins do not block final."
   ],
   "review": {
    "built_by": "Claude",
    "built_on": "2026-12-27",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "This is the template packet. Every fact above has a source URL. Still needs a second bot's check like every other packet.",
-   "claude_checked_on": "2026-12-27",
-   "status": "built"
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population 666200 kept, chain, backup trigger, treatment, fluoride and reuse against Portland 2026 Drinking Water Quality Report (2025 data), Bull Run and about-system pages, master plan and conservation plan. Fixed: replaced both estimated pins with sourced Bull Run Lake GNIS and Powell Butte NGS coordinates, removed weak or superseded KGW, 2025 print report, supplemental and climate sources, normalized treatment note field, trimmed in-town reservoir names to sourced Kelly Butte and Washington Park. Timothy Lake is not named as a Portland drinking source in the report or system pages opened, so it stays out of the chain. Wholesale buyers are derived from buyer packets. Fluoride no and filtered no unchanged. Remaining final blockers: none for this packet.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed in Portland's 2026 Drinking Water Quality Report ('Does Portland add fluoride? No.'). Filtered no: Bull Run runs under a filtration variance, and the Bull Run filtration plant isn't online yet. Reuse none: Bull Run watershed, with the Columbia South Shore Well Field as backup. Note: Claude built this packet originally (Dec 27). It was then checked by a separate Muse checker, and this final pass is Claude's.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -59478,11 +59515,11 @@
     "Portland Water Bureau: Sodium carbonate and carbon dioxide at Lusted Hill (corrosion control)",
     "Portland Water Bureau: Well water: chlorine, ammonia, sodium hydroxide at the groundwater pump station"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "OR4100657",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -59493,7 +59530,7 @@
   "state": "OR",
   "city_or_area": "Portland west side and Washington County communities including Aloha, Cedar Mill, Bethany and Cooper Mountain",
   "population_served": 224600,
-  "population_note": "224,600 is the EPA master list number. Oregon Drinking Water Services lists 226,241.",
+  "population_note": "224,600 is the EPA master list number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.tvwd.org",
   "special": "",
@@ -59503,9 +59540,10 @@
     "name": "Portland Water Bureau",
     "share_type": "blend",
     "share_percent": 73,
-    "notes": "73% of TVWD supply purchased from Portland last year (2025 data in 2026 report). Portland primary source Bull Run, augmented by Columbia South Shore Well Field. Willamette Water Supply System expected to replace Portland purchases starting mid to late 2027, not yet delivering.",
+    "notes": "73% of TVWD supply purchased from Portland last year (2025 data in 2026 report). Portland primary source Bull Run, augmented by Columbia South Shore Well Field. Willamette Water Supply System begins flowing to TVWD in mid-2027 and will replace Portland purchases; not delivering at check date.",
     "sources": [
-     "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+     "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
+     "https://www.tvwd.org/m/newsflash/Home/Detail/45"
     ]
    },
    {
@@ -59513,10 +59551,11 @@
     "name": "Joint Water Commission",
     "share_type": "blend",
     "share_percent": 27,
-    "notes": "27% last year from JWC, jointly owned by TVWD and Hillsboro, Beaverton and Forest Grove. Sources Hagg Lake, Barney Reservoir and seasonal Tualatin River flow, treated and filtered at JWC plant near Forest Grove.",
+    "notes": "27% last year from JWC, jointly owned by TVWD and Hillsboro, Beaverton and Forest Grove. Sources Hagg Lake, Barney Reservoir and seasonal Tualatin River flow, treated and filtered at JWC plant near Forest Grove. Missing seller packet OR4100379 is a final blocker.",
     "sources": [
      "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
-     "https://YourWater.Oregon.gov/purch.php?pwsno=00379"
+     "https://YourWater.Oregon.gov/purch.php?pwsno=00379",
+     "https://jwcwater.org/about-us/"
     ]
    }
   ],
@@ -59587,18 +59626,17 @@
   ],
   "treatment_local": {
    "steps": [
-    "Blending of Portland and JWC supplies",
     "Sodium fluoride addition in fluoridated portion of service area"
    ],
-   "filtered": "unknown",
-   "notes": "Blend: JWC portion is filtered, Portland Bull Run portion is unfiltered, so no single yes/no fits. TVWD itself mainly distributes bought treated water.",
+   "filtered": "n/a",
+   "notes": "TVWD does not filter bought water. Portland portion is unfiltered and JWC portion is filtered, so at-tap filtered is partly once seller packets are final; local filtered is n/a.",
    "sources": [
     "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
     "http://www.tvwd.org/1327/Fluoride"
    ]
   },
   "fluoride_local": {
-   "added": "yes",
+   "added": "partly",
    "notes": "TVWD fluoridates a significant portion of its service area including Cooper Mountain, Aloha, Cedar Mill, Bethany and West Hills at target 0.7 ppm with sodium fluoride. Metzger portion is not fluoridated. This is TVWD's own addition, not Portland's.",
    "sources": [
     "http://www.tvwd.org/1327/Fluoride",
@@ -59614,29 +59652,28 @@
   },
   "local_knowledge": "Two-seller blend that flips with season and demand, plus a big underground ASR savings account on Cooper Mountain. Willamette River supply coming mid to late 2027 will replace Portland purchases.",
   "open_questions": [
-   "Willamette Water Supply System delivery date slipped to mid to late 2027 per TVWD news; checker confirm still not delivering at check time and add as seller/source then.",
-   "Filtered enum for a filtered/unfiltered blend: built as unknown with explanation; checker decide convention."
+   "Final blocker: missing seller packet OR4100379 Joint Water Commission; builder session needed, then sellers OR4100657 and OR4100379 must reach final before this packet can be final.",
+   "Future update only: Willamette Water Supply System begins mid-2027 per TVWD September 17, 2026 news and replaces Portland purchases; add as seller or source only when operational."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population kept and unsourced Oregon count removed, Portland 73 percent and JWC 27 percent blend shares, Grabhorn ASR backup trigger and reuse none against TVWD Water Quality Report 2026 (2025 data) and fluoride page. Fixed: fluoride yes changed to partly, naming fluoridated Cooper Mountain, Aloha, Cedar Mill, Bethany and West Hills and non-fluoridated Metzger; treatment_local filtered unknown changed to n/a because TVWD does not filter bought water; Willamette status resolved as mid-2027, not delivering. Remaining final blockers: missing seller packet OR4100379, seller OR4100657 not final and seller OR4100379 not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "yes",
+   "fluoride": "partly",
    "potable_reuse": "unknown",
    "filtered": "unknown",
    "notes": [
     "OR4100379 hasn't been traced yet"
    ],
    "treatment": [
-    "Tualatin Valley Water District: Blending of Portland and JWC supplies",
     "Tualatin Valley Water District: Sodium fluoride addition in fluoridated portion of service area",
     "Portland Water Bureau: Chlorine at Headworks (disinfection)",
     "Portland Water Bureau: Ammonia at Lusted Hill (chloramine)",
@@ -59647,11 +59684,11 @@
    "from": [
     {
      "pwsid": "OR4100665",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OR4100657",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "OR4100379",
@@ -59676,9 +59713,10 @@
     "name": "Portland Water Bureau",
     "share_type": "emergency",
     "share_percent": null,
-    "notes": "Rockwood purchased some water from Portland historically. Transition to 100% Cascade groundwater with goal June 2026; Portland Bull Run/Columbia South Shore retained in report as regional sources. Checker confirm emergency intertie terms.",
+    "notes": "Former normal wholesale supply. Oregon inventory lists Portland source as inactive emergency. Rockwood 2026 report says it will discontinue purchase of Portland water once the new groundwater system comes online in 2026 and tap water will be 100% groundwater by June 2026. Emergency intertie terms were not published in sources opened.",
     "sources": [
-     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+     "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
     ]
    }
   ],
@@ -59714,21 +59752,22 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Cascade Groundwater Alliance treatment plants",
-    "what_happens_here": "Filtration removes iron and manganese, small free chlorine dose oxidizes and disinfects, no ammonia. Main plant on Halsey Street plus smaller Glendoveer-area plant.",
+    "what_happens_here": "Greensand filtration removes iron and manganese, with pre hypochlorination for iron and manganese and residual hypochlorination. Free chlorine, no ammonia.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
      "https://rwpud.org/cascade-groundwater-alliance-faq/",
-     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+     "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
     ]
    },
    {
     "step": 4,
     "kind": "storage",
     "name": "Cascade reservoirs and Rockwood storage",
-    "what_happens_here": "Cascade reservoirs and Bella Vista Reservoir, transmission pipelines to Rockwood distribution.",
+    "what_happens_here": "Cascade reservoirs and Rockwood storage, with transmission pipelines to Rockwood distribution.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
@@ -59755,28 +59794,32 @@
   "backup_sources": [
    {
     "name": "Portland Bull Run Watershed and Columbia South Shore Well Field",
-    "when_used": "Former wholesale supply and regional backup. Bull Run primary historically, Columbia South Shore supplements or replaces Bull Run in summer, turbidity, maintenance and emergencies.",
+    "when_used": "Former wholesale supply, now state record inactive emergency only. Normal Portland purchase discontinued with 100% Cascade groundwater in 2026; emergency use depends on intertie terms not published in sources opened, verify at final.",
     "sources": [
-     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+     "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Iron and manganese filtration",
-    "Free chlorine oxidation and disinfection"
+    "Greensand filtration for iron and manganese",
+    "Pre hypochlorination",
+    "Residual hypochlorination, free chlorine"
    ],
    "filtered": "yes",
-   "notes": "CGA groundwater filtration, free chlorine without ammonia.",
+   "notes": "Cascade groundwater filtration with free chlorine and no ammonia, per Oregon treatment list and district FAQ.",
    "sources": [
+    "https://yourwater.oregon.gov/inventory.php?pwsno=00668",
     "https://rwpud.org/cascade-groundwater-alliance-faq/"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "No fluoridation step in CGA treatment description. Reports list fluoride from natural deposits at low levels, max about 0.15 ppm in earlier report. No explicit does-not-add statement found.",
+   "notes": "No explicit does-not-add sentence was found in district pages opened. Answer no is based on reports listing fluoride from natural deposits and Oregon treatment list showing greensand filtration and hypochlorination with no fluoridation process.",
    "sources": [
     "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+    "https://yourwater.oregon.gov/inventory.php?pwsno=00668",
     "https://rwpud.org/cascade-groundwater-alliance-faq/"
    ]
   },
@@ -59789,21 +59832,27 @@
   },
   "local_knowledge": "Bought Portland Bull Run for decades, built its own deep wells with Gresham to own the supply and dodge Bull Run filtration costs.",
   "open_questions": [
-   "Confirm Portland purchase is now emergency-only intertie versus ended; 2026 report says purchases some water while transition completes.",
-   "EPA master list surface water type versus current groundwater primary.",
-   "Fluoride explicit no-add confirmation from district."
+   "Final check: confirm Portland emergency intertie is still available versus fully ended; state record is inactive emergency and normal purchase was discontinued in 2026.",
+   "EPA source type stays Surface water as the master list label; current primary supply is Cascade groundwater.",
+   "Final blocker: emergency seller OR4100657 must reach final before this packet can be final if the intertie remains listed. Fluoride no is evidence based as noted."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population 65443 matches Oregon inventory, Cascade chain, treatment and reuse none against Rockwood 2026 Drinking Water Quality Report (2025 data), Cascade FAQ and Oregon inventory. Fixed: Portland seller classified emergency from state inactive emergency record with normal purchase discontinued in 2026, treatment refined to greensand filtration and hypochlorination, removed unsourced Halsey, Glendoveer and Bella Vista details and old fluoride maximum. Fluoride no kept with natural-deposit and state treatment-list evidence. Remaining final blockers: verify Portland emergency intertie at final and seller OR4100657 not final if retained.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
-  "sells_water_to": [],
+  "sells_water_to": [
+   {
+    "pwsid": "OR4100357",
+    "name": "City of Gresham",
+    "share_type": "all"
+   }
+  ],
   "at_the_tap": {
    "fluoride": "no",
    "potable_reuse": "none",
@@ -59812,14 +59861,15 @@
     "Emergency backup water can come from Portland Water Bureau."
    ],
    "treatment": [
-    "Rockwood Water People's Utility District: Iron and manganese filtration",
-    "Rockwood Water People's Utility District: Free chlorine oxidation and disinfection"
+    "Rockwood Water People's Utility District: Greensand filtration for iron and manganese",
+    "Rockwood Water People's Utility District: Pre hypochlorination",
+    "Rockwood Water People's Utility District: Residual hypochlorination, free chlorine"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "OR4100668",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -59879,7 +59929,7 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "Geren Island Water Treatment Facility",
-    "what_happens_here": "Ozone treatment plus slow sand filtration, then sodium hypochlorite disinfection, fluorosilicic acid fluoridation and sodium carbonate corrosion control. Produced 11.4 billion gallons in 2025.",
+    "what_happens_here": "Roughing slow sand filtration, ozonation, finishing slow sand filtration, then sodium hypochlorite disinfection, fluorosilicic acid fluoridation and sodium carbonate corrosion control. Powdered activated carbon and related barriers are used as needed when source quality deteriorates. Produced 11.4 billion gallons in 2025.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
@@ -59893,13 +59943,14 @@
     "step": 5,
     "kind": "storage",
     "name": "Franzen Reservoir and city reservoirs",
-    "what_happens_here": "Finished water is piped to Franzen Reservoir and city storage, then through hundreds of miles of mains. ASR wells in south Salem store treated water underground for summer.",
+    "what_happens_here": "Finished water is piped to Franzen Reservoir, then on to Salem and neighboring districts, with city storage in the distribution system. ASR wells in south Salem store treated water underground for summer.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.cityofsalem.net/home/showpublisheddocument/30674/639197119577370000"
+     "https://www.cityofsalem.net/home/showpublisheddocument/30674/639197119577370000",
+     "http://www.seswd.org/files/ee3daedcc/Annual+Drinking+Water+Quality+Report+2025state.pdf"
     ]
    },
    {
@@ -59935,8 +59986,9 @@
   ],
   "treatment_local": {
    "steps": [
+    "Roughing slow sand filtration",
     "Ozonation",
-    "Slow sand filtration",
+    "Finishing slow sand filtration",
     "Powdered activated carbon as needed",
     "Sodium hypochlorite disinfection",
     "Fluorosilicic acid fluoridation",
@@ -59951,10 +60003,11 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Salem adds fluorosilicic acid (liquid fluoride) at Geren Island, an outlier among large Oregon cities.",
+   "notes": "Salem adds fluorosilicic acid at Geren Island. Suburban East Salem 2025 report, tested by Salem, lists fluoride average 0.65 ppm, range 0.20 to 0.81 ppm, source water additive.",
    "sources": [
     "https://www.cityofsalem.net/home/showpublisheddocument/30674/639197119577370000",
-    "https://www.cityofsalem.net/government/shaping-salem-s-future/plans-projects/salem-s-utility-master-plans/water-system-master-plan"
+    "https://www.cityofsalem.net/government/shaping-salem-s-future/plans-projects/salem-s-utility-master-plans/water-system-master-plan",
+    "http://www.seswd.org/files/ee3daedcc/Annual+Drinking+Water+Quality+Report+2025state.pdf"
    ]
   },
   "recycled_water_local": {
@@ -59965,18 +60018,16 @@
    ]
   },
   "local_knowledge": "Cascade snowmelt, Detroit Lake, slow sand beds on an island in the North Santiam, ozone added after algal toxin scares.",
-  "open_questions": [
-   "Confirm Franzen Reservoir role/capacity from a current Salem page; 2026 report search text confirms ASR and Geren Island but Franzen detail came from older district report."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population kept, North Santiam chain, ASR and Ranney collector backup triggers, treatment, fluoride yes, filtered yes and reuse none against Salem 2026 Annual Water Quality Report (2025 data) and water system master plan page. Fixed treatment order to roughing slow sand, ozone, finishing slow sand, disinfection, fluoridation and pH adjustment. Franzen Reservoir role resolved from Suburban East Salem Water District 2025 report: finished Geren Island water is piped to Franzen Reservoir then on to the district and other areas; no capacity was published in sources opened and none is asserted. Remaining final blockers: none for this packet.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in Salem's 2026 report (fluorosilicic acid added at Geren Island after slow sand filtration and ozone). Reuse none (North Santiam River). Filtered yes.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -59985,18 +60036,19 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "Salem Public Works: Roughing slow sand filtration",
     "Salem Public Works: Ozonation",
-    "Salem Public Works: Slow sand filtration",
+    "Salem Public Works: Finishing slow sand filtration",
     "Salem Public Works: Powdered activated carbon as needed",
     "Salem Public Works: Sodium hypochlorite disinfection",
     "Salem Public Works: Fluorosilicic acid fluoridation",
     "Salem Public Works: Sodium carbonate pH/corrosion adjustment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "OR4100731",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -60005,7 +60057,7 @@
   "pwsid": "OR4101513",
   "system_name": "City of Hillsboro",
   "state": "OR",
-  "city_or_area": "Hillsboro, Oregon",
+  "city_or_area": "Hillsboro in-town service area west of Cornelius Pass Road and south of Highway 26, plus area west between Hillsboro and Cornelius, Oregon",
   "population_served": 92632,
   "population_note": "92,632 is the EPA master list number.",
   "epa_source_type": "Surface water",
@@ -60017,10 +60069,12 @@
     "name": "Joint Water Commission",
     "share_type": "all",
     "share_percent": null,
-    "notes": "Hillsboro city system is served by the JWC, jointly owned by Hillsboro, Forest Grove, Beaverton and TVWD. Oregon lists Hillsboro as a JWC purchaser. Hillsboro also owns the separate Cherry Grove upper system, a different system from this city PWSID.",
+    "notes": "Hillsboro in-town system is served by the JWC, jointly owned by Hillsboro, Forest Grove, Beaverton and TVWD. Oregon lists Hillsboro as a JWC purchaser. Missing seller packet OR4100379 is a final blocker. Cherry Grove upper system is separate PWSID OR4100985, not this packet.",
     "sources": [
      "https://YourWater.Oregon.gov/purch.php?pwsno=00379",
-     "http://www.hillsborowatersupply.org/currentsource.aspx"
+     "http://www.hillsborowatersupply.org/currentsource.aspx",
+     "https://jwcwater.org/about-us/",
+     "https://www.hillsboro-oregon.gov/our-city/departments/water/water-quality/water-quality-reports"
     ]
    }
   ],
@@ -60029,13 +60083,14 @@
     "step": 1,
     "kind": "watershed",
     "name": "Upper Tualatin River watershed, Tillamook State Forest",
-    "what_happens_here": "Most tap water begins as rainfall in the Tillamook State Forest about 50 river miles west of Hillsboro.",
+    "what_happens_here": "Tap water begins as rainfall in the upper Tualatin River watershed west of Hillsboro.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+     "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000",
+     "https://www.hillsboro-oregon.gov/our-city/departments/water/water-quality/water-quality-reports"
     ]
    },
    {
@@ -60069,14 +60124,15 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "Joint Water Commission Water Treatment Plant, Forest Grove",
-    "what_happens_here": "Conventional treatment: chlorine and alum coagulation/flocculation, sedimentation, filtration and disinfection, pH adjustment. Largest conventional plant in Oregon, up to 75 MGD, co-owned by Hillsboro.",
+    "what_happens_here": "Conventional treatment: chlorine and alum coagulation/flocculation, sedimentation, filtration, disinfection and pH adjustment. Co-owned by Hillsboro. Capacity increased to 85 MGD in 2019.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
      "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000",
-     "http://www.hillsborowatersupply.org/currentsource.aspx"
+     "http://www.hillsborowatersupply.org/currentsource.aspx",
+     "https://jwcwater.org/about-us/"
     ]
    },
    {
@@ -60096,81 +60152,77 @@
     "step": 6,
     "kind": "service_area",
     "name": "Hillsboro taps",
-    "what_happens_here": "City of Hillsboro water customers.",
+    "what_happens_here": "Hillsboro Water in-town customers west of Cornelius Pass Road and south of Highway 26. TVWD serves fluoridated water to other parts of the city, not this system.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
     "coords_from": "",
     "sources": [
-     "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+     "https://www.hillsboro-oregon.gov/our-city/departments/water/water-quality/water-quality-reports",
+     "https://www.hillsboro-oregon.gov/our-city/departments/water/your-drinking-water/water-service-area"
     ]
    }
   ],
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Coagulation/flocculation with chlorine and alum at JWC plant",
-    "Sedimentation",
-    "Filtration",
-    "Disinfection",
-    "pH adjustment"
+    "No local filtration or fluoridation after JWC delivery; distribution only"
    ],
-   "filtered": "yes",
-   "notes": "Treatment happens at co-owned JWC plant. Cherry Grove Slow Sand Filter Plant serves Hillsboro's separate upper system, not this city system.",
+   "filtered": "n/a",
+   "notes": "JWC filtration is seller treatment and belongs in missing seller packet OR4100379, not copied here. Cherry Grove Slow Sand Filter Plant serves separate system OR4100985.",
    "sources": [
-    "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000",
-    "http://www.hillsborowatersupply.org/currentsource.aspx"
+    "https://www.hillsboro-oregon.gov/our-city/departments/water/water-quality/water-quality-reports",
+    "https://www.hillsboro-oregon.gov/our-city/departments/water/your-drinking-water/water-service-area",
+    "https://yourwater.oregon.gov/inventory.php?pwsno=00985",
+    "https://jwcwater.org/about-us/"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Hillsboro does not fluoridate its water supply, the only non-fluoridated JWC partner as of 2024 evaluation. JWC partners fluoridate downstream of the plant, Hillsboro does not.",
+   "notes": "Hillsboro Water serves non-fluoridated water to in-town and upper-system customers. Fluoridated TVWD areas inside city limits are a different provider.",
    "sources": [
-    "https://www.lawatercoop.org/about-us"
+    "https://www.hillsboro-oregon.gov/our-city/departments/water/your-drinking-water/water-service-area",
+    "https://www.hillsboro-oregon.gov/our-city/departments/water/water-quality/water-quality-reports"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "Source is upper Tualatin River and Barney/Scoggins stored surface water. Willamette Water Supply System is a future river source, not reuse. No potable reuse.",
    "sources": [
-    "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+    "https://www.hillsboro-oregon.gov/our-city/departments/water/water-quality/water-quality-reports"
    ]
   },
   "local_knowledge": "Tillamook State Forest rain, two summer savings reservoirs, one big shared treatment plant in Forest Grove.",
   "open_questions": [
-   "Willamette Water Supply System: Hillsboro is a partner, delivery expected mid to late 2027 per TVWD. Checker add as source/seller when operational.",
-   "Confirm Cherry Grove upper system PWSID separation so its slow sand plant is not merged into this packet."
+   "Final blocker: missing seller packet OR4100379 Joint Water Commission; builder session needed, then seller must reach final before this packet can be final.",
+   "Future update only: Willamette Water Supply System is not delivering to Hillsboro at check date, expected mid to late 2027 in partner updates; add as source or seller only when operational."
   ],
   "review": {
    "built_by": "Muse builder OR",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OR 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Verified identity, EPA population kept, JWC seller all, chain and reuse none against Hillsboro 2026 Water Quality Reports page (2025 data, in-town and upper-system definitions), service area page, JWC about page and Oregon purchaser record. Fixed: builder CCR was the 2024 upper-system report, replaced for current answers with 2026 reports page; JWC capacity 75 corrected to 85 MGD since 2019; treatment_local filtered yes changed to n/a with seller inheritance removed; fluoride source replaced LA Water Coop with official Hillsboro non-fluoridated service area page; Cherry Grove separation resolved as OR4100985. Remaining final blockers: missing seller packet OR4100379 and seller not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "unknown",
    "potable_reuse": "unknown",
-   "filtered": "yes",
+   "filtered": "unknown",
    "notes": [
     "OR4100379 hasn't been traced yet"
    ],
    "treatment": [
-    "City of Hillsboro: Coagulation/flocculation with chlorine and alum at JWC plant",
-    "City of Hillsboro: Sedimentation",
-    "City of Hillsboro: Filtration",
-    "City of Hillsboro: Disinfection",
-    "City of Hillsboro: pH adjustment"
+    "City of Hillsboro: No local filtration or fluoridation after JWC delivery; distribution only"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "OR4101513",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OR4100379",
