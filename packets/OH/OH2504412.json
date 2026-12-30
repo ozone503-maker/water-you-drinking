@@ -19,7 +19,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+        "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+        "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
       ]
     },
     {
@@ -43,7 +45,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+        "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
       ]
     },
     {
@@ -56,7 +59,8 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/The-Division-of-Water",
-        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+        "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
       ]
     },
     {
@@ -69,61 +73,70 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/The-Division-of-Water",
-        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+        "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+        "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Alum Creek Reservoir supplemental supply",
-      "when_used": "Dry periods, to supplement Hoover Reservoir supply for Hap Cremean. Columbus holds draw rights but does not own or operate Alum Creek Reservoir; checker to confirm current terms from a city or Ohio EPA source.",
+      "when_used": "Supplemental water supply for Hoover Reservoir under 1971 cooperative agreement with US Army Corps of Engineers, used to supplement Hoover supply in dry periods for Hap Cremean. Not a purchased-water seller.",
       "sources": [
+        "https://www.columbus.gov/files/sharedassets/city/v/1/utilities/history/water-historical-timeline.pdf",
         "https://www.openshowerco.com/columbus-water-supply-where-it-comes-from.html"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Multi-barrier treatment at three plants (plant-specific sequences to be itemized by checker)",
+      "Screening",
+      "Alum coagulation and rapid mixing",
+      "Settling and sedimentation",
+      "Soda ash or caustic soda and hydrated lime softening",
+      "Additional sedimentation",
+      "Carbon dioxide pH adjustment",
+      "Ozone",
+      "Biologically active granular activated carbon filtration",
+      "Ultraviolet disinfection at surface water plants",
       "Chlorine disinfection",
-      "Fluoride addition"
+      "Fluoride addition",
+      "Corrosion inhibitor",
+      "Clearwell storage"
     ],
     "filtered": "yes",
-    "notes": "City CCR describes a complex multi-barrier treatment process and reports fluoride as a water additive at all three plants; exact per-plant step sequence not itemized in sources used, checker to add from city treatment pages.",
+    "notes": "2024 CCR itemizes multi-barrier sequence. Groundwater at Parsons Avenue does not need screening, initial sedimentation, ozone or UV per CCR note; filtration and later steps still apply, so filtered yes for all three plants. Future fourth plant is not current treatment and was not added.",
     "sources": [
-      "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+      "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+      "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "2023 CCR lists fluoride at Dublin Road, Hap Cremean and Parsons Avenue as a water additive that protects teeth, about 0.94 to 1.04 ppm by plant.",
+    "notes": "Added yes. 2024 CCR says addition of chlorine to disinfect, fluoride to protect teeth and corrosion inhibitor at end of process; 2023 plant values about 0.94 to 1.04 ppm.",
     "sources": [
-      "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf"
+      "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
+      "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Scioto River, Big Walnut Creek and Scioto valley wells and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Sources are Scioto River, Big Walnut Creek, Griggs, O'Shaughnessy and Hoover reservoirs, Alum Creek supplemental supply and Scioto valley wells. Upstream treated wastewater in rivers is not a planned potable reuse project; none found.",
     "sources": [
-      "http://columbus.gov/files/sharedassets/city/v/2/services/public-utilities/water-reports/consumer-confidence-water-quality-report/your2023waterqualityreport-landscape.pdf",
-      "https://www.columbus.gov/Services/Columbus-Water-Power/About-Columbus-Water-Power/The-Division-of-Water"
+      "https://www.columbus.gov/files/sharedassets/city/v/2/utilities/ccr/consumer-confidence-report-2024.pdf",
+      "https://www.columbus.gov/files/sharedassets/city/v/1/utilities/history/water-historical-timeline.pdf"
     ]
   },
   "local_knowledge": "Three plants, three sources: Scioto reservoirs west, Hoover Reservoir north, valley wells southeast. Which plant serves an address decides which river is in the glass.",
-  "open_questions": [
-    "Itemize per-plant treatment steps from city sources and confirm filtration at Parsons Avenue well plant.",
-    "Confirm Alum Creek supplemental terms from a primary city or Ohio EPA source.",
-    "Pin reservoirs and plants from GNIS or published coordinates; wells stay unpinned.",
-    "Settle recycled_water_local classification for Scioto and Big Walnut sources."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 1309468 and Surface water source type match master row; over 1.4 million residents is utility regional count. Chain rivers, reservoirs, well field, three plants, service area verified. Itemized treatment from 2024 CCR including Parsons groundwater exceptions, filtered yes stands. Alum Creek backup now sourced to city timeline cooperative agreement, secondary page kept as corroboration. Fluoride addition sentence verified. Reuse unknown changed to none under de facto rule. Pins left null, wells unpinned. Remaining final blockers: none found by checker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -6,7 +6,7 @@
   "population_served": 130530,
   "population_note": "EPA/master-list number kept. Youngstown distributes beyond city limits and sells bulk to neighboring systems, wider than the EPA count.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
+  "utility_website": "https://youngstownohio.gov/water#quality",
   "special": "",
   "buys_water_from": [
     {
@@ -14,10 +14,11 @@
       "name": "Mahoning Valley Sanitary District",
       "share_type": "all",
       "share_percent": null,
-      "notes": "City purchases a finished product from MVSD and operates a distribution system only. Seller packet is outside the OH core 10 and outside this push scope, so seller_missing final blocker is expected at built; checker or integrator to build MVSD extra packet. One normal direction only.",
+      "notes": "City purchases finished water from MVSD and distributes it; 2024 CCR says MVSD treats about 21 MGD from Meander Creek Reservoir and pumps to Youngstown, Niles and McDonald, Youngstown distributes about 16 MGD through 750 miles. Seller packet OH7801811 is not present in packets/OH, so seller_missing is a final blocker. Checker did not build and check its own extra seller packet in this PR; flagging for Claude or a builder. One normal direction only.",
       "sources": [
         "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
-        "https://crackedbuckeye.com/water/OH5002303/"
+        "https://crackedbuckeye.com/water/OH5002303/",
+        "https://youngstownohio.gov/sites/default/files/forms/CCR%202024%20reporting%20OH017795-1_WR.pdf"
       ]
     }
   ],
@@ -63,39 +64,40 @@
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
-    "notes": "Distribution only; filtration is MVSD local at Meander plant, to be picked up from seller packet once built.",
+    "notes": "Distribution only; local filtered n/a. MVSD treatment in 2024 CCR includes softening, disinfection, fluoridation, taste and odor control, mixing, settling, filtration and pumping, to be carried in seller packet once built.",
     "sources": [
-      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
+      "https://youngstownohio.gov/sites/default/files/forms/CCR%202024%20reporting%20OH017795-1_WR.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Youngstown adds no fluoride locally; fluoridation is MVSD treatment, per city CCR treatment description.",
+    "notes": "Youngstown adds no fluoride locally; fluoridation is MVSD treatment per 2024 CCR. Fluoride in the glass is inherited from seller once packet exists.",
     "sources": [
-      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
+      "https://youngstownohio.gov/sites/default/files/forms/CCR%202024%20reporting%20OH017795-1_WR.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No own source and no local reuse; recycled-water answer inherited from MVSD seller packet once built.",
+    "notes": "No own source and no local reuse; reuse answer inherited from MVSD seller packet once built.",
     "sources": [
-      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
+      "https://youngstownohio.gov/sites/default/files/forms/CCR%202024%20reporting%20OH017795-1_WR.pdf"
     ]
   },
   "local_knowledge": "Youngstown owns pipes, not a plant: every glass is Meander Creek Reservoir water treated by the Mahoning Valley Sanitary District and bought finished.",
   "open_questions": [
-    "Build MVSD OH7801811 extra seller packet (wholesaler) so at-the-tap answers resolve; outside this 10-packet push scope.",
-    "Replace 2017-testing CCR source with latest Youngstown CCR and confirm distribution details.",
-    "Confirm no emergency-only second seller belongs in buys_water_from."
+    "seller_missing OH7801811: build Mahoning Valley Sanitary District extra seller packet so at-the-tap answers resolve and Youngstown can go final."
   ],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 130530 and Surface water source type match master row. Pure buyer from Mahoning Valley Sanitary District OH7801811 verified in 2024 reporting CCR, replacing reliance on 2017 testing CCR; utility website updated to city water quality page named in that CCR. Local filtered n/a, fluoride local no, reuse local none. No emergency second seller found. Berlin Reservoir claim in secondary summary was not added: official Youngstown CCRs name Meander Creek Reservoir only. Remaining final blockers: seller_missing OH7801811, and seller not final. Extra seller not built by checker to avoid building and checking own packet; needs builder or Claude assignment.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -75,54 +75,58 @@
   "backup_sources": [
     {
       "name": "Emergency interconnections with neighboring systems",
-      "when_used": "Emergency only. Secondary summary reports seven emergency interconnections including Greater Cincinnati Water Works, unused in 2024; not listed as a normal seller, so no seller loop and no normal-supply share. Checker to confirm from county CCR or Ohio EPA source and add emergency buys only with PWSIDs.",
+      "when_used": "Emergency only. 2025 CCR reports emergency connections with neighboring systems including Greater Cincinnati Water Works, Tate Monroe Water Association and Western Water Company, and during 2024 none were used. Not a normal seller, no PWSID share added.",
       "sources": [
+        "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf",
         "https://crackedbuckeye.com/water/OH1302212/"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
+      "Aeration",
+      "Coagulation and settling at surface water plant",
+      "Chlorine dioxide",
+      "Iron and manganese removal",
+      "Ion-exchange softening",
+      "Sand or media filtration",
       "Granular activated carbon filtration at Bob McEwen plant",
+      "Corrosion control",
       "Chlorine disinfection",
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "GAC filtration at McEwen from county CCR excerpts; MGS and PUB well plant sequences to be itemized by checker from 2025 CCR.",
+    "notes": "Three plants feed common distribution: Bob McEwen treats Harsha Lake, MGS treats Little Miami River Aquifer wells, PUB treats Ohio River Valley Aquifer wells. 2025 CCR does not itemize per-plant sequences; system-level EPA-registered steps summarized in secondary source include sand or media filtration, GAC, iron and manganese removal, ion-exchange softening, chlorine dioxide, coagulation and settling, fluoridation and chlorine. Filtered yes on that system-level evidence; per-plant sequence refinement is a final-pass item, not a guess here.",
     "sources": [
-      "https://wrd.clermontcountyohio.gov/media/2024/10/2023-batavia-ccr.pdf",
-      "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
+      "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf",
+      "https://crackedbuckeye.com/water/OH1302212/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "County CCR fluoride about 1.03 ppm in 2023, listed as water additive which promotes strong teeth.",
+    "notes": "Added yes based on CCR tables: 2025 CCR fluoride 0.99 ppm, range 0.10 to 1.3, typical source includes water additive which promotes strong teeth; 2023 Batavia CCR 1.03 ppm. No separate county addition sentence found in sources checked; table source disclosed here.",
     "sources": [
+      "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf",
       "https://wrd.clermontcountyohio.gov/media/2024/10/2023-batavia-ccr.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Harsha Lake and two river valley aquifers and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Sources are Harsha Lake on East Fork Little Miami River and Little Miami River and Ohio River Valley aquifers. Upstream wastewater discharges in watershed are not a planned potable reuse project; none found.",
     "sources": [
       "https://wrd.clermontcountyohio.gov/wp-content/uploads/sites/10/2026/04/2025_CCWRD_CCR.pdf"
     ]
   },
   "local_knowledge": "One county, three unlike sources in one pipe network: a flood-control lake plus Little Miami and Ohio River valley well fields.",
-  "open_questions": [
-    "Itemize MGS and PUB treatment steps from 2025 CCR.",
-    "Confirm emergency interconnections from primary source; keep emergency only, never normal supply.",
-    "Pin Harsha Lake and plants from GNIS or published coordinates; wells stay unpinned.",
-    "Settle recycled_water_local classification for Harsha Lake and aquifer sources."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 133059 and Surface water source type match master row. Chain Harsha Lake, two aquifers, MGS and PUB well fields, three plants, service area verified in 2025 CCR; Batavia Village combined Oct 9, 2024. Emergency interconnections now sourced to 2025 CCR, none used during 2024, emergency only. Treatment steps expanded to system-level registered steps including sand or media filtration and McEwen GAC, filtered yes; per-plant MGS and PUB sequences are not itemized in 2025 CCR and were not invented. Fluoride yes from 2025 CCR table, limit disclosed. Reuse unknown changed to none under de facto rule. Pins left null, wells unpinned. Remaining final blockers: none by validator rules; final pass may itemize per-plant treatment from county or Ohio EPA records.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

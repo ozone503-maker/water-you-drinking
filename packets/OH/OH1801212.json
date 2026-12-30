@@ -19,7 +19,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.clevelandwater.com/2024WQR"
+        "https://www.clevelandwater.com/2024WQR",
+        "https://www.clevelandwater.com/2025WQR"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.clevelandwater.com/2024WQR"
+        "https://www.clevelandwater.com/2024WQR",
+        "https://www.clevelandwater.com/2025WQR"
       ]
     },
     {
@@ -44,7 +46,8 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://www.clevelandwater.com/your-water/water-treatment",
-        "https://www.clevelandwater.com/2024WQR"
+        "https://www.clevelandwater.com/2024WQR",
+        "https://www.clevelandwater.com/2025WQR"
       ]
     },
     {
@@ -56,7 +59,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.clevelandwater.com/2024WQR"
+        "https://www.clevelandwater.com/2024WQR",
+        "https://www.clevelandwater.com/2025WQR"
       ]
     },
     {
@@ -68,11 +72,20 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.clevelandwater.com/2024WQR"
+        "https://www.clevelandwater.com/2024WQR",
+        "https://www.clevelandwater.com/2025WQR"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnections with other area water systems",
+      "when_used": "Emergency use only. 2025 report says interconnections are designed for Cleveland Water to assist other systems if needed and Cleveland received no emergency water requests in 2025; not a normal seller.",
+      "sources": [
+        "https://www.clevelandwater.com/2025WQR"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Coagulation",
@@ -83,41 +96,38 @@
       "Finishing chemicals including fluoride and corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Conventional treatment at all four plants per utility treatment page and 2024 water quality report.",
+    "notes": "Conventional treatment at all four plants: coagulation, flocculation, sedimentation, filtration, disinfection and finishing, per 2025 report and utility treatment page. Filters are anthracite over sand.",
     "sources": [
       "https://www.clevelandwater.com/your-water/water-treatment",
-      "https://www.clevelandwater.com/2024WQR"
+      "https://www.clevelandwater.com/2024WQR",
+      "https://www.clevelandwater.com/2025WQR"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "2024 report lists hydrofluosilicic acid, fluoride, among treatment chemicals added to promote dental health.",
+    "notes": "Added yes. 2025 report lists hydrofluosilicic acid, fluoride, added to promote good dental health.",
     "sources": [
-      "https://www.clevelandwater.com/2024WQR"
+      "https://www.clevelandwater.com/2024WQR",
+      "https://www.clevelandwater.com/2025WQR"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Erie as the sole source and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Source is Lake Erie Central Basin through four offshore intakes. Lake Erie receives upstream treated wastewater, but no planned project putting reclaimed wastewater into Cleveland drinking supply was found; that is not indirect potable reuse.",
     "sources": [
-      "https://www.clevelandwater.com/2024WQR",
-      "https://www.clevelandwater.com/your-water/water-treatment"
+      "https://www.clevelandwater.com/2025WQR"
     ]
   },
   "local_knowledge": "Four lake intakes miles offshore feed four plants ringing the city, Baldwin and Morgan in town, Nottingham east, Crown in Westlake.",
-  "open_questions": [
-    "Backup or emergency source beyond four-plant redundancy was not found on utility pages used; checker to confirm.",
-    "Pin Lake Erie plants from GNIS or published coordinates; intakes stay unpinned.",
-    "Settle recycled_water_local classification for Lake Erie at Cleveland."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 1308955 and Surface water source type match master row; 1.4 million customers is utility count, not population_served. Chain Lake Erie Central Basin, four intakes, four plants, storage, service area verified in 2025 report. Added emergency interconnection backup with trigger and no emergency water received in 2025. Fluoride addition sentence verified. Reuse unknown changed to none under de facto rule. Pins left null, intakes unpinned. Remaining final blockers: none found by checker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

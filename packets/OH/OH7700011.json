@@ -19,7 +19,7 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water%20Supply%20Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
       ]
     },
     {
@@ -31,7 +31,7 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water%20Supply%20Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water%20Supply%20Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
       ]
     },
     {
@@ -55,7 +55,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+        "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php",
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
       ]
     },
     {
@@ -67,7 +68,7 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://cms2.revize.com/revize/akronoh/Documents/Departments/Service/Water%20Supply%20Bureau/Reports/2007waterquality_report.pdf?t=202310310937260&t=202310310937260"
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
       ]
     },
     {
@@ -79,56 +80,65 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+        "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php",
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency backup connections to Kent, Hudson, Cleveland, Barberton, Cuyahoga Falls and Medina County",
+      "when_used": "Emergency water supply loss only, partial backup. In 2025 Akron used Medina County backup for 57 days while rehabilitating a storage tank, 51.3 million gallons to part of Montrose area; not regular supply and not listed as normal seller without PWSID.",
+      "sources": [
+        "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Intake screens",
       "Sodium permanganate oxidation",
+      "Chlorine dioxide",
+      "Powdered activated carbon",
       "Alum coagulation and settling",
-      "Rapid sand filtration",
+      "Rapid sand filtration (anthracite, sand and gravel)",
       "Zinc orthophosphate corrosion control",
       "Fluoride addition",
+      "Caustic soda pH adjustment",
       "Sodium hypochlorite disinfection"
     ],
     "filtered": "yes",
-    "notes": "Sequence from city water plant division page.",
+    "notes": "City plant page sequence updated with chlorine dioxide, powdered activated carbon and caustic soda; 2025 CCR turbidity confirms filtration effectiveness.",
     "sources": [
-      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php",
+      "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "City plant page: fluoride as hydrofluorosilicic acid is added to reduce tooth decay, required under Ohio Rule 3745-82-04.",
+    "notes": "Added yes. City plant page: fluoride as hydrofluorosilicic acid is added to reduce tooth decay, required under Ohio Rule 3745-82-04. 2025 CCR fluoride 0.94 ppm, range 0.84 to 1.10.",
     "sources": [
-      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php",
+      "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Upper Cuyahoga reservoirs as the source and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Source is Upper Cuyahoga River reservoirs LaDue, East Branch and Lake Rockwell. Upstream wastewater and septic discharges noted in source assessment are not a planned potable reuse project; none found.",
     "sources": [
-      "https://www.akronohio.gov/departments/service/water_supply_bureau/water_plant_division.php"
+      "https://www.akronohio.gov/Documents/Departments/Service/Water%20Supply%20Bureau/2025waterqualityreport.pdf?t=202608120331250"
     ]
   },
   "local_knowledge": "Akron drinks from a protected upper Cuyahoga reservoir chain it has owned for a century, treated at Lake Rockwell and pumped 11 miles into town.",
-  "open_questions": [
-    "Replace 2007 CCR source with latest Akron CCR and confirm reservoir and force-main details still current.",
-    "Backup source beyond LaDue and East Branch releases was not found; checker to confirm.",
-    "Pin reservoirs and plant from GNIS or published coordinates.",
-    "Settle recycled_water_local classification for upper Cuyahoga sources."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 280000 and Surface water source type match master row; approximately 300,000 customers and more than 80,000 households are utility counts. Replaced 2007 CCR sources with 2025 CCR published May 2026. Chain watershed, LaDue and East Branch, Lake Rockwell, plant, force mains, service area verified. Added emergency backup connections and 2025 Medina County use with trigger. Treatment steps completed from city plant page. Fluoride addition sentence verified. Reuse unknown changed to none under de facto rule. Pins left null. Remaining final blockers: none found by checker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
