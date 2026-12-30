@@ -17,7 +17,7 @@
       "what_happens_here": "Primary raw-water source named in the city's report, in the Wichita Mountains foothills near Medicine Park.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.lawtonok.gov/DocumentCenter/View/1943/CCR-2026-OK1011303"
       ]
@@ -29,7 +29,7 @@
       "what_happens_here": "Second city reservoir. A 42-inch pipeline can augment Lake Lawtonka, and a two-way pipeline links Ellsworth to Lawton's eastside treatment facility.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.wildlifedepartment.com/sites/default/files/2021-08/Ellsworth%20LMP%205-year%202012.pdf"
       ]
@@ -41,7 +41,7 @@
       "what_happens_here": "Third source lake, about 33 miles south. Its augmentation pipeline can refill Ellsworth and feed the southeast plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.wildlifedepartment.com/sites/default/files/2021-08/Ellsworth%20LMP%205-year%202012.pdf",
         "https://www.swoknews.com/news/11--year-plan-to-develop-alternate-water-supply-plan-for-lawton-in-final-stages/article_e2663d40-6f71-50cd-9c44-6faab9b4cc74.html"
@@ -54,7 +54,7 @@
       "what_happens_here": "Lake water is treated conventionally at the Medicine Park plant and the Southeast plant, then disinfected for distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.swoknews.com/news/11--year-plan-to-develop-alternate-water-supply-plan-for-lawton-in-final-stages/article_e2663d40-6f71-50cd-9c44-6faab9b4cc74.html",
         "https://www.swoknews.com/opening-date-for-new-water-treatment-plant-pushed-back/article_ce7be4c5-e502-5bb4-a88a-206654d3866c.html"
@@ -67,7 +67,7 @@
       "what_happens_here": "Treated lake water reaches Lawton customers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.lawtonok.gov/DocumentCenter/View/1943/CCR-2026-OK1011303"
       ]
@@ -103,7 +103,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Lawton stopped adding fluoride for cost and infrastructure reasons, relying on naturally occurring fluoride, according to state reporting summarized in the sources used. The 2025 report shows fluoride 0.13 to 0.56 ppm. Checker to confirm fluoridation has not resumed.",
+    "notes": "Lawton stopped adding fluoride for cost/infrastructure, relying on natural fluoride, per reporting quoting city water staff; CCR 2026 covering 2025 fluoride 0.13 to 0.56 ppm (2023 sample) consistent. No source found that fluoridation resumed; current utility confirmation is final blocker.",
     "sources": [
       "https://fluoridealert.org/news/fewer-oklahoma-communities-have-fluoridated-water/",
       "https://www.lawtonok.gov/DocumentCenter/View/1943/CCR-2026-OK1011303"
@@ -111,25 +111,25 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse in the current supply in the sources used. Indirect and direct reuse were studied as drought options, but groundwater from the Arbuckle-Timbered Hills aquifer was selected in 2017 as the alternate supply. Checker to confirm no reuse project has since entered the drinking supply.",
+    "notes": "None. Reuse studied as drought option, Arbuckle-Timbered Hills groundwater selected 2017, planned wells/RO not current supply.",
     "sources": [
       "https://www.swoknews.com/news/11--year-plan-to-develop-alternate-water-supply-plan-for-lawton-in-final-stages/article_e2663d40-6f71-50cd-9c44-6faab9b4cc74.html"
     ]
   },
   "local_knowledge": "Lawton's glass starts in three lakes strung south from the Wichita Mountains, Lawtonka, Ellsworth and Waurika, and its drought answer is not reuse but deep aquifer wells that would need reverse osmosis for natural fluoride, iron and arsenic.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm with the city that fluoride addition has not resumed since it was stopped, and get a current utility source.",
-    "Publish the specific treatment steps at the Medicine Park and Southeast plants from a utility source."
+    "Final blocker: current utility source confirming fluoride addition has not resumed.",
+    "Final blocker: specific Medicine Park/Southeast treatment steps from utility.",
+    "Coordinates: lakes left null in this pass; Ellsworth dam published coords in plan need verification before pinning."
   ],
   "review": {
     "built_by": "Muse builder OK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR 2026 covering 2025 names Lawtonka only; Ellsworth/Waurika chain from Wildlife plan and local reporting opened. Fluoride no stands with weak-source caveat, filtered yes conventional lake treatment, reuse none. Identity/population verified. Specific plant chemical steps and current fluoride confirmation final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

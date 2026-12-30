@@ -14,7 +14,7 @@
       "name": "Oklahoma City",
       "share_type": "seasonal",
       "share_percent": null,
-      "notes": "Edmond's third, secondary source is treated water purchased from Oklahoma City, used during summer months when needed and blended into distribution. No published share percent was found in the sources used.",
+      "notes": "Oklahoma City listed seller in CCR. June 2026 city notice: potential purchase may be used in summer months, blended small amounts, larger connection up to 8 MGD. 2025 annual report calls it emergency supplemental if needed. Kept seasonal with ambiguity flagged; actual 2026 flow not proven, final blocker. No share percent published.",
       "sources": [
         "https://www.edmondok.gov/DocumentCenter/View/10922/",
         "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm"
@@ -29,7 +29,7 @@
       "what_happens_here": "Surface-water source on the Deep Fork River, treated at the Arcadia Lake Water Treatment Plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.edmondok.gov/698/Water-Quality-Report",
         "https://www.edmondok.gov/DocumentCenter/View/10922/"
@@ -42,7 +42,7 @@
       "what_happens_here": "About 60 city wells in the Garber-Wellington aquifer are the second primary source. No well pins: locations not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.edmondok.gov/698/Water-Quality-Report",
         "https://www.edmondok.gov/DocumentCenter/View/10922/"
@@ -55,7 +55,7 @@
       "what_happens_here": "Built in 1987 and designed for 12 million gallons a day, with screening, flocculation and clarification, lime softening and granular activated carbon filtration in the process description. Expansion toward 30 million gallons a day is under way.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.edmondok.gov/DocumentCenter/View/10922/"
       ]
@@ -67,7 +67,7 @@
       "what_happens_here": "Treated lake water and well water, plus seasonal purchased Oklahoma City water when used, reach Edmond customers through pumping stations, towers and tanks.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.edmondok.gov/DocumentCenter/View/10922/"
       ]
@@ -90,8 +90,8 @@
       "Free chlorine disinfection in Edmond's own system",
       "Well water pumping and blending"
     ],
-    "filtered": "yes",
-    "notes": "The city annual report describes the Arcadia plant process including screens, flocculation, clarifiers and new granular activated carbon filters. Edmond uses free chlorine, unlike Oklahoma City chloramine, which is why dialysis notices go out before a purchase.",
+    "filtered": "partly",
+    "notes": "Partly: Arcadia Lake water screened, clarified, lime softened, ozone and mixed-media/GAC filtered at plant; about 60 Garber-Wellington wells pumped/blended and not shown filtered. Oklahoma City seller filtration excluded from local answer.",
     "sources": [
       "https://www.edmondok.gov/DocumentCenter/View/10922/",
       "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm"
@@ -99,15 +99,15 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Edmond does not fluoridate its own supply. The city said the Arcadia plant was designed for fluoridation in the 1980s but it was never implemented because dosing at the plant plus every well was too large an operational task. The 2025 report shows fluoride 0.20 to 0.22 ppm, and seasonal Oklahoma City water brings its own fluoride when purchased.",
+    "notes": "Edmond does not fluoridate own supply: OHCA FAQ says Edmond will not have benefit of fluoridated water; CCR 2026 covering 2025 fluoride 0.20 to 0.22 ppm natural. Seasonal Oklahoma City water carries seller fluoride, not copied local.",
     "sources": [
-      "https://fluoridealert.org/news/edmond-city-chooses-not-to-fluoridate-its-water-supply/",
+      "https://oklahoma.gov/ohca/individuals/children-dental-frequently-asked-questions.html",
       "https://www.edmondok.gov/698/Water-Quality-Report"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The city sources used name Arcadia Lake, Garber-Wellington wells and purchased Oklahoma City water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Arcadia Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse into Arcadia/well supply in city sources; wastewater effluent to Coffee Creek is not potable reuse. Upstream de facto counts none.",
     "sources": [
       "https://www.edmondok.gov/698/Water-Quality-Report",
       "https://www.edmondok.gov/DocumentCenter/View/10922/"
@@ -115,18 +115,17 @@
   },
   "local_knowledge": "Edmond is half lake, half aquifer, with Oklahoma City as the summer relief valve. It never turned on fluoridation, so the only added fluoride in an Edmond glass arrives inside purchased Oklahoma City water.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm whether the Oklahoma City purchase happened in the most recent summer and any utility-published volume, to keep seasonal versus blend accurate."
+    "Final blocker: confirm actual summer Oklahoma City purchase flow/volume, seasonal versus emergency.",
+    "Coordinates: Arcadia/wells left null in this pass."
   ],
   "review": {
     "built_by": "Muse builder OK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR 2026 covering 2025, 60 wells, Arcadia, seller Oklahoma City, fluoride 0.20 to 0.22. Filtered yes to partly, fluoride no stands with OHCA source replacing Fluoride Alert, reuse unknown to none. Seasonal seller kept but emergency-supplemental wording conflict classified final blocker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

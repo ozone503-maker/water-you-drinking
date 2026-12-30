@@ -14,10 +14,9 @@
       "name": "Tulsa",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Broken Arrow treats its own Verdigris River water and also purchases finished water from Tulsa through a consecutive connection, so Tulsa water blends with the city's own supply. No published share percent was found in the sources used.",
+      "notes": "Broken Arrow treats Verdigris River water and purchases finished Tulsa water under Jan 26 2011 forty-year TMUA agreement for up to 20 MGD supplemental, no minimum, per city supply page. Up to 20 MGD is capacity, not share percent, so share_percent stays null.",
       "sources": [
-        "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000",
-        "https://sevade.com/water/broken-arrow"
+        "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
       ]
     }
   ],
@@ -29,7 +28,7 @@
       "what_happens_here": "The city's main water source. Water enters the plant through intake screens on the river.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
         "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant"
@@ -42,7 +41,7 @@
       "what_happens_here": "Completed in 2014 after decades of reliance on purchased water. It can produce about 30 million gallons a day using membrane filtration.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
         "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
@@ -55,7 +54,7 @@
       "what_happens_here": "Treated water is stored in a 6-million-gallon clearwell before pumping to distribution, with six storage tanks providing 13.5 million gallons of capacity.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
         "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
@@ -68,10 +67,10 @@
       "what_happens_here": "Own treated river water, blended with purchased Tulsa finished water, reaches Broken Arrow customers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
-        "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+        "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
       ]
     }
   ],
@@ -80,7 +79,7 @@
       "name": "Purchased Tulsa finished water",
       "when_used": "Supplemental finished water bought from Tulsa alongside the city's own Verdigris River plant output, listed as a blend seller in buys_water_from.",
       "sources": [
-        "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+        "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
       ]
     }
   ],
@@ -102,33 +101,33 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "The city plant page lists fluoride treatment for dental protection as part of its own treatment process, separate from fluoride already in purchased Tulsa water.",
+    "notes": "City plant page lists fluoride treatment for dental protection in own process, separate from Tulsa seller fluoride. Secondary summary of CCR 2026 covering 2025 reports own fluoride 0.54 ppm sampled Sep 29 2025; latest CCR PDF itself not directly opened, final blocker to attach official copy.",
     "sources": [
       "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The city sources used name Verdigris River water and purchased Tulsa water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to the Verdigris should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse into Verdigris supply in city sources. Upstream discharges are de facto and count as none.",
     "sources": [
       "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
-      "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+      "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
     ]
   },
   "local_knowledge": "Broken Arrow spent over 25 years on purchased water, then built its own membrane plant on the Verdigris River in 2014, while keeping Tulsa as a second, blended supply.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Find a utility-published share or typical volume for purchased Tulsa water versus Verdigris plant output to set share_percent, or confirm it stays null."
+    "Final blocker: verify latest official CCR seller table and whether OK1021602 OOWA connection is stale or emergency only.",
+    "Final blocker: utility-published Tulsa share percent, or confirm null.",
+    "Coordinates: river/intake left null."
   ],
   "review": {
     "built_by": "Muse builder OK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Latest CCR is 2026 covering 2025 per secondary summaries; old 2021 CCR and Sevade commercial source removed, replaced with official city supply/chloramination page. Tulsa blend seller stands, share null. Fluoride yes, filtered yes (membrane). Reuse unknown to none. Possible stale EPA connection to Oklahoma Ordnance Works Authority OK1021602: city history says OOWA agreement expired Dec 31 2013 and supplemental negotiations unsuccessful, so OOWA not added as normal seller; final blocker verify latest CCR seller table. Identity/population verified.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -17,7 +17,7 @@
       "what_happens_here": "Groundwater drawn from five well fields in and around the Enid area, the city's historic sole supply. No well pins: locations not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://enid.org/files/assets/public/v/1/public-utilities/documents/water-production/2017-annual-drinking-water.pdf",
         "https://growenid.com/yes-enid-water/"
@@ -28,12 +28,14 @@
       "kind": "reservoir",
       "name": "Kaw Lake",
       "what_happens_here": "New surface-water source. The Kaw Lake program adds an intake at Kaw Lake to transition Enid from sole reliance on groundwater to a blend of surface and groundwater.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 36.775,
+      "lon": -96.876,
+      "coords_from": "GNIS Kaw Lake marker, Kay County, 36.775 N 96.876 W, via FishMyLake GNIS 1754455 page opened in check.",
       "sources": [
-        "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
-      ]
+        "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply",
+        "https://www.fishmylake.com/lake/OK/gnis-1754455"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 3,
@@ -42,7 +44,7 @@
       "what_happens_here": "About 70 miles of 30 and 36 inch pipeline, with a booster pump station and two 10-million-gallon terminal storage reservoirs, carries Kaw water to Enid.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply",
         "https://garverusa.com/insights/3/2024/garver-helped-the-city-of-enid-select-gac-post-filter-adsorbers-to-address-blended-water-stability-and-prepare-for-pfas-regulations"
@@ -55,7 +57,7 @@
       "what_happens_here": "The new surface plant, completed with a ribbon cutting on August 21, 2026, treats 10.5 million gallons a day, expandable to 21, and blends with existing groundwater. The older groundwater plants chlorinate and fluoridate well water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.enid.org/Events-directory/Kaw-Lake-Water-Treatment-Facility-Ribbon-Cutting",
         "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
@@ -68,7 +70,7 @@
       "what_happens_here": "Blended Kaw Lake surface water and well-field groundwater reach Enid residents and surrounding customers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
       ]
@@ -85,46 +87,45 @@
   ],
   "treatment_local": {
     "steps": [
-      "Groundwater chlorination and fluoridation at the existing plants",
-      "Kaw Lake surface treatment at the new plant, designed with ozone pre-oxidation and granular activated carbon post-filter adsorbers",
-      "Blending of treated surface water with groundwater"
+      "Groundwater chlorination and fluoridation at existing plants, not shown filtered",
+      "Kaw Lake surface treatment: ozone pre-oxidation, coagulation-flocculation-sedimentation, intermediate ozonation, biological filtration, post-filtration GAC contactors",
+      "Blending treated surface water with groundwater, blend ratio flexible"
     ],
-    "filtered": "yes",
-    "notes": "The new Kaw plant is Enid's first surface-water treatment plant, designed with ozone pre-oxidation and granular activated carbon adsorbers, while groundwater plants chlorinate and fluoridate. Checker to confirm the full current process train now that the plant is complete.",
+    "filtered": "partly",
+    "notes": "Partly: Kaw surface water filtered/GAC; groundwater chlorinated/fluoridated and not shown filtered.",
     "sources": [
       "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply",
       "https://garverusa.com/insights/3/2024/garver-helped-the-city-of-enid-select-gac-post-filter-adsorbers-to-address-blended-water-stability-and-prepare-for-pfas-regulations"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "The city says its two current groundwater treatment plants chlorinate and fluoridate the water. Checker to confirm fluoride addition at the new Kaw Lake plant and in the blended finished water.",
+    "added": "partly",
+    "notes": "Partly: two groundwater plants chlorinate and fluoridate per city Kaw page. Fluoride addition at new Kaw plant or in blended finished water not proven in post-completion source opened; daily fluoride testing reported Nov 2026 is testing, not addition. Final blocker next CCR.",
     "sources": [
       "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The city sources used name well fields and Kaw Lake and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Kaw Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse into Kaw/well supply in city sources; upstream de facto counts none.",
     "sources": [
       "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
     ]
   },
   "local_knowledge": "Enid drank only from declining well fields until August 2026, when a 70-mile pipeline from Kaw Lake and a new treatment plant turned it into a blend city, cutting aquifer demand by about a third.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm the Kaw plant is in regular service, the current surface versus groundwater blend, and fluoride addition at the new plant, from a post-completion utility source or the next report.",
-    "Confirm current well-field names and counts; field list here is from city reporting in 2016 and the 2017 report."
+    "Final blocker: post-completion CCR/source for regular Kaw service blend ratio and fluoride at Kaw plant.",
+    "Final blocker: current well-field names/counts beyond 2016/2017 list.",
+    "Coordinates: wells/pipeline/plants left null."
   ],
   "review": {
     "built_by": "Muse builder OK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "All five packet links opened. CCR latest covering 2025 was pre-Kaw wells only (124 wells reported Oct 2026, report on enid.org, PDF not directly opened); 2017 CCR in packet is old and kept only for five well fields. Kaw facility ribbon cutting Aug 21 2026 completion, plant/pipeline complete Dec 2026 council update via search. Filtered yes to partly, fluoride yes to partly, reuse unknown to none. Kaw GNIS pin added. Current blend ratio and Kaw fluoride final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

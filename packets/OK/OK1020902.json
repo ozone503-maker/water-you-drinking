@@ -17,7 +17,7 @@
       "what_happens_here": "Northwest Oklahoma storage. Canton water flows into the North Canadian River and is diverted to Lake Hefner for treatment.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf"
       ]
@@ -29,7 +29,7 @@
       "what_happens_here": "Southeast Oklahoma reservoirs at the far end of the city's roughly 250-mile span of supply reservoirs.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf",
         "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020902.pdf"
@@ -42,7 +42,7 @@
       "what_happens_here": "Carries southeast Oklahoma water about 100 miles to Stanley Draper Reservoir for treatment at the Draper plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf"
       ]
@@ -54,7 +54,7 @@
       "what_happens_here": "The two in-city terminal reservoirs. The 2025 report lists Lake Hefner, Lake Atoka and Draper Lake as the system's surface-water sources.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020902.pdf",
         "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf"
@@ -67,7 +67,7 @@
       "what_happens_here": "Raw water from the Hefner and Draper reservoirs is filtered and disinfected with chlorine and ammonia, forming chloramine. Only the Hefner plant uses ozone.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf",
         "https://www.okc.gov/Services/Water-Trash-Recycling/Water"
@@ -80,7 +80,7 @@
       "what_happens_here": "Treated water enters the distribution system for Oklahoma City customers and wholesale communities.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.okc.gov/Services/Water-Trash-Recycling/Water"
       ]
@@ -118,8 +118,8 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The city and report sources used name reservoir surface water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to those reservoirs should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse project into the drinking supply in city sources. Upstream treated wastewater discharges to source reservoirs, if any, are de facto reuse and count as none under the Dec 30 rule, mentioned here not guessed as indirect.",
     "sources": [
       "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020902.pdf",
       "https://www.okc.gov/Services/Water-Trash-Recycling/Water"
@@ -127,19 +127,18 @@
   },
   "local_knowledge": "Oklahoma City drinks from both ends of the state: Canton water rides the North Canadian River into Hefner, while Atoka and McGee Creek water rides a 100-mile pipeline into Draper. Note the Edmond agreement to deliver Edmond water to a small Falls neighborhood is not listed as a seller here, because Edmond also buys Oklahoma City water seasonally and listing both directions would loop the seller chain.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm how the small Edmond-water delivery agreement for The Falls neighborhood should be represented without creating a seller loop with Edmond's seasonal Oklahoma City purchase.",
-    "Confirm current status of Lake Overholser and Sardis Lake rights or storage in the usual supply, beyond the five reservoirs named in the city report."
+    "Final blocker: confirm representation of Edmond delivery to The Falls without seller loop.",
+    "Final blocker: confirm Lake Overholser and Sardis Lake rights/storage status beyond five named reservoirs.",
+    "Coordinates: grouped reservoirs and plants left null; add sourced GNIS pins only if split into single named steps."
   ],
   "review": {
     "built_by": "Muse builder OK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR 2026 covering 2025 (ODEQ) plus city water page and 2022 CCR for five-reservoir chain. Identity, population 644000 master list, surface water verified; city 1.5 million regional count stays in population_note only. Fluoride yes, filtered yes stand. Reuse unknown changed to none per de facto rule. Edmond Falls neighborhood delivery not listed as seller to avoid loop with Edmond seasonal purchase; classified final blocker. Lake Overholser/Sardis rights not in five-reservoir usual chain in sources opened; final blocker to confirm. Grouped reservoirs/plants null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
