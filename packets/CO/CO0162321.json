@@ -8,7 +8,48 @@
   "epa_source_type": "Surface water",
   "utility_website": "https://greeleyco.gov/water-and-sewer/water-system/water-quality",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "CO0162553",
+      "name": "North Weld County Water District",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA SDWIS lists purchased consecutive connection from North Weld CO0162553, availability Emergency, active. Not normal supply.",
+      "sources": [
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0162321"
+      ]
+    },
+    {
+      "pwsid": "CO0135233",
+      "name": "East Larimer County Water District",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA SDWIS lists purchased East Larimer County CO0135233 consecutive connection, availability Emergency, active. Not normal supply.",
+      "sources": [
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0162321"
+      ]
+    },
+    {
+      "pwsid": "CO0135485",
+      "name": "City of Loveland",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA SDWIS lists purchased City of Loveland CO0135485 consecutive connection, availability Emergency, active. Not normal supply.",
+      "sources": [
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0162321"
+      ]
+    },
+    {
+      "pwsid": "CO0135290",
+      "name": "West Fort Collins Water District",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA SDWIS lists purchased from CO0135290 consecutive connection, availability Emergency, active. Not normal supply.",
+      "sources": [
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0162321"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -74,7 +115,7 @@
       "step": 6,
       "kind": "treatment_plant",
       "name": "Boyd Lake Water Treatment Plant",
-      "what_happens_here": "Boyd Lake plant in Loveland can treat up to 38 million gallons a day from Boyd Lake and Lake Loveland, with conventional treatment and powdered activated carbon for taste and odor when needed.",
+      "what_happens_here": "Boyd Lake plant in Loveland can treat up to 38 million gallons a day from Boyd Lake and Lake Loveland, operated primarily during lawn-watering season, shut down winter maintenance, supplements Bellvue during emergencies and peak demand, with conventional treatment.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
@@ -108,20 +149,24 @@
   ],
   "treatment_local": {
     "steps": [
-      "Conventional water treatment at Bellvue and Boyd Lake plants",
-      "Powdered activated carbon for taste and odor compounds when needed"
+      "Coagulation, flocculation and sedimentation at Bellvue and Boyd Lake plants",
+      "Rapid sand filtration",
+      "Powdered activated carbon for taste and odor",
+      "Chlorine disinfection (gaseous chlorination at Bellvue, hypochlorination at Boyd Lake), chlorine dioxide at Bellvue for disinfection by-products control",
+      "Fluoridation at both plants per EPA treatment process list"
     ],
     "filtered": "yes",
-    "notes": "City treatment page says conventional treatment at both plants and powdered activated carbon use. Checker to add disinfection and filtration details from current Greeley report.",
+    "notes": "City treatment page says conventional treatment at both plants. EPA SDWIS processes list coagulation, flocculation, sedimentation, rapid sand filtration, powdered activated carbon, fluoridation and disinfection at Bellvue/Boyd Lake.",
     "sources": [
-      "https://greeleyco.gov/water-and-sewer/water-system/water-treatment"
+      "https://greeleyco.gov/water-and-sewer/water-system/water-treatment",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0162321"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "Unknown in this build. Historical reporting quoted Greeley water director saying natural fluoride 0.4 to 0.5 mg/L was boosted with chemical additions, and state lists have called Greeley fluoridated, but 2025 report data in Windsor report shows Greeley fluoride average 0.33 ppm range 0.14 to 0.51, below target. Current addition practice not confirmed from a current city page checked.",
+    "added": "yes",
+    "notes": "Builder unknown resolved to yes: EPA SDWIS treatment processes list Fluoridation at both Boyd Lake and Bellvue plants, and historical Greeley water director quote said natural 0.4-0.5 mg/L was boosted with chemical additions. Windsor 2026 CCR (2025 data) Greeley fluoride average 0.33 ppm range 0.14-0.51, below 0.7 target, so feed rate/current level needs final-pass confirmation, but process is listed active at both plants.",
     "sources": [
-      "https://coyotegulch.blog/2011/01/12/",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0162321",
       "https://www.windsorco.gov/DocumentCenter/View/28902"
     ]
   },
@@ -135,18 +180,16 @@
   },
   "local_knowledge": "Four basins feed one city: Poudre mountain reservoirs year-round through Bellvue, Big Thompson plains lakes through Boyd Lake for summer peak.",
   "open_questions": [
-    "Checker: resolve fluoride_local added yes or no from current City of Greeley report or CDPHE fluoridation list; do not rely on historical boost quote alone.",
-    "Checker: confirm any purchased treated water interconnects in EPA record and whether they are emergency only; none listed as buys_water_from in this build.",
-    "Checker: add disinfection step, reservoir names for six Poudre reservoirs, and GNIS coordinates."
+    "Final check: confirm Greeley fluoride feed currently active; EPA lists fluoridation at both plants but 2025 average 0.33 ppm is below 0.7 target."
   ],
   "review": {
     "built_by": "Muse builder CO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified EPA/master population 132,310 surface water, PWSID CO0162321 in Windsor 2026 CCR purchased-water section. Opened all links plus EPA SDWIS. Windsor report confirms four basins (Cache la Poudre six high-mountain reservoirs, Laramie, Big Thompson C-BT/Windy Gap, Colorado), plains Boyd/Lake Loveland/Horseshoe peak summer storage, Bellvue/Boyd Lake treatment (spelled Bellevue there, Bellvue by city). City page: Bellvue year-round primary 35 MGD, Boyd Lake 38 MGD primarily lawn-watering season, winter shutdown, emergency/peak supplement; added seasonal wording. Treatment filtered yes with EPA process list. Fluoride unknown changed to yes: EPA lists Fluoridation at both plants; 2025 level 0.33 ppm avg below target noted for Claude final confirmation of feed activity. Seller correction: added four EPA emergency purchased connections (North Weld CO0162553, East Larimer CO0135233, Loveland CO0135485, West Fort Collins CO0135290), share_type emergency, no percent; emergency sellers do not block final. Reuse none. Coordinates null. Final blocker: confirm Greeley fluoride feed currently active given low 2025 level.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
