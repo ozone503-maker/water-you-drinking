@@ -1,0 +1,146 @@
+{
+  "pwsid": "NH2001010",
+  "system_name": "Rochester Water Dept",
+  "state": "NH",
+  "city_or_area": "Rochester and a small corner of Lebanon, Maine",
+  "population_served": 25000,
+  "population_note": "EPA master list count retained exactly; NHDES lists Rochester Water Department serving Rochester with an approximate service population of 25,000. Source: https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.rochesternh.gov/public-works",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Berry River watershed",
+      "what_happens_here": "Water is diverted from the Berry River watershed, which lies in Rochester, Barrington, Farmington and a bit of Strafford.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Rochester Reservoir and Round Pond Reservoir",
+      "what_happens_here": "Berry River water is stored in both Rochester Reservoir and Round Pond Reservoir; the surface plant draws primarily from Rochester Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Cocheco Well",
+      "what_happens_here": "The Cocheco Well groundwater plant on Farmington Road is the supplemental, redundant secondary source, producing about 10 to 25 percent of city needs, with operation often restricted in warmer months.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr",
+        "https://storymaps.arcgis.com/stories/dc587d818703473d9948d22ef095f63b"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Rochester Surface Water Treatment Facility, Strafford Road",
+      "what_happens_here": "The 1984 surface plant, about 55 million gallons a month in 2025, runs coagulation, flocculation, settling and filtration, with chlorine, fluoride, sodium hydroxide, sodium bicarbonate and blended phosphate.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Four storage tanks and 150 miles of water main",
+      "what_happens_here": "Distribution is about 150 miles of water main, four water storage tanks, six booster stations and about 7,500 service connections.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Rochester taps",
+      "what_happens_here": "The facilities supply the City of Rochester and a small corner of Lebanon, Maine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Cocheco Well",
+      "when_used": "Supplemental and redundant secondary groundwater source, about 10 to 25 percent of needs, often restricted during warmer months.",
+      "sources": [
+        "https://www.rochesternh.gov/public-works/files/2025-ccr",
+        "https://storymaps.arcgis.com/stories/dc587d818703473d9948d22ef095f63b"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation with aluminum sulfate",
+      "Flocculation",
+      "Settling",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Sodium hydroxide pH control",
+      "Sodium bicarbonate alkalinity",
+      "Blended phosphate corrosion control",
+      "Groundwater aeration for hydrogen sulfide and carbon dioxide"
+    ],
+    "filtered": "yes",
+    "notes": "The surface train is coagulation, flocculation, settling and filtration; Cocheco Well groundwater is aerated and receives chlorine, fluoride, sodium bicarbonate and blended phosphate.",
+    "sources": [
+      "https://www.rochesternh.gov/public-works/files/2025-ccr"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Both Rochester facilities add fluoride, the city adjusts fluoride to about 0.7 mg/L, and NHDES lists Rochester Water Department, PWS 2001010, as fluoridated with sodium fluoride since 1981.",
+    "sources": [
+      "https://www.rochesternh.gov/public-works/files/2025-ccr",
+      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is described in the 2025 CCR used; the sources described are the Berry River watershed reservoirs and the Cocheco Well.",
+    "sources": [
+      "https://www.rochesternh.gov/public-works/files/2025-ccr"
+    ]
+  },
+  "local_knowledge": "Rochester drinks Berry River watershed water stored in two reservoirs, with a well that quietly covers a tenth to a quarter of the city.",
+  "open_questions": [
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null; the well location is not pinned.",
+    "Checker to confirm Round Pond versus Tufts Reservoir naming in older reports against the current CCR."
+  ],
+  "review": {
+    "built_by": "Muse builder NH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

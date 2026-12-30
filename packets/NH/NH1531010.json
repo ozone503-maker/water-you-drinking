@@ -1,0 +1,148 @@
+{
+  "pwsid": "NH1531010",
+  "system_name": "Merrimack Village Dist",
+  "state": "NH",
+  "city_or_area": "Merrimack (most of the town)",
+  "population_served": 25500,
+  "population_note": "EPA master list count retained exactly. The 2021 NHDES sanitary survey put the population served at approximately 25,000, and the NH PUC notes MVD manages over 7,500 service connections covering more than 87 percent of Merrimack. Sources: https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf and https://pennichuck.com/wp-content/uploads/2023/06/22-085_2023-06-14_nhpuc_order-26848.pdf",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.mvdwater.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NH1621010",
+      "name": "Pennichuck Water Works (Nashua Core)",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "MVD has an agreement to purchase up to 1 mgd from Pennichuck through a Route 101A connection in South Merrimack, typically used during flushing and available during seasonally high demand or emergencies, with a separate emergency connection on Route 3. Use was heavy while PFAS treatment was built, about 50 percent of supply in the year before June 2023, and as-needed purchases continued in 2025; coded emergency, not the usual glass, and checker to confirm the current share type and volume.",
+      "sources": [
+        "https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf",
+        "https://pennichuck.com/wp-content/uploads/2023/06/22-085_2023-06-14_nhpuc_order-26848.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Merrimack and Hollis groundwater aquifers",
+      "what_happens_here": "100 percent of MVD water is described as groundwater: precipitation stored in spaces between rocks and sand or bedrock fractures, in Merrimack and Hollis.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Six MVD groundwater wells",
+      "what_happens_here": "Water is pumped from six groundwater wells in various parts of Merrimack and Hollis, with wells switched on and off as needed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "MVD PFAS and iron/manganese treatment facilities",
+      "what_happens_here": "Water from each well is filtered and treated on site; MVD maintains an iron and manganese treatment facility and three PFAS treatment facilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Three MVD water storage tanks and booster stations",
+      "what_happens_here": "Treated water moves through about 930,800 feet of water mains, three storage tanks and three booster stations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Merrimack taps",
+      "what_happens_here": "MVD serves most of the Town of Merrimack, more than 87 percent of the town, with over 7,500 service connections.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf",
+        "https://pennichuck.com/wp-content/uploads/2023/06/22-085_2023-06-14_nhpuc_order-26848.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Pennichuck Water Works interconnection",
+      "when_used": "Up to 1 mgd purchased through the South Merrimack connection during flushing, seasonally high demand or emergencies, plus a separate Route 3 emergency connection.",
+      "sources": [
+        "https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf"
+      ]
+    },
+    {
+      "name": "Manchester Water Works emergency connection",
+      "when_used": "A separate emergency connection with Manchester exists, complicated by Manchester using chloramine while MVD uses free chlorine.",
+      "sources": [
+        "https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration at each well",
+      "Granular activated carbon PFAS treatment at three facilities",
+      "Iron and manganese treatment",
+      "Chlorine disinfection",
+      "Corrosion control and pH adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "Each well supply is filtered, with three PFAS treatment facilities and an iron and manganese facility; the 2021 survey describes GAC construction for Wells 2, 7 and 8 and disinfection and corrosion control at the well houses.",
+    "sources": [
+      "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf",
+      "https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Merrimack Village District is not on the NHDES list of fluoridated community systems and its 2025 CCR treatment and source description lists no fluoride addition.",
+    "sources": [
+      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+      "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is described in the CCR used; MVD describes its supply as 100 percent groundwater from its wells, with purchased Pennichuck water coded as an emergency seller above.",
+    "sources": [
+      "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
+    ]
+  },
+  "local_knowledge": "Merrimack Village is a groundwater district that had to build PFAS carbon treatment for its wells, leaning on Pennichuck water while the plants were built.",
+  "open_questions": [
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null; well locations are not pinned.",
+    "Checker to confirm the current Pennichuck purchase volume and whether share_type should stay emergency or become blend, the status of Well 3 emergency-only use and Well 9, and the on-hold artificial recharge proposal for Wells 4 and 5."
+  ],
+  "review": {
+    "built_by": "Muse builder NH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

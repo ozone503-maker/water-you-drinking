@@ -1,0 +1,135 @@
+{
+  "pwsid": "NH1621010",
+  "system_name": "Pennichuck Water Works (Nashua Core)",
+  "state": "NH",
+  "city_or_area": "Nashua and portions of surrounding southern New Hampshire towns",
+  "population_served": 88853,
+  "population_note": "EPA master list count retained exactly. The NH Public Utilities Commission describes Pennichuck as serving Nashua, Amherst, Litchfield, Pelham and Windham, plus limited areas of many other towns including Merrimack, Milford and Hollis; that wider company footprint is not the EPA core-system count. Source: https://www.puc.nh.gov/resources/regulated-industries/water-and-sewer",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://pennichuck.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Pennichuck Brook watershed",
+      "what_happens_here": "The Pennichuck Brook pond system watershed above the Supply Pond dam, in Amherst, Hollis, Merrimack, Milford and Nashua, is protected as the principal drinking water supply for Nashua.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://gc.nh.gov/legislation/2006/HB1289.html"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Pennichuck Brook ponds: Harris Pond and Supply Pond",
+      "what_happens_here": "Pennichuck Brook water is held in the pond system ending at Supply Pond, the original 1852 Pennichuck source; Harris Pond Reservoir and Supply Pond/Springs are assessed sources in the CCR.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://pennichuck.com/pdf/CCR-A0.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Merrimack River",
+      "what_happens_here": "The Merrimack River is one of the two main sources for the Nashua Core system, alongside Pennichuck Brook.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://pennichuck.com/pdf/CCR-A0.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Pennichuck water treatment plant, Nashua",
+      "what_happens_here": "Incoming flow passes a traveling screen, caustic soda alkalinity enhancement, ferric chloride coagulation and polymer flocculant aid, then filtration including granular activated carbon for organics and PFAS.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://pennichuck.com/pdf/CCR-A0.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Primary contact chamber and distribution storage",
+      "what_happens_here": "Filtered water is disinfected with sodium hypochlorite before a 1 million gallon primary contact chamber, then distributed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://pennichuck.com/pdf/CCR-A0.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Nashua Core taps",
+      "what_happens_here": "The core system serves Nashua and portions of surrounding towns in southern New Hampshire.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://pennichuck.com/pdf/CCR-A0.pdf",
+        "https://www.puc.nh.gov/resources/regulated-industries/water-and-sewer"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Traveling screen",
+      "Caustic soda alkalinity enhancement",
+      "Ferric chloride coagulation",
+      "Polymer flocculant aid",
+      "Filtration",
+      "Granular activated carbon filtration for organics and PFAS",
+      "Zinc orthophosphate corrosion inhibition",
+      "Sodium hypochlorite disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Filtered water receives zinc orthophosphate, caustic soda and tetrapotassium phosphate; granular activated carbon filters remove organic material and PFAS chemicals before sodium hypochlorite disinfection.",
+    "sources": [
+      "https://pennichuck.com/pdf/CCR-A0.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Pennichuck is not on the NHDES list of fluoridated community systems, its CCR treatment description lists no fluoride addition, and its reported fluoride level was 0.22 ppm, consistent with natural background rather than fluoridation.",
+    "sources": [
+      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+      "https://pennichuck.com/pdf/CCR-A0.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is described in the CCR used; the sources described are the Merrimack River, Pennichuck Brook and Supply Pond. Checker to confirm whether upstream treated wastewater discharges to the Merrimack River should count as indirect reuse for this packet.",
+    "sources": [
+      "https://pennichuck.com/pdf/CCR-A0.pdf"
+    ]
+  },
+  "local_knowledge": "Nashua drinks from two surface sources at once: the protected Pennichuck Brook ponds and the Merrimack River, filtered through granular activated carbon.",
+  "open_questions": [
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
+    "Checker to confirm the recycled-water classification for the Merrimack River source, the current Merrimack versus Pennichuck Brook production split, and whether any emergency interconnection should be listed as a backup source."
+  ],
+  "review": {
+    "built_by": "Muse builder NH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

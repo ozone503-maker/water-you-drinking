@@ -1,0 +1,146 @@
+{
+  "pwsid": "NH1951010",
+  "system_name": "Portsmouth Water Works",
+  "state": "NH",
+  "city_or_area": "Portsmouth, Newington, New Castle, Greenland and portions of Rye and Madbury",
+  "population_served": 33000,
+  "population_note": "EPA master list count retained exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.portsmouthnh.gov/public-works/water/distribution",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Bellamy Reservoir watershed",
+      "what_happens_here": "Water flows from a 22 square mile watershed into Bellamy Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Bellamy Reservoir, Madbury and Dover",
+      "what_happens_here": "The surface water supply is Bellamy Reservoir, located in Madbury and Dover, the city primary surface water source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf",
+        "https://www.cityofportsmouth.com/sites/default/files/2026-01/Portsmouth_Drinking_Water_Update_2025_Year_in_Review.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Madbury, Portsmouth, Collins and Greenland wells",
+      "what_happens_here": "Groundwater wells in Madbury are pumped with treated surface water to the Newington booster station, and Portsmouth Well 1, Collins Well and the Greenland Well serve Greenland and southern Portsmouth; the 2025 review counts seven groundwater well sources in all.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf",
+        "https://www.cityofportsmouth.com/sites/default/files/2026-01/Portsmouth_Drinking_Water_Update_2025_Year_in_Review.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Madbury Water Treatment Facility",
+      "what_happens_here": "Bellamy water is treated by coagulation, dissolved air flotation and dual media filtration, then chlorinated with sodium hypochlorite; sodium hydroxide, fluoride and poly/ortho-phosphate are also added.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Transmission main to Newington Booster Pumping Station",
+      "what_happens_here": "Treated surface water and Madbury well water are pumped through a transmission main to the Newington booster station and into the Portsmouth distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf",
+        "https://www.portsmouthnh.gov/public-works/water/distribution"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Portsmouth regional taps",
+      "what_happens_here": "The regional system serves Portsmouth, Pease Tradeport, Newington, New Castle, Greenland and portions of Rye and Madbury.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.portsmouthnh.gov/public-works/water/distribution"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Portsmouth-Dover emergency interconnection",
+      "when_used": "Planned emergency interconnection across the General Sullivan Bridge to improve regional resiliency; design funding was approved in 2022 and the link was in design and capital planning, so checker to confirm whether it is built and in service.",
+      "sources": [
+        "https://www.portsmouthnh.gov/city/press-releases/drinking-water-and-groundwater-commission-votes-fund-design-emergency-water",
+        "https://www.dover.nh.gov/Assets/services/online-services/dover-download/Dover%20Download,%20August%204,%202023.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Dissolved air flotation",
+      "Dual media filtration",
+      "Sodium hypochlorite disinfection",
+      "Sodium hydroxide pH and alkalinity adjustment",
+      "Fluoride addition",
+      "Poly/ortho-phosphate corrosion and sequestering treatment"
+    ],
+    "filtered": "yes",
+    "notes": "Surface water is coagulated, floated and dual-media filtered in Madbury; well water receives sodium hypochlorite and poly/ortho-phosphate, with fluoride added at the Greenland Well.",
+    "sources": [
+      "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Portsmouth adds fluoride as hydrofluorosilicic acid at the Madbury plant and at the Greenland Well, and NHDES lists Portsmouth Water Works among fluoridated systems; the CCR does not list fluoride addition at Portsmouth Well 1 or Collins Well, so the blend varies by source.",
+    "sources": [
+      "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf",
+      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is described in the city sources used; the supply described is Bellamy Reservoir surface water blended with groundwater wells.",
+    "sources": [
+      "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf",
+      "https://www.cityofportsmouth.com/sites/default/files/2026-01/Portsmouth_Drinking_Water_Update_2025_Year_in_Review.pdf"
+    ]
+  },
+  "local_knowledge": "Portsmouth blends a reservoir in Madbury and Dover with a ring of wells, and the exact glass depends on which side of the city the tap is on.",
+  "open_questions": [
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null; well locations are not pinned.",
+    "Checker to confirm the current well count (city pages have said three Madbury wells, four Madbury wells, and seven or eight wells in all), the status of the Dover emergency interconnection, and PFAS GAC treatment construction at the Greenland, Portsmouth and Collins wells."
+  ],
+  "review": {
+    "built_by": "Muse builder NH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

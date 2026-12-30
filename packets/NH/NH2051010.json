@@ -1,0 +1,149 @@
+{
+  "pwsid": "NH2051010",
+  "system_name": "Salem Water Dept",
+  "state": "NH",
+  "city_or_area": "Salem and part of Windham",
+  "population_served": 21080,
+  "population_note": "EPA master list count retained exactly. NHDES lists Salem Water Department serving Salem and part of Windham with an approximate service population of 20,000. Source: https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.salemnh.gov/511/Utilities",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NH1471010",
+      "name": "Manchester Water Works",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Salem received 195 million gallons through the Southern NH Regional Water Line from Manchester Water Works in 2025, out of about 1,107 million gallons supplied, blending already-treated fluoridated Manchester water with Salem own unfluoridated lake water. No share percent is published by the utility, so share_percent is null and the published gallon figures are recorded here.",
+      "sources": [
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report",
+        "https://www.salemnh.gov/511/Utilities"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Canobie Lake",
+      "what_happens_here": "Canobie Lake is the primary source from May through October; 526 million gallons were produced from Canobie Lake in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.salemnh.gov/511/Utilities",
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Arlington Pond Reservoir",
+      "what_happens_here": "Salem switches to Arlington Pond as the primary source during colder winter months, allowing Canobie Lake to regenerate; 386 million gallons were produced from Arlington Pond in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.salemnh.gov/511/Utilities",
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Canobie Lake Water Treatment Facility",
+      "what_happens_here": "The Canobie Lake facility treats Canobie Lake and Arlington Pond water; its TOMCO system mixes carbon dioxide with treated water to increase alkalinity and stabilize pH, and the CCR reports filtered-water turbidity results.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.salemnh.gov/511/Utilities",
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Southern NH Regional Water Line",
+      "what_happens_here": "Since June 2020 Salem has received additional already-treated Manchester Water Works water through the Southern NH Regional Water Project, blending into the Salem system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.salemnh.gov/511/Utilities",
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Salem taps",
+      "what_happens_here": "The system serves Salem and part of Windham, and Salem also delivered 145 million gallons to Hampstead Area Water Company in Atkinson in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Arlington Pond winter switch",
+      "when_used": "Arlington Pond becomes the primary source in colder winter months while Canobie Lake regenerates, and Canobie resumes as primary May through October.",
+      "sources": [
+        "https://www.salemnh.gov/511/Utilities"
+      ]
+    },
+    {
+      "name": "Southern NH Regional Water Line (Manchester)",
+      "when_used": "Regional connection built in response to MtBE contamination and 2016 drought, strengthening long-term supply stability for Salem and neighboring communities.",
+      "sources": [
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface water treatment at the Canobie Lake facility",
+      "Filtration (filtered-water turbidity reported in the CCR)",
+      "Disinfection",
+      "Carbon dioxide alkalinity and pH stabilization (TOMCO system)"
+    ],
+    "filtered": "yes",
+    "notes": "Salem treats its two lake sources at the Canobie Lake facility and reports filtered-water turbidity in its CCR; carbon dioxide is mixed with treated water for alkalinity and stable pH. Checker to confirm the full treatment train from the plant description.",
+    "sources": [
+      "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Salem own water is not fluoridated: the town states Manchester water is fluoridated however the water from Salem is not, so fluoride in the blended system comes from the Manchester seller coded above and is diluted at entry.",
+    "sources": [
+      "https://www.salemnh.gov/511/Utilities"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is described in the 2025 CCR used; the sources described are Canobie Lake, Arlington Pond and purchased Manchester water through the regional line.",
+    "sources": [
+      "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+    ]
+  },
+  "local_knowledge": "Salem flips between two lakes by season, then blends in fluoridated Manchester water through a regional line built after drought and MtBE scares.",
+  "open_questions": [
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
+    "Checker to confirm the full Canobie Lake treatment train and disinfection chemical from a plant source, and whether a published Manchester share percent exists for a later year."
+  ],
+  "review": {
+    "built_by": "Muse builder NH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
