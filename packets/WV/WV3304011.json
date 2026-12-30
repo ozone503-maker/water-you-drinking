@@ -98,7 +98,7 @@
       "Chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Own-plant treatment detail in sources used is limited to sedimentation and filtration with disinfection byproducts monitored; checker to confirm the full step list and disinfectant from the district.",
+    "notes": "Own-plant treatment detail in opened sources is sedimentation basin before filtration, filtered-water turbidity monitoring in the 2025 CCR, and chlorine disinfection shown by chlorine and disinfection byproduct reporting. Full chemical step list was not published in opened district sources. Checked 2026-12-30.",
     "sources": [
       "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf",
       "https://www.govtech.com/public-safety/Putnam-PSD-adding-early-alert-water-testing-system.html"
@@ -106,34 +106,33 @@
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "Unknown for this system own plant in this build. Reported fluoride was 0.69 ppm in 2020, but the sources used do not say whether Putnam PSD adds fluoride itself or the level comes from blended bought Kanawha Valley water, which is fluoridated. Checker to settle from the district.",
+    "notes": "Unknown for this system own plant. Latest opened district CCR covering calendar 2025 lists Larck and Popular Fork reservoirs and seller WVAWC-Kanawha Valley Dist, but contains no fluoride result row or statement that Putnam PSD adds fluoride itself. Reported fluoride was 0.69 ppm in 2020; that level may come from blended bought Kanawha Valley water, which is fluoridated, and seller fluoride is not copied into the local answer. Checked 2026-12-30.",
     "sources": [
       "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Larck Reservoir and Popular Fork Reservoir surface water, plus bought Kanawha Valley water noted separately only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://www.putnampsd.com/water-quality",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf"
     ]
   },
   "local_knowledge": "Putnam banked its own water: Poplar Fork feeds the big Larck Reservoir, which can hold months of supply, and the district still blends in bought Elk River water.",
   "open_questions": [
-    "Confirm whether Putnam PSD adds fluoride at its own plant, the bought water share, and the full treatment step list.",
-    "Confirm Poplar Fork versus Popular Fork spelling in current district documents.",
-    "Pin both reservoirs and the plant from GNIS or published coordinates.",
-    "Settle recycled_water_local classification for the reservoir sources."
+    "Final blocker: confirm whether Putnam PSD adds fluoride at its own plant; fluoride_local unknown blocks final.",
+    "Final blocker: bought Kanawha Valley share percent and full own-plant treatment step list not published in opened sources.",
+    "Final blocker: confirm Poplar Fork versus Popular Fork spelling; district CCR prints Popular Fork, other reporting uses Poplar Fork.",
+    "Pins left null; reservoir and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30, after Kanawha Valley seller. Opened district water quality page with no readable detail, district CCR covering calendar 2025, and GovTech report on Poplar Fork and Jonathan Larck reservoirs. Verified own reservoir sources, seller WV3302016 Kanawha Valley as blend with share null because no share is published, population 26,410 matching master, sedimentation and filtration with chlorine disinfection. Fluoride local stays unknown: 2025 CCR has no fluoride row and no own-plant fluoridation statement, so seller fluoridation was not inherited. Spelling classified: district CCR prints Popular Fork, GovTech and plant reporting use Poplar Fork. Reuse unknown changed to none. Final blockers: own fluoride, bought share, full treatment steps, reservoir spelling in current district documents, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

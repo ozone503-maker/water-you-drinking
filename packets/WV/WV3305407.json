@@ -91,9 +91,10 @@
       "Polyphosphate"
     ],
     "filtered": "yes",
-    "notes": "Conventional treatment of Ranney well water. Granular activated carbon for PFAS was in design and funding stages in sources used and is not claimed in service here.",
+    "notes": "Conventional treatment of Ranney well water verified on the utility water service page. Granular activated carbon for PFAS is not claimed in service: Parkersburg Utility Board minutes for May 20, 2025 describe a proposed WTP improvements project that will construct GAC filters, with design and funding discussion, not an operating GAC step. Checked 2026-12-30.",
     "sources": [
-      "https://www.pubwv.com/about/services/water"
+      "https://www.pubwv.com/about/services/water",
+      "https://pubwv.cdn.prismic.io/pubwv/aZX2o8FoBIGEgiBx_RegularMinutes5-20-25.pdf"
     ]
   },
   "fluoride_local": {
@@ -105,28 +106,27 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list five Ranney radial collector wells classified as groundwater, with groundwater influenced by surface water in utility description only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://www.pubwv.com/about/services/water",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://prismic-io.s3.amazonaws.com/pubwv/1262cd88-527f-4c08-981c-477095159793_Water+Quality+Report+2022.pdf"
     ]
   },
   "local_knowledge": "Parkersburg does not dip straight into the Ohio: five Ranney collector wells pull river water sideways through sand and gravel first.",
   "open_questions": [
-    "Confirm whether granular activated carbon PFAS treatment is in service and update treatment steps if so.",
-    "Confirm emergency interconnections and backup supply.",
-    "Pin Ohio River and the plant from GNIS or published coordinates; leave Ranney wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local classification for the Ohio River influenced aquifer."
+    "Final blocker: confirm whether granular activated carbon PFAS treatment has entered service since the May 20, 2025 proposed-project minutes; do not add it to steps until the utility states it is operating.",
+    "Final blocker: emergency interconnections and backup supply not described in opened sources.",
+    "Final blocker: latest CCR fluoride level not located; utility description and 2022 CCR support fluoridation.",
+    "Pins left null; Ranney wells not pinned, river and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened utility water service page, CCR covering calendar 2022, and May 20, 2025 board minutes. Verified five Ranney wells, no purchased water in the 2022 CCR, population 34,251 matching master, aeration, flash mixing and oxidation, flocculation, clarification, filtration, chlorine, fluoride about 1 mg/L in utility description and 0.77 ppm reported in 2022, polyphosphate and clearwell. GAC PFAS treatment remains proposed construction in May 2025 minutes and is not claimed in service. Master surface-water type versus utility groundwater-influenced wording is already explained in population_note. Reuse unknown changed to none. Final blockers: GAC in-service date if built since May 2025 minutes, emergency interconnections and backup, latest CCR fluoride, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
