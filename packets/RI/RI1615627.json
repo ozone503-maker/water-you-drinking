@@ -1,0 +1,107 @@
+{
+  "pwsid": "RI1615627",
+  "system_name": "City of Warwick Water Division",
+  "state": "RI",
+  "city_or_area": "Warwick",
+  "population_served": 73289,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "RI1592024",
+      "name": "Providence Water (City of Providence)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "The vast majority, and for this main Warwick system the normal supply, is finished water from two interconnections to the Providence Water transmission main under agreements for Scituate Reservoir system water. The Kent County supply serves the separate Potowomut section and is recorded as a backup/interconnection note, not a normal seller for this packet.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Providence Water transmission main interconnections",
+      "what_happens_here": "Warwick obtains finished water from outside its boundaries and owns no treatment facilities; two interconnections to the Providence transmission main supply the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Bald Hill Tanks",
+      "what_happens_here": "The Bald Hill Tanks provide water to the Low Service area, the majority of the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Warwick taps",
+      "what_happens_here": "The division provides water to approximately 73,190 customers, about 90 percent of Warwick population in the 2023 plan.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Kent County Water Authority interconnection, Forge Road / Potowomut",
+      "when_used": "Kent County supplies the Potowomut section through Forge Road Meter Station, a separate service arrangement; Warwick also sells wholesale water back to Kent County at Quaker Lane. Recorded as backup/interconnection rather than a normal seller to avoid a Kent-Warwick seller loop.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Warwick does not own, operate or maintain water treatment facilities; it distributes finished purchased water.",
+    "sources": [
+      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Warwick adds no fluoride locally; fluoride in the glass comes from Providence Water treatment.",
+    "sources": [
+      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "sources": [
+      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+    ]
+  },
+  "local_knowledge": "Warwick main-system taps are Providence Scituate water passed through city tanks and mains; Potowomut is the Kent County exception.",
+  "open_questions": [
+    "Coordinates left null; no sourced pins recorded.",
+    "Checker to confirm Potowomut is tracked under its separate PWSID and not double-counted here."
+  ],
+  "review": {
+    "built_by": "Muse builder RI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "pwsid": "RI1559517",
+  "system_name": "Town of North Kingstown Water Department",
+  "state": "RI",
+  "city_or_area": "North Kingstown",
+  "population_served": 27732,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.northkingstownri.gov/476/Water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Hunt-Annaquatucket-Pettaquamscutt Sole Source Aquifer",
+      "what_happens_here": "All drinking water is supplied by groundwater from the EPA-designated sole source aquifer system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "North Kingstown municipal wells",
+      "what_happens_here": "Eleven gravel-packed wells are in the system; six municipal wells operated in 2024. Exact well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.northkingstownri.gov/476/Water",
+        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Well-station chemical treatment",
+      "what_happens_here": "The department operates no central treatment facility; caustic pH adjustment, corrosion inhibitor and sodium hypochlorite disinfection are applied at well stations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Five storage tanks",
+      "what_happens_here": "Five storage tanks and two booster stations support about 177 miles of distribution piping.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.northkingstownri.gov/476/Water"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "North Kingstown taps",
+      "what_happens_here": "The municipally owned utility serves North Kingstown, approximately 24,000 people by the town count; EPA master list count is retained above.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.northkingstownri.gov/476/Water"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Kent County Water Authority interconnection",
+      "when_used": "EPA wholesale records list a Kent County purchase relationship, and North Kingstown also sells to Kent County and others; the town report states all drinking water is groundwater from its own wells, so Kent County is recorded as interconnection/backup rather than a normal seller, avoiding a Kent-North Kingstown loop. Checker to confirm emergency terms.",
+      "sources": [
+        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF",
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Caustic pH adjustment",
+      "Corrosion inhibitor addition",
+      "Sodium hypochlorite disinfection"
+    ],
+    "filtered": "no",
+    "notes": "No central treatment facility and no filtration; chemical treatment takes place at each well station.",
+    "sources": [
+      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "North Kingstown is listed among non-fluoridated Rhode Island communities and its well treatment adds no fluoride; any fluoride present is natural.",
+    "sources": [
+      "https://fluoridealert.org/researchers/states/rhode-island/",
+      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "sources": [
+      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+    ]
+  },
+  "local_knowledge": "North Kingstown drinks its own Hunt-Annaquatucket-Pettaquamscutt aquifer wells, unfluoridated, with Kent County only as an interconnection.",
+  "open_questions": [
+    "Coordinates left null; no sourced pins recorded.",
+    "Checker to confirm how many of the eleven wells are currently active."
+  ],
+  "review": {
+    "built_by": "Muse builder RI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

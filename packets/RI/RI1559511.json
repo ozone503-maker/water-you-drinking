@@ -1,0 +1,144 @@
+{
+  "pwsid": "RI1559511",
+  "system_name": "Kent County Water Authority",
+  "state": "RI",
+  "city_or_area": "Coventry, East Greenwich, West Greenwich, West Warwick and parts of Warwick, Cranston, North Kingstown and Scituate",
+  "population_served": 94107,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.kentcountywater.org/about-kcwa.aspx",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "RI1592024",
+      "name": "Providence Water (City of Providence)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter per the 2023 report, so no single share_percent is recorded.",
+      "sources": [
+        "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Mishnock Aquifer and Hunt River Aquifer",
+      "what_happens_here": "The Authority own wells draw from the Mishnock Aquifer in Coventry and the Hunt River Aquifer at the East Greenwich well.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.kentcountywater.org/about-kcwa.aspx"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Mishnock well field and East Greenwich well",
+      "what_happens_here": "Five gravel-packed wells in three well fields produce the local share; exact well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.kentcountywater.org/about-kcwa.aspx"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Mishnock treatment plant and East Greenwich well treatment",
+      "what_happens_here": "Mishnock water gets aeration, iron and manganese removal, disinfection and pH adjustment; purchased Providence water needs no additional treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.kentcountywater.org/about-kcwa.aspx"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Kent County distribution system",
+      "what_happens_here": "Well water and purchased Providence water are blended in the Authority system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.kentcountywater.org/faqs.aspx"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Kent County taps",
+      "what_happens_here": "Service covers central Rhode Island communities including Coventry, East Greenwich, West Greenwich, West Warwick and parts of Warwick; the Authority also wholesales to Warwick Potowomut and Quonset.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Spring Lake well",
+      "when_used": "Currently offline in anticipation of well field redevelopment and new treatment technology.",
+      "sources": [
+        "https://www.kentcountywater.org/about-kcwa.aspx"
+      ]
+    },
+    {
+      "name": "Warwick and North Kingstown interconnections",
+      "when_used": "Reciprocal wholesale interconnections exist with Warwick and North Kingstown; they are not the normal glass, which is Providence purchases blended with Authority wells, so they are recorded here rather than as normal-supply sellers to avoid a seller loop. Checker to confirm emergency terms.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+        "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration at Mishnock",
+      "Iron and manganese removal",
+      "Disinfection",
+      "pH adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "Local well water is treated at Mishnock and East Greenwich; wholesale Providence purchases arrive treated and require no additional treatment.",
+    "sources": [
+      "https://www.kentcountywater.org/about-kcwa.aspx"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Kent County does not add fluoride to its own well water; fluoride in the blended glass comes from purchased Providence water, which is treated with fluoride.",
+    "sources": [
+      "https://www.kentcountywater.org/faqs.aspx"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "sources": [
+      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+    ]
+  },
+  "local_knowledge": "Kent County is a blend: Providence reservoir water in summer-heavy proportion, mixed with its own Mishnock and Hunt River aquifer wells.",
+  "open_questions": [
+    "Coordinates left null; no sourced pins recorded.",
+    "Seasonal purchased share varies (about 75 percent summer, 40 percent winter in 2023 report); checker to confirm current shares."
+  ],
+  "review": {
+    "built_by": "Muse builder RI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

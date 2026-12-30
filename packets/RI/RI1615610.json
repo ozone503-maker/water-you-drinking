@@ -1,0 +1,109 @@
+{
+  "pwsid": "RI1615610",
+  "system_name": "City of East Providence Water Utilities Division",
+  "state": "RI",
+  "city_or_area": "East Providence",
+  "population_served": 47961,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://eastprovidenceri.gov/node/6131",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "RI1592024",
+      "name": "Providence Water (City of Providence)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "East Providence purchases all its water from Providence Water and does not own or operate a water supply source.",
+      "sources": [
+        "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "42-inch Budlong Road connection, Cranston",
+      "what_happens_here": "The system connects to Providence Water through a 42-inch-diameter pipeline on Budlong Road in Cranston.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Finished-water storage and Kent Heights chlorination station",
+      "what_happens_here": "Two finished-water storage facilities, booster pumping and the Kent Heights chlorination station move purchased water through about 214 miles of distribution piping.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "East Providence taps",
+      "what_happens_here": "The system supplies the entirety of East Providence, plus three residences in Barrington.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Pawtucket and Bristol County interconnections",
+      "when_used": "EPA wholesale records list Pawtucket and Bristol County relationships and a Pawtucket Pipeline project was in design with Bristol County; the 2025 plan states all water is purchased from Providence, so these are recorded as interconnection/backup rather than normal sellers, avoiding reciprocal loops. Checker to confirm current status.",
+      "sources": [
+        "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf",
+        "https://eastprovidenceri.gov/node/6131"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorination at Kent Heights"
+    ],
+    "filtered": "n/a",
+    "notes": "No local source or filtration; purchased finished Providence water passes through storage and a chlorination station.",
+    "sources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "East Providence adds no fluoride locally; the 2025 report fluoride 0.58 to 0.77 ppm is Providence Water additive carried through.",
+    "sources": [
+      "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "sources": [
+      "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+    ]
+  },
+  "local_knowledge": "East Providence is a pure Providence Water pass-through city, with local storage and chlorination only.",
+  "open_questions": [
+    "Coordinates left null; no sourced pins recorded."
+  ],
+  "review": {
+    "built_by": "Muse builder RI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
