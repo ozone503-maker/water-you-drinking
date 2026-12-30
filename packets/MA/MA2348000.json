@@ -8,7 +8,19 @@
   "epa_source_type": "Surface water",
   "utility_website": "https://www.worcesterma.gov/water-sewer",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "MA2134000",
+      "name": "Town of Holden Water and Sewer Division",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Normal supply for a small part of Worcester around West Mountain Street, including Stratton Hill Apartments, Maravista Road, Maranook Road, Wendover Road and the first 500 feet of Lanesboro Road Relocated, purchased from the Town of Holden per Worcester 2025 water quality report. No share percent published. Holden water is fluoridated by Holden; that is seller water at the tap, not Worcester local fluoride.",
+      "sources": [
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
+        "https://www.holdenma.gov/DocumentCenter/View/2669/Holden-2022-CCR-Report"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -17,7 +29,8 @@
       "what_happens_here": "40 square mile watershed for ten surface water reservoirs outside the city, in Leicester, Paxton, Rutland, Holden and Princeton, with strict city control of watershed land it holds.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
         "https://www.worcesterma.gov/water-sewer/drinking-water"
@@ -30,7 +43,8 @@
       "what_happens_here": "Lynde Brook, Kettle Brook No. 1 to 4, Holden No. 1 and 2, Kendall, Pine Hill and Quinapoxet reservoirs, 7,379.9 million gallons combined. Primary supply is Lynde Brook Reservoir and the Holden reservoir system.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
         "https://www.worcesterma.gov/water-sewer/drinking-water"
@@ -43,7 +57,8 @@
       "what_happens_here": "50 million gallon per day filtration plant: on-site ozonation, alum and cationic polymer coagulation and flocculation, direct filtration through anthracite, lime pH adjustment, chlorine disinfection and blended phosphate corrosion control.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
         "https://www.worcesterma.gov/water-sewer/drinking-water"
@@ -56,7 +71,8 @@
       "what_happens_here": "Filtered water is delivered through Worcester distribution mains; the city also sells water wholesale, for example Paxton purchases 100 percent of its drinking water from Worcester.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.worcesterma.gov/water-sewer/drinking-water",
         "https://www.paxtonma.gov/DocumentCenter/View/1014/2019-Consumer-Confidence-Report"
@@ -66,9 +82,9 @@
   "backup_sources": [
     {
       "name": "Inactive Worcester supply sources",
-      "when_used": "In addition to the ten active reservoirs, other Worcester sources remain inactive but could be used in an emergency.",
+      "when_used": "Inactive but could be used in an emergency: Coal Mine Brook Well on Lake Avenue North in Worcester, Shrewsbury Well off Holden Street in Shrewsbury, Wachusett Reservoir and Quabbin Aqueduct. No pins for wells.",
       "sources": [
-        "https://www.cvrwd.com/download/286/?tmstv=1796105121"
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf"
       ]
     }
   ],
@@ -89,10 +105,11 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Worcester does not fluoridate. Its treatment list has no fluoride step, and Worcester and Springfield are the large Massachusetts cities whose voters have consistently rejected fluoridation in the sources used. Any fluoride present is natural trace.",
+    "notes": "Worcester does not fluoridate locally. Holden 2022 CCR states Worcester does not fluoridate their water and Holden adds sodium fluoride at its interconnections; Worcester 2025 report fluoride is natural trace from erosion of natural deposits. The small Holden-supplied area receives fluoridated seller water, counted through the seller link, not as Worcester local fluoride.",
     "sources": [
       "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
-      "https://bostonglobe-prod.cdn.arcpublishing.com/2025/01/13/metro/fluoridation-water-teeth-dental-kennedy-massachusetts-oral-health-swansea-somerset/?p1=Article_Recirc_InThisSection"
+      "https://www.holdenma.gov/DocumentCenter/View/2669/Holden-2022-CCR-Report",
+      "https://www.mass.gov/doc/massachusetts-fluoridation-update-2014/download"
     ]
   },
   "recycled_water_local": {
@@ -105,17 +122,16 @@
   },
   "local_knowledge": "Worcester drinks from ten reservoirs in five neighboring towns, none inside the city, filtered at one Holden plant with ozone and anthracite and finished with free chlorine, not chloramine.",
   "open_questions": [
-    "Pin the ten reservoirs and filtration plant from GNIS or published coordinates.",
-    "Checker: a small part of Worcester reportedly receives Holden water; confirm whether that is a blend purchase that belongs in buys_water_from."
+    "Final blocker: missing normal-supply seller packet MA2134000 Town of Holden. It was not built in this check to preserve checker independence; a builder needs to build it and Claude needs it final before Worcester can be final."
   ],
   "review": {
     "built_by": "Muse builder MA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened Worcester drinking water page, Worcester 2025 water quality report, Paxton 2019 CCR, Holden 2022 CCR and Massachusetts Fluoridation Update 2014. Ten reservoirs, filtration plant filtered yes, Paxton wholesale example confirmed. Major fix: added Holden MA2134000 as blend seller for the small West Mountain Street area; no percent published. Backup source replaced with Worcester 2025 report and inactive sources named. Fluoride local no, Holden seller fluoride not copied into local fields. Reuse none. Null pins do not block final. Final blocker: missing seller packet MA2134000.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
