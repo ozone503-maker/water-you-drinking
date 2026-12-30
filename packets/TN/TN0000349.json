@@ -1,0 +1,130 @@
+{
+  "pwsid": "TN0000349",
+  "system_name": "Kingsport Water Department",
+  "state": "TN",
+  "city_or_area": "Kingsport, Tennessee",
+  "population_served": 107739,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.kingsporttn.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "TN0000331",
+      "name": "Johnson City Water Department",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "EPA-derived records list Kingsport buying treated water from Johnson City, and EPA sampled a Johnson City WD Connection entry point for Kingsport. Share percent is not published in the sources found, so it is null. Checker to confirm whether this is normal blend supply or only an interconnect.",
+      "sources": [
+        "https://taprecordatlas.com/tennessee/kingsport-water-dept-tn0000349/",
+        "https://tnwatertech.com/areas-we-serve/gray-tn/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "South Fork Holston River",
+      "what_happens_here": "Kingsport water is surface water from the South Fork Holston River, rated reasonably susceptible to potential contamination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Kingsport Water Treatment Plant",
+      "what_happens_here": "Raw water is treated with chlorine and a coagulant in flash mix, settled in sedimentation basins, filtered, then disinfected with chlorine and treated with fluoride. Zinc orthophosphate corrosion inhibitor is added.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf",
+        "https://tnwatertech.com/water-quality/kingsport-water/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Kingsport distribution system",
+      "what_happens_here": "Treated water goes into the city distribution system, with a Johnson City connection also sampled as an entry point.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://tnwatertech.com/areas-we-serve/gray-tn/",
+        "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Kingsport taps",
+      "what_happens_here": "Kingsport homes and businesses receive treated South Fork Holston River water, with Johnson City water in the blend at the connection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Bloomingdale Utility District connection",
+      "when_used": "Interconnection shown in EPA-derived records and sampled as a Bloomingdale Connection entry point. Kingsport also sells to Bloomingdale, so this is kept in backup_sources, not buys_water_from, to avoid a reciprocal seller loop. Checker to confirm direction and use.",
+      "sources": [
+        "https://taprecordatlas.com/tennessee/kingsport-water-dept-tn0000349/",
+        "https://tnwatertech.com/areas-we-serve/gray-tn/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine and coagulant flash mix",
+      "Sedimentation",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Zinc orthophosphate corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional surface water treatment at the Kingsport plant.",
+    "sources": [
+      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf",
+      "https://tnwatertech.com/water-quality/kingsport-water/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The report says filtered water is treated with fluoride to reduce tooth decay. The 2025 report lists 0.38 ppm average.",
+    "sources": [
+      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The city names the South Fork Holston River as its source and lists no reclaimed source. Johnson City supply is river and spring water in its own report summary. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
+    ]
+  },
+  "local_knowledge": "South Fork Holston River water through Kingsport's plant, with a Johnson City connection in the system, then to city taps.",
+  "open_questions": [
+    "Confirm Johnson City share and whether it is blend, seasonal or emergency. Johnson City TN0000331 is a master list spare with no packet yet, so a seller blocker is expected at built. Keep Bloomingdale out of buys_water_from unless the reciprocal sale is removed, to avoid a loop."
+  ],
+  "review": {
+    "built_by": "Muse builder TN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

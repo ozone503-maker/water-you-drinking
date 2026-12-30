@@ -1,0 +1,153 @@
+{
+  "pwsid": "TN0000745",
+  "system_name": "White House Utility District",
+  "state": "TN",
+  "city_or_area": "Robertson, Sumner and northern Davidson counties, Tennessee",
+  "population_served": 130411,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.whud.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "TN0000294",
+      "name": "Hendersonville Utility District",
+      "share_type": "seasonal",
+      "share_percent": null,
+      "notes": "WHUD purchased water from Hendersonville Utility District periodically in 2024 to supplement higher than normal usage, and in summer drought months in 2022. No share percent published in the reports found.",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf",
+        "https://www.whud.org/wp-content/uploads/2023/03/2022-CCR-Booklet-For-Web.pdf"
+      ]
+    },
+    {
+      "pwsid": "TN0000253",
+      "name": "Gallatin Water Department",
+      "share_type": "seasonal",
+      "share_percent": null,
+      "notes": "WHUD purchased water from Gallatin Public Utilities periodically in 2024 to supplement higher than normal usage. EPA lists Gallatin Water Department as TN0000253. No share percent published in the reports found.",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:TN0000253"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Old Hickory Lake",
+      "what_happens_here": "WHUD draws surface water from Old Hickory Lake, the Cumberland River reservoir, rated reasonably susceptible to potential contamination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Old Hickory Lake intake off Rockland Road, Hendersonville",
+      "what_happens_here": "The district draws water at a point off Rockland Road in Hendersonville, where its treatment facility is located. No pin for the intake.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: intake",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "WHUD water treatment facility, Hendersonville",
+      "what_happens_here": "Conventional surface water treatment: rapid mixing, flocculation, sedimentation, dual-media filtration and disinfection, with a membrane plant at the same location in the energy study.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://1library.net/document/yjv8ok2y-energy-conservation-study-white-house-utility-district-hendersonville.html",
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "WHUD distribution system",
+      "what_happens_here": "WHUD covers more than 600 square miles in Robertson, Sumner and northern Davidson counties.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "White House Utility District taps",
+      "what_happens_here": "More than 100,000 residents in the district receive treated Old Hickory Lake water, supplemented at high-use times by Hendersonville and Gallatin purchases.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Hendersonville and Gallatin purchased water",
+      "when_used": "High usage and summer drought periods. Also listed as seasonal sellers in buys_water_from because the purchases recur in the annual reports.",
+      "sources": [
+        "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Rapid mixing and coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Dual-media filtration",
+      "Membrane filtration",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional and membrane plants at the Hendersonville site treat Old Hickory Lake water.",
+    "sources": [
+      "https://1library.net/document/yjv8ok2y-energy-conservation-study-white-house-utility-district-hendersonville.html",
+      "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "WHUD says it began adding fluoride in the early 1990s and continues, targeting 0.7 mg/L. The 2024 report lists fluoride with water additive source language.",
+    "sources": [
+      "https://www.whud.org/whud-recognized-by-cdc-for-fluoridation-practices/",
+      "https://www.whud.org/wp-content/uploads/2025/03/2024-Water-Quality-Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The district names Old Hickory Lake surface water, plus Hendersonville and Gallatin purchases from the same lake system, and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
+    ]
+  },
+  "local_knowledge": "Old Hickory Lake water treated in Hendersonville, then across a 600 square mile district, with neighbor water in high-use months.",
+  "open_questions": [
+    "Seller packets for Hendersonville TN0000294 and Gallatin TN0000253 are not built yet, so seasonal seller blockers are expected at built. When building them, do not list WHUD back as a normal seller: EPA shows reciprocal emergency connections and that would loop. Confirm whether Springfield purchases from 2022 still recur."
+  ],
+  "review": {
+    "built_by": "Muse builder TN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
