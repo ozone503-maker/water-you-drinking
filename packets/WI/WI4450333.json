@@ -4,9 +4,9 @@
   "state": "WI",
   "city_or_area": "Appleton, Harrison Utilities, Town of Grand Chute and Village of Sherwood",
   "population_served": 74511,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. City facility page and 2025 report describe service to Appleton plus Harrison, Grand Chute and Sherwood, wider than the EPA count.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php",
+  "utility_website": "https://appletonwi.gov/government/departments/utilities/water_treatment_facility/index.php",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -15,12 +15,14 @@
       "kind": "lake",
       "name": "Lake Winnebago",
       "what_happens_here": "Appleton drinking water source is Lake Winnebago, in the Fox and Wolf River watersheds, not the Fox River at the city shoreline.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 44.0169756,
+      "lon": -88.4095327,
+      "coords_from": "GNIS primary coordinates for Lake Winnebago, feature id 1576879, from the GNIS record page opened 2026-12-30. Pin is the lake, not the intake.",
       "sources": [
-        "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf"
-      ]
+        "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
+        "https://wisconsin.hometownlocator.com/maps/feature-map,ftc,1,fid,1576879,n,lake%20winnebago.cfm"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 2,
@@ -38,27 +40,41 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Appleton Water Treatment Facility, Menasha",
-      "what_happens_here": "The 24 million gallon a day facility, commissioned in 2001, lime softens Lake Winnebago water and filters it through granular activated carbon, with ultraviolet disinfection for Cryptosporidium, fluoride addition and chlorine disinfection.",
+      "what_happens_here": "The 24 million gallon a day facility at 2281 Manitowoc Road, Menasha, commissioned in 2001, lime softens Lake Winnebago water, recarbonates, filters through granular activated carbon over sand, disinfects with ultraviolet light for Cryptosporidium and free chlorine in contact basins, adds fluoride, then aqua ammonia at the outlet forms a chloramine residual.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
         "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php",
-        "https://appletonwi.gov/government/departments/utilities/water_treatment_facility/history.php"
+        "https://appletonwi.gov/government/departments/utilities/water_treatment_facility/history.php",
+        "https://appletonwi.gov/government/departments/utilities/water_treatment_facility/index.php"
       ]
     },
     {
       "step": 4,
+      "kind": "storage",
+      "name": "Two clearwells",
+      "what_happens_here": "Treated water collects in two clearwells totaling 5.3 million gallons, then large pumps send it into distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: grouped storage facilities, coordinates not published in the sources used. Null pins do not block final per Claude QC notes round 2.",
+      "sources": [
+        "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Appleton area taps",
-      "what_happens_here": "Treated water serves Appleton residents and wholesale customers in Harrison, Grand Chute and Sherwood.",
+      "what_happens_here": "Treated water serves Appleton residents and wholesale customers. The 2025 report lists Harrison Utilities, Town of Grand Chute and Village of Sherwood, the city facility pages list Waverly Sanitary District instead of Harrison Utilities, Waverly is the Harrison area district, both names kept here with the 2025 report list controlling city_or_area.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
-        "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php"
+        "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php",
+        "https://appletonwi.gov/government/departments/utilities/water_treatment_facility/index.php"
       ]
     }
   ],
@@ -67,14 +83,16 @@
     "steps": [
       "Potassium permanganate at the intake for zebra mussel control",
       "Powdered activated carbon pretreatment",
-      "Lime softening",
-      "Granular activated carbon filtration",
+      "Lime softening with second coagulant",
+      "Recarbonation with carbon dioxide",
+      "Granular activated carbon filtration over sand",
       "Ultraviolet disinfection",
+      "Free chlorine contact",
       "Fluoride addition",
-      "Chlorine disinfection"
+      "Aqua ammonia to form chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "Lime softening plus granular activated carbon filtration, UV, fluoride and chlorine per the 2025 report and city treatment process page.",
+    "notes": "Lime softening, recarbonation, granular activated carbon filtration, UV, free chlorine, fluoride and chloramine residual per the city treatment process page and 2025 report. Checker correction 2026-12-30: recarbonation and chloramine residual added, builder list ended at chlorine. UV replaced ultrafiltration in the 2014 to 2016 project, so no membrane step is claimed now.",
     "sources": [
       "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf",
       "https://www.appletonwi.gov/government/departments/utilities/water_treatment_facility/treatment_process.php"
@@ -82,32 +100,30 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added for dental health per the 2025 Consumer Confidence Report.",
+    "notes": "Fluoride is added for dental health, 0.6 ppm in the 2025 Consumer Confidence Report, source described as a water additive.",
     "sources": [
       "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Winnebago as the source and do not describe a potable reuse program run by this system; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source, following the Lake Michigan precedent in the IL and OH packets.",
+    "notes": "Unknown in this build. Sources used describe Lake Winnebago as the source and do not describe a potable reuse program run by this system. Lake Winnebago is river fed from the Fox and Wolf watersheds, and whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker classification 2026-12-30: potable reuse stays unknown, not none and not indirect, same upstream ambiguity as the Great Lakes packets. Unknown blocks final, not checked.",
     "sources": [
       "https://cms2.revize.com/revize/appletonwi/Documents/Utilities/2025_CoA_CCR_final.pdf"
     ]
   },
   "local_knowledge": "Lake Winnebago water, lime softened and carbon filtered in Menasha, a lake supply in a river city.",
   "open_questions": [
-    "Backup or emergency source beyond redundant raw water lines was not found in the sources used; checker to confirm.",
-    "Pin Lake Winnebago and the treatment facility from GNIS or published coordinates; intake stays unpinned.",
-    "Settle recycled_water_local classification for Lake Winnebago at Appleton."
+    "Settle recycled_water_local classification for Lake Winnebago at Appleton, upstream Fox and Wolf watershed discharges versus no local potable reuse program."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened all 3 packet links plus the city facility index page and the Lake Winnebago GNIS record. Report year 2025 CCR for fluoride 0.6 ppm and service list, PWS ID printed in the report with an extra trailing digit, master PWSID WI4450333 stands. Fixes: Lake Winnebago GNIS pin added, plant Menasha address verified on the city page, recarbonation and chloramine residual added to treatment, clearwell storage step added, Harrison Utilities versus Waverly Sanitary District naming discrepancy recorded. Backup classified: two redundant 42 inch raw water lines and two clearwells are the documented redundancy, no separate backup source found. Intake unpinned. Final blockers: recycled_water_local unknown pending upstream classification. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

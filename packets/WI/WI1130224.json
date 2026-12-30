@@ -2,11 +2,11 @@
   "pwsid": "WI1130224",
   "system_name": "Madison Water Utility",
   "state": "WI",
-  "city_or_area": "Madison and portions of adjacent communities",
+  "city_or_area": "Madison, portions of the Town of Burke, and wholesale Maple Bluff, Shorewood Hills and portions of Fitchburg",
   "population_served": 272000,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. Utility describes more than 270,000 people across the Madison area, close to the EPA number.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf",
+  "utility_website": "https://www.cityofmadison.com/water",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -50,13 +50,14 @@
     {
       "step": 4,
       "kind": "service_area",
-      "name": "Madison taps",
-      "what_happens_here": "Well water is disinfected, fluoridated and pumped into the distribution system to homes and businesses; which wells serve a given address varies.",
+      "name": "Madison area taps",
+      "what_happens_here": "Well water is disinfected, fluoridated and pumped through over 920 miles of interconnected pipes to Madison retail customers, portions of the Town of Burke, and wholesale Maple Bluff, Shorewood Hills and portions of Fitchburg. Which wells serve a given address varies, most locations receive water from one to three wells.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
+        "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf",
+        "https://stage.madison.gov/finance/documents/financials/2023/WaterFinancials2023.pdf"
       ]
     }
   ],
@@ -68,8 +69,8 @@
       "Iron and manganese filtration at four wells",
       "PFAS removal system at Well 15, online September 2025"
     ],
-    "filtered": "unknown",
-    "notes": "Most wells need only disinfection because the deep aquifer requires little treatment; four wells have filters removing more than 95 percent of iron and manganese, and Well 15 has PFAS removal. Whether the filtered field should read yes, no or partly at the tap is for the checker to settle, so filtered is unknown in this build.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: filtered changed from unknown to partly. Most wells are chlorine disinfection and fluoride only because the deep aquifer requires little treatment, four wells have filters removing more than 95 percent of iron and manganese, and Well 15 has a PFAS removal system online September 2025. Mixed own legs, some filtered and some not, is partly under the December 29 rule.",
     "sources": [
       "https://dev.madison.gov/water/documents/water-quality/WaterQualityEnglish.pdf"
     ]
@@ -89,19 +90,15 @@
     ]
   },
   "local_knowledge": "No river and no lake in the glass: rain and snow over Dane County, down through rock into a deep sandstone aquifer, up through 21 unit wells scattered across the city.",
-  "open_questions": [
-    "Settle treatment_local.filtered for a mostly unfiltered well field with four iron and manganese filters and one PFAS system.",
-    "Backup or emergency interconnection beyond well and storage redundancy was not found in the sources used; checker to confirm.",
-    "Pin the aquifer service area and storage from GNIS or published coordinates; wells stay unpinned."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened both packet links plus the city water utility page and the 2023 financial statements for the wholesale list. The madisonwater.org address printed in the CCR did not resolve in the fetcher, so utility_website is the opened city water page. Report year 2025 CCR for fluoride, wells and filtration. Fixes: filtered unknown to partly for mixed well legs, service area itemized with wholesale Maple Bluff, Shorewood Hills and portions of Fitchburg, population note added. Backup classified: 21 wells, unit-well reservoirs and distribution storage are the documented redundancy, no emergency interconnection found in sources opened. Pins left null: aquifer and grouped storage are areas, wells unpinned. Final blockers: none identified in this packet. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

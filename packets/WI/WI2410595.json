@@ -4,9 +4,9 @@
   "state": "WI",
   "city_or_area": "West Allis",
   "population_served": 63240,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. City page describes serving over 60,000 people, utility count, not the EPA number.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline",
+  "utility_website": "https://www.westalliswi.gov/o/cwa/page/water-utility",
   "special": "",
   "buys_water_from": [
     {
@@ -14,7 +14,7 @@
       "name": "Milwaukee Waterworks",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Purchases all water from Milwaukee Water Works through two metered supply points; share percent not published in the sources used, so null with share_type all.",
+      "notes": "Purchases water from Milwaukee Water Works through two metered supply points, with no own source listed in the 2025 report, so share_type all stands. Share percent is not published as a percent in sources opened, so share_percent stays null.",
       "sources": [
         "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
       ]
@@ -37,7 +37,7 @@
       "step": 2,
       "kind": "service_area",
       "name": "West Allis taps",
-      "what_happens_here": "Purchased Lake Michigan water is pumped through the West Allis distribution system, averaging about 5 million gallons a day in the report year.",
+      "what_happens_here": "Purchased Lake Michigan water is pumped through the West Allis distribution system, averaging about 5 million gallons a day in 2025, through 215 miles of water main and over 19,000 meters.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
@@ -52,38 +52,37 @@
       "Distribution of purchased treated water"
     ],
     "filtered": "n/a",
-    "notes": "West Allis buys finished treated water from Milwaukee and does not filter it locally in the sources used; filtration is inherited from the Milwaukee packet.",
+    "notes": "West Allis buys finished treated water from Milwaukee and does not filter it locally in the 2025 report, so filtered is n/a and filtration is inherited from the Milwaukee packet. No local chemical addition after purchase is described in the report or utility pages opened.",
     "sources": [
       "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No local fluoride addition is described in the sources used; fluoride in the glass is inherited from Milwaukee, which adds it. Checker to confirm against the current West Allis CCR.",
+    "notes": "No local fluoride addition is described in the 2025 report. Fluoride in the glass is inherited from Milwaukee, which adds it and whose fluoridation section the West Allis report includes. Local added is no, seller fluoride is not copied into _local.",
     "sources": [
       "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Locally, West Allis runs no potable reuse source; it purchases treated Lake Michigan water from Milwaukee. Reuse classification of the purchased lake water follows the Milwaukee packet.",
+    "notes": "Locally, West Allis runs no potable reuse source, it purchases treated Lake Michigan water from Milwaukee, so local potable reuse is none. Reuse classification of the purchased lake water follows the Milwaukee packet, currently unknown.",
     "sources": [
       "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5077/Cwa/7c192da7-75fb-4dc4-89e1-fcbcd62e4311/2024_Consumer_Confident_Report.pdf?disposition=inline"
     ]
   },
   "local_knowledge": "A Milwaukee wholesale tap: Lake Michigan water treated in Milwaukee, metered into West Allis at two supply points.",
   "open_questions": [
-    "Confirm from the current West Allis CCR whether any local chemical addition happens after purchase, and whether storage tanks or booster stations should be a chain step.",
-    "Backup or emergency supply beyond the two Milwaukee supply points was not found in the sources used; checker to confirm."
+    "Itemize West Allis storage tanks, towers or booster stations from an opened official source. City utility pages extracted as title and address only in this session and the 2025 report does not itemize storage, so no storage chain step was invented."
   ],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened the packet link plus the city water utility and lead and water pages, both extracted as title and address only, so no fact was taken from them beyond the utility website address. Report year 2025, despite the CCR filename saying 2024. Seller verified: Milwaukee WI2410100, all, share_percent null because no percent is published, no loop, no self. Fixes: utility website changed from the CCR PDF to the city water utility page, distribution facts updated from the 2025 report, local fluoride no and filtered n/a confirmed against the 2025 report with no local chemical addition described. Backup classified: two Milwaukee supply points are the documented redundancy, no separate backup source found. Storage classified as an open question, not invented. Final blockers: seller Milwaukee WI2410100 is checked, not final, and its reuse is unknown. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

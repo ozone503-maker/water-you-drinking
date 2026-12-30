@@ -4,7 +4,7 @@
   "state": "WI",
   "city_or_area": "Waukesha",
   "population_served": 70718,
-  "population_note": "EPA/master-list number kept.",
+  "population_note": "EPA/master-list number kept. EPA project document describes a population just over 72,000, utility and project count, not the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.waukesha-water.com/water_quality/index.php",
   "special": "",
@@ -14,9 +14,10 @@
       "name": "Milwaukee Waterworks",
       "share_type": "all",
       "share_percent": 100,
-      "notes": "100 percent Lake Michigan water piped from Milwaukee Water Works since October 2023.",
+      "notes": "100 percent Lake Michigan water piped from Milwaukee Water Works since October 2023. Share percent is published as 100 percent by the utility and the 2025-data CCR, so share_type all with share_percent 100 stands.",
       "sources": [
-        "https://www.waukesha-water.com/water_quality/index.php"
+        "https://www.waukesha-water.com/water_quality/index.php",
+        "https://www.waukesha-water.com/Documents/Water%20Quality/Consumer%20Confidence%20Report/Waukesha/2026/CCR%202026%20-%20Waukesha.pdf?t=202608261057290"
       ]
     }
   ],
@@ -25,25 +26,25 @@
       "step": 1,
       "kind": "pipeline",
       "name": "Milwaukee to Waukesha supply pipeline",
-      "what_happens_here": "Treated Lake Michigan water is piped from Milwaukee Water Works to Waukesha through a roughly 13 mile supply pipeline built for the Great Lakes diversion. The seller chain lives in the Milwaukee packet.",
+      "what_happens_here": "Treated Lake Michigan water is piped from Milwaukee Water Works to Waukesha through about 12 miles of 30 to 36 inch supply pipeline built for the Great Lakes diversion. The seller chain lives in the Milwaukee packet. Checker correction 2026-12-30: as-built EPA document says about 12 miles, builder text said roughly 13 miles from the 2018 plan.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.waukesha-water.com/water_quality/index.php",
-        "https://www.epa.gov/sites/default/files/2018-10/documents/city_of_waukesha_water_utility.pdf"
+        "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=520067"
       ]
     },
     {
       "step": 2,
       "kind": "storage",
-      "name": "Waukesha ground storage reservoirs",
-      "what_happens_here": "Two large ground storage reservoirs and booster pumping receive Milwaukee water before distribution; chemical feed facilities were built with the project. Checker to confirm current reservoir volumes and any local chemical addition.",
+      "name": "Waukesha reservoirs, booster station and water tower",
+      "what_happens_here": "Two 8.6 million gallon ground storage reservoirs, a 13.6 million gallon a day booster pump station and a new water tower receive Milwaukee water before distribution. Checker correction 2026-12-30: as-built volumes replace the planned two 10 million gallon reservoirs in the 2018 document.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.epa.gov/sites/default/files/2018-10/documents/city_of_waukesha_water_utility.pdf"
+        "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=520067"
       ]
     },
     {
@@ -55,59 +56,58 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.waukesha-water.com/water_quality/index.php"
+        "https://www.waukesha-water.com/water_quality/index.php",
+        "https://www.waukesha-water.com/Documents/Water%20Quality/Consumer%20Confidence%20Report/Waukesha/2026/CCR%202026%20-%20Waukesha.pdf?t=202608261057290"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Former deep groundwater wells",
-      "when_used": "Historical source only in this build. Waukesha transitioned from groundwater to 100 percent Lake Michigan water in October 2023 after aquifer depletion and radium problems; whether any wells remain as emergency backup was not confirmed in the sources used.",
+      "name": "Emergency wells 3, 7, 8 and 9",
+      "when_used": "Emergency service only, not the normal glass. Wells 5, 6, 11, 12 and 13 were abandoned in the transition, Wells 3 and 8 remain in emergency service, and the EPA as-built document lists emergency wells 3, 7, 8 and 9 with chloramine addition equipment. Normal supply since October 2023 is 100 percent purchased Lake Michigan water.",
       "sources": [
-        "https://www.waukesha-water.com/water_quality/index.php"
+        "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=520067"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
       "Storage and booster pumping of purchased treated water",
-      "Chemical feed facilities built with the supply project, current use to confirm"
+      "Chloramine residual maintenance capability at Oakmont, Woodridge and Stardust booster stations"
     ],
     "filtered": "n/a",
-    "notes": "Waukesha buys finished treated water from Milwaukee and does not filter it locally in the sources used; filtration is inherited from the Milwaukee packet.",
+    "notes": "Waukesha buys finished treated water from Milwaukee and does not filter it locally, so filtered is n/a and filtration is inherited from the Milwaukee packet. Checker correction 2026-12-30: vague chemical feed step replaced with sourced chloramine residual maintenance at three booster stations, needed because water age changed. No local fluoride addition described.",
     "sources": [
-      "https://www.waukesha-water.com/water_quality/index.php",
-      "https://www.epa.gov/sites/default/files/2018-10/documents/city_of_waukesha_water_utility.pdf"
+      "https://www.waukesha-water.com/Documents/Water%20Quality/Consumer%20Confidence%20Report/Waukesha/2026/CCR%202026%20-%20Waukesha.pdf?t=202608261057290",
+      "https://cdxapps.epa.gov/cdx-enepa-II/public/action/nepa/details?downloadAttachment=&attachmentId=520067"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No local fluoride addition is described in the sources used; fluoride in the glass is inherited from Milwaukee, which adds it. Checker to confirm against the current Waukesha CCR.",
+    "notes": "No local fluoride addition is described in the 2025-data CCR or utility page. The CCR fluoride row is pre-October 2023 groundwater data, and fluoride in the current glass is inherited from Milwaukee, which adds it. Local added is no, seller fluoride is not copied into _local.",
     "sources": [
+      "https://www.waukesha-water.com/Documents/Water%20Quality/Consumer%20Confidence%20Report/Waukesha/2026/CCR%202026%20-%20Waukesha.pdf?t=202608261057290",
       "https://www.waukesha-water.com/water_quality/index.php"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Locally, Waukesha does not run a potable reuse source; its return flow is treated wastewater sent back to Lake Michigan via the Root River to satisfy the diversion, not piped into its own drinking supply. Reuse classification of the purchased lake water follows the Milwaukee packet.",
+    "notes": "Locally, Waukesha does not run a potable reuse source. Its return flow is treated wastewater sent back to Lake Michigan via the Root River to satisfy the diversion, not piped into its own drinking supply, so local potable reuse is none. The utility word recycled for return flow is not potable reuse. Reuse classification of the purchased lake water follows the Milwaukee packet, currently unknown.",
     "sources": [
-      "https://www.waukesha-water.com/water_quality/index.php"
+      "https://www.waukesha-water.com/water_quality/index.php",
+      "https://www.waukesha-water.com/Documents/Water%20Quality/Consumer%20Confidence%20Report/Waukesha/2026/CCR%202026%20-%20Waukesha.pdf?t=202608261057290"
     ]
   },
   "local_knowledge": "The first community outside the Great Lakes basin allowed to tap Lake Michigan under the Compact: Milwaukee water in through one pipeline, every gallon returned to the lake through the Root River.",
-  "open_questions": [
-    "Confirm from the current Waukesha CCR whether any local chlorine, chloramine or fluoride is added after purchase.",
-    "Confirm whether former wells remain permitted as emergency backup.",
-    "Pin storage reservoirs from published coordinates; supply pipeline is a line, not a pin."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker WI 2. Opened both packet links plus the Waukesha CCR page, the 2025-data CCR (2026 report) and the EPA as-built project document. Report year 2025 data for purchased water and fluoride. Seller verified: Milwaukee WI2410100, all, 100 percent published, no loop, no self. Fixes: pipeline corrected to about 12 miles as-built, reservoirs corrected to two 8.6 million gallon reservoirs plus booster and tower, backup resolved to emergency wells 3, 7, 8 and 9 with other wells abandoned, local treatment corrected to chloramine residual maintenance with filtered n/a and fluoride local no. Pins left null: pipeline is a line and reservoir coordinates were not published in sources opened. Final blockers: seller Milwaukee WI2410100 is checked, not final, and its reuse is unknown. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
