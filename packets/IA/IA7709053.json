@@ -6,19 +6,21 @@
       "name": "Central Iowa Water Works (CIWW)",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Since January 1, 2025 regional production sits with CIWW. This system keeps local distribution and buys its finished water wholesale. The seller packet carries source, treatment, fluoride and reuse.",
+      "notes": "City of Ankeny is a CIWW founding member. CIWW handles regional production and wholesale delivery, while founding members retain local distribution, storage, rates, billing and customer service. No Ankeny owned raw source or treatment plant is named in the opened sources, so share_type is all and share_percent stays null because no percent is published. The seller packet carries source, treatment, fluoride and reuse.",
       "sources": [
+        "https://ciww.gov/faq/",
         "https://ciww.gov/about-us/",
-        "https://www.wdmww.com/service-area.aspx"
+        "https://www.wdmww.com/ciww.aspx",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:IA7709053"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Aquifer storage and recovery wells",
-      "when_used": "Warm months and peak demand. Treated bought water injected in cold months is recovered, so this is storage of seller water, not a separate raw source.",
+      "when_used": "Warm months and peak demand. Two ASR wells store treated bought water injected in cold months and recover it later, so this is storage of seller water, not a separate raw source and not potable reuse.",
       "sources": [
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:IA7709053"
+        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
       ]
     }
   ],
@@ -29,31 +31,33 @@
   "city_or_area": "Ankeny, Iowa",
   "population_served": 76207,
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.ankenyiowa.gov/m/newsflash?cat=1",
+  "utility_website": "https://www.ankenyiowa.gov/417/Rate-Information",
   "chain": [
     {
       "step": 1,
       "kind": "pipeline",
       "name": "CIWW wholesale connections",
-      "what_happens_here": "Ankeny is a CIWW founding member and purchases its domestic potable supply through regional connections, including water from the Saylorville plant area. EPA lists consecutive connections from CIWW and the older Des Moines Water Works connection.",
+      "what_happens_here": "Ankeny is a CIWW founding member and receives finished regional water through wholesale connections. EPA SDWIS opened for this packet lists Ankeny as purchased surface water and, in the opened facilities portion, still shows a consecutive connection from Des Moines Water Works IA7727031, which is classified in open questions rather than added as a duplicate seller.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:IA7709053",
-        "https://ciww.gov/about-us/"
+        "https://ciww.gov/faq/",
+        "https://ciww.gov/about-us/",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:IA7709053"
       ]
     },
     {
       "step": 2,
       "kind": "storage",
       "name": "Ankeny storage and aquifer storage and recovery wells",
-      "what_happens_here": "The city stores treated water and runs aquifer storage and recovery wells, injecting treated water in cold months and pumping it back when demand climbs in warm months. The stored water started as bought CIWW water.",
+      "what_happens_here": "The city stores treated water and operates two aquifer storage and recovery wells, injecting treated water in cold low demand months and recovering it in warm high demand months. The stored water started as bought regional water.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:IA7709053"
+        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf",
+        "https://ciww.gov/faq/"
       ]
     },
     {
@@ -65,7 +69,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:IA7709053"
+        "https://ciww.gov/faq/",
+        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
       ]
     }
   ],
@@ -74,6 +79,7 @@
     "filtered": "n/a",
     "notes": "Passes bought CIWW finished water through local storage and distribution. Treatment happens at CIWW regional plants, traced in the seller packet.",
     "sources": [
+      "https://ciww.gov/faq/",
       "https://ciww.gov/about-us/"
     ]
   },
@@ -82,28 +88,29 @@
     "notes": "This system does not add fluoride itself. Fluoride is adjusted at CIWW production plants, picked up from the seller packet.",
     "sources": [
       "https://www.dmww.com/your_water/water_quality/treatment_process.php",
-      "https://ciww.gov/about-us/"
+      "https://ciww.gov/faq/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local reuse source. Bought water source and reuse are traced in the CIWW seller packet.",
+    "notes": "No local reuse source. Aquifer storage and recovery stores treated bought water for later recovery and is not potable reuse. Bought water source and reuse are traced in the CIWW seller packet.",
     "sources": [
-      "https://ciww.gov/about-us/"
+      "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf",
+      "https://ciww.gov/faq/"
     ]
   },
   "local_knowledge": "A fast growing suburb with no river intake of its own. Its summer trick is banking treated regional water underground and pumping it back.",
   "open_questions": [
-    "Checker: confirm current ASR well count and whether EPA still shows the Des Moines Water Works consecutive connection as active alongside CIWW, to avoid a duplicate seller link."
+    "Final pass: EPA SDWIS opened portion still lists CC from Des Moines Water Works IA7727031 as permanent active for Ankeny. Reconcile whether that record is stale or operator based after CIWW regionalization before final, and do not add a duplicate seller unless normal flow from IA7727031 separate from CIWW is officially shown."
   ],
   "review": {
     "built_by": "Muse builder IA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, master population, Surface water purchased source type, website, seller link, chain, backup, local treatment n/a, fluoride local no and reuse local none against CIWW FAQ and about pages, West Des Moines regionalization page, EPA SDWIS Ankeny record opened portion, Ankeny rate page and 2024 Des Moines CCR for ASR wells. Fixed website from news flash to the city water rate page, removed unsupported Saylorville specific supply claim and transfer date, resolved ASR count as two, and kept seller IA7727033 share_type all with share_percent null. Remaining final blocker is EPA consecutive connection reconciliation for IA7727031.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -4,9 +4,10 @@
   "backup_sources": [
     {
       "name": "Missouri River alluvium wells",
-      "when_used": "Alternate source used as river conditions dictate, alongside the primary Missouri River intake.",
+      "when_used": "Secondary and alternate source used as river conditions dictate. Well water is also blended with cold river water in winter to minimize icing.",
       "sources": [
-        "https://www.cbwaterworks.com/water-quality/"
+        "https://www.cbwaterworks.com/water-quality/",
+        "https://www.cbwaterworks.com/about/general-information/"
       ]
     }
   ],
@@ -14,7 +15,7 @@
   "pwsid": "IA7820080",
   "system_name": "Council Bluffs Water Works",
   "state": "IA",
-  "city_or_area": "Council Bluffs, Crescent and Regional Water customers, Iowa",
+  "city_or_area": "Council Bluffs, Iowa",
   "population_served": 64447,
   "epa_source_type": "Surface water",
   "utility_website": "https://www.cbwaterworks.com/water-quality/",
@@ -36,36 +37,39 @@
       "step": 2,
       "kind": "intake",
       "name": "Missouri River intake and alluvial wells",
-      "what_happens_here": "Water enters through bar screens and traveling screens at the intake structure. Alluvial well water supplements the river supply. No pin: intake location not published in sources used.",
+      "what_happens_here": "Water enters through bar screens and traveling screens at the intake structure. Two alluvial wells about 150 feet deep, each about 4.5 million gallons a day capacity, supplement the river supply as the secondary source. No pin: intake location not published in sources used.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cbwaterworks.com/water-quality/"
+        "https://www.cbwaterworks.com/water-quality/",
+        "https://www.cbwaterworks.com/about/general-information/"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Council Bluffs lime softening treatment plants",
-      "what_happens_here": "Conventional lime softening treatment train: quick lime and ferric sulfate rapid mixing, flocculation and clarification, eight rapid media filters with granular activated carbon, chlorine disinfection and sodium silicofluoride addition.",
+      "what_happens_here": "Conventional lime softening treatment with two trains: quick lime, soda ash and ferric sulfate as required, flocculation and clarification, eight rapid media filters with granular activated carbon cap, chlorine before and after filters, sodium silicofluoride addition, clearwells, and ammonia added to convert chlorine to chloramines.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cbwaterworks.com/water-quality/"
+        "https://www.cbwaterworks.com/water-quality/",
+        "https://www.cbwaterworks.com/about/general-information/"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Council Bluffs storage and distribution",
-      "what_happens_here": "Purified finished water is distributed to Council Bluffs customers and wholesale buyers including Crescent and Regional Water.",
+      "what_happens_here": "Finished water is distributed through three pressure zones with reservoirs and tanks to Council Bluffs customers.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cbwaterworks.com/water-quality/"
+        "https://www.cbwaterworks.com/about/general-information/",
+        "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf"
       ]
     },
     {
@@ -84,16 +88,18 @@
   "treatment_local": {
     "steps": [
       "Quick lime softening",
-      "Ferric sulfate coagulation",
+      "Soda ash and ferric sulfate as required",
       "Flocculation and clarification",
       "Rapid media filtration with granular activated carbon",
-      "Chlorine disinfection, with ammonia forming chloramines in distribution",
-      "Sodium silicofluoride addition"
+      "Chlorine disinfection before and after filters",
+      "Sodium silicofluoride addition",
+      "Ammonia addition forming chloramines"
     ],
     "filtered": "yes",
-    "notes": "Multiple barrier lime softening plant with two treatment trains reported as TP01 and TP02.",
+    "notes": "Multiple barrier lime softening plant with two treatment trains reported as TP01 and TP02 in the 2025 report.",
     "sources": [
       "https://www.cbwaterworks.com/water-quality/",
+      "https://www.cbwaterworks.com/about/general-information/",
       "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf"
     ]
   },
@@ -106,25 +112,26 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Missouri River and its alluvium and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Sources are the Missouri River and its alluvium. No planned direct or indirect potable reuse project is described. Upstream treated wastewater discharge, if present, is de facto reuse and is classified none under the repo decision, not indirect potable reuse.",
     "sources": [
       "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf",
+      "https://www.cbwaterworks.com/water-quality/",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
     ]
   },
-  "local_knowledge": "Do not confuse with Omaha across the Missouri. Council Bluffs runs its own lime softening plant and sells to smaller neighbors.",
+  "local_knowledge": "Across the river from Omaha, but its own Missouri River lime softening plant and its own glass.",
   "open_questions": [
-    "Checker: confirm plant names behind TP01 and TP02, Narrows and Council Point, and current chloramine practice from the latest report."
+    "Final pass: plant names behind TP01 and TP02 were not in the opened official sources, so only the report codes are kept. Crescent and Regional Water wholesale service was removed until an official source is opened."
   ],
   "review": {
     "built_by": "Muse builder IA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, master population, Surface water source type, website, chain, backup, treatment, fluoride yes and reuse against the utility water quality page, general information page and reporting year 2025 CCR. Fixed city area and storage by removing unsupported Crescent and Regional Water wholesale names, added two alluvial well details and winter blending, added soda ash, chlorine placement and ammonia chloramine steps, resolved chloramine practice, and changed reuse unknown to none under the de facto reuse decision. Remaining final items are TP01 and TP02 plant names and any wholesale customers if officially sourced.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

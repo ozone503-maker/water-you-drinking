@@ -4,9 +4,17 @@
   "backup_sources": [
     {
       "name": "Maffitt Reservoir blending and nitrate removal",
-      "when_used": "When Raccoon River nitrate is elevated, McMullen collector well water and reservoir blending plus the Fleur Drive nitrate removal facility keep finished water under the federal nitrate limit.",
+      "when_used": "When Raccoon River nitrate is elevated, McMullen collector well water and Maffitt Reservoir blending plus the Fleur Drive nitrate removal facility help keep finished water under the federal nitrate limit.",
       "sources": [
-        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
+        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf",
+        "https://www.dmww.com/your_water/water_quality/treatment_process.php"
+      ]
+    },
+    {
+      "name": "Saylorville Reservoir emergency source for Fleur Drive",
+      "when_used": "Emergency source only. Fleur Drive normally draws the Raccoon River, Des Moines River or its Water Works Park infiltration gallery, with Saylorville Reservoir named as an emergency source, not the usual glass.",
+      "sources": [
+        "https://www.dmww.com/your_water/water_quality/treatment_process.php"
       ]
     }
   ],
@@ -84,19 +92,32 @@
     },
     {
       "step": 6,
+      "kind": "treatment_plant",
+      "name": "Grimes and Polk City member plants",
+      "what_happens_here": "CIWW member production also includes two Grimes campus plants using lime softening and reverse osmosis, blended and stored for delivery throughout Grimes, and the Polk City plant using iron filtration on three alluvial wells in the Pennsylvania aquifer. These member community plants are part of regional production in this seller packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://ciww.gov/facilities/"
+      ]
+    },
+    {
+      "step": 7,
       "kind": "pipeline",
       "name": "CIWW wholesale delivery to member utilities",
-      "what_happens_here": "CIWW, established April 11, 2024 by 12 founding entities, owns regional production and delivers wholesale water to members including Des Moines Water Works, Ankeny and West Des Moines Water Works, which keep local distribution. Production assets transferred January 1, 2025.",
+      "what_happens_here": "CIWW, established April 11, 2024 by 12 founding entities, is responsible for regional treatment, planning and wholesale delivery. Founding members including Des Moines Water Works, City of Ankeny and West Des Moines Water Works retain local distribution, rates, billing and customer service.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://ciww.gov/about-us/",
+        "https://ciww.gov/faq/",
         "https://www.wdmww.com/service-area.aspx"
       ]
     },
     {
-      "step": 7,
+      "step": 8,
       "kind": "service_area",
       "name": "Member utility taps",
       "what_happens_here": "No direct retail taps of its own in this packet. The glass is finished in member systems such as Des Moines, Ankeny and West Des Moines.",
@@ -105,18 +126,22 @@
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://ciww.gov/about-us/",
-        "https://echo.epa.gov/detailed-facility-report?fid=IA7727033&sys=SDWIS"
+        "https://ciww.gov/facilities/",
+        "https://ciww.gov/faq/"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
       "Riverbank filtration at collector wells and infiltration gallery",
-      "Lime softening at Fleur Drive, McMullen and A.C. Ward",
+      "Powdered activated carbon pretreatment at Fleur Drive",
+      "Lime softening at Fleur Drive, McMullen, A.C. Ward and Grimes",
       "Filtration",
-      "Ultrafiltration and reverse osmosis at Saylorville",
+      "Ultrafiltration and reverse osmosis at Saylorville and reverse osmosis at Grimes",
+      "Iron removal and filtration at A.C. Ward and Polk City",
       "Chlorine disinfection",
-      "Fluoridation",
+      "Fluoridation at regional plants",
+      "Sodium hydroxide pH adjustment at Saylorville",
       "Nitrate removal by ion exchange at Fleur Drive when needed"
     ],
     "filtered": "yes",
@@ -129,32 +154,35 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride levels are adjusted at the regional plants to help prevent tooth decay. Des Moines has fluoridated since 1959.",
+    "notes": "Fluoride levels are adjusted at the Fleur Drive and McMullen plants, and final Saylorville treatment adjusts fluoride, to help prevent tooth decay. A.C. Ward finished water listed fluoride at 1.1 ppm in the West Des Moines 2025 report, but an opened utility sentence proving Ward adds fluoride rather than carrying natural Jordan aquifer fluoride was not found, so that plant leg remains a final pass item.",
     "sources": [
-      "https://www.dmww.com/your_water/water_quality/treatment_process.php"
+      "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+      "https://www.wdmww.com/CMDocs/WDMWW/WaterQuality/2025/West%20Des%20Moines%20CCR%202025.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Raccoon and Des Moines Rivers and riverbank wells and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Sources are the Raccoon and Des Moines Rivers, riverbank collector wells, infiltration gallery, Maffitt and Saylorville reservoirs, and member alluvial and Jordan wells. No planned direct or indirect potable reuse project is described in the utility sources. Upstream treated wastewater discharge, if present in the rivers, is de facto reuse and is classified none under the repo decision, not indirect potable reuse.",
     "sources": [
       "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf",
+      "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+      "https://ciww.gov/facilities/",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
     ]
   },
   "local_knowledge": "The 2025 regionalization is the story: production moved from Des Moines Water Works to CIWW, so Des Moines, Ankeny and West Des Moines now all buy from this wholesaler. That keeps the seller chain one level deep with no loops.",
   "open_questions": [
-    "Checker: CIWW also lists Grimes campus plants and other member production. Confirm whether those need separate seller packets or belong in this chain, and confirm the EPA PWSID IA7727033 record name CIWW (DMWW).",
-    "Checker: confirm A.C. Ward fluoride practice under CIWW, since deep Jordan well water can carry natural fluoride."
+    "Final pass: confirm whether A.C. Ward adds fluoride or its finished fluoride is natural Jordan and shallow alluvial fluoride, since the West Des Moines 2025 report table alone does not prove addition at Ward.",
+    "Final pass: confirm the EPA record name for IA7727033, because the ECHO facility page opened only as a shell and did not prove the record name."
   ],
   "review": {
     "built_by": "Muse builder IA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA retail population 25 with about 600,000 served through members in population_note, Surface water source type, website, chain order, treatment, fluoride and reuse against CIWW about, facilities and FAQ pages, Des Moines Water Works treatment page, 2024 Des Moines CCR with 2023 results, and West Des Moines 2025 CCR. Fixed reuse unknown to none under the de facto reuse decision, added Grimes and Polk City member plants to the chain, added Saylorville Reservoir emergency backup, removed the unopened proof value of the ECHO shell link from the service area step, and softened the unsupported transfer date. Remaining final blockers are the A.C. Ward fluoride addition question and EPA record name confirmation for IA7727033.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
