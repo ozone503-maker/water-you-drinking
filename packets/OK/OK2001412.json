@@ -24,13 +24,12 @@
     {
       "step": 1,
       "kind": "aquifer",
-      "name": "Garber-Wellington aquifer, Central Oklahoma aquifer",
-      "what_happens_here": "Groundwater under Moore and central Oklahoma, the source for the city's wells and the reason arsenic and other natural minerals appear in its report.",
+      "name": "Groundwater aquifer under Moore",
+      "what_happens_here": "Groundwater source for Moore wells. Aquifer name Garber-Wellington was in weak builder sources removed in check, so not claimed until official source attached.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://plumber-oklahomacity-ok-plumbers-plumbing.com/moore-ok/",
         "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
       ]
     },
@@ -41,7 +40,7 @@
       "what_happens_here": "23 groundwater wells in the 2025 report supply the city's own water. No well pins: locations not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
       ]
@@ -49,13 +48,12 @@
     {
       "step": 3,
       "kind": "storage",
-      "name": "Water towers and distribution storage",
-      "what_happens_here": "Well water and purchased Oklahoma City water are stored and blended before distribution. Older city descriptions cite five water towers.",
+      "name": "Distribution storage and blending",
+      "what_happens_here": "Well water and purchased Oklahoma City water blend in distribution. Tower count from weak source removed.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://mollmanswater.com/water-quality-in-moore-ok",
         "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
       ]
     },
@@ -66,7 +64,7 @@
       "what_happens_here": "Blended well water and purchased Oklahoma City treated water reach Moore customers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
       ]
@@ -93,34 +91,34 @@
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "Unknown whether Moore itself adds fluoride. The 2025 report shows fluoride 0.18 to 0.64 ppm in Moore water and fluoridated purchased Oklahoma City water in the seller table, but the sources used did not settle local addition versus natural aquifer fluoride plus the Oklahoma City blend.",
+    "added": "no",
+    "notes": "Moore does not add fluoride locally: OHCA FAQ says Moore will not have benefit of fluoridated water. CCR 2026 covering 2025 fluoride 0.18 to 0.64 ppm is natural plus fluoridated Oklahoma City seller blend, not local addition.",
     "sources": [
+      "https://oklahoma.gov/ohca/individuals/children-dental-frequently-asked-questions.html",
       "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The report sources used name groundwater wells and purchased Oklahoma City water and do not describe a potable reuse program.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse in well plus purchased supply in CCR sources.",
     "sources": [
       "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
     ]
   },
-  "local_knowledge": "Moore sits on the Garber-Wellington aquifer and pumps its own wells, then tops up with finished Oklahoma City water, so one tap can carry both aquifer minerals and reservoir water from the far side of the state.",
+  "local_knowledge": "Moore pumps its own groundwater wells, then tops up with finished Oklahoma City water, so one tap can carry both aquifer minerals and reservoir water.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Settle treatment_local and fluoride_local from a utility source: how are Moore wells disinfected or filtered, and does Moore add fluoride?",
-    "Find a utility-published share for purchased Oklahoma City water versus well production."
+    "Final blocker: official Moore well disinfection/filtration source to settle filtered.",
+    "Final blocker: utility-published Oklahoma City share and official city water page/aquifer name source.",
+    "Coordinates: aquifer/wells/storage left null."
   ],
   "review": {
     "built_by": "Muse builder OK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "CCR 2026 covering 2025, 23 wells, seller Oklahoma City blend, fluoride 0.18 to 0.64. Weak commercial sources removed. Fluoride unknown to no via OHCA, reuse unknown to none. Filtered stays unknown honest: no official Moore well filtration/disinfection source found, final blocker. Utility website remains ODEQ CCR PDF, official city water page not found.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
