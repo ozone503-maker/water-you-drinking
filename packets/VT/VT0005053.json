@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: Lake Champlain is a large area feature and no Burlington shore pin was published in the sources checked; the offshore intake stays unpinned. Null pins do not block final.",
       "sources": [
         "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
       ]
@@ -44,7 +44,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
       ]
@@ -57,7 +57,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF",
         "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf"
@@ -97,18 +97,15 @@
     ]
   },
   "local_knowledge": "Burlington treats its own water and does not buy its normal supply from Champlain Water District, even though CWD serves the towns around it.",
-  "open_questions": [
-    "EPA facility data has shown an inactive emergency consecutive connection from CWD; not listed as a seller here because no current normal or emergency purchase was sourced. Checker to confirm whether an emergency intertie is active.",
-    "Checker: add a GNIS pin for Lake Champlain at Burlington if the map wants one."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder VT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified 2026-12-30 against Burlington 2025 Consumer Confidence Report (2025 data), Vermont fluoride guide 2024 edition and state buyer seller list. Chain, anthracite and sand filtration, fluoride added since 1953 and reuse none confirmed; wastewater discharge to the lake and Winooski River is not a listed supply source. Open questions classified: possible inactive emergency CWD consecutive connection is an honest unknown, no current emergency purchase was sourced in the CCR, buyer seller list or search, so no emergency seller is listed; Lake Champlain pin left null as an area feature. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

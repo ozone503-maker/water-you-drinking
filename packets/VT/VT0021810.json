@@ -13,10 +13,10 @@
       "pwsid": "VT0005092",
       "name": "Champlain Water District",
       "share_type": "all",
-      "share_percent": 100,
-      "notes": "Every glass is bought treated Lake Champlain water from CWD. This system adds no fluoride and does no filtration locally; the app inherits CWD answers through the seller packet.",
+      "share_percent": null,
+      "notes": "Every glass is bought treated Lake Champlain water from CWD. This system adds no fluoride and does no filtration locally; the app inherits CWD answers through the seller packet. No published share percent was found, so share_percent is null and share_type all rests on the consecutive purchased supply listing.",
       "sources": [
-        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "https://www.champlainwater.gov/Archive.aspx?ADID=106",
         "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf",
         "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
         "https://champlainwater.org/AgendaCenter/ViewFile/ArchivedMinutes/_01142025-252"
@@ -32,9 +32,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
-        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "https://www.champlainwater.gov/Archive.aspx?ADID=106",
         "https://www.champlainwater.org/ArchiveCenter/ViewFile/Item/103"
       ]
     },
@@ -46,9 +46,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
-        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "https://www.champlainwater.gov/Archive.aspx?ADID=106",
         "https://champlainwater.org/AgendaCenter/ViewFile/ArchivedMinutes/_01142025-252"
       ]
     }
@@ -59,7 +59,7 @@
     "filtered": "n/a",
     "notes": "Passes bought CWD water through local distribution; no local filtration plant. Filtration happens at CWD.",
     "sources": [
-      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+      "https://www.champlainwater.gov/Archive.aspx?ADID=106",
       "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf"
     ]
   },
@@ -68,28 +68,26 @@
     "notes": "No fluoride added locally. Vermont lists this as a consecutive system: optimally fluoridated only because CWD fluoridates, with no additional fluoride added here.",
     "sources": [
       "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
-      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+      "https://www.champlainwater.gov/Archive.aspx?ADID=106"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No local potable reuse source; supply is purchased treated surface water and seller reuse is followed through the CWD packet.",
     "sources": [
-      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+      "https://www.champlainwater.gov/Archive.aspx?ADID=106"
     ]
   },
   "local_knowledge": "New merged system: Colchester Town, Colchester Fire District 1 and Fire District 3 were combined into Colchester Water System WSID 21810, owned and operated by CWD's distribution department. Malletts Bay Water Company remains separate.",
-  "open_questions": [
-    "Checker: confirm the merged system's own CCR name and whether any part still receives water through Winooski, which older CWD reports describe for Malletts Bay only."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder VT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified 2026-12-30 against CWD reporting year 2025 water quality report buyer list (Colchester Water System VT0021810), state buyer seller list, Vermont fluoride guide 2024 edition and Jan 14 2025 CWD merger minutes. Open question resolved: Colchester Town, Fire District 1 and Fire District 3 merged into VT0021810 and the 2025 report lists it under that name; the Winooski feed applies to Malletts Bay only, which remains separate. Fixes 2026-12-30: seller report link updated to the 2025 report, share_percent corrected 100 to null because no source publishes a percent, share_type all kept for consecutive purchased supply. Local fluoride added no and filtered n/a, both inherited from CWD through the seller packet, reuse none locally. Remaining final blocker: seller VT0005092 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
