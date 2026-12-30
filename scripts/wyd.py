@@ -312,6 +312,9 @@ def effective(pid, packets, _trail=None):
     has_own_source = any(s.get("kind") in ("watershed", "snowpack", "lake", "river", "reservoir", "aquifer",
                                              "well_field", "spring", "desalination", "reclaimed_water", "intake")
                          for s in p.get("chain") or [])
+    normal_buys = [b for b in p.get("buys_water_from") or [] if b.get("share_type") != "emergency"]
+    if normal_buys and all(b.get("share_type") == "all" for b in normal_buys):
+        has_own_source = False  # buys all its water: any source steps are the seller's, repeated for the map
 
     parts = []  # (fluoride, reuse, filtered) for each stream of water in the glass
     if has_own_source:

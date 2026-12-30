@@ -127,5 +127,9 @@ p = packet("ZZ0000031", filt="partly"); w = world(p)
 check("local filtered partly is allowed", "bad_enum" in codes(p, w), False)
 check("own water partly filtered shows partly at the tap", wyd.effective("ZZ0000031", w)["filtered"], "partly")
 
+sel = packet("ZZ0000032", fl="yes"); b = packet("ZZ0000033", fl="no", own=True, buys=[buy("ZZ0000032", "all")])
+w = world(sel, b)
+check("buyer of all its water that repeats the seller's sources gets the seller's answer", wyd.effective("ZZ0000033", w)["fluoride"], "yes")
+
 print(f"\n{fails} failed")
 sys.exit(1 if fails else 0)
