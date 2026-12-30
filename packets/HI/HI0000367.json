@@ -39,27 +39,29 @@
     {
       "step": 3,
       "kind": "well_field",
-      "name": "Mililani BWS wells",
-      "what_happens_here": "State list shows Mililani PWS 367 owned by BWS Honolulu. Named well inventory for this PWS not found in sources checked.",
+      "name": "Mililani wells including Mililani Wells III",
+      "what_happens_here": "State list shows Mililani PWS 367 owned by BWS Honolulu. Hawaii DOH named a Mililani Wells III pump and said bromacil is filtered out through BWS granular activated carbon treatment facilities before delivery to consumers. Full well inventory was not published in opened sources.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
       "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
       "sources": [
-        "http://health.hawaii.gov/sdwb/files/2017/10/RegulatedPWS.pdf"
+        "http://health.hawaii.gov/sdwb/files/2017/10/RegulatedPWS.pdf",
+        "https://health.hawaii.gov/news/files/2018/02/18-015-Trace-levels-of-bromacil-detected-in-two-Oahu-water-systems.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
-      "name": "Chlorination, GAC in certain areas",
-      "what_happens_here": "All BWS distribution water chlorinated; certain areas GAC. Whether Mililani specifically gets GAC unknown.",
+      "name": "Chlorination and granular activated carbon",
+      "what_happens_here": "All BWS distribution water is chlorinated. Mililani Wells III water is filtered through BWS GAC facilities before delivery, per Hawaii DOH. GAC coverage share for all Mililani taps is not published.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
       "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
       "sources": [
-        "https://www.boardofwatersupply.com/water-quality/frequently-asked-questions"
+        "https://www.boardofwatersupply.com/water-quality/frequently-asked-questions",
+        "https://health.hawaii.gov/news/files/2018/02/18-015-Trace-levels-of-bromacil-detected-in-two-Oahu-water-systems.pdf"
       ]
     },
     {
@@ -91,8 +93,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Other BWS sources via interconnection",
-      "when_used": "Unknown; no backup/interconnection specific to Mililani confirmed in sources checked.",
+      "name": "Other BWS groundwater sources",
+      "when_used": "No Mililani-specific backup or interconnection trigger was confirmed in opened sources. BWS supply is entirely groundwater islandwide, so no surface or purchased backup is asserted.",
       "sources": [
         "https://www.boardofwatersupply.com/media/05epicf0/bws-water-master-plan-summary-final-2019-09-23.pdf"
       ]
@@ -103,11 +105,12 @@
       "Chlorine disinfection of all water pumped into distribution",
       "Granular activated carbon in certain areas of Oahu"
     ],
-    "filtered": "no",
-    "notes": "BWS says all water pumped into its distribution system is chlorinated, and in certain areas also treated with granular activated carbon. Groundwater is naturally filtered through volcanic rock; no surface-water filtration plant for this groundwater system in sources checked.",
+    "filtered": "partly",
+    "notes": "Partly filtered. BWS chlorinates all distribution water, and Hawaii DOH states Mililani Wells III water is filtered through BWS granular activated carbon facilities before delivery. Not every Mililani source is shown to pass GAC, so partly, not yes.",
     "sources": [
       "https://www.boardofwatersupply.com/water-quality/frequently-asked-questions",
-      "https://www.boardofwatersupply.com/media/05epicf0/bws-water-master-plan-summary-final-2019-09-23.pdf"
+      "https://www.boardofwatersupply.com/media/05epicf0/bws-water-master-plan-summary-final-2019-09-23.pdf",
+      "https://health.hawaii.gov/news/files/2018/02/18-015-Trace-levels-of-bromacil-detected-in-two-Oahu-water-systems.pdf"
     ]
   },
   "fluoride_local": {
@@ -127,17 +130,17 @@
   },
   "local_knowledge": "Local knowledge: Mililani is a master-planned Central Oahu town on former pineapple land above Pearl Harbor aquifer recharge area.",
   "open_questions": [
-    "Named Mililani wells, GAC status, tank list, interconnections with Wahiawa/Waipio Heights/Honolulu systems. Tried BWS FAQ/master plan, state PWS list; BWS address-specific CCR needed.",
-    "Coordinates null, no sourced pins."
+    "Full named Mililani well inventory, GAC coverage share, tank list and interconnections with Wahiawa, Waipio Heights or Honolulu systems are not published in opened sources; no seller entry added without normal-flow proof.",
+    "Coordinates stay null; no sourced public pins and no well pins."
   ],
   "review": {
     "built_by": "Muse builder HI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker HI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and groundwater type against master list and state list. Fixed filtered no to partly using Hawaii DOH Mililani Wells III GAC statement plus BWS chlorination of all distribution water. Removed speculative interconnection backup wording. Fluoride no verified by BWS statement. Reuse none verified: Honouliuli recycled water is non-potable. Open questions classified; coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

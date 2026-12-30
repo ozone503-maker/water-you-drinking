@@ -2,7 +2,7 @@
   "pwsid": "HI0000212",
   "system_name": "WAILUKU (County of Maui Department of Water Supply)",
   "state": "HI",
-  "city_or_area": "Central/South Maui: Kahului, Kihei, Maalaea, Makena, Paia, Wailea, Waihee, Waiehu, Wailuku",
+  "city_or_area": "Central/South Maui: Waihee to Kuau, Maalaea to Makena, Wailuku, Kahului and Puunene",
   "population_served": 74511,
   "population_note": "EPA/master list population 74511 kept as is. Note EPA type says Surface water but Maui 2025 report says 92% groundwater, 8% surface in 2025.",
   "epa_source_type": "Surface water",
@@ -79,7 +79,7 @@
       "step": 6,
       "kind": "service_area",
       "name": "Central/South Maui taps",
-      "what_happens_here": "Serves Kahului, Kihei, Maalaea, Makena, Paia, Wailea, Waihee, Waiehu and Wailuku per report.",
+      "what_happens_here": "2025 report describes service from Waihee to Kuau in the north, Maalaea to Makena in the south, and Wailuku, Kahului and Puunene in the central isthmus.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
@@ -92,8 +92,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Groundwater wells (Iao/Waihee/Kahului)",
-      "when_used": "Main supply, 92% in 2025; surface Iao plant is 8%. Wells carry system when ditch flow is low.",
+      "name": "Alternate source leg: Iao surface plant and groundwater wells",
+      "when_used": "Normal mix varies by year and conditions. In 2025 groundwater wells supplied 92 percent and the Iao surface plant 8 percent; neither leg is emergency-only.",
       "sources": [
         "https://www.mauicounty.gov/DocumentCenter/View/162602"
       ]
@@ -106,8 +106,8 @@
       "Chlorine disinfection (hypochlorite)",
       "Clearwell contact time"
     ],
-    "filtered": "yes",
-    "notes": "Surface portion is membrane filtered; groundwater portion is chlorinated only per report. Filtered yes because part of glass is filtered surface water.",
+    "filtered": "partly",
+    "notes": "Partly filtered. In 2025, 92 percent was groundwater chlorinated before control tanks and 8 percent was Iao surface water membrane filtered at 0.04 micron, then chlorine disinfected with clearwell contact time.",
     "sources": [
       "https://www.mauicounty.gov/DocumentCenter/View/162602"
     ]
@@ -121,24 +121,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Maui R-1 recycled wastewater is not for human consumption; used for irrigation at parks, golf courses, hotels and condos. No potable reuse into drinking supply in sources checked.",
+    "notes": "None. Maui R-1 recycled wastewater is not for human consumption and is used for irrigation at parks, golf courses, hotels and condominiums. That non-potable irrigation use is not potable reuse into this drinking supply.",
     "sources": [
       "https://mauinow.com/2024/09/25/council-resolution-urges-prioritized-recycled-wastewater-use-for-new-housing/"
     ]
   },
   "local_knowledge": "Local knowledge: Central Maui depends on Iao Aquifer; Kihei/Wailea growth at the dry south end is fed from Wailuku side sources, with R-1 recycled water offsetting irrigation demand in Kihei. Builder note: EPA lists Surface water; utility 2025 mix is mostly groundwater (92%).",
   "open_questions": [
-    "2025 mix 92/8 may shift yearly; checker update with newest CCR when checking.",
-    "Named well list beyond aquifer counts, tank names, coordinates: not in report excerpts checked."
+    "Named well list beyond aquifer counts, tank names and coordinates are not published in the opened 2025 report; coordinates stay null and wells/intakes are not pinned.",
+    "The 92 percent groundwater and 8 percent surface split is the 2025 report year and may shift in later years."
   ],
   "review": {
     "built_by": "Muse builder HI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker HI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and EPA surface-water label against master list, with 2025 Maui report mix 92 percent groundwater and 8 percent surface explained in population note and chain. Fixed filtered yes to partly. Fluoride no verified in 2025 report: Maui DWS water is not fluoridated and never has been, natural fluoride only. Reuse none verified as non-potable R-1 irrigation. Backup reframed so main groundwater leg is not mislabeled backup-only. No final blockers named except null coordinates by design.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

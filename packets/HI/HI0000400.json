@@ -6,26 +6,39 @@
   "population_served": 34854,
   "population_note": "EPA/master list population 34854 kept as is. EPA type Surface water; Kauai CCR says mostly groundwater plus Grove Farm surface plant for parts of Lihue/Kapaa.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.kauaiwater.org/water-quality/",
+  "utility_website": "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
   "special": "",
   "buys_water_from": [],
   "chain": [
     {
       "step": 1,
       "kind": "watershed",
-      "name": "Mount Waiamea / Kauai mountain watersheds and Wailua River headwaters",
-      "what_happens_here": "Rain filters through ground into aquifers; Grove Farm plant receives water from upper reaches of Wailua River / Kapaia Reservoir.",
+      "name": "Wailua River headwaters and Kauai mountain watersheds",
+      "what_happens_here": "Rain recharges Kauai aquifers. The surface leg is collected through the Hanamaulu ditch system from the South Fork of the Wailua River into Kapaia Reservoir, per Kauai DOW board minutes.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
       "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
       "sources": [
         "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
-        "https://www.grovefarm.com/initiatives/sustainable-water"
+        "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf"
       ]
     },
     {
       "step": 2,
+      "kind": "reservoir",
+      "name": "Kapaia Reservoir",
+      "what_happens_here": "Waiahi Surface Water Treatment Plant draws raw water from Kapaia Reservoir. September 24, 2026 DOW minutes say the plant was producing about 3.0 mgd and could reach 4.46 mgd with added membrane cassettes.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "estimate",
+      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
+      "sources": [
+        "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf"
+      ]
+    },
+    {
+      "step": 3,
       "kind": "aquifer",
       "name": "Kauai aquifers tapped by wells and tunnels",
       "what_happens_here": "Groundwater quality very good, no treatment except disinfection free chlorine. Tunnels tap mountain formations.",
@@ -38,10 +51,10 @@
       ]
     },
     {
-      "step": 3,
+      "step": 4,
       "kind": "well_field",
-      "name": "Puhi, Kilohana, Kalepa, Hanamaulu, Kapaa Homesteads, Nonou, Wailua Homesteads wells; Garlinghouse, Makaleha, Moalepe tunnels",
-      "what_happens_here": "Named sources across Puhi, Lihue-Hanamaulu and Wailua-Kapaa areas in CCR.",
+      "name": "Puhi Wells 3, 4, 5A, 5B; Kalepa Ridge Well; Kilohana Wells A, B, I; Garlinghouse Tunnel; Hanamaulu Well 4; Makaleha and Moalepe Tunnels; Kapaa Homesteads Wells 1-3; Nonou Wells B and C; Wailua Homesteads Wells A and B",
+      "what_happens_here": "Named groundwater wells and tunnels in the Kauai CCR, parallel to the Waiahi surface leg. Groundwater requires no treatment except free chlorine disinfection.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
@@ -51,37 +64,25 @@
       ]
     },
     {
-      "step": 4,
-      "kind": "reservoir",
-      "name": "Kapaia Reservoir",
-      "what_happens_here": "Grove Farm raw water from Kapaia Reservoir, collected via ditch/reservoir system, to Waiahi plant.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "estimate",
-      "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
-      "sources": [
-        "https://www.grovefarm.com/initiatives/sustainable-water"
-      ]
-    },
-    {
       "step": 5,
       "kind": "treatment_plant",
       "name": "Grove Farm Waiahi Surface Water Treatment Plant: ultrafiltration + chlorine",
-      "what_happens_here": "Ultrafiltration membrane removes silt/pathogens/bacteria, disinfected, delivered to Puhi, Lihue, Hanamaulu, Wailua, Kapaa. Plant owned by Grove Farm, operated under DOW agreement; DOW pays production expenses. No separate PWSID found, so treated as chain source not buys_water_from.",
+      "what_happens_here": "Grove Farm Waiahi plant ultrafilters Kapaia Reservoir water, then chlorine disinfection before delivery to Hanamaulu, Lihue, Puhi, Wailua and Kapaa. DOW minutes say Grove Farm owns the plant and public acquisition and expansion were proposed in 2026. No separate Grove Farm PWSID was found in the state list, so this is a chain source step, not buys_water_from.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
       "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
       "sources": [
         "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
-        "https://www.grovefarm.com/initiatives/sustainable-water"
+        "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf",
+        "http://health.hawaii.gov/sdwb/files/2017/10/RegulatedPWS.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "storage",
-      "name": "DOW tanks (Puhi and others)",
-      "what_happens_here": "All water chlorinated and pumped to distribution or stored in tanks.",
+      "name": "DOW tanks including Puhi, KCC, Lihue, Kalepa, Nawiliwili, Hanamaulu, Makaleha, Nonou, Ornellas, Wailua Homesteads, Puupilo, Kapaa Homesteads and Stable tanks",
+      "what_happens_here": "CCR says all water is chlorinated and pumped to distribution or stored in named tanks. Coordinates stay null.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
@@ -94,67 +95,69 @@
       "step": 7,
       "kind": "service_area",
       "name": "Lihue-Kapaa taps",
-      "what_happens_here": "Kauai DOW system; source is groundwater wells plus surface plant across nine island systems, this is Lihue-Kapaa.",
+      "what_happens_here": "Kauai Department of Water Lihue-Kapaa system, mostly groundwater wells and tunnels plus Waiahi surface water for parts of Lihue and Kapaa.",
       "lat": null,
       "lon": null,
       "coords_quality": "estimate",
       "coords_from": "No sourced pin published in sources checked; leave null for checker/GNIS. Utility does not publish exact well/intake pins in CCRs checked.",
       "sources": [
-        "https://www.kauaiwater.org/water-quality/"
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
+        "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Groundwater wells/tunnels",
-      "when_used": "Most of supply; surface plant serves parts of Lihue and Kapaa and can carry more when wells are down, share not published in CCR excerpt.",
+      "name": "Groundwater wells and tunnels",
+      "when_used": "Most of normal supply. The Waiahi surface leg serves parts of Lihue and Kapaa at about 3.0 mgd in September 2026 minutes; total system share percent is not published, so no share is calculated from production alone.",
       "sources": [
-        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf"
+        "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
+        "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Groundwater: free chlorine disinfection only",
-      "Surface: ultrafiltration at Waiahi SWTP",
-      "Chlorine disinfection before distribution, 0.1 to 0.5 ppm range per DOW FAQ"
+      "Groundwater leg: free chlorine disinfection only",
+      "Surface leg: ultrafiltration at Waiahi SWTP",
+      "Chlorine disinfection before distribution"
     ],
-    "filtered": "yes",
-    "notes": "Filtered yes for surface portion; groundwater portion unfiltered except disinfection.",
+    "filtered": "partly",
+    "notes": "Partly filtered. Most water is groundwater with disinfection only; parts of Lihue and Kapaa receive ultrafiltered Waiahi surface water.",
     "sources": [
       "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
-      "https://www.kauaiwater.org/water-quality/"
+      "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Kauai DOW FAQ: Do you add fluoride? No.",
+    "notes": "No added fluoride. Hawaii public water systems have no added fluoride except military bases. The builder Kauai FAQ link returned HTTP 429 in this check and was not retried, so no FAQ quote is carried.",
     "sources": [
-      "https://www.kauaiwater.org/water-quality/",
       "https://www.capitol.hawaii.gov/sessions/session2026/bills/SB727_.HTM"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown: no potable reuse found in Kauai DOW CCR/FAQ checked; non-potable irrigation from Grove Farm systems is separate.",
+    "potable_reuse": "none",
+    "notes": "None. The Kauai CCR source list is groundwater wells and tunnels plus Waiahi surface water from Kapaia Reservoir, with no potable reuse stream in the drinking supply. Recycled water appears in 2026 minutes only as an alternative to evaluate for future supply, not current potable reuse.",
     "sources": [
       "https://www.kauaiwater.org/wp-content/uploads/wqr_lihue.pdf",
-      "https://www.grovefarm.com/initiatives/sustainable-water"
+      "https://www.kauaiwater.org/wp-content/uploads/RBM-Minutes-09-24-26-Certified-Signature.pdf"
     ]
   },
   "local_knowledge": "Local knowledge: Kauai only surface treatment plant is privately built by Grove Farm on old sugar ditch/reservoir infrastructure, a public-private arrangement locals debate as selling water. Builder note: EPA lists Surface water; utility says mostly groundwater with surface blend. Grove Farm privately owns Waiahi plant supplying DOW.",
   "open_questions": [
-    "Waiahi SWTP share percent of Lihue-Kapaa supply and whether Grove Farm has its own PWSID for buys_water_from. Tried CCR, Grove Farm, DOW pages; production about 2.4 mgd average per Grove Farm, total system demand not given.",
-    "Tank list beyond Puhi, coordinates: not in sources checked."
+    "Waiahi share percent of Lihue-Kapaa supply is not published in opened CCR or minutes; about 3.0 mgd production in September 2026 does not prove a share without total demand.",
+    "Grove Farm has no separate PWSID in the opened state list, so Waiahi stays a chain source step rather than a seller. Public acquisition status after September 2026 minutes is not settled here.",
+    "Coordinates stay null; no sourced public pins and no well, tunnel or intake pins."
   ],
   "review": {
     "built_by": "Muse builder HI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker HI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and EPA surface-water label against master list, with CCR mostly-groundwater mix explained. Replaced failed Kauai water-quality and Grove Farm links with opened CCR and September 24, 2026 DOW board minutes. Fixed watershed name, reordered Kapaia Reservoir before the parallel groundwater leg, updated Waiahi production to about 3.0 mgd, named CCR wells/tunnels and tanks, and fixed filtered yes to partly. Fluoride no verified by Hawaii military-only exception. Reuse changed unknown to none. Grove Farm kept as chain source, no PWSID seller. Coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
