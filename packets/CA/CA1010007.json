@@ -8,18 +8,31 @@
   "epa_source_type": "Surface water",
   "utility_website": "https://www.fresno.gov",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "CA1010003",
+      "name": "City of Clovis",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "California SDWIS lists an active Site 349 Emergency Clovis Intertie as a consecutive connection source for CA1010007, so Clovis is recorded as an emergency seller only, with no published share percent. The regular surface supply arrives raw through Fresno Irrigation District canals and is treated by Fresno, which is not a purchased treated water seller relationship.",
+      "sources": [
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=880&tinwsys_st_code=CA&counter=0",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=876&tinwsys_st_code=CA&wsnumber=CA1010003"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
       "kind": "watershed",
       "name": "Sierra Nevada watersheds of the San Joaquin River and Kings River",
-      "what_happens_here": "Sierra Nevada snowmelt feeds the San Joaquin River and Kings River, the surface sources for Fresno's treatment facilities.",
+      "what_happens_here": "The San Joaquin River and Kings River feed Millerton Lake and Pine Flat Lake, the surface sources for Fresno's treatment facilities.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.fresno.gov/wp-content/uploads/2025/06/COF-Water-Quality-CCR-Report-ADA-062425_v5-10w783.pdf"
+        "https://www.fresno.gov/wp-content/uploads/2025/06/COF-Water-Quality-CCR-Report-ADA-062425_v5-10w783.pdf",
+        "https://cdec.water.ca.gov/relsched.html"
       ]
     },
     {
@@ -31,7 +44,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.fresno.gov/wp-content/uploads/2025/06/COF-Water-Quality-CCR-Report-ADA-062425_v5-10w783.pdf"
+        "https://www.fresno.gov/wp-content/uploads/2025/06/COF-Water-Quality-CCR-Report-ADA-062425_v5-10w783.pdf",
+        "https://cdec.water.ca.gov/relsched.html"
       ]
     },
     {
@@ -51,7 +65,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Northeast, T-3 and Southeast Surface Water Treatment Facilities",
-      "what_happens_here": "Three city facilities treat surface water: Northeast at 30 million gallons a day, T-3 storage and treatment at 4 million gallons a day, and Southeast at 54 million gallons a day, using clarification, ozonation, granular activated carbon filtration and disinfection.",
+      "what_happens_here": "Three city facilities treat surface water: Northeast at 30 million gallons a day, T-3 storage and treatment at 4 million gallons a day, and Southeast at 54 million gallons a day as rated in the 2024 report. Northeast and Southeast use ozonation, and Southeast uses clarification, ozonation and granular activated carbon filtration before disinfection.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -107,6 +121,14 @@
         "https://www.fresno.gov/wp-content/uploads/2025/06/COF-Water-Quality-CCR-Report-ADA-062425_v5-10w783.pdf",
         "https://www.fresno.gov/publicutilities/water-division/water-operations/"
       ]
+    },
+    {
+      "name": "Emergency Clovis intertie",
+      "when_used": "Emergency use only, through the active Site 349 Emergency Clovis Intertie listed in California SDWIS. No regular share is published.",
+      "sources": [
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=880&tinwsys_st_code=CA&counter=0",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=876&tinwsys_st_code=CA&wsnumber=CA1010003"
+      ]
     }
   ],
   "treatment_local": {
@@ -128,7 +150,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Fresno County states community drinking water in the county does not have added fluoride, and the city report shows only naturally occurring levels. The city does not fluoridate.",
+    "notes": "Fresno County states community drinking water in the county does not have added fluoride. The City of Fresno 2024 Consumer Confidence Report shows fluoride averaging 0.08 mg/L with a range of 0.1 to 0.14 mg/L in the extracted table, consistent with naturally occurring levels, not fluoridation. The city does not add fluoride.",
     "sources": [
       "https://www.fresnocountyca.gov/Departments/Public-Health/Health-Policy-and-Wellness/Local-Oral-Health-Program/Fresno-County-Fluoride",
       "https://www.fresno.gov/wp-content/uploads/2025/06/COF-Water-Quality-CCR-Report-ADA-062425_v5-10w783.pdf"
@@ -136,26 +158,27 @@
   },
   "recycled_water_local": {
     "potable_reuse": "unknown",
-    "notes": "City recycled water serves approved non-potable uses such as agriculture, landscape and industry, and the city has planned to maximize groundwater recharge with acceptable recycled water quality. Whether that recharge is intended and permitted as a drinking water supply, which would make it indirect potable reuse, was not confirmed, so classification is unknown rather than guessed.",
+    "notes": "City recycled water serves approved non-potable uses such as agriculture, landscape and industry through a separate purple pipe system and is not intended for drinking. The 2017 general order coverage excludes groundwater recharge, while project material describes a plan to maximize groundwater recharge with acceptable recycled water quality. Whether that recharge is intended and permitted as a drinking water supply, which would make it indirect potable reuse, was not confirmed in official sources checked, so classification stays unknown rather than guessed.",
     "sources": [
       "https://www.fresno.gov/wp-content/uploads/2023/03/Recycled-Water-General-Order-ADA.pdf",
-      "https://www.parsons.com/project/tertiary-treatment-and-disinfection-facility-fresno-ca/"
+      "https://www.parsons.com/project/tertiary-treatment-and-disinfection-facility-fresno-ca/",
+      "https://www.fresno.gov/publicutilities/sewer-wastewater/recycled-water/"
     ]
   },
   "local_knowledge": "Fresno runs a conjunctive system: Sierra river water treated at three surface plants in wetter years, resting the sole source aquifer that carried the city for decades.",
   "open_questions": [
-    "Recycled water classification is unresolved. Tried the city recycled water general order material and tertiary facility project descriptions; they confirm non-potable use and recharge plans but not a permitted potable reuse intent.",
-    "No drinking water seller is listed because surface supply arrives raw through irrigation canals. Checker could confirm against California SDWIS purchase records for CA1010007.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Recycled water classification is unresolved and is a final blocker. Official city and state sources checked confirm non-potable use, a separate recycled system, and recharge plans, but not a permitted potable reuse intent. Classification: honest unknown after official sources checked, needs Claude or Jessie decision if a planned or indirect label is wanted.",
+    "Missing seller packet for emergency seller CA1010003 City of Clovis. Not a validator final blocker while share_type is emergency, but an extra seller packet is still needed for a complete chain.",
+    "Coordinates are null on every step and are a final blocker. Steps group multiple places, such as two lakes and three treatment facilities, or name unpublished wells, canals and pipelines, so no single sourced pin was added rather than estimating."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened all 7 unique packet source URLs plus the utility website, and 5 verification pages beyond the original packet URLs (California CDEC reservoir list, city recycled water page, California SDWIS facility and system pages for Fresno, and California SDWIS for Clovis). Verified identity CA1010007 City of Fresno, Fresno, population 545970 retained, Surface water, fresno.gov loads and is the city site. Verified chain against the 2024 Consumer Confidence Report: Fresno Sole Source Aquifer with about 260 wells in the report and about 265 wells on the water operations page, Millerton and Pine Flat lakes, Fresno Irrigation District canals, and Northeast 30, T-3 4 and Southeast 54 million gallons a day. Fixed step 1 and 2 sourcing by adding CDEC, which pairs San Joaquin with Millerton and Kings with Pine Flat, because the report alone does not name the rivers. Fixed treatment wording so ozonation is tied to Northeast and Southeast and granular activated carbon to Southeast, per the city agenda item and Carollo project page, noting Carollo describes Southeast as an 80 mgd design while the 2024 report rates it 54. Filtered yes is proven by surface filtration and well granular activated carbon where needed. Fluoride added no, confirmed against Fresno County and the 2024 report, CCR year 2024. Recycled potable reuse stays unknown for the reasons in open questions. Major fix: California SDWIS lists an active Site 349 Emergency Clovis Intertie, so emergency seller CA1010003 City of Clovis and a backup entry were added, share percent null. No pins added, grouped and unpublished steps only. Remaining blockers: missing emergency seller packet CA1010003 (not a validator final blocker while emergency), unknown recycled classification (final blocker), and null coordinates on all steps.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

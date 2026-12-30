@@ -2,9 +2,9 @@
   "pwsid": "CA3310009",
   "system_name": "Eastern Municipal WD",
   "state": "CA",
-  "city_or_area": "Western Riverside County communities including Moreno Valley, Perris, Menifee, Hemet and San Jacinto",
+  "city_or_area": "Western Riverside County communities including Moreno Valley, Perris, Menifee, Hemet, San Jacinto, Temecula, Murrieta and Winchester",
   "population_served": 659923,
-  "population_note": "EPA master list count retained exactly as listed. EMWD's 2024 consumer confidence report describes serving nearly 1 million people across its growing service area.",
+  "population_note": "EPA master list count retained exactly as listed. EMWD describes serving nearly 1 million people, and its website says 1,000,000 served across a 682 square mile service area, in 2025 material.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.emwd.org",
   "special": "",
@@ -14,10 +14,11 @@
       "name": "Metropolitan Water District of Southern California",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "EMWD relies on Metropolitan for approximately half of its retail supply, imported Colorado River and State Water Project water delivered both treated from Metropolitan's Mills and Skinner filtration plants and raw for treatment at EMWD's own Perris and Hemet plants. No exact current percent was recorded, so share_percent is null.",
+      "notes": "EMWD imports Colorado River and State Water Project water from Metropolitan, delivered treated from Metropolitan Mills and Skinner filtration plants and raw for treatment at EMWD Perris and Hemet filtration plants. The 2025 CCR percent of total water delivered was Mills 33.0 percent, Skinner 10.0 percent, Perris Filtration Plant 16.9 percent and Hemet Filtration Plant 8.6 percent, all imported Metropolitan water, with the rest local groundwater and desalted groundwater. Share percent is left null because the CCR publishes those components, not a single Metropolitan total. Checker correction 2026-12-29: earlier approximately half wording understated the 2025 CCR components.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf",
-        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=2556&tinwsys_st_code=CA&tinwsf_is_number=28348&tinwsf_st_code=CA&wsf_id=036&wsf_name=LOS%20ANGELES%20AQUEDUCT"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=3516&tinwsys_st_code=CA",
+        "https://frs-public.epa.gov/ords/frs_public2/fii_query_detail.disp_program_facility?p_registry_id=110013157047"
       ]
     }
   ],
@@ -26,94 +27,96 @@
       "step": 1,
       "kind": "pipeline",
       "name": "Metropolitan imported water connections",
-      "what_happens_here": "Imported Colorado River and State Water Project water purchased from Metropolitan enters EMWD treated, or raw for local treatment.",
+      "what_happens_here": "Imported Colorado River and State Water Project water purchased from Metropolitan enters EMWD treated from Mills and Skinner plants, or raw for local treatment at Perris and Hemet plants. State records list Mills and Skinner treated connections and Perris and Hemet raw influent connections.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped connections, no single sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=3516&tinwsys_st_code=CA"
       ]
     },
     {
       "step": 2,
       "kind": "treatment_plant",
       "name": "Perris and Hemet Water Filtration Plants",
-      "what_happens_here": "EMWD's two filtration plants treat imported Colorado River and State Water Project water with ultrafiltration and chloramine disinfection.",
+      "what_happens_here": "EMWD two filtration plants treat imported Colorado River and State Water Project water with ultrafiltration and chloramine final disinfection. In 2025 Perris Filtration Plant was 16.9 percent and Hemet Filtration Plant was 8.6 percent of total water delivered.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped two plant step, no pin recorded; plant pins were not sourced cleanly from GNIS or a utility map in this check, coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "aquifer",
-      "name": "Perris Valley, Hemet, San Jacinto and Moreno Valley area groundwater basins",
-      "what_happens_here": "Local basins under western Riverside County supply EMWD wells across the Perris Valley, Hemet, San Jacinto, Moreno Valley and Menifee areas.",
+      "name": "Local groundwater basins in western Riverside County",
+      "what_happens_here": "Local basins supply EMWD wells grouped in the 2025 CCR as North Perris Wells, Perris Valley Wells and East Valley Wells, plus brackish groundwater for the desalters.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped multi basin step, no single sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "well_field",
       "name": "EMWD groundwater wells",
-      "what_happens_here": "District wells pump local groundwater, including brackish supplies sent to the desalters, to blend with imported water.",
+      "what_happens_here": "District wells pump local groundwater to blend with imported water. In 2025 North Perris Wells were 0.7 percent, Perris Valley Wells 3.0 percent and East Valley Wells 10.5 percent of total water delivered. Brackish wells also supply the desalters.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped well field, no pin for unpublished well locations; coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=3516&tinwsys_st_code=CA"
       ]
     },
     {
       "step": 5,
       "kind": "desalination",
       "name": "Menifee, Perris I and Perris II desalters",
-      "what_happens_here": "The brackish groundwater desalination complex uses reverse osmosis to turn salty local groundwater into drinking water, finished with chloramine.",
+      "what_happens_here": "The brackish groundwater desalination complex uses reverse osmosis to turn salty local groundwater into drinking water, finished with chloramine. In 2025 the Desalination Complex was 17.3 percent of total water delivered.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped three desalter step, no pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "storage",
       "name": "District storage and distribution",
-      "what_happens_here": "Imported, filtered, well and desalted supplies blend in district storage and move through distribution mains.",
+      "what_happens_here": "Imported, filtered, well and desalted supplies blend in district storage tanks and move through distribution mains. Storage tanks help keep the system pressurized.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped storage and distribution, no single sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
       ]
     },
     {
       "step": 7,
       "kind": "service_area",
       "name": "Western Riverside County taps",
-      "what_happens_here": "Blended supply reaches homes and businesses across EMWD's western Riverside County service area.",
+      "what_happens_here": "Blended supply reaches homes and businesses across EMWD western Riverside County service area, organized in the 2025 CCR as Mills, East Valley and Skinner service areas.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Service area, no single sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Mountain Avenue West groundwater replenishment storage",
-      "when_used": "Imported State Water Project water is recharged and stored underground in wet and normal years, then pumped back for use in normal and dry years.",
+      "when_used": "Imported State Water Project water is purchased in normal or abundant rain years, percolates into local groundwater basins at Mountain Avenue West in San Jacinto, and is stored for use in dry years.",
       "sources": [
-        "https://www.emwd.org/GWRplus",
-        "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+        "https://www.emwd.org/news/emwd-supportive-delta-conveyance-project",
+        "https://www.emwd.org/purewater"
       ]
     }
   ],
@@ -122,44 +125,43 @@
       "Ultrafiltration at Perris and Hemet filtration plants",
       "Reverse osmosis desalination of brackish groundwater",
       "Chloramine final disinfection at filtration and desalination facilities",
-      "Free chlorine for some deep groundwater wells"
+      "Free chlorine for some deep groundwater wells east of State Street"
     ],
     "filtered": "yes",
-    "notes": "EMWD filters imported water at Perris and Hemet, desalts brackish groundwater by reverse osmosis, and disinfects with chloramine, with free chlorine on some deep wells east of State Street.",
+    "notes": "EMWD filters imported water at Perris and Hemet by ultrafiltration, desalts brackish groundwater by reverse osmosis, and disinfects with chloramine, with free chlorine on deep wells east of State Street in the East Valley. The 2025 CCR also describes the Perris North Groundwater Treatment Facility, with granular activated carbon, as being completed, so it is not listed as an operating step here.",
     "sources": [
-      "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf"
+      "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "Metropolitan adjusts fluoride at its Mills and Skinner plants on the seller side, and EMWD material describes that purchased water arriving at optimal fluoride levels. Whether EMWD itself adds fluoride at Perris, Hemet or the desalters was not confirmed, so local addition is unknown.",
+    "added": "no",
+    "notes": "No EMWD fluoride addition found. Metropolitan Mills and Skinner plants adjust fluoride to the optimal level on the seller side, averaging 0.7 ppm in 2025. EMWD local sources in the 2025 CCR show no added fluoride: Perris Filtration Plant fluoride average was non-detect, Desalination Complex non-detect, Hemet Filtration Plant non-detect, while local wells show natural fluoride, North Perris 0.5 ppm, Perris Valley 0.4 ppm and East Valley 0.2 ppm averages. Natural fluoride is not added fluoride.",
     "sources": [
-      "https://content.emwd.org/sites/default/files/2025-06/EMWD%202024%20CCR%20FINAL%20for%20web.pdf",
-      "https://content.emwd.org/sites/default/files/migrate-documents/fluoridation.pdf"
+      "https://content.emwd.org/sites/default/files/2026-06/2025%20CCR%20FINAL%20-%20for%20web_2.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "planned",
-    "notes": "Pure Water EMWD is planned indirect potable reuse: advanced treatment by microfiltration and reverse osmosis, blending with tertiary recycled water, percolation at Mountain Avenue West, years underground, then pumping and final treatment. Program material set a goal of 4,000 acre-feet a year for potable use by 2030, with construction breaking ground in 2027.",
+    "notes": "Pure Water EMWD, also called Purified Water Replenishment, is planned indirect potable reuse: advanced treatment of recycled water, blending with tertiary recycled water, percolation at Mountain Avenue West, years underground, then pumping and final treatment. The fact sheet says microfiltration and reverse osmosis, goal 4,000 acre-feet a year for potable use by 2030. EMWD Pure Water page says ultrafiltration and reverse osmosis and that the project will soon break ground, with other EMWD material setting groundbreaking in 2027. No potable reuse is in service yet, current recycled water is irrigation and other non-potable use.",
     "sources": [
       "https://content.emwd.org/sites/default/files/2025-06/PWR%20Fact%20Sheet.pdf",
-      "https://www.emwd.org/GWRplus"
+      "https://www.emwd.org/purewater"
     ]
   },
-  "local_knowledge": "Western Riverside County drinks about half imported Metropolitan water, filtered locally or by Metropolitan, blended with local groundwater and desalted brackish water.",
+  "local_knowledge": "Western Riverside County drinks imported Metropolitan water, treated by Metropolitan or filtered locally at Perris and Hemet, blended with local groundwater and desalted brackish water. In 2025 imported components were the majority of water delivered.",
   "open_questions": [
-    "Local fluoride addition at EMWD plants is unconfirmed. Tried the 2024 consumer confidence report and EMWD fluoridation material; both credit Metropolitan's Mills and Skinner plants and do not state an EMWD fluoride step.",
-    "The 2024 report supply contribution graphic did not extract cleanly, so no exact Metropolitan share percent is recorded.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packet: Metropolitan Water District of Southern California CA1910087 has no packet in the repo yet. Final blocker, not a check blocker.",
+    "Rancho Glen Oaks and interties: the 2025 CCR says Rancho Glen Oaks is served water produced by Rancho California Water District, and state records list RCWD, EVMWD, WMWD and LHMWD interties. Whether Claude wants a Rancho California seller entry or emergency intertie backup entries needs a Claude decision, since the 2025 CCR source percentages sum to 100 without them. Classified as needs Claude decision.",
+    "Coordinates were not recorded from a sourced pin, all lat/lon are null. Chain steps are grouped plants, wells, desalters, basins, storage and service area, and plant pins were not sourced cleanly from GNIS or a utility map in this check. Coordinate pin final blocker."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened 3 of 6 unique original packet URLs including utility website and PWR fact sheet. Three original links failed to open with rate limit errors and were replaced, not counted as opened: 2024 CCR replaced by 2025 CCR, GWRplus replaced by EMWD Mountain Avenue West and Pure Water pages, fluoridation PDF replaced by 2025 CCR fluoride tables. The original SDWIS link opened but was a Metropolitan Los Angeles Aqueduct facility page that did not support EMWD purchases, replaced by EMWD state detail and EPA FRS identity record. Opened 8 verification pages beyond the original packet: EMWD water quality page, CCR landing page, 2025 CCR, EMWD SDWIS detail, Pure Water page, groundwater investments news, Delta Conveyance news with Mountain Avenue West storage, and EPA FRS. Verified identity CA3310009, name, western Riverside County communities, population 659923 retained, surface water, seller CA1910087, chain, backup, treatment, fluoride and reuse. Fixes: updated to 2025 CCR percents Mills 33.0, Skinner 10.0, Perris plant 16.9, Hemet plant 8.6, desalters 17.3, wells 0.7 plus 3.0 plus 10.5, share_percent still null with components stated. Fluoride unknown to no, Mills and Skinner seller fluoridation 0.7 ppm, EMWD plants and desalters non-detect, wells natural fluoride only. Recycled planned retained with microfiltration versus ultrafiltration wording noted. Filtered yes retained. No pins added, grouped steps and no clean GNIS or utility map pin sourced. Remaining final blockers: missing seller packet CA1910087, Rancho Glen Oaks and intertie treatment needs Claude decision, null coordinates on all steps.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
