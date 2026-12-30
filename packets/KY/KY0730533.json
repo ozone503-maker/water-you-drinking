@@ -1,0 +1,128 @@
+{
+  "pwsid": "KY0730533",
+  "system_name": "Paducah Water Works",
+  "state": "KY",
+  "city_or_area": "Paducah and McCracken County, Kentucky",
+  "population_served": 65004,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.pwwky.com/ccr/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River under the influence of the Tennessee River",
+      "what_happens_here": "Paducah Water source is the Ohio River, under the influence of the Tennessee River near their confluence. Rivers are surface water sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pwwky.com/ccr/",
+        "https://www.pwwky.com/wp-content/uploads/2025/05/PW_2025_CCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Ohio River raw water intake",
+      "what_happens_here": "River water enters the Paducah treatment plant. No pin: intake location not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Paducah Water Treatment Plant",
+      "what_happens_here": "Coagulation, flocculation, sedimentation, filtration, fluoridation and disinfection turn Ohio River water into drinking water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Tanks and water towers",
+      "what_happens_here": "Treated water is stored in tanks and water towers before delivery through Paducah distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Paducah area taps",
+      "what_happens_here": "Homes and businesses in the Paducah service area receive treated Ohio River water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pwwky.com/ccr/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Fluoridation",
+      "Disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Utility process description lists coagulation, flocculation, sedimentation, filtration, fluoridation and disinfection in that order.",
+    "sources": [
+      "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Paducah Water says fluoride is added at the recommended level to help strengthen teeth. Report fluoride was 0.56 ppm in January 2025 testing, listed as water additive which promotes strong teeth.",
+    "sources": [
+      "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf",
+      "https://www.pwwky.com/ccr/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Ohio River under Tennessee River influence and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.pwwky.com/ccr/",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Paducah sits where the Tennessee meets the Ohio, and its glass is Ohio River water shaped by that confluence.",
+  "open_questions": [
+    "Pin Ohio and Tennessee river confluence area and treatment plant from GNIS or published coordinates; leave intake unpinned unless Paducah Water publishes it.",
+    "Confirm disinfectant type and any backup source or emergency interconnection.",
+    "Settle recycled_water_local classification for Ohio River source."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

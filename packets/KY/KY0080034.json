@@ -1,0 +1,113 @@
+{
+  "pwsid": "KY0080034",
+  "system_name": "Boone Co Water & Sewer District",
+  "state": "KY",
+  "city_or_area": "Boone County, Kentucky, including Burlington area",
+  "population_served": 66300,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.boonewater.com/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "KY0081013",
+      "name": "Boone-Florence Water Commission",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Boone County Water District purchases its water from the Boone-Florence Water Commission, its sole wholesale source in PSC filings. The commission buys treated Ohio River water from Greater Cincinnati Water Works; see the Boone-Florence seller packet.",
+      "sources": [
+        "https://tapwaterinfo.com/2021/boone.pdf",
+        "https://psc.ky.gov/pscscf/2020%20cases/2020-00369/20201215_PSC_ORDER.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Boone-Florence Water Commission wholesale delivery",
+      "what_happens_here": "Finished Ohio River water treated by Greater Cincinnati Water Works and bought through Boone-Florence enters Boone County distribution. Seller chain is in the Boone-Florence and Cincinnati packets.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://tapwaterinfo.com/2021/boone.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Boone County Water District tanks and distribution",
+      "what_happens_here": "District storage and mains carry purchased water across Boone County. Checker to add named tanks from district sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://tapwaterinfo.com/2021/boone.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Boone County taps",
+      "what_happens_here": "Customers receive purchased Cincinnati Ohio River water through Boone-Florence; fluoride and filtration answers are inherited from the seller chain.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://tapwaterinfo.com/2021/boone.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Northern Kentucky Water District emergency supply",
+      "when_used": "Emergency only under the 2003 emergency supply agreement among Boone-Florence, Boone County, Florence and NKWD, renewed for 20 years from January 31, 2023. Normal supply is Boone-Florence / Cincinnati, not NKWD.",
+      "sources": [
+        "https://florence-ky.gov/wp-content/uploads/2023/10/10.10.23-Business-Meeting-Minutes.esign_.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "No local treatment plant: Boone District has no water production facilities in PSC filings and purchases its total requirements wholesale.",
+    "sources": [
+      "https://psc.ky.gov/pscscf/2020%20cases/2020-00369/20201215_PSC_ORDER.pdf",
+      "https://tapwaterinfo.com/2021/boone.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Boone County does not add fluoride locally. Fluoride in the glass is added by Greater Cincinnati Water Works and inherited through Boone-Florence.",
+    "sources": [
+      "https://tapwaterinfo.com/2021/boone.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source or reuse program: purchased water distribution only. Recycled water answer for the glass is inherited from the Boone-Florence and Cincinnati seller chain.",
+    "sources": [
+      "https://tapwaterinfo.com/2021/boone.pdf"
+    ]
+  },
+  "local_knowledge": "Boone County stopped buying Northern Kentucky water and switched to Cincinnati: Ohio River water from the Miller Plant, through Boone-Florence, to Burlington taps.",
+  "open_questions": [
+    "Replace 2021 report source with the latest Boone County water quality report and confirm sole-source status still holds.",
+    "Add named storage tanks and delivery points with sources and pins where published.",
+    "Confirm no local booster chlorination or other local treatment step."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "pwsid": "KY1140038",
+  "system_name": "Bowling Green Municipal Utilities",
+  "state": "KY",
+  "city_or_area": "Bowling Green, Kentucky, plus wholesale sale to Warren County Water District",
+  "population_served": 53601,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Barren River Reservoir",
+      "what_happens_here": "Flood control lake west of Allen and Barren counties. The Big Barren River flows out of this reservoir toward Bowling Green.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+        "https://www.warrenwater.com/wqr"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Big Barren River and Drakes Creek",
+      "what_happens_here": "BGMU raw water source is the Big Barren River. Drakes Creek, fed by Trammel Creek from Simpson County, joins the Big Barren about three miles above BGMU raw water intake.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.warrenwater.com/wqr",
+        "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "BGMU raw water intake and pump stations",
+      "what_happens_here": "Raw river water is pumped to the treatment plant through raw water pump stations. No pin: intake location not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.ssr-inc.com/insight/work-concludes-on-bgmu-water-treatment-plant/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "BGMU Drinking Water Treatment Plant",
+      "what_happens_here": "Conventional treatment plant expanded to 45 million gallons per day, complete in 2023, serving Bowling Green and Warren County. Disinfection converted to onsite generation of mixed oxidants, with bulk sodium hypochlorite as emergency backup.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+        "https://www.ssr-inc.com/insight/work-concludes-on-bgmu-water-treatment-plant/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Bowling Green taps and Warren County wholesale delivery",
+      "what_happens_here": "City customers drink BGMU water directly. Warren County Water District buys the same finished water wholesale for county taps.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.warrenwater.com/wqr"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface water treatment",
+      "Filtration",
+      "Mixed oxidant disinfection generated onsite",
+      "Fluoride addition",
+      "Continuous chlorination of finished water"
+    ],
+    "filtered": "yes",
+    "notes": "BGMU report and expansion account describe a conventional plant, continuous chlorination, and conversion from gaseous chlorine to onsite mixed oxidant generation. Checker to itemize coagulation, sedimentation and filter media from BGMU plant page.",
+    "sources": [
+      "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+      "https://www.ssr-inc.com/insight/work-concludes-on-bgmu-water-treatment-plant/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "BGMU report lists fluoride at 0.75 ppm as additive that promotes strong teeth. Warren County report credits BGMU fluoride at 0.69 ppm in its purchased water table.",
+    "sources": [
+      "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+      "https://www.warrenwater.com/wqr"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Big Barren River, Barren River Reservoir and Drakes Creek and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Bowling Green and Warren County share one glass: Barren River Reservoir water down the Big Barren, past Drakes Creek, through the BGMU plant.",
+  "open_questions": [
+    "Itemize full conventional treatment sequence from a BGMU plant source.",
+    "Pin Barren River Reservoir, Big Barren River and treatment plant from GNIS or published coordinates; leave intake unpinned unless BGMU publishes it.",
+    "Settle recycled_water_local classification for Big Barren River source."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

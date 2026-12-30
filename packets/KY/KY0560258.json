@@ -1,0 +1,129 @@
+{
+  "pwsid": "KY0560258",
+  "system_name": "Louisville Water Company",
+  "state": "KY",
+  "city_or_area": "Louisville Metro and parts of Bullitt, Hardin, Nelson, Oldham, Shelby and Spencer counties, Kentucky",
+  "population_served": 806997,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://LouisvilleWater.com/WaterQualityReport",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River",
+      "what_happens_here": "Source for both Louisville treatment plants. Crescent Hill pumps Ohio River water directly; B.E. Payne collects groundwater from the aquifer beside the river through riverbank filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://LouisvilleWater.com/WaterQualityReport",
+        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Crescent Hill raw water intake and B.E. Payne riverbank collector wells",
+      "what_happens_here": "Most water enters at Crescent Hill direct from the river. At B.E. Payne in eastern Jefferson County, water is naturally filtered through the riverbank and surrounding aquifer before collection. No pin: intake and well locations not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Crescent Hill Water Treatment Plant and B.E. Payne Water Treatment Plant",
+      "what_happens_here": "Coagulation and sedimentation, disinfection, and filtration through anthracite coal and sand. Chlorine is the primary disinfectant and chloramine the secondary disinfectant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Louisville distribution storage",
+      "what_happens_here": "Treated water moves into distribution storage and mains serving Louisville Metro and surrounding counties, including wholesale and contract partners.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://LouisvilleWater.com/WaterQualityReport"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Louisville area taps",
+      "what_happens_here": "Homes and businesses receive Ohio River water treated at Crescent Hill or riverbank filtered water treated at B.E. Payne.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://LouisvilleWater.com/WaterQualityReport"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Sedimentation",
+      "Riverbank filtration at B.E. Payne",
+      "Anthracite coal and sand filtration",
+      "Chlorine primary disinfection",
+      "Chloramine secondary disinfection",
+      "Fluoride adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "Two plant system: direct Ohio River treatment at Crescent Hill and riverbank filtration plus plant treatment at B.E. Payne.",
+    "sources": [
+      "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Louisville Water says Kentucky utilities serving over 3,000 must adjust fluoride to 0.6 to 1.2 ppm and Louisville Pure Tap averages about 0.6 to 0.7 ppm. Report tables list about 0.62 ppm at Crescent Hill and 0.69 ppm at B.E. Payne.",
+    "sources": [
+      "https://louisvillewater.com/news/h2know-the-truth-about-fluoride-in-louisvilles-drinking-water/",
+      "https://LouisvilleWater.com/WaterQualityReport"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Ohio River and its riverbank aquifer and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://LouisvilleWater.com/WaterQualityReport",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Louisville drinks the Ohio River two ways: straight in at Crescent Hill, or slow through the riverbank sand and gravel at B.E. Payne.",
+  "open_questions": [
+    "Pin Ohio River, Crescent Hill and B.E. Payne from GNIS or published coordinates; leave intake and collector wells unpinned unless Louisville Water publishes them.",
+    "Confirm emergency interconnections and the current wholesale customer list; sells_water_to is derived from buyer packets.",
+    "Settle recycled_water_local classification for Ohio River source."
+  ],
+  "review": {
+    "built_by": "Muse builder KY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
