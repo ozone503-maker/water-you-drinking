@@ -4,7 +4,7 @@
   "state": "TX",
   "city_or_area": "Corpus Christi, Texas",
   "population_served": 317247,
-  "population_note": "317,247 is EPA's count, kept as is. Corpus Christi Water serves more than 105,000 customers. Source: https://tapwaterwise.com/city-water/corpus-christi-tx/",
+  "population_note": "317,247 is EPA's count, kept as is. 2025 CCR: more than 105,000 customers and about 1,700 miles of active mains. Source: https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.corpuschristitx.gov",
   "special": "",
@@ -27,24 +27,28 @@
       "kind": "reservoir",
       "name": "Choke Canyon Reservoir",
       "what_happens_here": "Frio and San Miguel rivers feed Choke Canyon, western supply storage.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "lat": 28.49,
+      "lon": -98.2486,
+      "coords_from": "TCEQ reservoir monitoring site near dam, NAD83.",
       "sources": [
-        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
-      ]
+        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+        "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-13019/"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 3,
       "kind": "reservoir",
       "name": "Lake Corpus Christi",
       "what_happens_here": "Atascosa and Nueces rivers supply Lake Corpus Christi; both western reservoirs drain into the Nueces River.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "lat": 28.0442,
+      "lon": -97.8717,
+      "coords_from": "TCEQ site at dam, NAD83.",
       "sources": [
-        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
-      ]
+        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+        "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-12967/"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 4,
@@ -74,19 +78,21 @@
       "step": 6,
       "kind": "reservoir",
       "name": "Lake Texana",
-      "what_happens_here": "Eastern storage; from Texana water travels the Mary Rhodes Phase I pipeline 101 miles west to O. N. Stevens, now about 70 percent of supply.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "what_happens_here": "Eastern storage; from Texana water travels the Mary Rhodes Phase I pipeline 101 miles west to O. N. Stevens, now about 70 percent of supply. Order clarified: Mary Rhodes Phase II carries Colorado River water into Lake Texana, Phase I carries Texana water 101 miles west to O. N. Stevens. Eastern supply is about 70 percent. Lake Texana is raw water under contract with Lavaca Navidad River Authority, not a PWS seller.",
+      "lat": 28.8906,
+      "lon": -96.5725,
+      "coords_from": "TCEQ site near dam, NAD83.",
       "sources": [
-        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
-      ]
+        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
+        "https://www.waterqualitydata.us/provider/STORET/TCEQMAIN/TCEQMAIN-13982/"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 7,
       "kind": "pipeline",
       "name": "Mary Rhodes Phase I and Phase II pipelines",
-      "what_happens_here": "101-mile eastern pipeline blending Colorado and Texana water with western Nueces supply at the treatment plant.",
+      "what_happens_here": "101-mile eastern pipeline blending Colorado and Texana water with western Nueces supply at the treatment plant. Order clarified: Mary Rhodes Phase II carries Colorado River water into Lake Texana, Phase I carries Texana water 101 miles west to O. N. Stevens. Eastern supply is about 70 percent. Lake Texana is raw water under contract with Lavaca Navidad River Authority, not a PWS seller.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
@@ -98,13 +104,12 @@
       "step": 8,
       "kind": "treatment_plant",
       "name": "O. N. Stevens Water Treatment Plant",
-      "what_happens_here": "Blends eastern and western water and treats by chemical treatment, settling, filtration, chlorine dioxide and chloramine disinfection for distribution.",
+      "what_happens_here": "Blends eastern and western water and treats by chemical treatment, settling, filtration, chlorine dioxide and chloramine disinfection for distribution. Nueces Groundwater Program: Eastern and Western Well Fields are actively producing per the 2025 CCR, pipeline construction underway to deliver directly to O. N. Stevens, Evangeline advancing through permitting. Groundwater share is not published, and the CCR source section calling supply 100 percent surface water is in tension with its strategy section, disclosed here.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
-        "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
       ]
     },
     {
@@ -138,14 +143,14 @@
       "when_used": "Emergency drought supply under contract, containerized reverse osmosis planned to start at 3.91 million gallons a day and reach 21.3 million; not in the 2025 drinking blend.",
       "sources": [
         "https://southtexasbusinessnews.com/corpus-christis-water-plan-after-the-desal-vote/",
-        "https://www.corpuschristitx.gov/news/corpus-christi-water/?page=12"
+        "https://www.corpuschristitx.gov/news/posts/city-council-approves-brackish-water-desalination-project/"
       ]
     },
     {
       "name": "Groundwater well fields",
       "when_used": "Drought supply already producing per 2025 report summary, alongside more Mary Rhodes capacity.",
       "sources": [
-        "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+        "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
       ]
     },
     {
@@ -165,43 +170,39 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "O. N. Stevens filters blended river and pipeline water; chloramines averaged 3.33 ppm in 2025.",
+    "notes": "Filtered yes: chemical treatment, settling, filtration and disinfection at O. N. Stevens, chlorine dioxide and chloramines per 2025 CCR.",
     "sources": [
-      "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf",
-      "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+      "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "CDC 2025 status lists TX1780003 as fluoridated with fluorosilicic acid; city stopped in 2012 when a pump failed and later restarted. 2025 fluoride highest level 0.48 ppm in report summary.",
+    "notes": "2025 CCR fluoride 0.48 ppm, source language includes water additive which promotes strong teeth, proving addition by this system. Chemical name dropped, secondary only.",
     "sources": [
-      "https://www.detoxwater.com/water-quality/is-there-fluoride-in-corpus-christi-water/",
-      "https://fluoridealert.org/news/corpus-christi-the-fluoride-in-your-water-supply/",
-      "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+      "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Reclaimed water project is for industrial use, expected mid-2027 adding about 11 million gallons a day for cooling and industry, freeing drinking supply but not piped to taps.",
+    "notes": "None for potable reuse. 2025 CCR reclaimed water project is in design, completion targeted mid 2027, for industrial customers, reducing potable demand. Planned desalination is not reuse.",
     "sources": [
-      "https://scibeat.com/articles/8-reservoir-level-left-corpus-christi-facing-water-emergency",
-      "https://tapwaterwise.com/city-water/corpus-christi-tx/"
+      "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
     ]
   },
   "local_knowledge": "The tap story flipped: historically Nueces River water, now mostly Colorado River water piped 101 miles because Choke Canyon and Lake Corpus Christi are drought-low. Builder note: 100 percent surface water in the 2025 report, now about 70 percent eastern supply from Lake Texana and the lower Colorado via Mary Rhodes pipelines as western Nueces reservoirs sit in prolonged drought. Brackish desalination at O. N. Stevens and industrial reclaimed water are emergency projects, Inner Harbor seawater desal was rejected in 2026 votes.",
   "open_questions": [
-    "Contract sellers for Lake Texana and lower Colorado water and their PWSIDs, if buys_water_from should list them.",
-    "Brackish desal and well field in-service dates and shares in 2026.",
-    "Coordinates for reservoirs, Mary Rhodes route and O. N. Stevens."
+    "Groundwater share in 2026 and Evangeline share not published, CCR internal tension disclosed in chain.",
+    "Brackish desalination in service date beyond phased contract milestones not proved in drinking blend.",
+    "O. N. Stevens pin null, no official published coordinates verified."
   ],
   "review": {
     "built_by": "Muse builder TX",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TX 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 8 unique packet links. Added Nueces Groundwater Program disclosure and CCR tension, Mary Rhodes order clarified, 3 reservoir pins, fluoride yes 2025 0.48 ppm, reuse none, filtered yes. No PWS seller, Texana is raw contract.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

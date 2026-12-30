@@ -4,7 +4,7 @@
   "state": "TX",
   "city_or_area": "Austin, Texas",
   "population_served": 1115323,
-  "population_note": "1,115,323 is EPA's count, kept as is. Austin Water serves more than 1 million people across more than 548 square miles. Source: https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf",
+  "population_note": "1,115,323 is EPA's count, kept as is. Austin Water serves more than 1 million people across 544 square miles. Source: https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.austintexas.gov/water",
   "special": "",
@@ -19,7 +19,7 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+        "https://www.austintexas.gov/water/programs/water-quality-reports"
       ]
     },
     {
@@ -31,32 +31,34 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://tappedoutwater.com/tap-water/austin-tx/"
+        "https://www.austintexas.gov/water/facilities"
       ]
     },
     {
       "step": 3,
       "kind": "reservoir",
       "name": "Lake Travis",
-      "what_happens_here": "Upstream Highland Lakes reservoir storing Colorado River water; Handcox plant draws from Lake Travis.",
+      "what_happens_here": "Handcox plant draws from Lake Travis (50 MGD capacity). Parallel intake, not a serial step for every gallon.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://tappedoutwater.com/tap-water/austin-tx/"
+        "https://www.austintexas.gov/water/facilities"
       ]
     },
     {
       "step": 4,
       "kind": "lake",
       "name": "Lake Austin",
-      "what_happens_here": "River-like reservoir through west Austin; Davis and Ullrich plants draw from Lake Austin.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "what_happens_here": "Davis (118 MGD) and Ullrich (167 MGD, near Tom Miller Dam) draw from Lake Austin. Total plant capacity 335 MGD.",
+      "lat": 30.34086,
+      "lon": -97.81516,
+      "coords_from": "GNIS 1372360 lake point, not an intake pin.",
       "sources": [
-        "https://tappedoutwater.com/tap-water/austin-tx/"
-      ]
+        "https://www.austintexas.gov/water/facilities",
+        "https://www.fishmylake.com/lake/TX/gnis-1372360"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 5,
@@ -67,20 +69,20 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf",
-        "https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf"
+        "https://www.austintexas.gov/water/programs/water-quality-reports",
+        "https://www.austintexas.gov/water/purple-choice"
       ]
     },
     {
       "step": 6,
       "kind": "storage",
       "name": "Distribution storage and mains",
-      "what_happens_here": "Treated water is stored and pumped across Austin's pressure zones and wholesale customers.",
+      "what_happens_here": "44 pump stations and 38 water reservoirs move treated water through the system.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+        "https://www.austintexas.gov/water/facilities"
       ]
     },
     {
@@ -92,62 +94,68 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://tappedoutwater.com/tap-water/austin-tx/"
+        "https://www.austintexas.gov/water/facilities"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Highland Lakes storage, especially Lake Travis",
-      "when_used": "Carryover storage through drought; lake levels decide how tight supply gets.",
+      "name": "LCRA firm water backup contract and stored water",
+      "when_used": "Austin receives 100 percent surface water through water rights plus a firm water back-up contract with LCRA, authorized supply 325,000 acre-feet per year under the 1999 contract. Aquifer storage and recovery is planned, in site evaluation, not operating.",
       "sources": [
-        "https://tappedoutwater.com/tap-water/austin-tx/"
+        "https://services.austintexas.gov/edims/document.cfm?id=316993",
+        "https://www.austintexas.gov/water/water-forward-drought-supplies"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
       "Lime softening to remove calcium and magnesium",
       "Filtration",
       "Chloramine disinfection",
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Austin treats and filters surface water at all three plants; lime softening lowers hardness.",
+    "notes": "Austin treats and filters Colorado River surface water at Davis, Ullrich and Handcox, lime softening for corrosion control and hardness.",
     "sources": [
-      "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf",
-      "https://services.austintexas.gov/edims/document.cfm?id=462419"
+      "https://www.austintexas.gov/water/programs/water-quality-reports",
+      "https://services.austintexas.gov/edims/document.cfm?id=462419",
+      "https://www.austintexas.gov/water/about-home"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoridation began February 2, 1973 after a referendum and council voted to continue in 2011; 2025 treated water ranged 0.59 to 0.71 ppm, average 0.66.",
+    "notes": "Austin Water began adding fluoride Feb. 2, 1973 after a referendum, council voted Dec. 15, 2011 to continue. Latest report checked is the 2025 report, sampled in 2025 unless noted, PWS ID 2270001. Numeric range removed until table values are verified from the official report.",
     "sources": [
-      "https://tappedoutwater.com/tap-water/austin-tx/",
-      "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+      "https://www.austintexas.gov/water/programs/water-quality-reports"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "Reclaimed water is treated wastewater for non-potable irrigation, cooling and toilet flushing through more than 72 miles of purple pipe, or returned to the Colorado for environmental flows; it is not drinking supply.",
+    "potable_reuse": "planned",
+    "notes": "Current reclaimed water is non-potable purple pipe for irrigation, toilet flushing and cooling, not drinking. Indirect potable reuse is a planned severe drought strategy online by 2040, conveying highly treated reclaimed water to Lady Bird Lake for later diversion and drinking treatment.",
     "sources": [
-      "https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf"
+      "https://www.austintexas.gov/water/purple-choice",
+      "https://www.austintexas.gov/water/reclaimed-water-system",
+      "https://www.austintexas.gov/water/water-forward-drought-supplies"
     ]
   },
   "local_knowledge": "Lake Travis is the drought bank account: when Highland Lakes levels fall, Austin's whole supply conversation changes, even though the taps draw from Lake Austin too. Builder note: All drinking water is Lower Colorado River water through Lake Travis and Lake Austin, lime-softened at three plants. Reclaimed water is a separate non-potable purple-pipe system.",
   "open_questions": [
-    "Which plant serves which part of Austin today, and current plant shares.",
-    "Aquifer storage and recovery status under Water Forward.",
-    "Coordinates for plants and lake intakes."
+    "Actual plant shares and plant service area split not published in sources opened, capacities are proved.",
+    "Whether LCRA firm backup belongs in buys_water_from or only backup_sources, Claude decision, no LCRA PWSID proved.",
+    "Lake Travis pin still null, grouped plant step null."
   ],
   "review": {
     "built_by": "Muse builder TX",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TX 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 5 unique packet links. Parallel lake intakes, capacities Davis 118, Ullrich 167, Handcox 50 MGD, Lake Austin GNIS pin, fluoride yes, filtered yes, reuse none to planned (indirect potable reuse by 2040, current reclaimed non-potable).",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

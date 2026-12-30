@@ -4,19 +4,22 @@
   "state": "TX",
   "city_or_area": "Fort Worth, Texas",
   "population_served": 955900,
-  "population_note": "955,900 is EPA's count. Fort Worth Water says 1.4 million people rely on it every day counting wholesale customers. Source: https://fortworthwatersofteners.com/",
+  "population_note": "955,900 is EPA's count. Fort Worth 2025 report: 1.4 million people rely on Fort Worth Water every day counting wholesale. Source: https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.fortworthtexas.gov/departments/water",
   "special": "",
   "buys_water_from": [
     {
-      "pwsid": "",
+      "pwsid": "TX2200367",
       "name": "Tarrant Regional Water District",
-      "share_type": "all",
+      "share_type": "blend",
       "share_percent": null,
-      "notes": "Raw untreated surface water purchase; Fort Worth treats it locally. TRWD is a raw-water wholesaler and no drinking-water PWSID for it was verified in this build. Lake Worth is city-owned and Benbrook is Army Corps, so not every gallon is TRWD water despite the all share for purchased raw supply.",
+      "notes": "Raw water wholesaler, does not treat water. Fort Worth buys the majority of its raw water from TRWD, about 79 billion gallons in Fiscal Year 2025, balance from Lake Worth and Benbrook permitted capacity and small reuse projects, so share type is blend not all. About 60 percent in the 2025 report is Fort Worth share of TRWD total demand, not TRWD share of Fort Worth supply. PWSID TX2200367 is SDWIS derived, wholesaler of water, population 0, Claude to confirm at final. Missing seller packet TX2200367 blocks final.",
       "sources": [
-        "https://www.ci.crowley.tx.us/media/23576"
+        "https://www.fortworthtexas.gov/departments/water/drinking-water/water-supply",
+        "https://www.trwd.com/water-supply/",
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
+        "https://mytapwater.org/pws/tx2200367/tarrant-regional-water-district/tarrant-tx/"
       ]
     }
   ],
@@ -42,7 +45,7 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://www.ci.crowley.tx.us/media/23576"
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
       ]
     },
     {
@@ -54,8 +57,7 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
-        "https://www.ci.crowley.tx.us/media/23576"
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
       ]
     },
     {
@@ -67,7 +69,7 @@
       "lon": null,
       "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
       "sources": [
-        "https://www.ci.crowley.tx.us/media/23576"
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
       ]
     },
     {
@@ -122,15 +124,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Trinity River Authority Tarrant County Water Supply Project",
-      "when_used": "Emergency or supplemental treated water; Fort Worth took some from October 31 to November 17, 2025 per its report summary.",
-      "sources": [
-        "https://ziptapreport.com/utility/fort-worth/"
-      ]
-    },
-    {
-      "name": "Southeast reservoirs via Integrated Pipeline",
-      "when_used": "Drought supply when western lakes fall; Cedar Creek and Richland-Chambers backstop the West Fork chain.",
+      "name": "Trinity River Authority supplemental treated water",
+      "when_used": "One time repayment Oct. 31 to Nov. 17, 2025 for water TRA used from Fort Worth during 2025, not standing emergency backup.",
       "sources": [
         "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
       ]
@@ -153,33 +148,34 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "A small amount of fluoride is added for dental health; 2025 report fluoride up to 0.90 with range 0.14 to 0.90.",
+    "notes": "Fort Worth adds fluoride. 2025 report table: fluoride 0.7 ppm, range 0.2 to 0.7 ppm, common sources include water additive which promotes strong teeth. Packet values up to 0.90 were Crowley 2024 numbers, corrected.",
     "sources": [
-      "http://fortworthtexas.gov/files/assets/public/v/1/water/documents/wqr-english-2013data.pdf",
       "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Fort Worth has reclaimed water operations, but no potable reuse into drinking supply was verified in sources read; supply is described as 100 percent surface water from lakes.",
+    "potable_reuse": "indirect",
+    "notes": "Indirect through TRWD supply: Trinity River water dominated by treated wastewater effluent is diverted through George W. Shannon Wetlands into Richland-Chambers Reservoir, then treated to drinking standards. City reclaimed water itself is non-drinkable irrigation, commercial and industrial use.",
     "sources": [
-      "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+      "https://www.trwd.com/water-supply/",
+      "https://twri.tamu.edu/blog/how-to-build-over-4000-acres-of-wetlands-from-scratch/",
+      "https://www.fortworthtexas.gov/departments/water/wastewater/reuse"
     ]
   },
   "local_knowledge": "The Holly plants treat Lake Worth water in the middle of the city, Rolling Hills takes southeast reservoir water, and Eagle Mountain and Westside serve the growing north and west. Builder note: 100 percent surface water bought raw, mostly from Tarrant Regional Water District lakes, treated at five city plants. Fort Worth owns Lake Worth; TRWD owns and operates Bridgeport, Eagle Mountain, Cedar Creek and Richland-Chambers.",
   "open_questions": [
-    "TRWD raw-water PWSID if one exists, and exact purchased share versus city-owned Lake Worth.",
-    "Reclaimed water: any indirect potable component via Trinity return flows?",
-    "Coordinates for reservoirs and five plants."
+    "TRWD PWSID TX2200367 is SDWIS derived only, Claude confirm before final, missing seller packet blocks final.",
+    "Exact TRWD share percent not published, majority proved, percent stays null.",
+    "Grouped reservoir and plant steps stay null pin."
   ],
   "review": {
     "built_by": "Muse builder TX",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TX 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 8 unique packet links. TRWD raw seller blend not all, PWSID TX2200367 SDWIS derived pending Claude confirmation, fluoride yes corrected to 2025 0.7 ppm range 0.2 to 0.7, reuse unknown to indirect via Shannon Wetlands into Richland-Chambers, filtered yes.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
