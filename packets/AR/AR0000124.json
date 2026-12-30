@@ -1,0 +1,117 @@
+{
+  "pwsid": "AR0000124",
+  "system_name": "Jonesboro Water System",
+  "state": "AR",
+  "city_or_area": "Jonesboro, Arkansas",
+  "population_served": 81888,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.jonesborocwl.org",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Alluvial and Memphis aquifers",
+      "what_happens_here": "Groundwater pumped from the Alluvial and Memphis aquifers under northeast Arkansas.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://ark.org/health/eng/ccr/124.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "City Water and Light wells",
+      "what_happens_here": "37 wells in the 2023 report: 13 pumping from the Alluvial aquifer and 24 from the Memphis aquifer; no pin for individual wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://ark.org/health/eng/ccr/124.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "City Water and Light water treatment",
+      "what_happens_here": "Aeration, chlorination, phosphate and sodium hydroxide corrosion control, and fluoridation; no filtration step is listed for this groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.jonesborounlimited.com/utilities"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Jonesboro storage and distribution",
+      "what_happens_here": "Treated well water is stored and distributed through the Jonesboro system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.jonesborounlimited.com/utilities"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Jonesboro taps",
+      "what_happens_here": "Homes and businesses receive treated groundwater from the Alluvial and Memphis aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://ark.org/health/eng/ccr/124.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Chlorination",
+      "Phosphate and sodium hydroxide corrosion control",
+      "Fluoridation"
+    ],
+    "filtered": "no",
+    "notes": "Groundwater treatment listed by the utility is aeration, chlorination, corrosion control and fluoridation, with no filtration step named.",
+    "sources": [
+      "https://www.jonesborounlimited.com/utilities"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoridation is listed in the utility treatment method, finished water is about 0.81 mg/L fluoride, and Arkansas rules require producing systems serving 5,000 or more to maintain optimum fluoride.",
+    "sources": [
+      "https://www.jonesborounlimited.com/utilities",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://ark.org/health/eng/ccr/124.pdf"
+    ]
+  },
+  "local_knowledge": "Well water from the Alluvial and Memphis aquifers, aerated, chlorinated and fluoridated by City Water and Light.",
+  "open_questions": [
+    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+  ],
+  "review": {
+    "built_by": "Muse builder AR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
