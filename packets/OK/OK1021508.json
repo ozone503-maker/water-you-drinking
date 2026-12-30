@@ -1,0 +1,134 @@
+{
+  "pwsid": "OK1021508",
+  "system_name": "Broken Arrow Municipal Authority",
+  "state": "OK",
+  "city_or_area": "Broken Arrow, Tulsa and Wagoner counties",
+  "population_served": 116330,
+  "population_note": "EPA and master-list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OK1020418",
+      "name": "Tulsa",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Broken Arrow treats its own Verdigris River water and also purchases finished water from Tulsa through a consecutive connection, so Tulsa water blends with the city's own supply. No published share percent was found in the sources used.",
+      "sources": [
+        "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000",
+        "https://sevade.com/water/broken-arrow"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Verdigris River",
+      "what_happens_here": "The city's main water source. Water enters the plant through intake screens on the river.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
+        "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Verdigris River Water Treatment Plant",
+      "what_happens_here": "Completed in 2014 after decades of reliance on purchased water. It can produce about 30 million gallons a day using membrane filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
+        "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Clearwell and city storage tanks",
+      "what_happens_here": "Treated water is stored in a 6-million-gallon clearwell before pumping to distribution, with six storage tanks providing 13.5 million gallons of capacity.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
+        "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Broken Arrow taps",
+      "what_happens_here": "Own treated river water, blended with purchased Tulsa finished water, reaches Broken Arrow customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
+        "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Purchased Tulsa finished water",
+      "when_used": "Supplemental finished water bought from Tulsa alongside the city's own Verdigris River plant output, listed as a blend seller in buys_water_from.",
+      "sources": [
+        "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Intake screening",
+      "Coagulation and sedimentation",
+      "Membrane filtration, 0.1 micron modules",
+      "Sodium hypochlorite and chlorine primary disinfection",
+      "Chloramine secondary disinfection",
+      "Fluoride treatment for dental protection"
+    ],
+    "filtered": "yes",
+    "notes": "The city describes membrane filtration at the Verdigris plant, chlorine primary disinfection, chloramine secondary disinfection and fluoride treatment.",
+    "sources": [
+      "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
+      "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city plant page lists fluoride treatment for dental protection as part of its own treatment process, separate from fluoride already in purchased Tulsa water.",
+    "sources": [
+      "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The city sources used name Verdigris River water and purchased Tulsa water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to the Verdigris should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
+      "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+    ]
+  },
+  "local_knowledge": "Broken Arrow spent over 25 years on purchased water, then built its own membrane plant on the Verdigris River in 2014, while keeping Tulsa as a second, blended supply.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Find a utility-published share or typical volume for purchased Tulsa water versus Verdigris plant output to set share_percent, or confirm it stays null."
+  ],
+  "review": {
+    "built_by": "Muse builder OK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

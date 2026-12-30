@@ -1,0 +1,109 @@
+{
+  "pwsid": "OK1021220",
+  "system_name": "Stillwater Utilities Authority",
+  "state": "OK",
+  "city_or_area": "Stillwater, Payne County, plus rural districts",
+  "population_served": 53000,
+  "population_note": "EPA and master-list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://stillwaterok.gov/472/Water-Quality",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Kaw Lake, Kaw Reservoir",
+      "what_happens_here": "Raw water supply on the Arkansas River about ten miles east of Ponca City in Kay County, named as Kaw Reservoir in the 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://stillwaterok.gov/472/Water-Quality",
+        "https://stillwaterok.gov/DocumentCenter/View/5422/Consumer-Confidence-Report-2026---Stillwater-Utilities-Authority---OK1021220-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Kaw Lake raw-water pipeline",
+      "what_happens_here": "Raw water is transported from Kaw Lake to the city's treatment facility at 1022 West Yost Road in Stillwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://stillwaterok.gov/472/Water-Quality"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Stillwater Water Treatment Plant",
+      "what_happens_here": "Raw water is treated through mixing, flocculation, clarification and filtration, and fluoride is added to the finished water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://stillwaterok.gov/472/Water-Quality"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Stillwater taps",
+      "what_happens_here": "Finished water serves Stillwater citizens, rural water districts and mobile home communities in Payne and Noble counties.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://stillwaterok.gov/472/Water-Quality"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Mixing, flocculation and clarification",
+      "Filtration",
+      "Fluoride addition to finished water"
+    ],
+    "filtered": "yes",
+    "notes": "The city water-quality page lists mixing, flocculation, clarification and filtration, and says fluoride is added to the finished water to improve oral health. Disinfection chemical was not named in the sources used.",
+    "sources": [
+      "https://stillwaterok.gov/472/Water-Quality"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city says fluoride is added to the finished water to improve oral health. The 2025 report shows fluoride 0.39 to 0.82 ppm.",
+    "sources": [
+      "https://stillwaterok.gov/472/Water-Quality",
+      "https://stillwaterok.gov/DocumentCenter/View/5422/Consumer-Confidence-Report-2026---Stillwater-Utilities-Authority---OK1021220-PDF"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The city sources used name Kaw Lake as the raw supply and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Kaw Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://stillwaterok.gov/472/Water-Quality",
+      "https://stillwaterok.gov/DocumentCenter/View/5422/Consumer-Confidence-Report-2026---Stillwater-Utilities-Authority---OK1021220-PDF"
+    ]
+  },
+  "local_knowledge": "Stillwater imports its river: Kaw Lake water travels from Kay County to the Yost Road plant, and the same plant wholesales to rural districts around Payne and Noble counties.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Find any backup or emergency source beyond Kaw Lake, or confirm there is none to list.",
+    "Name the disinfection step from a current utility source."
+  ],
+  "review": {
+    "built_by": "Muse builder OK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

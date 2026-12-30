@@ -1,0 +1,132 @@
+{
+  "pwsid": "OK1020806",
+  "system_name": "Midwest City",
+  "state": "OK",
+  "city_or_area": "Midwest City, Oklahoma County",
+  "population_served": 55935,
+  "population_note": "EPA and master-list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://midwestcityok.org/Archive/ViewFile/Item/142",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Lake Thunderbird",
+      "what_happens_here": "Most of Midwest City's supply comes from Lake Thunderbird, operated by the Central Oklahoma Master Conservancy District as a water supply for Midwest City, Del City and Norman.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://midwestcityok.org/Archive/ViewFile/Item/136",
+        "https://midwestcityok.org/Archive/ViewFile/Item/142"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Thunderbird raw-water pipeline",
+      "what_happens_here": "The district pumps raw lake water about 19 miles to the Midwest City Water Treatment Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://midwestcityok.org/Archive/ViewFile/Item/136"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Garber-Wellington aquifer wells",
+      "what_happens_here": "City wells, 18 in the 2024 report, act as supplemental supply for times of high demand. No well pins: locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://midwestcityok.org/Archive/ViewFile/Item/142",
+        "https://midwestcityok.org/Archive/ViewFile/Item/136"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Midwest City Water Treatment Plant",
+      "what_happens_here": "Built in 1966 and expanded to 13 million gallons a day. Raw water is held in regulating tanks, clarified in up-flow clarifiers, and passed through sand, gravel and granular activated carbon filters.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://midwestcityok.org/Archive/ViewFile/Item/136"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Midwest City taps",
+      "what_happens_here": "Treated Thunderbird water blended with supplemental well water reaches Midwest City customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://midwestcityok.org/Archive/ViewFile/Item/142"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Garber-Wellington wells",
+      "when_used": "Supplemental water supply for times of high water demand, alongside the main Lake Thunderbird supply.",
+      "sources": [
+        "https://midwestcityok.org/Archive/ViewFile/Item/136",
+        "https://midwestcityok.org/Archive/ViewFile/Item/142"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Regulating-tank storage of raw Thunderbird water",
+      "Flocculation and sedimentation in up-flow clarifiers",
+      "Sand, gravel and granular activated carbon filtration",
+      "Disinfection, with chlorine residual reported in the city report"
+    ],
+    "filtered": "yes",
+    "notes": "The city's report describes clarifiers and filters of sand, gravel and granular activated carbon. Treatment detail came from the city's earlier annual report, so checker should refresh it from a current utility page.",
+    "sources": [
+      "https://midwestcityok.org/Archive/ViewFile/Item/136",
+      "https://midwestcityok.org/Archive/ViewFile/Item/142"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown whether Midwest City itself adds fluoride. The 2024 report shows fluoride 0.10 to 0.59 ppm, but the sources used did not state local addition versus natural fluoride in lake and well water.",
+    "sources": [
+      "https://midwestcityok.org/Archive/ViewFile/Item/142"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The city sources used name Lake Thunderbird and Garber-Wellington wells and do not describe a potable reuse program. Norman's Thunderbird reuse pilot discharged no water and is not being immediately pursued, so no reuse enters this supply from that project at build time.",
+    "sources": [
+      "https://midwestcityok.org/Archive/ViewFile/Item/142",
+      "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
+    ]
+  },
+  "local_knowledge": "Midwest City shares Lake Thunderbird with Norman and Del City, but treats its own share at its own plant at the end of a 19-mile raw-water pipeline, with aquifer wells for high-demand days.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Settle fluoride_local from a current utility source: does the Midwest City plant add fluoride?",
+    "Refresh treatment steps and well count from a current utility page; plant detail here is from the city's 2018 report."
+  ],
+  "review": {
+    "built_by": "Muse builder OK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
