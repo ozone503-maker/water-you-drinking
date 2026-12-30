@@ -1,0 +1,106 @@
+{
+  "pwsid": "IL0195300",
+  "system_name": "Illinois American Water - Champaign",
+  "state": "IL",
+  "city_or_area": "Champaign and Urbana area, Illinois",
+  "population_served": 150000,
+  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.amwater.com:443/ccr/Champaign.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Mahomet Sands Aquifer",
+      "what_happens_here": "The Champaign district wells are primarily in the Mahomet Sands Aquifer, protected from surface contamination by geologic barriers. Illinois EPA determined the wells are not susceptible to IOC, VOC or SOC contamination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.amwater.com:443/ccr/Champaign.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "19 Champaign district wells",
+      "what_happens_here": "Currently 19 wells, 208 to 366 feet deep, deliver groundwater for treatment. No pins: well locations not published in the report used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.amwater.com:443/ccr/Champaign.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Mattis Ave and Bradley Ave lime softening plants",
+      "what_happens_here": "Two lime softening plants treat the well water: Mattis Ave in Champaign and Bradley Ave west of Champaign. Corrosion control uses pH and alkalinity adjustment designated by Illinois EPA.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.amwater.com:443/ccr/Champaign.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Champaign district taps",
+      "what_happens_here": "Treated groundwater is distributed to Champaign district customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.amwater.com:443/ccr/Champaign.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening at Mattis Ave and Bradley Ave plants",
+      "pH and alkalinity corrosion control",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "unknown",
+    "notes": "Filtered is unknown in this build: the 2025 report names lime softening plants, chlorine and corrosion control, but the passages found do not state a filtration step. Checker to confirm the plant process train.",
+    "sources": [
+      "https://www.amwater.com:443/ccr/Champaign.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Illinois American Water adds fluoride to the Champaign water supply as required by state law.",
+    "sources": [
+      "https://www.amwater.com:443/ccr/Champaign.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The report describes groundwater wells in the Mahomet Sands Aquifer as the source, with no recycled water source.",
+    "sources": [
+      "https://www.amwater.com:443/ccr/Champaign.pdf"
+    ]
+  },
+  "local_knowledge": "Mahomet Sands Aquifer well water, lime-softened at two plants on Mattis Ave and Bradley Ave, then out to Champaign district taps.",
+  "open_questions": [
+    "Confirm filtered yes or no and the full treatment train at Mattis Ave and Bradley Ave from the utility.",
+    "Backup wells or emergency interconnections were not described in the report used; checker to confirm.",
+    "Pin the two plants from published addresses or GNIS; wells stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse builder IL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

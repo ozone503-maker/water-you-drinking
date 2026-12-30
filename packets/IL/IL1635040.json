@@ -1,0 +1,110 @@
+{
+  "pwsid": "IL1635040",
+  "system_name": "Illinois American Water - East St. Louis",
+  "state": "IL",
+  "city_or_area": "East St. Louis and Metro East area, Illinois",
+  "population_served": 131368,
+  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Mississippi River",
+      "what_happens_here": "The East St. Louis Water Treatment Facility draws surface water from the Mississippi River, influenced by agricultural, municipal and industrial activity, with farm chemicals seasonally elevated.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "East St. Louis Mississippi River intake",
+      "what_happens_here": "River water is drawn for treatment at the East St. Louis facility. No pin: intake location not published in the reports used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "East St. Louis Water Treatment Facility",
+      "what_happens_here": "Illinois mandatory surface-water treatment: coagulation, sedimentation, filtration and disinfection. The plant was nationally recognized by the EPA Partnership for Safe Drinking Water Program, and chloramines maintain disinfection in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf",
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "East St. Louis district taps",
+      "what_happens_here": "Treated Mississippi River water is distributed to East St. Louis district customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection with chloramines in distribution",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Illinois mandatory treatment for surface water supplies includes coagulation, sedimentation, filtration and disinfection.",
+    "sources": [
+      "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf",
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Illinois American Water adds fluoride to the East St. Louis water supply as required by state and local law.",
+    "sources": [
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "De facto indirect reuse: the Mississippi River at East St. Louis is downstream of the Illinois River confluence, and treated wastewater from the Chicago area is a large component of Illinois River flow at low flow, with effects measured to the Mississippi confluence. No direct reuse program is described.",
+    "sources": [
+      "https://geoapps.geosociety.org/abstracts/paper/131270",
+      "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf"
+    ]
+  },
+  "local_knowledge": "Mississippi River water, fully treated at the East St. Louis plant, for the Metro East taps in this district.",
+  "open_questions": [
+    "Pin the treatment plant from a published address or GNIS; intake stays unpinned unless published.",
+    "Backup source or emergency interconnection was not described in the reports used; checker to confirm.",
+    "Confirm the full list of communities served by this district for city_or_area."
+  ],
+  "review": {
+    "built_by": "Muse builder IL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
