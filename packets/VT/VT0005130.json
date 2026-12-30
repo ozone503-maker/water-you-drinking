@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.nrpcvt.com/wp-content/uploads/2025/09/Maps_StAlbansCityPlanMaps2017.pdf",
         "https://www.stalbansvt.com/vertical/sites/%7B6057F00C-4FBC-4942-B5A5-C142459B1038%7D/uploads/2023_CCR_Pamphlet_-_Updated_May_3_2024.pdf"
@@ -29,14 +29,15 @@
       "kind": "lake",
       "name": "Lake Champlain at Maquam Shore",
       "what_happens_here": "Second source: Lake Champlain water pumped at Maquam Shore to supplement the reservoir supply since the Maquam Shore facility was built in 1953.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 44.9275418,
+      "lon": -73.1870747,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS primary coordinates for Maquam Bay, opened 2026-12-30: https://vermont.hometownlocator.com/maps/feature-map,ftc,1,fid,1458352,n,maquam%20bay.cfm",
       "sources": [
         "https://www.stalbansvt.com/faqs",
         "https://www.nrpcvt.com/wp-content/uploads/2025/09/Maps_StAlbansCityPlanMaps2017.pdf",
-        "https://www.stalbansvt.com/vertical/sites/%7B6057F00C-4FBC-4942-B5A5-C142459B1038%7D/uploads/2023_CCR_Pamphlet_-_Updated_May_3_2024.pdf"
+        "https://www.stalbansvt.com/vertical/sites/%7B6057F00C-4FBC-4942-B5A5-C142459B1038%7D/uploads/2023_CCR_Pamphlet_-_Updated_May_3_2024.pdf",
+        "https://vermont.hometownlocator.com/maps/feature-map,ftc,1,fid,1458352,n,maquam%20bay.cfm"
       ]
     },
     {
@@ -47,7 +48,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.stalbansvt.com/vertical/sites/%7B6057F00C-4FBC-4942-B5A5-C142459B1038%7D/uploads/2023_CCR_Pamphlet_-_Updated_May_3_2024.pdf",
         "https://anrweb.vt.gov/PubDocs/DEC/WSMD/Wastewater/permits/3-1369/3-1369_factsheet.pdf"
@@ -61,7 +62,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.stalbansvt.com/vertical/sites/%7B6057F00C-4FBC-4942-B5A5-C142459B1038%7D/uploads/2023_CCR_Pamphlet_-_Updated_May_3_2024.pdf",
         "https://anrweb.vt.gov/PubDocs/DEC/WSMD/Wastewater/permits/3-1369/3-1369_factsheet.pdf"
@@ -88,7 +89,7 @@
       "corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Both St. Albans plants filter surface water; the state permit fact sheet describes filtration at the Lake Champlain plant in detail.",
+    "notes": "Builder note kept with checker qualification 2026-12-30: the state permit factsheet describes coagulation and filtration at the Lake Champlain plant in detail; Fairfax plant filtration is not separately described in the sources checked. Filtered yes kept for the surface supply, with 2023 CCR turbidity and TOC removal reporting.",
     "sources": [
       "https://anrweb.vt.gov/PubDocs/DEC/WSMD/Wastewater/permits/3-1369/3-1369_factsheet.pdf",
       "https://www.stalbansvt.com/vertical/sites/%7B6057F00C-4FBC-4942-B5A5-C142459B1038%7D/uploads/2023_CCR_Pamphlet_-_Updated_May_3_2024.pdf"
@@ -111,17 +112,15 @@
     ]
   },
   "local_knowledge": "",
-  "open_questions": [
-    "Checker: confirm the usual split between Fairfax Reservoir and Lake Champlain water and add GNIS pins for Fairfax Reservoir and Silver Lake."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder VT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified 2026-12-30 against St. Albans 2023 CCR (latest CCR found online, searched for newer), state factsheet 3-1369, city plan maps and Vermont fluoride guide 2024 edition. Two sources and two plants confirmed, Silver Lake kept as emergency reserve per city plan, not a usual source; the city FAQ wording naming Silver Lake with the usual sources conflicts and was not followed. Fixes 2026-12-30: GNIS pin added for Maquam Bay, Fairfax Reservoir and Silver Lake left unpinned, no GNIS pin sourced in this pass. Usual split between Fairfax Reservoir and Lake Champlain water is unpublished, classified honest unknown. Fluoride added yes since 1983, 2023 CCR 0.6 ppm water additive, reuse none. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

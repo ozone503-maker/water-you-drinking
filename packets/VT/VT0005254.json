@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
       ]
@@ -28,14 +28,15 @@
       "kind": "reservoir",
       "name": "Thurman W. Dix Reservoir and Upper and Lower Orange Reservoirs",
       "what_happens_here": "Dix Reservoir holds 588 million gallons and about 93 percent of the raw untreated water; the upper and lower Orange reservoirs hold the rest.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 44.1858898,
+      "lon": -72.4225037,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS primary coordinates for Thurman W. Dix Reservoir, opened 2026-12-30: https://vermont.hometownlocator.com/maps/feature-map,ftc,2,fid,1460004,n,thurman%20w.%20dix%20reservoir.cfm",
       "sources": [
         "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf",
         "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/S.224/Witness%20documents/S.224~Nicolas%20Storellicastro~Dix%20Reservoir~1-27-2026.pdf",
-        "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
+        "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030",
+        "https://vermont.hometownlocator.com/maps/feature-map,ftc,2,fid,1460004,n,thurman%20w.%20dix%20reservoir.cfm"
       ]
     },
     {
@@ -46,7 +47,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030",
         "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf"
@@ -60,7 +61,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
         "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf",
         "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
@@ -98,18 +99,15 @@
     ]
   },
   "local_knowledge": "",
-  "open_questions": [
-    "Checker: confirm the plant's exact treatment train steps from the city, and add GNIS pins for Dix and Orange reservoirs.",
-    "2025 CCR lists a trihalomethane MCL violation in Q3 2025, later returned to compliance with flushing hydrants; checker may note it, it does not change the chain."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder VT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified 2026-12-30 against Barre City 2025 CCR (2025 data, Dix and Upper and Lower Orange reservoirs, fluoride 0.7 ppm water additive), Jan 27 2026 Dix Reservoir testimony and Vermont fluoride guide 2024 edition. The Barre Town 2024 CCR link is kept only because its appendix carries the Barre City wholesaler report text supporting the Orange impoundments, about 93 percent of raw water in Dix, the filtration facility and zinc corrosion inhibitor; it is a different system, VT0005566, on its face. Fixes 2026-12-30: GNIS pin added for Thurman W. Dix Reservoir. Exact treatment train steps beyond filtration, chlorine, fluoridation and corrosion control are not published in the sources checked, classified honest unknown. 2025 CCR trihalomethane MCL violation Q3 2025 with return to compliance by flushing noted, chain unchanged. Fluoride added yes, filtered yes, reuse none. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

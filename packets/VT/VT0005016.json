@@ -15,12 +15,13 @@
       "kind": "river",
       "name": "Bolles Brook, Woodford",
       "what_happens_here": "Primary surface source: a stream intake in Bolles Brook in the Town of Woodford, largely in undeveloped National Forest land.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "lat": 42.908968,
+      "lon": -73.118994,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS primary coordinates for Bolles Brook (GNIS stream point in the TopoQuest listing, not the intake), opened 2026-12-30: https://topoquest.com/place-detail.php?id=1461632",
       "sources": [
-        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040"
+        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060",
+        "https://topoquest.com/place-detail.php?id=1461632"
       ]
     },
     {
@@ -31,9 +32,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
-        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040",
+        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060",
         "https://www.benningtonvt.org/services/public_works/index.php"
       ]
     },
@@ -45,9 +46,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
-        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040"
+        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060"
       ]
     },
     {
@@ -58,9 +59,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: not a public named place with published coordinates in the sources checked, or location described only generally. Null pins do not block final.",
       "sources": [
-        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040"
+        "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060"
       ]
     }
   ],
@@ -68,41 +69,40 @@
   "treatment_local": {
     "steps": [
       "filtration (Bolles Brook)",
-      "chlorine disinfection"
+      "chlorine disinfection",
+      "Morgan Spring spring box collection and constant pressure booster (no filtration described)"
     ],
-    "filtered": "yes",
-    "notes": "The Bolles Brook share is filtered and chlorinated at the Woodford plant. The CCR does not describe filtration for Morgan Spring groundwater, so filtered yes reflects the surface share; checker to confirm spring treatment.",
+    "filtered": "partly",
+    "notes": "Builder note kept: the Bolles Brook share is filtered and chlorinated at the Woodford plant and the CCR does not describe filtration for Morgan Spring groundwater. Checker correction 2026-12-30: filtered changed yes to partly, because the 2026 water quality report (2025 data) describes full treatment for Bolles Brook but only a spring box and constant pressure booster for Morgan Spring, with no spring filtration or disinfection step described; system chlorine residual exists. Usual split between the two sources is not published in the report, classified honest unknown.",
     "sources": [
-      "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040"
+      "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Bennington is not on Vermont's fluoridating list and its report shows fluoride below 0.10 ppm from natural deposits.",
+    "notes": "Bennington is not on Vermont's fluoridating list and its 2026 report (2025 data) shows fluoride below 0.10 ppm from natural deposits. No fluoride added.",
     "sources": [
       "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
-      "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040"
+      "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No potable reuse source is listed; listed sources are Bolles Brook and Morgan Spring.",
     "sources": [
-      "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2025%20WQR%20ltr.pdf?t=202505300755040"
+      "https://benningtonvt.org/Document%20Center/Government/Documents%20and%20Reports/Water%20Quality/2026%20WQR%20ltr.pdf?t=202605110840060"
     ]
   },
   "local_knowledge": "",
-  "open_questions": [
-    "Checker: confirm Morgan Spring disinfection or treatment steps and the usual split between Bolles Brook and Morgan Spring; no share percent published in the CCR used."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder VT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker VT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified 2026-12-30 against Bennington 2026 water quality report (2025 data, WSID 5016), town public works page and Vermont fluoride guide 2024 edition. Fixes 2026-12-30: report link updated from the 2025 titled report (2024 data) to the 2026 report (2025 data), filtered corrected yes to partly for the unfiltered Morgan Spring leg, GNIS pin added for Bolles Brook, spring box left unpinned. Morgan Spring disinfection and source split remain unpublished, classified honest unknown. Fluoride added no, naturally occurring below 0.10 ppm, reuse none. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
