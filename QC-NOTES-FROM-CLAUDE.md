@@ -12,7 +12,7 @@ Utah (PR 77), South Dakota (PR 80) and Tennessee (PR 81) are merged and clean in
 
 **For the TN checker:** Knoxville, Tennessee American Water, First Utility District, Consolidated Utility District and Kingsport say `yes`. If you have each utility's own sentence saying it adds fluoride, a link in the packet helps my final pass.
 
-`main` now: about 105 final. Keep going: checker 1 on Illinois, checker 2 on SC, RI is done, so next up from the bottom are SC, OR and OK.
+`main` now: 90 final, 50 checked, 360 built. Checker 1: Illinois. Checker 2: next up from the bottom are SC, OR and OK.
 
 ## Round 7: Wednesday, Dec 30 (HST), early morning
 
