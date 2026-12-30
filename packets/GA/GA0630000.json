@@ -1,0 +1,159 @@
+{
+  "pwsid": "GA0630000",
+  "system_name": "Clayton County Water Authority",
+  "state": "GA",
+  "city_or_area": "Clayton County",
+  "population_served": 298374,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.ccwa.us/195/What-We-Do",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "GA1210001",
+      "name": "City of Atlanta",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Atlanta lists Clayton County Water Authority as a wholesale customer supplied a limited portion of its total water needed. No share percent is claimed here; most Clayton water is its own reservoir supply. DeKalb interconnection is treated as emergency backup, not a normal seller, to avoid reciprocal loops.",
+      "sources": [
+        "https://pur.doas.ga.gov/gpr/downloadAttachment?attachmentId=56458325&sourceSystemType=gpr20",
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Little Cotton Indian Creek, Shoal Creek, Pates Creek and Flint River watersheds",
+      "what_happens_here": "Rainfall in Clayton and surrounding counties drains into five raw water reservoirs; the Flint River is a supplemental source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "J.W. Smith, Shamrock, Edgar Blalock Jr., William J. Hooper and Shoal Creek reservoirs",
+      "what_happens_here": "Five reservoirs collect surface water for drinking water production, up to 42 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reclaimed_water",
+      "name": "E.L. Huie Jr. and Panhandle constructed wetlands",
+      "what_happens_here": "Treated effluent is filtered through constructed wetlands and delivered to Shamrock, Blalock and Shoal Creek reservoirs for eventual reuse as drinking water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.mswmag.com/editorial/2021/04/water-utility-emphasizes-innovation"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "W.J. Hooper, Terry R. Hicks and J.W. Smith water production facilities",
+      "what_happens_here": "Three production facilities treat reservoir water for Clayton County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Ground and elevated storage tanks",
+      "what_happens_here": "Finished water storage feeds the county distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Clayton County taps",
+      "what_happens_here": "Clayton County residents and businesses receive mostly local reservoir water, blended with a limited Atlanta wholesale portion.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Flint River withdrawal",
+      "when_used": "Supplemental raw water when reservoir levels or demand require it; the authority can withdraw from the Flint River through the heart of the county.",
+      "sources": [
+        "https://www.ccwa.us/195/What-We-Do"
+      ]
+    },
+    {
+      "name": "DeKalb and Atlanta interconnections",
+      "when_used": "Emergency or limited wholesale supply. Georgia GEFA plan documents normally closed metro interconnections; Atlanta wholesale is listed as a blend seller above, DeKalb kept as backup to avoid loops.",
+      "sources": [
+        "https://gefa.georgia.gov/document/document/gefa-water-system-interconnection-supply-plan-2018-update/download"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation",
+      "Filtration",
+      "Ultraviolet disinfection after filtration",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Clayton plants filter surface water and use ultraviolet treatment after filtration to inactivate Cryptosporidium.",
+    "sources": [
+      "http://files.ctctcdn.com/f52e91a6301/057ab909-5364-42b8-ab48-bbdea82fdea4.pdf",
+      "https://www.ccwa.us/195/What-We-Do"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is reported at fluoridation levels in Clayton finished water, about 0.71 mg/L in the 2026 report summary, under Georgia fluoridation requirements.",
+    "sources": [
+      "https://rules.sos.ga.gov/gac/511-5-2",
+      "https://www.ccwa.us/195/What-We-Do"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Clayton practices indirect potable reuse: constructed wetlands filter treated effluent and deliver about 17 million gallons per day to drinking water reservoirs, where it is stored for eventual reuse as drinking water.",
+    "sources": [
+      "https://www.mswmag.com/editorial/2021/04/water-utility-emphasizes-innovation"
+    ]
+  },
+  "local_knowledge": "Glass story: Clayton catches its own rain in five reservoirs, polishes its treated wastewater through wetlands back into those reservoirs, and tops up with a limited Atlanta wholesale blend.",
+  "open_questions": [
+    "Checker: confirm current Atlanta wholesale share percent and whether DeKalb supply is normal or emergency only.",
+    "Checker: confirm current constructed wetland flows to each reservoir and advanced PFAS treatment construction status."
+  ],
+  "review": {
+    "built_by": "Muse builder GA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

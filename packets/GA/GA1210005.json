@@ -1,0 +1,148 @@
+{
+  "pwsid": "GA1210005",
+  "system_name": "North Fulton County (Fulton County Department of Public Works)",
+  "state": "GA",
+  "city_or_area": "Alpharetta, Johns Creek, Milton and Roswell",
+  "population_served": 434517,
+  "population_note": "EPA master list number kept exactly. Fulton County report says about 315,000 population served in its service area overview; EPA master number kept exactly here.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://fultoncountyga.gov/waterquality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "GA1210038",
+      "name": "Atlanta-Fulton County Water Resources Commission (Tom Lowe Atlanta-Fulton County Water Treatment Plant)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "North Fulton drinking water is Chattahoochee River water processed at the jointly owned Tom Lowe plant in Johns Creek. Fulton County distributes it; treatment and fluoridation happen at the seller plant. Seller packet GA1210038 is outside the GA core 10 and was not built in this only-10 push, so it is a missing-seller blocker for check/final.",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf",
+        "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Chattahoochee River basin",
+      "what_happens_here": "Protected watersheds in the Chattahoochee basin feed the river at Johns Creek.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Chattahoochee River",
+      "what_happens_here": "The Chattahoochee River is the source water for Fulton County drinking water system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf",
+        "https://fultoncountyga.gov/waterquality"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Tom Lowe raw water reservoirs",
+      "what_happens_here": "Two drinking water reservoirs totaling about 895 million gallons, about 30 days of supply, buffer river withdrawals.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Tom Lowe Atlanta-Fulton County Water Treatment Plant",
+      "what_happens_here": "Seller plant in Johns Creek treats river water, using activated carbon for taste and odor compounds from Lake Lanier turnover.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf",
+        "https://fultoncountyga.gov/waterquality"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Elevated and ground storage tanks",
+      "what_happens_here": "Treated water is stored in elevated and ground tanks before distribution to north Fulton cities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "North Fulton taps",
+      "what_happens_here": "Alpharetta, Johns Creek, Milton and Roswell homes and businesses receive Tom Lowe treated Chattahoochee water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "895 million gallon raw water reservoirs",
+      "when_used": "About 30 days of supply if river withdrawal is interrupted.",
+      "sources": [
+        "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local drinking water treatment; distribution only"
+    ],
+    "filtered": "n/a",
+    "notes": "Fulton County distributes water treated at the seller Tom Lowe plant. Filtration and fluoridation are seller steps.",
+    "sources": [
+      "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself; fluoride is added at the Tom Lowe seller plant and the county report lists fluoride as a water additive promoting strong teeth.",
+    "sources": [
+      "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source is named; source is Chattahoochee River surface water treated at Tom Lowe. Seller reuse classification belongs in the GA1210038 packet.",
+    "sources": [
+      "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Chattahoochee River water held in big raw reservoirs, treated once at the joint Tom Lowe plant, then distributed by Fulton County to the north Fulton cities.",
+  "open_questions": [
+    "Checker: build or confirm seller packet GA1210038; missing seller blocks final.",
+    "Checker: reconcile EPA population 434,517 with Fulton report about 315,000 served, keeping EPA number in population_served."
+  ],
+  "review": {
+    "built_by": "Muse builder GA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
