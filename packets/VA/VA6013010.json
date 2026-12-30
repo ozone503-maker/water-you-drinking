@@ -1,0 +1,149 @@
+{
+  "pwsid": "VA6013010",
+  "system_name": "Arlington County",
+  "state": "VA",
+  "city_or_area": "Arlington County",
+  "population_served": 215000,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.arlingtonva.us",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "DC0000001",
+      "name": "Washington Aqueduct Division, U.S. Army Corps of Engineers",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Arlington purchases its water from the Washington Aqueduct; most of the county is treated at Dalecarlia. Recorded blend because the Willston pressure zone is supplied through Fairfax Water.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
+        "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
+      ]
+    },
+    {
+      "pwsid": "VA6059501",
+      "name": "Fairfax County Water Authority (Fairfax Water)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Willston pressure zone exception: Arlington buys that zone's water from Fairfax Water, reported separately in the Willston report. No published share percent recorded.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
+        "https://taptested.com/guides/fairfax-water-vs-loudoun-water-vs-arlington/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Potomac River",
+      "what_happens_here": "Surface water source treated by the Washington Aqueduct at intakes including Great Falls and Little Falls.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
+        "https://www.dcwater.com/sites/default/files/2018_dcwater_water_quality_report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Dalecarlia Water Treatment Plant",
+      "what_happens_here": "Aqueduct plant on MacArthur Boulevard in Northwest Washington treating Arlington's water: sedimentation, filtration, fluoridation, pH adjustment, chlorine and chloramine disinfection, orthophosphate corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
+        "https://www.dcwater.com/sites/default/files/2018_dcwater_water_quality_report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Aqueduct finished water to Arlington",
+      "what_happens_here": "Treated water pumped across the river into Arlington County distribution and storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Fairfax Water supply to Willston pressure zone",
+      "what_happens_here": "One pressure zone receives Fairfax Water finished water instead of direct Aqueduct supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Arlington County taps",
+      "what_happens_here": "County homes and businesses; the county distributes and monitors, it does not treat.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Two Aqueduct plants plus Fairfax Water zone",
+      "when_used": "Dalecarlia and McMillan plants both treat Potomac water for Aqueduct wholesale customers, and the Willston zone's Fairfax Water connection gives Arlington a second finished water path.",
+      "sources": [
+        "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/",
+        "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Distribution and monitoring only; treatment at Washington Aqueduct Dalecarlia and, for Willston, Fairfax Water"
+    ],
+    "filtered": "n/a",
+    "notes": "Arlington buys finished water and distributes it; filtration happens at the sellers' plants.",
+    "sources": [
+      "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Arlington does not add fluoride locally; finished water reports about 0.7 ppm added upstream by the Washington Aqueduct and Fairfax Water. Seller packets carry the yes.",
+    "sources": [
+      "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf",
+      "https://www.dcwater.com/sites/default/files/2018_dcwater_water_quality_report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse; Potomac River supply treated by sellers, with no deliberate reuse project in Arlington's own system found in sources read.",
+    "sources": [
+      "https://www.arlingtonva.us/files/sharedassets/public/v/1/water/documents/2025-ccr_willston-pz_final.pdf"
+    ]
+  },
+  "local_knowledge": "Arlington is a distribution county: Army Corps treated Potomac water from Dalecarlia fills its pipes, except one pressure zone that drinks Fairfax Water instead.",
+  "open_questions": [
+    "Seller DC0000001 has no packet yet, a final blocker. Willston share percent not published in sources read.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder VA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "pwsid": "VA4087125",
+  "system_name": "Henrico County Water System",
+  "state": "VA",
+  "city_or_area": "Henrico County",
+  "population_served": 330000,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://henrico.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "VA4760100",
+      "name": "City of Richmond",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Henrico customers receive water from both the county plant and Richmond's plant, both drawing the James River; recent reporting put purchased Richmond water at an average of about 11 mgd against about 28 mgd from Henrico's own facility. Percent not published, recorded null.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
+        "https://missionrealty.com/richmond-henrico-chesterfield-tap-water-source-water-quality-report-compared/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "James River",
+      "what_happens_here": "Surface water source for both Henrico's and Richmond's treatment facilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Henrico County Water Treatment Facility",
+      "what_happens_here": "County plant operating since April 2004, capacity up to 80 mgd, with ozonation and granular activated carbon filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "City of Richmond finished water connections",
+      "what_happens_here": "Purchased Richmond James River water blends with county production; Henrico is Richmond's largest wholesale customer under a long term agreement.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
+        "https://rva.gov/mayors-office/water-richmond-response-resilience"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "County distribution and storage",
+      "what_happens_here": "Finished water pumped into distribution across Henrico County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Henrico County taps",
+      "what_happens_here": "County homes and businesses around Richmond.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Dual James River plants",
+      "when_used": "Henrico's own 80 mgd facility and purchased Richmond water back each other up; the county built its plant to end sole reliance on Richmond while keeping the wholesale contract.",
+      "sources": [
+        "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf",
+        "https://rva.gov/mayors-office/water-richmond-response-resilience"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and clarification",
+      "Ozonation",
+      "Granular activated carbon filtration",
+      "Chloramine secondary disinfection",
+      "Fluoride addition",
+      "Corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Henrico filters its own James River water; Richmond share arrives treated.",
+    "sources": [
+      "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Chloramines and fluoride are added to the filtered water, fluoride to promote strong teeth.",
+    "sources": [
+      "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse project in the James River supply found in sources read.",
+    "sources": [
+      "https://henrico.gov/assets/2019-CCR-Web-Ready-Version.pdf"
+    ]
+  },
+  "local_knowledge": "Henrico and Richmond drink the same river through two different plants, and Henrico still buys a big slice from the city it built its own plant to depend on less.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder VA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

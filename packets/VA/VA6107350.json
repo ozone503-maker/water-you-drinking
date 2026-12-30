@@ -1,0 +1,152 @@
+{
+  "pwsid": "VA6107350",
+  "system_name": "Loudoun Water, Central System",
+  "state": "VA",
+  "city_or_area": "Eastern and central Loudoun County",
+  "population_served": 334808,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.loudounwater.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "VA6059501",
+      "name": "Fairfax County Water Authority (Fairfax Water)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Wholesale purchaser from Fairfax Water: Potomac River water fully treated by Fairfax Water at Corbalis blends with Loudoun Water's own Trap Rock production. No published share percent recorded.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Potomac River",
+      "what_happens_here": "Main source, augmented by upstream reservoirs in Maryland, Virginia and West Virginia through a shared supply agreement.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Trap Rock Water Treatment Facility",
+      "what_happens_here": "Loudoun Water's own plant treating Potomac water since 2019: two step ozone, mixing, flocculation, sedimentation, biological filtration, chlorine disinfection and ultraviolet inactivation.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.loudounwater.org/news/trap-rock-water-treatment-facility-grand-opening"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Fairfax Water Corbalis finished water",
+      "what_happens_here": "Purchased treated Potomac water from wholesaler Fairfax Water enters the Central System.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Goose Creek, Beaverdam Reservoir and Goose Creek Reservoir",
+      "what_happens_here": "Backup surface source used as needed; Beaverdam and Goose Creek reservoirs refill each other, and Goose Creek water can be fully treated by Loudoun Water when supplemental supply is required.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Central System distribution and storage",
+      "what_happens_here": "Blended Trap Rock and Fairfax Water finished water to eastern and central Loudoun.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Loudoun Water Central System taps",
+      "what_happens_here": "Most Loudoun Water customers, including Ashburn area communities; separate community well systems are not this packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Goose Creek reservoirs and quarry water bank",
+      "when_used": "Goose Creek with Beaverdam and Goose Creek reservoirs supplements the Potomac as needed; retired quarries are being developed as raw water storage for drought and emergencies under the Potomac Water Supply Program.",
+      "sources": [
+        "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf",
+        "https://www.tpomag.com/editorial/2021/09/sustainable-practices-have-set-up-this-utility-for-long-term-success"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Two step ozone",
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Biological filtration through granular activated carbon and sand",
+      "Ultraviolet inactivation",
+      "Chlorine disinfection, chloramine residual",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Trap Rock treats Potomac water locally; the Fairfax Water share arrives fully treated.",
+    "sources": [
+      "https://www.loudounwater.org/news/trap-rock-water-treatment-facility-grand-opening",
+      "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Trap Rock finished water reports fluoride around 0.61 ppm, and Fairfax Corbalis water around 0.6 ppm, both added for dental health.",
+    "sources": [
+      "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse in the Potomac or Goose Creek supplies found in sources read; Loudoun reclaimed water is non potable reuse, not drinking supply.",
+    "sources": [
+      "https://loudounwater.org/sites/default/files/2021CentralCCR.pdf"
+    ]
+  },
+  "local_knowledge": "Loudoun used to buy all its water; since Trap Rock opened in 2019 it treats Potomac water itself and buys the rest from Fairfax, with Goose Creek reservoirs as the backup.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder VA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
