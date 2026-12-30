@@ -1,0 +1,163 @@
+{
+  "pwsid": "CA3410020",
+  "system_name": "City of Sacramento Main",
+  "state": "CA",
+  "city_or_area": "Sacramento",
+  "population_served": 527979,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofsacramento.gov/utilities",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "American River and Sacramento River watersheds",
+      "what_happens_here": "Sierra and northern California watersheds feed the American River and Sacramento River, which together supply about 80 percent of the city's water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "American River and Sacramento River",
+      "what_happens_here": "The two rivers meet near downtown Sacramento, and the city draws from both.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "River intake structures",
+      "what_happens_here": "Intake structures on the Sacramento and American rivers pump raw water into the two treatment plants. The Sacramento River plant intake sits just below the confluence of the two rivers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "E. A. Fairbairn and Sacramento River Water Treatment Plants",
+      "what_happens_here": "Fairbairn treats American River water and the Sacramento River plant treats Sacramento River water, both by conventional coagulation, flocculation, sedimentation and filtration with chlorine disinfection, fluoridation and pH adjustment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "City groundwater wells",
+      "what_happens_here": "Groundwater wells supply about 20 percent of city water, treated on site at the wells before entering distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Treatment plant reservoirs and distribution storage",
+      "what_happens_here": "Treated river water is held in plant reservoirs and clear wells, then pumped into the distribution system alongside well water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Sacramento taps",
+      "what_happens_here": "Blended river and groundwater supplies reach Sacramento homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wells and second river plant",
+      "when_used": "Wells supplement river supply at about 20 percent of the mix, and having two river treatment plants on two rivers gives operational redundancy when one plant or river is constrained.",
+      "sources": [
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Grit basin settling",
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Sand and anthracite filtration",
+      "Chlorine disinfection",
+      "Fluoridation",
+      "pH adjustment",
+      "On site treatment at groundwater wells"
+    ],
+    "filtered": "yes",
+    "notes": "Both river plants run conventional treatment: grit settling, coagulant flocculation, sedimentation removing about 85 percent of suspended matter, then sand and anthracite filters. Groundwater is treated on site at the wells.",
+    "sources": [
+      "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+      "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city fluoridates at its river treatment plants, adding hydrofluosilicic acid with chlorine and lime after filtration for disinfection, pH control and fluoridation.",
+    "sources": [
+      "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf",
+      "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "City drinking water sources are the two rivers and groundwater wells. The regional Harvest Water recycled water program is a SacSewer agricultural project for farmland irrigation and in lieu groundwater recharge in southern Sacramento County, not a City of Sacramento drinking water supply. No city potable reuse was found.",
+    "sources": [
+      "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+      "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf",
+      "https://cwc.ca.gov/-/media/CWC-Website/Files/Documents/2025/06_June/June2025_Item_11_Attach_1_HW-General-FactSheet.pdf"
+    ]
+  },
+  "local_knowledge": "Sacramento drinks its two rivers, treated at Fairbairn on the American and the Sacramento River plant below the confluence, with wells carrying about a fifth of the supply.",
+  "open_questions": [
+    "The 2024 consumer confidence report text extracted poorly; treatment and fluoride steps were confirmed against the city treatment process page and a State Water Board order instead. Checker could re-read the report tables directly.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
