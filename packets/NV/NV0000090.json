@@ -1,0 +1,140 @@
+{
+  "pwsid": "NV0000090",
+  "system_name": "Las Vegas Valley Water District",
+  "state": "NV",
+  "city_or_area": "Las Vegas and unincorporated Clark County, Nevada",
+  "population_served": 1539277,
+  "population_note": "1,539,277 is the EPA master list number, kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.lvvwd.com/water-quality/reports/index.html",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NV0000289",
+      "name": "Southern Nevada Water System (Southern Nevada Water Authority)",
+      "share_type": "blend",
+      "share_percent": 90,
+      "notes": "About 90 percent of district water is Lake Mead water treated by SNWA at Alfred Merritt Smith or River Mountains. The remaining about 10 percent is district groundwater wells, used mainly April through October for peak demand.",
+      "sources": [
+        "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
+        "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Deep Las Vegas Valley groundwater aquifer",
+      "what_happens_here": "District wells tap a deep aquifer under the valley for about 10 percent of supply, more in hot summer months.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
+        "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Las Vegas Valley Water District supply wells",
+      "what_happens_here": "Well water is naturally filtered underground and is treated with chlorine as it enters distribution. No pins: individual well locations are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lvvwd.com/water-quality/testing-treatment/index.html",
+        "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "SNWA wholesale delivery",
+      "what_happens_here": "About 90 percent arrives as treated Lake Mead water from the Southern Nevada Water System seller packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
+        "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "District reservoirs, pumping stations and mains",
+      "what_happens_here": "Treated surface water and well water blend in district storage and distribution across metropolitan Las Vegas.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Las Vegas Valley taps",
+      "what_happens_here": "Homes, restaurants and resorts in Las Vegas and parts of unincorporated Clark County served by the district.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Southern Nevada groundwater bank and extra wells",
+      "when_used": "Banked treated Colorado River water stored in the aquifer and additional wells are used for peak summer demand, drought and emergencies. Groundwater can reach about 25 percent of daily supply in summer.",
+      "sources": [
+        "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html",
+        "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection of district well water",
+      "Distribution storage and pumping"
+    ],
+    "filtered": "no",
+    "notes": "Local field only: district well water is chlorinated, not filtered, because it is naturally filtered underground. The Lake Mead portion is ozonated and filtered by the SNWA seller, so the glass is partly filtered.",
+    "sources": [
+      "https://www.lvvwd.com/water-quality/testing-treatment/index.html"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The district does not add fluoride to its wells, and the state fluoridation mandate does not apply to groundwater. Fluoride in the glass comes from the SNWA seller, which fluoridates the Lake Mead supply; 2025 distribution average was 0.65 ppm.",
+    "sources": [
+      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf",
+      "https://www.lvvwd.com/water-quality/facts/index.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the district well source itself. Indirect reuse is inherited from the SNWA seller through Las Vegas Wash return flows to Lake Mead.",
+    "sources": [
+      "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html",
+      "https://www.lvvwd.com/assets/pdf/water-quality-report-las-vegas-valley-current.pdf"
+    ]
+  },
+  "local_knowledge": "Ninety percent Lake Mead, ten percent deep valley wells, and the indoor water loops back to the lake. Very hard water is the local tell.",
+  "open_questions": [
+    "Checker: confirm current well count and whether any wells now use ultraviolet treatment that should be listed."
+  ],
+  "review": {
+    "built_by": "Muse builder NV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

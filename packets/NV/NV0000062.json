@@ -1,0 +1,131 @@
+{
+  "pwsid": "NV0000062",
+  "system_name": "Fernley Public Works",
+  "state": "NV",
+  "city_or_area": "Fernley, Nevada",
+  "population_served": 23064,
+  "population_note": "23,064 is the EPA master list number, kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://cityoffernley.org/1161/Water-Distribution",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Fernley hydrographic basin aquifer",
+      "what_happens_here": "All drinking water is groundwater from the local aquifer in the Fernley Area Hydrographic Basin, recharged in part by the Truckee River Canal system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId",
+        "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Six municipal production wells",
+      "what_happens_here": "Six municipal drinking water wells plus one construction water well feed the treatment plant through raw water storage and booster infrastructure. No pins for wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityoffernley.org/1161/Water-Distribution",
+        "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Fernley groundwater arsenic removal treatment facility",
+      "what_happens_here": "Plant processes are coagulation, flocculation, sedimentation, microfiltration and chlorine disinfection through sodium hypochlorite, with no fluoride or softening processes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityoffernley.org/1161/Water-Distribution"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Treated water storage and distribution",
+      "what_happens_here": "Treated groundwater is stored and distributed across Fernley.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityoffernley.org/1161/Water-Distribution",
+        "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fernley taps",
+      "what_happens_here": "Homes, businesses and industrial customers in Fernley.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Truckee River Canal surface water, planned",
+      "when_used": "The city holds surface water rights and is designing treatment plant expansion to integrate Truckee River Canal water and supplement groundwater. It does not currently use surface water or reclaimed water for drinking water, so this is backup and future supply, not the usual glass.",
+      "sources": [
+        "https://cityoffernley.org/1161/Water-Distribution",
+        "https://www.cityoffernley.org/AgendaCenter/ViewFile/Item/4893?fileID=3775"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Microfiltration",
+      "Sodium hypochlorite disinfection",
+      "Arsenic removal"
+    ],
+    "filtered": "yes",
+    "notes": "Groundwater arsenic removal plant with microfiltration. The city states there are no fluoride or softening processes.",
+    "sources": [
+      "https://cityoffernley.org/1161/Water-Distribution"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The city states the treatment plant has no fluoride process.",
+    "sources": [
+      "https://cityoffernley.org/1161/Water-Distribution"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The city states it does not currently utilize surface water or reclaimed water for public drinking water use.",
+    "sources": [
+      "https://cityoffernley.org/1161/Water-Distribution",
+      "https://cityoffernley.org/DocumentCenter/View/30816/28th-Annual-CCR-2025?bidId"
+    ]
+  },
+  "local_knowledge": "All well water, microfiltered for arsenic, with Truckee Canal surface water as the planned next source as industry and housing grow.",
+  "open_questions": [
+    "Checker: confirm surface water treatment status and first delivery date; if canal water is delivering, add it to the chain as a normal source."
+  ],
+  "review": {
+    "built_by": "Muse builder NV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

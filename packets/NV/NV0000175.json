@@ -1,0 +1,141 @@
+{
+  "pwsid": "NV0000175",
+  "system_name": "North Las Vegas Utilities",
+  "state": "NV",
+  "city_or_area": "North Las Vegas, Nevada",
+  "population_served": 376515,
+  "population_note": "376,515 is the EPA master list number, kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NV0000289",
+      "name": "Southern Nevada Water System (Southern Nevada Water Authority)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "The city partners with SNWA, which is responsible for regional water treatment and delivery of Lake Mead water, and blends it with city groundwater wells. No current citywide percentage was published in the sources used, so share_percent is null.",
+      "sources": [
+        "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
+        "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Las Vegas Valley groundwater aquifer",
+      "what_happens_here": "North Las Vegas holds permanent groundwater rights and operates production wells in the valley aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en",
+        "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "City of North Las Vegas production wells",
+      "what_happens_here": "State permit records list 5 production wells, more than 1,100 miles of pipeline, 20 reservoirs and tanks storing over 80 million gallons, and 10 pumping stations. No pins for wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "SNWA wholesale delivery",
+      "what_happens_here": "Treated Lake Mead water arrives from the Southern Nevada Water System seller packet and blends with city well water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
+        "https://www.snwa.com/water-quality/reports/index.html"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "City reservoirs, tanks and pumping stations",
+      "what_happens_here": "Blended water is stored in city reservoirs and tanks before distribution, including the Apex Industrial Park system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "North Las Vegas taps",
+      "what_happens_here": "Homes and businesses in North Las Vegas, including Apex Industrial Park.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl",
+        "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "City wells and groundwater bank",
+      "when_used": "Wells and banked groundwater help meet peak demand and provide backup when surface supply is constrained. North Las Vegas is one of two SNWA member agencies with permanent valley groundwater rights.",
+      "sources": [
+        "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Well chlorination",
+      "Storage, pumping and distribution"
+    ],
+    "filtered": "no",
+    "notes": "Local field only: city well water is chlorinated at well sites in state facility records, with no local filtration plant in sources used. The Lake Mead portion is filtered by the SNWA seller.",
+    "sources": [
+      "https://ndep.nv.gov/uploads/documents/Fact_Sheet_NV0024121.pdf",
+      "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition found. Fluoride in the glass is inherited from the SNWA seller, which fluoridates Lake Mead water under state law; the mandate does not apply to city wells.",
+    "sources": [
+      "https://www.lvvwd.com/water-quality/facts/index.html",
+      "https://www.cityofnorthlasvegas.com/residents/water/water-quality?locale=tl"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the city well source itself. Indirect reuse is inherited from the SNWA seller through return flows to Lake Mead.",
+    "sources": [
+      "https://www.snwa.com/assets/pdf/water-resource-plan-chapter-3-2026.pdf?lang=en",
+      "https://www.lvvwd.com/water-system/where-your-water-comes-from/index.html"
+    ]
+  },
+  "local_knowledge": "Same Lake Mead glass as Las Vegas, blended with the city own wells and run by the city own utility.",
+  "open_questions": [
+    "Checker: find a current published SNWA versus city well percentage for North Las Vegas and add share_percent if the city publishes it.",
+    "Checker: confirm the current production well count; state permit fact sheet lists 5."
+  ],
+  "review": {
+    "built_by": "Muse builder NV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

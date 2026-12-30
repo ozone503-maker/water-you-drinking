@@ -1,0 +1,113 @@
+{
+  "pwsid": "NV0000211",
+  "system_name": "Sun Valley General Improvement District",
+  "state": "NV",
+  "city_or_area": "Sun Valley, Nevada",
+  "population_served": 17000,
+  "population_note": "17,000 is the EPA master list number, kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.svgid.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NV0000190",
+      "name": "Truckee Meadows Water Authority",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "All water in Sun Valley is pre-treated and purified by TMWA. The district buys wholesale and distributes it through its own tanks and mains.",
+      "sources": [
+        "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "TMWA wholesale delivery",
+      "what_happens_here": "Finished Truckee River and well water arrives from the Truckee Meadows Water Authority seller packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Sun Valley storage tanks and pumping",
+      "what_happens_here": "The district checks storage tanks daily, monitors levels and pumping with SCADA, and flushes and maintains its distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Sun Valley taps",
+      "what_happens_here": "Homes and businesses in Sun Valley, north of Reno.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "TMWA drought reserves and wells",
+      "when_used": "Backup supply is inherited from TMWA: upstream drought reserve reservoirs and groundwater wells that supplement Truckee River water in peak season and drought.",
+      "sources": [
+        "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf",
+        "https://tmwa.com/article/2025wqr/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Storage tank monitoring",
+      "Distribution flushing and maintenance",
+      "Chlorine residual monitoring"
+    ],
+    "filtered": "n/a",
+    "notes": "No local treatment plant: Sun Valley passes through finished water pre-treated by TMWA. Filtration is inherited from the seller.",
+    "sources": [
+      "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Sun Valley does not add fluoride locally, and TMWA does not add fluoride either, so the glass is not fluoridated.",
+    "sources": [
+      "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf",
+      "https://tmwa.com/your-water/topics-facts/water-quality/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source: this is a purchased water distribution system. Planned advanced purified water is inherited from TMWA when it delivers.",
+    "sources": [
+      "https://www.svgid.com/wp-content/uploads/2026/05/SVGID_2026WaterCCR_English.pdf",
+      "https://tmwa.com/wp-content/uploads/2025/09/TMWA-WRP-August-2025_v8.pdf"
+    ]
+  },
+  "local_knowledge": "Sun Valley drinks TMWA water: Lake Tahoe and Truckee River snowmelt, stored in district tanks above Reno.",
+  "open_questions": [
+    "Checker: confirm current tank count and combined storage; older district reports listed nine tanks holding 9.4 million gallons."
+  ],
+  "review": {
+    "built_by": "Muse builder NV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
