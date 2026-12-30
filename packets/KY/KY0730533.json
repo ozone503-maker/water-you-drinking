@@ -6,7 +6,7 @@
   "population_served": 65004,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.pwwky.com/ccr/",
+  "utility_website": "https://www.pwwky.com/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -85,25 +85,26 @@
       "Sedimentation",
       "Filtration",
       "Fluoridation",
-      "Disinfection"
+      "Chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Utility process description lists coagulation, flocculation, sedimentation, filtration, fluoridation and disinfection in that order.",
+    "notes": "Utility process description (Summer 2026 newsletter) lists coagulation, flocculation, sedimentation, filtration, fluoridation and disinfection in that order; 2025-data CCR lists chlorine as the disinfectant residual. Checker 2026-12-30: disinfectant named as chlorine from the CCR, resolving builder open question.",
     "sources": [
-      "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf"
+      "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf",
+      "https://www.pwwky.com/ccr/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Paducah Water says fluoride is added at the recommended level to help strengthen teeth. Report fluoride was 0.56 ppm in January 2025 testing, listed as water additive which promotes strong teeth.",
+    "notes": "Paducah Water says fluoride is added at the recommended level to help strengthen teeth (Summer 2026 newsletter). CCR for 2025 data lists fluoride 0.56 ppm in January 2025 testing, water additive which promotes strong teeth.",
     "sources": [
       "https://www.pwwky.com/wp-content/uploads/2026/08/0.-Summer_2026_PW_Newsletter_Interactive.pdf",
       "https://www.pwwky.com/ccr/"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Ohio River under Tennessee River influence and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Unknown in this build. The utility sources used name the Ohio River under Tennessee River influence and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker 2026-12-30: reclassified unknown to none under DECISIONS.md Dec 30 de facto reuse rule: no planned project aims treated wastewater at this drinking supply in the utility sources opened; upstream treated wastewater discharge to the source river/aquifer, if any, is de facto and noted here, not indirect reuse.",
     "sources": [
       "https://www.pwwky.com/ccr/",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -111,18 +112,17 @@
   },
   "local_knowledge": "Paducah sits where the Tennessee meets the Ohio, and its glass is Ohio River water shaped by that confluence.",
   "open_questions": [
-    "Pin Ohio and Tennessee river confluence area and treatment plant from GNIS or published coordinates; leave intake unpinned unless Paducah Water publishes it.",
-    "Confirm disinfectant type and any backup source or emergency interconnection.",
-    "Settle recycled_water_local classification for Ohio River source."
+    "Pin Ohio and Tennessee river confluence area and treatment plant from GNIS or published coordinates; leave intake unpinned unless Paducah Water publishes it (coordinate pin still needed, non-blocking).",
+    "Confirm any backup source or emergency interconnection (honest unknown; CCR and newsletter opened name none)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Paducah CCR for 2025 data (Ohio River under Tennessee River influence, fluoride 0.56 ppm Jan-25, chlorine residual, filtration turbidity), 2025 CCR for 2024 data and Summer 2026 newsletter process list (coagulation, flocculation, sedimentation, filtration, fluoridation, disinfection; fluoride added at recommended level). Fluoride yes, filtered yes, disinfectant chlorine named. Reuse unknown to none de facto. CCR year 2025 data. Remaining: pins, backup interconnection honest unknown.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -4,9 +4,9 @@
   "state": "KY",
   "city_or_area": "Bowling Green, Kentucky, plus wholesale sale to Warren County Water District",
   "population_served": 53601,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population kept exact. BGMU's 2024 report counts over 19,000 water service connections in Bowling Green and over 29,000 Warren County Water District connections served wholesale; connection counts do not replace the EPA population. Source: http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
   "epa_source_type": "Surface water",
-  "utility_website": "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
+  "utility_website": "https://www.bgmu.com/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -28,7 +28,7 @@
       "step": 2,
       "kind": "river",
       "name": "Big Barren River and Drakes Creek",
-      "what_happens_here": "BGMU raw water source is the Big Barren River. Drakes Creek, fed by Trammel Creek from Simpson County, joins the Big Barren about three miles above BGMU raw water intake.",
+      "what_happens_here": "BGMU raw water source is the Big Barren River. Drakes Creek, fed by Trammel Creek, joins the Big Barren above BGMU raw water intake (BGMU 2024 report says Drakes Creek flows north out of Franklin, Kentucky; Warren County's 2025 report says approximately three miles above the intake and flows north out of Simpson County).",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -89,7 +89,7 @@
       "Continuous chlorination of finished water"
     ],
     "filtered": "yes",
-    "notes": "BGMU report and expansion account describe a conventional plant, continuous chlorination, and conversion from gaseous chlorine to onsite mixed oxidant generation. Checker to itemize coagulation, sedimentation and filter media from BGMU plant page.",
+    "notes": "BGMU report and expansion account describe a conventional plant, continuous chlorination of finished water, and conversion from gaseous chlorine to onsite mixed oxidant generation with bulk sodium hypochlorite as emergency backup. Checker 2026-12-30: full conventional sequence itemization (coagulation, sedimentation, filter media) was not in the BGMU sources opened, so steps stay at the level the sources name; turbidity table confirms filtration.",
     "sources": [
       "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
       "https://www.ssr-inc.com/insight/work-concludes-on-bgmu-water-treatment-plant/"
@@ -97,15 +97,16 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "BGMU report lists fluoride at 0.75 ppm as additive that promotes strong teeth. Warren County report credits BGMU fluoride at 0.69 ppm in its purchased water table.",
+    "notes": "BGMU 2024 report (2023 test results) lists fluoride 0.75 ppm as additive that promotes strong teeth, under Kentucky fluoridation rules for systems over 3,000. Warren County 2025 report credits BGMU fluoride at 0.69 ppm in its purchased water table. Checker 2026-12-30: no newer BGMU CCR found in search; Warren 2025 corroborates current fluoridated supply.",
     "sources": [
       "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
-      "https://www.warrenwater.com/wqr"
+      "https://www.warrenwater.com/wqr",
+      "https://apps.legislature.ky.gov/law/kar/titles/902/115/010/?ref=forwardky.com"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Big Barren River, Barren River Reservoir and Drakes Creek and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Unknown in this build. The utility sources used name the Big Barren River, Barren River Reservoir and Drakes Creek and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker 2026-12-30: reclassified unknown to none under DECISIONS.md Dec 30 de facto reuse rule: no planned project aims treated wastewater at this drinking supply in the utility sources opened; upstream treated wastewater discharge to the source river/aquifer, if any, is de facto and noted here, not indirect reuse.",
     "sources": [
       "http://www.bgmu.com/wp-content/uploads/2024/04/CCR-2024.pdf",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -113,18 +114,17 @@
   },
   "local_knowledge": "Bowling Green and Warren County share one glass: Barren River Reservoir water down the Big Barren, past Drakes Creek, through the BGMU plant.",
   "open_questions": [
-    "Itemize full conventional treatment sequence from a BGMU plant source.",
-    "Pin Barren River Reservoir, Big Barren River and treatment plant from GNIS or published coordinates; leave intake unpinned unless BGMU publishes it.",
-    "Settle recycled_water_local classification for Big Barren River source."
+    "Itemize full conventional treatment sequence from a BGMU plant source (honest unknown in detail; sources opened name conventional treatment, filtration, mixed oxidants and continuous chlorination).",
+    "Pin Barren River Reservoir, Big Barren River and treatment plant from GNIS or published coordinates; leave intake unpinned unless BGMU publishes it (coordinate pin still needed, non-blocking)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against BGMU 2024 report with 2023 results (Big Barren River out of Barren River Reservoir, Drakes Creek joins above intake, 45 MGD expansion complete 2023, fluoride 0.75 ppm, continuous chlorination), SSR expansion account (mixed oxidants onsite, sodium hypochlorite emergency backup) and Warren 2025 report corroborating fluoridated BGMU supply at 0.69 ppm. Fluoride yes, filtered yes. Reuse unknown to none de facto. CCR year 2024 report/2023 results, no newer BGMU CCR found. Remaining: treatment sequence detail, pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

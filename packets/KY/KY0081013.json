@@ -4,7 +4,7 @@
   "state": "KY",
   "city_or_area": "Boone County and Florence, Kentucky wholesale only",
   "population_served": 25,
-  "population_note": "Extra seller packet, not in the 500 core list. Population 25 is the EPA SDWIS inventory figure reported for KY0081013; the commission says it has no residential customers and sells wholesale to Boone County and Florence. Source: https://www.countycommons.us/us/ky/boone",
+  "population_note": "Extra seller packet, not in the 500 core list. Population 25 is the EPA SDWIS inventory figure for KY0081013 (wholesaler, purchased surface water); the commission's 2025 report says it has no residential customers and sells wholesale to Boone County and Florence. Source: https://www.countycommons.us/us/ky/boone",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.tapwaterinfo.com/bfwc.pdf",
   "special": "wholesaler_only",
@@ -65,7 +65,7 @@
   "backup_sources": [
     {
       "name": "Northern Kentucky Water District emergency supply",
-      "when_used": "Emergency only under the mutual emergency supply agreement renewed in 2023. Recorded as backup, not a normal seller, to avoid a reciprocal seller loop with NKWD.",
+      "when_used": "Emergency only under the mutual Emergency Supply Agreement among Boone-Florence, Boone County, Florence and NKWD, first amendment approved by Florence council Oct 10, 2023, tested annually, not used other than testing per those minutes. Recorded as backup, not a normal seller, to avoid a reciprocal seller loop with NKWD.",
       "sources": [
         "https://florence-ky.gov/wp-content/uploads/2023/10/10.10.23-Business-Meeting-Minutes.esign_.pdf"
       ]
@@ -95,18 +95,18 @@
   },
   "local_knowledge": "A commission with no retail customers of its own, built so Boone County and Florence could buy Cincinnati Ohio River water across the state line.",
   "open_questions": [
-    "Confirm EPA population served and wholesaler status from SDWIS or Kentucky Division of Water; 25 is the EPA inventory figure in the source used, not a retail count.",
-    "Confirm Miller versus Bolton plant split for Boone-Florence deliveries.",
-    "Add named transmission, storage and delivery points with sources and pins where published."
+    "Confirm Miller versus Bolton plant split for Boone-Florence deliveries (2025 report gives both plants' results and says majority of GCWW wholesale customers receive Miller Plant water; exact split honest unknown).",
+    "Add named transmission, storage and delivery points with sources and pins where published (coordinate pin still needed, non-blocking).",
+    "Final blocker: seller OH3102612 (Cincinnati) must be final before this packet can be final; do not edit OH packets in KY PR."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Extra seller checked 2026-12-30 against Boone-Florence 2025 report: purchases from GCWW, majority of wholesale customers Miller Plant Ohio River water, no residential customers, fluoride 0.86 Bolton / 0.88 Miller ppm inherited. Population 25 EPA SDWIS wholesaler figure, special wholesaler_only. Seller Cincinnati OH3102612 all. Local fluoride no, filtered n/a, reuse none. Emergency NKWD backup documented 2023. CCR year 2025. Remaining: Miller/Bolton split honest unknown, pins null. Final blocker: OH3102612 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

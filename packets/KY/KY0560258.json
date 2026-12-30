@@ -4,9 +4,9 @@
   "state": "KY",
   "city_or_area": "Louisville Metro and parts of Bullitt, Hardin, Nelson, Oldham, Shelby and Spencer counties, Kentucky",
   "population_served": 806997,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population kept exact. Louisville Water's 2025 report says it delivers to nearly one million people including wholesale/contract partners; that regional count does not replace the EPA number. Source: https://LouisvilleWater.com/WaterQualityReport",
   "epa_source_type": "Surface water",
-  "utility_website": "https://LouisvilleWater.com/WaterQualityReport",
+  "utility_website": "https://louisvillewater.com/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -34,7 +34,8 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf",
+        "https://LouisvilleWater.com/WaterQualityReport"
       ]
     },
     {
@@ -47,7 +48,8 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+        "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf",
+        "https://LouisvilleWater.com/WaterQualityReport"
       ]
     },
     {
@@ -91,20 +93,20 @@
     "filtered": "yes",
     "notes": "Two plant system: direct Ohio River treatment at Crescent Hill and riverbank filtration plus plant treatment at B.E. Payne.",
     "sources": [
-      "https://louisvillewater.com/wp-content/uploads/2025/04/LW-CCR-2024-Final-Report.pdf"
+      "https://LouisvilleWater.com/WaterQualityReport"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Louisville Water says Kentucky utilities serving over 3,000 must adjust fluoride to 0.6 to 1.2 ppm and Louisville Pure Tap averages about 0.6 to 0.7 ppm. Report tables list about 0.62 ppm at Crescent Hill and 0.69 ppm at B.E. Payne.",
+    "notes": "Louisville Water says Kentucky utilities serving over 3,000 must adjust fluoride to 0.6 to 1.2 ppm, Louisville began fluoridating in 1951, and Pure Tap averages about 0.6 to 0.7 ppm. 2025 report tables list 0.62 ppm at Crescent Hill and 0.69 ppm at B.E. Payne.",
     "sources": [
       "https://louisvillewater.com/news/h2know-the-truth-about-fluoride-in-louisvilles-drinking-water/",
       "https://LouisvilleWater.com/WaterQualityReport"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Ohio River and its riverbank aquifer and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Unknown in this build. The utility sources used name the Ohio River and its riverbank aquifer and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker 2026-12-30: reclassified unknown to none under DECISIONS.md Dec 30 de facto reuse rule: no planned project aims treated wastewater at this drinking supply in the utility sources opened; upstream treated wastewater discharge to the source river/aquifer, if any, is de facto and noted here, not indirect reuse.",
     "sources": [
       "https://LouisvilleWater.com/WaterQualityReport",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -112,18 +114,17 @@
   },
   "local_knowledge": "Louisville drinks the Ohio River two ways: straight in at Crescent Hill, or slow through the riverbank sand and gravel at B.E. Payne.",
   "open_questions": [
-    "Pin Ohio River, Crescent Hill and B.E. Payne from GNIS or published coordinates; leave intake and collector wells unpinned unless Louisville Water publishes them.",
-    "Confirm emergency interconnections and the current wholesale customer list; sells_water_to is derived from buyer packets.",
-    "Settle recycled_water_local classification for Ohio River source."
+    "Pin Ohio River, Crescent Hill and B.E. Payne from GNIS or published coordinates; leave intake and collector wells unpinned unless Louisville Water publishes them (coordinate pin still needed, non-blocking).",
+    "Confirm emergency interconnections and the current wholesale customer list; sells_water_to is derived from buyer packets (honest unknown, non-blocking for this packet's own answers)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Louisville 2025 report (Ohio River, Crescent Hill direct, B.E. Payne riverbank filtration, coagulation/sedimentation, chlorine plus ammonia, anthracite/sand filters, fluoride 0.62 Crescent Hill / 0.69 B.E. Payne ppm, nearly one million incl wholesale) and fluoride page (fluoridating since 1951, state 0.6-1.2 ppm). EPA population kept, regional count in note. Fluoride yes, filtered yes. Reuse unknown to none de facto. CCR year 2025. Remaining: pins, wholesale list. No final blockers known beyond Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
