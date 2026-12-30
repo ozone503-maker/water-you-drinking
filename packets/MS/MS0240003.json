@@ -1,0 +1,128 @@
+{
+  "pwsid": "MS0240003",
+  "system_name": "City of Gulfport",
+  "state": "MS",
+  "city_or_area": "Gulfport",
+  "population_served": 75056,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.gulfport-ms.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MS0240270",
+      "name": "Harrison County Utility Authority - West (HCUA-West)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "City also purchases water from HCUA-West, blended with its own well water. No published share found in this build. Seller packet not in the MS core 10; missing seller blocks final.",
+      "sources": [
+        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010",
+        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Pascagoula and Graham Ferry Formation aquifers",
+      "what_happens_here": "City wells draw from the Pascagoula Formation and Graham Ferry Formation aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "City of Gulfport wells",
+      "what_happens_here": "Groundwater is pumped from city wells. Well pins are not published here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Wellhead treatment",
+      "what_happens_here": "Post-chlorination at each well, with polyphosphate sequestrant at several facilities. Federal treatment record summary lists no filtration or softening.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://windowwashingguide.com/states/mississippi/gulfport"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Purchased HCUA-West water",
+      "what_happens_here": "Additional treated groundwater purchased from HCUA-West blends into the city supply in parallel with city wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010",
+        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Gulfport taps",
+      "what_happens_here": "Homes and businesses in Gulfport receive blended city well water and purchased HCUA-West water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Post-chlorination disinfection",
+      "Polyphosphate sequestrant at several facilities"
+    ],
+    "filtered": "no",
+    "notes": "Groundwater wellhead treatment only in sources used; no filtration plant named.",
+    "sources": [
+      "https://windowwashingguide.com/states/mississippi/gulfport"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "No explicit fluoride addition statement found for the city system in this build; reported fluoride is low, about 0.218 mg/L in EPA-derived summaries. Checker to confirm from current CCR whether fluoride is added locally or by HCUA-West.",
+    "sources": [
+      "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010",
+      "https://www.tapwaterdata.com/ms/gulfport"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are city aquifer wells and purchased HCUA-West groundwater. No potable reuse source is named.",
+    "sources": [
+      "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+    ]
+  },
+  "local_knowledge": "Glass story: deep Gulf Coast aquifer well water, chlorinated at the wellhead, blended with HCUA-West purchased groundwater.",
+  "open_questions": [
+    "Checker: confirm current well count, HCUA-West share, and fluoride addition from the current city CCR. Seller packet MS0240270 needed before final."
+  ],
+  "review": {
+    "built_by": "Muse builder MS",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
