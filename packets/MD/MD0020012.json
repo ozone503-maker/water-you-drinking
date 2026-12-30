@@ -1,0 +1,135 @@
+{
+  "pwsid": "MD0020012",
+  "system_name": "Fort George G. Meade",
+  "state": "MD",
+  "city_or_area": "Fort Meade military installation, Anne Arundel County",
+  "population_served": 62234,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "http://amwater.com/resources/ccr/fortmeade.pdf",
+  "special": "military",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Patuxent aquifer",
+      "what_happens_here": "Deepest of the confined aquifers in Anne Arundel County, protected above by the Arundel Clay, with six aquifers stacked above it.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/fortmeade.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Fort Meade groundwater wells",
+      "what_happens_here": "Six groundwater wells on the installation pump water from the Patuxent aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/fortmeade2019.pdf",
+        "http://amwater.com/resources/ccr/fortmeade.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Fort Meade Water Treatment Plant",
+      "what_happens_here": "American Water Military Services treats well water at the installation plant, adding fluoride and zinc orthophosphate corrosion control designated by Maryland Department of the Environment.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/fortmeade.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Pump stations and storage tanks",
+      "what_happens_here": "Distribution includes pump stations, elevated and ground storage tanks and water pipes across the post.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/fortmeade2019.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fort Meade taps",
+      "what_happens_here": "Soldiers, family members, civilian workforce and installation facilities at Fort George G. Meade.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/fortmeade.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Six wells and on-post storage",
+      "when_used": "Multiple Patuxent aquifer wells plus elevated and ground storage tanks and pump stations provide redundancy inside the installation system; no outside interconnect was documented in sources read.",
+      "sources": [
+        "http://amwater.com/resources/ccr/fortmeade2019.pdf",
+        "http://amwater.com/resources/ccr/fortmeade.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Well water treatment at the Fort Meade plant",
+      "Fluoride addition",
+      "Zinc orthophosphate corrosion control",
+      "Distribution through pump stations and storage tanks"
+    ],
+    "filtered": "unknown",
+    "notes": "The CCR documents treatment at the plant, fluoride and corrosion control, but does not describe a filtration step in the sources read, so filtered is left unknown rather than guessed.",
+    "sources": [
+      "http://amwater.com/resources/ccr/fortmeade.pdf",
+      "http://amwater.com/resources/ccr/fortmeade2019.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "American Water Fort Meade adds fluoride to the Fort Meade water supply, targeting the 0.7 mg/L optimal level.",
+    "sources": [
+      "http://amwater.com/resources/ccr/fortmeade.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse in sources read; supply is Patuxent aquifer groundwater from six on-post wells.",
+    "sources": [
+      "http://amwater.com/resources/ccr/fortmeade.pdf",
+      "http://amwater.com/resources/ccr/fortmeade2019.pdf"
+    ]
+  },
+  "local_knowledge": "A self-contained Army post water system: six deep Patuxent aquifer wells, its own treatment plant, and American Water running the pipes.",
+  "open_questions": [
+    "Filtration step at the Fort Meade plant not described in sources read; checker to confirm treatment train.",
+    "Any emergency interconnect with Anne Arundel County not documented in sources read; checker to verify.",
+    "Coordinates left null; no well pins on a military installation."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

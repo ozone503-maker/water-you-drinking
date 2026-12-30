@@ -1,0 +1,141 @@
+{
+  "pwsid": "MD0080049",
+  "system_name": "Waldorf - Charles County DPW",
+  "state": "MD",
+  "city_or_area": "Waldorf community, Charles County",
+  "population_served": 84296,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.charlescountymd.gov/slai",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MD0150005",
+      "name": "Washington Suburban Sanitary Commission (WSSC Water)",
+      "share_type": "blend",
+      "share_percent": 3,
+      "notes": "Charles County purchases WSSC surface water, approximately 3 percent on a yearly basis, blended with Waldorf groundwater wells through the Saw Mill Place utility connection.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Patapsco and Magothy aquifers",
+      "what_happens_here": "Underground aquifers tapped by Waldorf wells; the earth between surface and aquifer helps purify the water before treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Waldorf wells",
+      "what_happens_here": "The Waldorf system is served by 18 wells plus the WSSC utility connection, per the 2024 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Waldorf well treatment and distribution entry points",
+      "what_happens_here": "Well water is chlorinated and pumped into the distribution system; the county report lists chlorine residual across all sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "WSSC Saw Mill Place connection",
+      "what_happens_here": "Purchased WSSC treated surface water, about 3 percent yearly, blends with the well supply.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Waldorf taps",
+      "what_happens_here": "Homes and businesses in the Waldorf community water system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "WSSC connection and multiple wells in two aquifers",
+      "when_used": "Eighteen wells across the Patapsco and Magothy aquifers plus the WSSC purchased-water connection give the system more than one way to fill its pipes.",
+      "sources": [
+        "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection of well water",
+      "Blending with purchased WSSC treated water"
+    ],
+    "filtered": "unknown",
+    "notes": "The county report documents chlorination and blending but does not describe a filtration step at the Waldorf wells in the sources read, so filtered is left unknown rather than guessed. The purchased WSSC portion is filtered upstream.",
+    "sources": [
+      "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "The county report lists fluoride results across all sources and separately for WSSC water, which is fluoridated upstream, but does not state in the sources read whether Charles County adds fluoride at its own wells. Left unknown for the checker rather than inferred from measured levels.",
+    "sources": [
+      "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse in sources read; supply is Patapsco and Magothy groundwater plus about 3 percent purchased WSSC surface water.",
+    "sources": [
+      "https://www.explorecharlescounty.com/home/showpublisheddocument/7620/638852216376000000"
+    ]
+  },
+  "local_knowledge": "Mostly Coastal Plain well water from two aquifers, with a small yearly slice of WSSC river water blended in. EPA lists the system under purchased surface water, but the county report shows wells carry the load.",
+  "open_questions": [
+    "Local fluoride addition at Waldorf wells not confirmed in sources read; checker to confirm with Charles County or CDC fluoridation records.",
+    "Local filtration step at well facilities not described in sources read; checker to confirm treatment train.",
+    "Master list EPA source type is Surface water while the county report shows mostly groundwater; EPA type retained exactly and explained here.",
+    "Coordinates left null; no well pins."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

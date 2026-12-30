@@ -1,0 +1,170 @@
+{
+  "pwsid": "MD0020017",
+  "system_name": "Glen Burnie-Broadneck (Anne Arundel County)",
+  "state": "MD",
+  "city_or_area": "Glen Burnie, Broadneck, Pasadena and northern Anne Arundel County",
+  "population_served": 290606,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.aacounty.org/public-works/utilities/watersewer-connections",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MD0300002",
+      "name": "City of Baltimore",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Anne Arundel County purchases Baltimore City surface water for two of its service areas, including the Glen Burnie/Baltimore City zone, blended with county groundwater. No published share percent recorded.",
+      "sources": [
+        "https://www.aacounty.org/sites/default/files/2023-04/WaterQuality2015.pdf"
+      ]
+    },
+    {
+      "pwsid": "MD0020008",
+      "name": "Crofton-Odenton (Anne Arundel County)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "County booster stations move Crofton Meadows treatment plant water into northwest and western Anne Arundel County, including Jessup, Maryland City, Hanover and parts of the BWI corridor, and EPA wholesale records list Crofton-Odenton as a seller to this system. Recorded blend, one normal direction only, no loop.",
+      "sources": [
+        "https://www.aacounty.org/sites/default/files/2023-04/WaterQuality2015.pdf",
+        "https://waterqualityfeed.com/r/water_system/water-system-md-md0020017/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Upper Patapsco, Lower Patapsco, Patuxent and Aquia aquifers",
+      "what_happens_here": "County wells draw from these four confined Coastal Plain aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Anne Arundel County wells",
+      "what_happens_here": "Wells 150 to 1,550 feet deep pump groundwater to county treatment facilities; county facilities use groundwater only.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf",
+        "https://www.aacounty.org/sites/default/files/2023-04/WaterQuality2015.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Anne Arundel County water treatment facilities",
+      "what_happens_here": "Aeration, chlorine and lime addition, coagulation, flocculation, sedimentation, filtration and fluoride addition at county facilities.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Baltimore City purchased water interconnect",
+      "what_happens_here": "Finished Baltimore reservoir water enters the Glen Burnie/Baltimore City service area and blends with county well water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.aacounty.org/sites/default/files/2023-04/WaterQuality2015.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Crofton Meadows booster supply",
+      "what_happens_here": "Booster stations pump Crofton-Odenton treated groundwater toward the northwest county and BWI corridor.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.aacounty.org/sites/default/files/2023-04/WaterQuality2015.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Glen Burnie-Broadneck taps",
+      "what_happens_here": "Homes and businesses in the Glen Burnie, Broadneck and Pasadena side of Anne Arundel County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Baltimore and Crofton-Odenton interconnects plus 13 county treatment facilities",
+      "when_used": "Multiple aquifers, multiple county plants and two finished-water interconnects let the county move water around the system and reduce reliance on any one source; the county has added booster capacity specifically to limit Baltimore City usage.",
+      "sources": [
+        "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf",
+        "https://www.aacounty.org/sites/default/files/2023-04/WaterQuality2015.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Wells 150 to 1,550 feet deep",
+      "Aeration to add oxygen and remove dissolved gases",
+      "Chlorine and lime chemical addition",
+      "Coagulation, flocculation and sedimentation",
+      "Filtration through filter media",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "County groundwater is filtered at county treatment facilities before distribution; purchased Baltimore and Crofton-Odenton water arrives already treated.",
+    "sources": [
+      "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Anne Arundel County adds fluoride at its treatment facilities to aid prevention of tooth decay.",
+    "sources": [
+      "https://aacounty.org/sites/default/files/2026-06/water-quality-report-2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "No reuse in the current glass. The county Our wAAter program is researching managed aquifer recharge: advanced treatment of wastewater effluent to drinking water standards for injection back into the aquifers, still in pilot and permitting stages.",
+    "sources": [
+      "https://ourwaater.aacounty.org/about/groundwaterresiliency.html"
+    ]
+  },
+  "local_knowledge": "Mostly deep Coastal Plain well water, with Baltimore reservoir water and Crofton groundwater blended into the northern county zones.",
+  "open_questions": [
+    "Baltimore and Crofton-Odenton share percents not published in sources read.",
+    "Coordinates left null; checker to add published or GNIS pins where appropriate, no well pins.",
+    "Checker to confirm current zone boundaries for Baltimore versus Crofton-Odenton supply."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

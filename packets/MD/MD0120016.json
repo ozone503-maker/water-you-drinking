@@ -1,0 +1,219 @@
+{
+  "pwsid": "MD0120016",
+  "system_name": "Harford County D.P.W.",
+  "state": "MD",
+  "city_or_area": "Central Harford County including Abingdon, Bel Air area and Havre de Grace area service zones",
+  "population_served": 104567,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.harfordcountymd.gov/782/water-sewer",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MD0300002",
+      "name": "City of Baltimore (raw water)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Harford County's Abingdon plant treats raw water delivered through Baltimore City's Susquehanna raw water transmission main, sourced from either Loch Raven Reservoir or the Susquehanna River. Raw water only: Harford County filters, disinfects and fluoridates it locally, so local fields carry the treatment answer. No published current share percent recorded.",
+      "sources": [
+        "https://www.harfordcountymd.gov/DocumentCenter/View/22588/2022-Harford-County-Hazard-Mitigation-Plan",
+        "https://Harfordcountymd.gov/ArchiveCenter/ViewFile/Item/1069"
+      ]
+    },
+    {
+      "pwsid": "MD0120012",
+      "name": "City of Havre de Grace",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Interconnection exchange only: Harford County cooperates with neighboring utilities and exchanges water system to system when needed. The county also operates its own Havre de Grace plant and sells water onward, so this direction is recorded emergency only to avoid a mutual normal-supply loop.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+      ]
+    },
+    {
+      "pwsid": "MD0120003",
+      "name": "Maryland American Water Company (Bel Air)",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Interconnection exchange only when needed; Maryland American likewise purchases Harford County water to supplement its Winters Run supply. Recorded emergency only here so the mutual relationship has one normal direction at most and no loop.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf",
+        "https://mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120003-Maryland-American-Bel-Air.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Susquehanna River",
+      "what_happens_here": "Raw water source for the county Havre de Grace plant and, when switched, for the Abingdon plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf",
+        "https://Harfordcountymd.gov/ArchiveCenter/ViewFile/Item/1069"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Loch Raven Reservoir raw water",
+      "what_happens_here": "Baltimore's Loch Raven water reaches Abingdon through the Susquehanna raw water transmission main in normal operation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.harfordcountymd.gov/DocumentCenter/View/22588/2022-Harford-County-Hazard-Mitigation-Plan",
+        "https://Harfordcountymd.gov/ArchiveCenter/ViewFile/Item/1069"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Abingdon Water Treatment Plant",
+      "what_happens_here": "Treats Loch Raven or Susquehanna surface water; historically about 70 percent of county supply, with adsorption clarification, mixed media filtration, disinfection, pH and corrosion control and fluoridation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://Harfordcountymd.gov/ArchiveCenter/ViewFile/Item/1069",
+        "https://www.harfordcountymd.gov/Archive/ViewFile/Item/647"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Harford County Havre de Grace Water Treatment Plant",
+      "what_happens_here": "Treats Susquehanna River surface water at Havre de Grace.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf",
+        "https://www.harfordcountymd.gov/DocumentCenter/View/22588/2022-Harford-County-Hazard-Mitigation-Plan"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "Perryman well field",
+      "what_happens_here": "Seven deep wells drawing groundwater from the Talbot Formation and Potomac Group of the Coastal Plain.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.harfordcountymd.gov/DocumentCenter/View/22588/2022-Harford-County-Hazard-Mitigation-Plan",
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "Perryman Water Treatment Plant",
+      "what_happens_here": "Treats Perryman well water including granular activated carbon filtration, disinfection, pH and corrosion control and fluoridation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.harfordcountymd.gov/Archive/ViewFile/Item/647",
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "storage",
+      "name": "County storage tanks",
+      "what_happens_here": "Treated water moves through hundreds of miles of mains and a dozen storage tanks holding more than 12 million gallons.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "service_area",
+      "name": "Harford County taps",
+      "what_happens_here": "Central Harford County homes and businesses on the county system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Susquehanna switch at Abingdon",
+      "when_used": "Abingdon can switch its raw source between Loch Raven Reservoir and the Susquehanna River, as it did in drought years and for Baltimore equipment testing in 2016.",
+      "sources": [
+        "https://Harfordcountymd.gov/ArchiveCenter/ViewFile/Item/1069"
+      ]
+    },
+    {
+      "name": "Neighbor utility interconnections",
+      "when_used": "Interconnections with Havre de Grace, Maryland American Water in Bel Air, Aberdeen, Greenridge and Aberdeen Proving Ground let the county exchange water when needed.",
+      "sources": [
+        "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface plants: coagulation chemical treatment, adsorption clarification and mixed media filtration",
+      "Perryman wells: granular activated carbon filtration",
+      "Chlorine disinfection at all plants",
+      "pH adjustment and phosphate corrosion inhibition",
+      "Fluoridation at all three plants"
+    ],
+    "filtered": "yes",
+    "notes": "Harford County filters both its surface water and its Perryman well water locally.",
+    "sources": [
+      "https://www.harfordcountymd.gov/Archive/ViewFile/Item/647",
+      "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "All three county plants have chemical treatment for fluoridation to help fight tooth decay, per the county water quality report treatment description.",
+    "sources": [
+      "https://www.harfordcountymd.gov/Archive/ViewFile/Item/647"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse in the county supply in sources read; sources are Loch Raven, the Susquehanna and Perryman wells.",
+    "sources": [
+      "https://stg-mde.maryland.gov/programs/water/water_supply/ConsumerConfidenceReports/Documents/CCR2022/Harford%20County/0120016-Harford-County-DPW.pdf",
+      "https://www.harfordcountymd.gov/DocumentCenter/View/22588/2022-Harford-County-Hazard-Mitigation-Plan"
+    ]
+  },
+  "local_knowledge": "Three plants, three waters: Loch Raven or Susquehanna at Abingdon, Susquehanna at Havre de Grace, and deep Coastal Plain wells at Perryman.",
+  "open_questions": [
+    "Current Abingdon share of county supply not republished in sources read; the roughly 70 percent figure is from 2016, so share_percent left null.",
+    "Coordinates left null; checker to add published or GNIS pins, no well pins.",
+    "Checker to confirm Havre de Grace and Maryland American interconnections remain emergency or as-needed rather than routine blend."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
