@@ -1,0 +1,132 @@
+{
+  "pwsid": "MN1270005",
+  "system_name": "Brooklyn Park",
+  "state": "MN",
+  "city_or_area": "Brooklyn Park",
+  "population_served": 89995,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.brooklynpark.org/city-utilities/drinking-water-report/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Quaternary Drift, Tunnel City-Wonewoc, Jordan and Mount Simon aquifers",
+      "what_happens_here": "Wells draw from these aquifers; the city page names Quaternary Drift and Tunnel City-Wonewoc as primary.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brooklynpark.org/city-utilities/drinking-water-report/",
+        "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Brooklyn Park wells",
+      "what_happens_here": "17 wells: 10 supply the treatment plant, 7 pump directly into the system, of which 4 are peaking and 3 emergency only; 2024 report lists 14 wells 213 to 617 feet deep. No well pins.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf",
+        "https://www.brooklynpark.org/wp-content/uploads/2023/07/CCR_Report_PWS_1270005_2024.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Brooklyn Park water treatment plant",
+      "what_happens_here": "Iron and manganese filtration plant up to 26 million gallons a day: aerators, solids-contact clarifiers and filters; no centralized softening. Disinfection with chlorine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf",
+        "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Water towers and underground reservoirs",
+      "what_happens_here": "Three water towers and three underground reservoirs, over 15 million gallons of storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Brooklyn Park taps",
+      "what_happens_here": "Treated and direct well water distributed citywide; among the hardest water in the state at about 34 to 38 grains per gallon.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Peaking and emergency wells",
+      "when_used": "4 peaking wells and 3 emergency-only wells among the 17, for high demand and emergencies.",
+      "sources": [
+        "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Solids-contact clarification",
+      "Iron and manganese filtration",
+      "Chlorine disinfection",
+      "Fluoride adjustment under Minnesota law"
+    ],
+    "filtered": "yes",
+    "notes": "Plant filters iron and manganese for the 10 plant wells; other wells pump directly, so not every gallon is filtered.",
+    "sources": [
+      "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf",
+      "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally.",
+    "sources": [
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html",
+      "https://www.brooklynpark.org/wp-content/uploads/2023/07/CCR_Report_PWS_1270005_2024.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in this build: sources describe groundwater wells only, with no reuse program.",
+    "sources": [
+      "https://www.brooklynpark.org/city-utilities/drinking-water-report/",
+      "https://www.brooklynpark.org/wp-content/uploads/2023/07/CCR_Report_PWS_1270005_2024.pdf"
+    ]
+  },
+  "local_knowledge": "Brooklyn Park sits on a shallow drift aquifer it shares with Maple Grove, very hard water, iron and manganese filtered but not softened.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

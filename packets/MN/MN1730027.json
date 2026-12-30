@@ -1,0 +1,112 @@
+{
+  "pwsid": "MN1730027",
+  "system_name": "Saint Cloud",
+  "state": "MN",
+  "city_or_area": "St. Cloud and St. Augusta",
+  "population_served": 71321,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://ci.stcloud.mn.us/DocumentCenter/View/10578/Most-Current-CCR---Update-Yearly-for-WaterQualityReport?bidId",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Mississippi River",
+      "what_happens_here": "St. Cloud uses the Mississippi River as its drinking water source, the first municipality in Minnesota to do so per its report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ci.stcloud.mn.us/DocumentCenter/View/10578/Most-Current-CCR---Update-Yearly-for-WaterQualityReport?bidId"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "River intake at Hester Park",
+      "what_happens_here": "Water Treatment Facility sits on the west bank of the Mississippi underneath Hester Park. Intake pin withheld.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ci.stcloud.mn.us/DocumentCenter/View/10578/Most-Current-CCR---Update-Yearly-for-WaterQualityReport?bidId",
+        "https://ae2sbeyond.ae2s.com/st-cloud-streams-into-the-future-of-water-treatment/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "St. Cloud Water Treatment Facility",
+      "what_happens_here": "24 million gallon a day capacity; flocculation, inclined plate settlers, lime softening clarifiers, ozone oxidation, biologically activated carbon filtration, ultraviolet primary disinfection, chlorine residual and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ae2sbeyond.ae2s.com/st-cloud-streams-into-the-future-of-water-treatment/",
+        "https://ci.stcloud.mn.us/DocumentCenter/View/10578/Most-Current-CCR---Update-Yearly-for-WaterQualityReport?bidId"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "St. Cloud area taps",
+      "what_happens_here": "Serves more than 70,000 customers in St. Cloud and St. Augusta.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ae2sbeyond.ae2s.com/st-cloud-streams-into-the-future-of-water-treatment/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Ozone oxidation",
+      "Flocculation and inclined plate settling",
+      "Lime softening",
+      "Biologically activated carbon filtration",
+      "Ultraviolet primary disinfection",
+      "Chlorine residual disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Biologically activated carbon filters are core to the upgraded plant.",
+    "sources": [
+      "https://ae2sbeyond.ae2s.com/st-cloud-streams-into-the-future-of-water-treatment/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. Report lists fluoride as a water additive to promote strong teeth, about 0.68 ppm.",
+    "sources": [
+      "https://ci.stcloud.mn.us/DocumentCenter/View/10578/Most-Current-CCR---Update-Yearly-for-WaterQualityReport?bidId",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources name the Mississippi River and do not describe a potable reuse program; upstream wastewater discharge counting as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://ci.stcloud.mn.us/DocumentCenter/View/10578/Most-Current-CCR---Update-Yearly-for-WaterQualityReport?bidId"
+    ]
+  },
+  "local_knowledge": "St. Cloud rebuilt its river plant around ozone, carbon and UV, first in the state to use UV as primary disinfectant.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
+    "Settle recycled_water_local indirect question for Mississippi River source."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

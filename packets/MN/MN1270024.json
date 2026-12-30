@@ -1,0 +1,109 @@
+{
+  "pwsid": "MN1270024",
+  "system_name": "Minneapolis",
+  "state": "MN",
+  "city_or_area": "Minneapolis and suburban wholesale customers",
+  "population_served": 425300,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Mississippi River",
+      "what_happens_here": "The city's drinking water comes from the Mississippi River; about 21 billion gallons a year are pumped from the river.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/",
+        "https://minneapolismn.gov/media/-www-content-assets/documents/8.5x11---Created-May-2025---2024-CCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Mississippi River intake at Fridley",
+      "what_happens_here": "Raw river water is pumped to the treatment plants. Intake pin withheld: exact intake location not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Fridley and Columbia Heights water plants",
+      "what_happens_here": "Water is softened, then filtered: granular activated carbon at Fridley, ultrafiltration membranes at Columbia Heights, then disinfected with chlorine and finished with corrosion control and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Minneapolis area taps",
+      "what_happens_here": "Delivered to Minneapolis residents, seven suburban cities including Bloomington, and businesses and institutions.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening (about 65,000 pounds of hardness removed daily)",
+      "Filtration: granular activated carbon at Fridley, ultrafiltration membranes at Columbia Heights",
+      "Chlorine disinfection",
+      "Corrosion control additive",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Both plants filter, by different media.",
+    "sources": [
+      "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. City lists fluoride in its finishing step.",
+    "sources": [
+      "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Utility sources name the Mississippi River and do not describe a potable reuse program; whether upstream treated wastewater discharge to the river counts as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://minneapolismn.gov/media/-www-content-assets/documents/8.5x11---Created-May-2025---2024-CCR.pdf"
+    ]
+  },
+  "local_knowledge": "Minneapolis softens Mississippi River water and sells it on to suburbs, so a Bloomington glass is part river, part deep well.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
+    "Settle recycled_water_local indirect question for Mississippi River source."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

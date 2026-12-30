@@ -1,0 +1,119 @@
+{
+  "pwsid": "MN1270001",
+  "system_name": "Bloomington",
+  "state": "MN",
+  "city_or_area": "Bloomington",
+  "population_served": 91300,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MN1270024",
+      "name": "Minneapolis",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Bloomington purchases finished water from Minneapolis to supplement its own plant; treated Bloomington well water is blended with treated Minneapolis Mississippi River water. Current share percent not published in the report used, so null; older reports put it near a fifth to a third.",
+      "sources": [
+        "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Jordan Sandstone, Prairie du Chien Group and Tunnel City-Wonewoc aquifers",
+      "what_happens_here": "Bloomington's plant draws from deep groundwater wells extending into these aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Bloomington municipal wells",
+      "what_happens_here": "Deep wells supply the city water treatment plant. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Bloomington water treatment plant",
+      "what_happens_here": "Lime softening in solids contact basins, recarbonation, carbon and chlorine steps, filtration, then fluoride in the clearwell; finished water blends with purchased Minneapolis water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Bloomington taps",
+      "what_happens_here": "Blend of Bloomington-treated well water and Minneapolis-treated Mississippi River water sent through Bloomington distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening",
+      "Recarbonation",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoride addition in clearwell"
+    ],
+    "filtered": "yes",
+    "notes": "Bloomington filters its own well water; purchased Minneapolis water arrives already treated and filtered by the seller.",
+    "sources": [
+      "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. Fluoride added locally in the clearwell; seller Minneapolis also fluoridates.",
+    "sources": [
+      "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse in this build: local sources are deep wells plus purchased Minneapolis river water, with no reuse program described. Seller reuse answer follows the Minneapolis packet.",
+    "sources": [
+      "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
+    ]
+  },
+  "local_knowledge": "Bloomington is a true blend city: deep aquifer wells softened at home, topped up with Minneapolis river water.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
+    "Find a current published Minneapolis share percent for Bloomington, or confirm none is published."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

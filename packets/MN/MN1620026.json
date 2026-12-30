@@ -1,0 +1,131 @@
+{
+  "pwsid": "MN1620026",
+  "system_name": "Saint Paul Regional Water Services",
+  "state": "MN",
+  "city_or_area": "Saint Paul and surrounding communities",
+  "population_served": 392529,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.stpaul.gov/waterquality",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Mississippi River",
+      "what_happens_here": "A large percentage of the supply is drawn from the Mississippi River at the Fridley intake.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf",
+        "https://www.stpaul.gov/sites/default/files/2024-04/WaterQualityReport_0.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Chain of Lakes: Charley, Pleasant, Sucker and Vadnais lakes",
+      "what_happens_here": "River water travels through the chain of lakes, which store it and provide effective pre-treatment before the plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Backup deep wells, Prairie du Chien-Jordan aquifer",
+      "what_happens_here": "Groundwater from 10 deep wells, 425 to 465 feet, tapping the Prairie du Chien-Jordan aquifer provides a small percentage of supply. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "McCarrons Water Treatment Plant",
+      "what_happens_here": "Lime softening, settling and clarification, recarbonation, filtration for taste and odor, fluoride addition, and disinfection with chlorine and ammonia; ozonation added in the plant rebuild.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf",
+        "https://www.stpaul.gov/news/saint-paul-regional-water-services-celebrates-groundbreaking-mccarrons-plant-project"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Saint Paul area taps",
+      "what_happens_here": "About 40 to 45 million gallons a day through roughly 1,200 miles of main to Saint Paul and surrounding communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.stpaul.gov/sites/default/files/2024-04/WaterQualityReport_0.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Prairie du Chien-Jordan backup wells",
+      "when_used": "Small percentage of supply and backup to the river and chain-of-lakes surface supply.",
+      "sources": [
+        "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Lime softening and clarification",
+      "Recarbonation and pH adjustment",
+      "Filtration",
+      "Ozonation (added in McCarrons rebuild)",
+      "Chlorine and ammonia disinfection (chloramine)",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "McCarrons filters after softening and clarification.",
+    "sources": [
+      "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. Utility treatment list includes adding fluoride.",
+    "sources": [
+      "https://3msettlement.state.mn.us/sites/3msettlement/files/St-Paul-Regional-Water-Services-presentation.pdf",
+      "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources name the Mississippi River, chain of lakes and backup wells and do not describe a potable reuse program; upstream wastewater discharge counting as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.stpaul.gov/sites/default/files/2024-04/WaterQualityReport_0.pdf"
+    ]
+  },
+  "local_knowledge": "Saint Paul water rests in a chain of lakes north of the city before treatment, a slow natural pre-treatment most river cities do not get.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
+    "Confirm McCarrons rebuild process status at check time and settle recycled_water_local indirect question."
+  ],
+  "review": {
+    "built_by": "Muse builder MN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
