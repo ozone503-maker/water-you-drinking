@@ -27,19 +27,21 @@
       "kind": "reservoir",
       "name": "Sulphur Creek Reservoir",
       "what_happens_here": "Supply is occasionally supplemented from Sulphur Creek Reservoir, which holds 12,200 acre-feet of Evanston storage. Pipelines feed the treatment plant from the river and/or reservoir.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "lat": 41.152451,
+      "lon": -110.824939,
+      "coords_from": "GNIS feature 1607838 coordinates via TopoQuest, opened 2026-12-30: Sulphur Creek Reservoir, Uinta County, N41.152451 W110.824939. A second nearby GNIS-style record exists; the feature page coordinate is used and the reservoir is a public named place.",
       "sources": [
         "http://evanstonwy.org/DocumentCenter/View/5935/CCR-Report-March-2025",
-        "https://waterplan.state.wy.us/plan/bear/2001/techmemos/muni_evanston-text.html"
+        "https://waterplan.state.wy.us/plan/bear/2001/techmemos/muni_evanston-text.html",
+        "https://topoquest.com/place/wyoming/reservoir/sulphur-creek-reservoir/1607838"
       ],
-      "step": 2
+      "step": 2,
+      "coords_quality": "gnis"
     },
     {
       "kind": "treatment_plant",
       "name": "Evanston Water Treatment Plant",
-      "what_happens_here": "Conventional treatment: coagulation, flocculation, sedimentation, filtration and disinfection, with ultraviolet disinfection and sodium hypochlorite. Operators also maintain pump stations and five satellite reservoirs.",
+      "what_happens_here": "Conventional treatment: coagulation, flocculation, sedimentation, filtration and disinfection, with ultraviolet disinfection at the plant and chlorine residual reported in the 2025 report. Operators also maintain pump stations and five satellite reservoirs.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -65,12 +67,13 @@
     {
       "kind": "service_area",
       "name": "Evanston taps",
-      "what_happens_here": "Treated Bear River water is distributed across Evanston and sold to consecutive systems including Bear River Regional Joint Powers.",
+      "what_happens_here": "Treated Bear River water, occasionally supplemented from Sulphur Creek Reservoir, is distributed across Evanston. Builder evidence that water is also sold to consecutive systems including Bear River Regional Joint Powers is preserved in checker_notes; that sale was not restated on the city plant page or 2025 report checked.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "http://evanstonwy.org/DocumentCenter/View/5935/CCR-Report-March-2025"
+        "http://evanstonwy.org/DocumentCenter/View/5935/CCR-Report-March-2025",
+        "http://www.evanstonwy.org/306/Water-Treatment-Plant"
       ],
       "step": 5
     }
@@ -78,7 +81,7 @@
   "backup_sources": [
     {
       "name": "City groundwater wells",
-      "when_used": "Historic supply; after the 1988-1990 Bear River project Evanston no longer relied on wells for normal demands. Several wells were high-TDS or irrigation-only.",
+      "when_used": "Historic supply only on current evidence: after the 1988 to 1990 Bear River project Evanston no longer relied on wells for normal demands, and several wells were high-TDS or irrigation-only in 2001 state planning material. Whether any well remains available as emergency drinking-water backup is not confirmed in current sources checked, so this is not presented as an available emergency source.",
       "sources": [
         "https://waterplan.state.wy.us/plan/bear/2001/techmemos/muni_evanston-text.html"
       ]
@@ -90,11 +93,11 @@
       "Flocculation",
       "Sedimentation",
       "Filtration",
-      "Sodium hypochlorite disinfection",
-      "Ultraviolet disinfection"
+      "Ultraviolet disinfection",
+      "Chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Conventional plant with UV, per city report and plant page.",
+    "notes": "Conventional plant with UV, per the 2025 report treatment train and the city plant page. Builder step naming sodium hypochlorite specifically is softened to chlorine disinfection because the opened 2025 report reports chlorine residual without naming the chemical form.",
     "sources": [
       "http://evanstonwy.org/DocumentCenter/View/5935/CCR-Report-March-2025",
       "http://www.evanstonwy.org/306/Water-Treatment-Plant"
@@ -102,32 +105,32 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride addition is described in treatment reporting, and EPA sample averages for Evanston were 0 mg/L. Checker to confirm explicitly with the city.",
+    "notes": "No fluoride addition step is named in the 2025 report treatment train, and the 2025 report detected-contaminants table contains no fluoride row. Builder evidence preserved: historical EPA sample averages for Evanston were reported as 0 mg/L by a secondary summary, which was opened and then removed as a packet source in favor of the city report. On the official sources checked, fluoride is not added.",
     "sources": [
       "http://evanstonwy.org/DocumentCenter/View/5935/CCR-Report-March-2025",
-      "https://uswatergrade.com/water-quality/wyoming/contaminants/fluoride/"
+      "http://www.evanstonwy.org/306/Water-Treatment-Plant"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named are the Bear River and Sulphur Creek Reservoir. No potable reuse project feeds the supply by design.",
+    "notes": "Sources named are the Bear River and occasional Sulphur Creek Reservoir supplement in the 2025 report. No potable reuse project feeds the supply by design. Classified none for potable reuse: no intentional potable reuse project feeds this supply by design; incidental upstream treated wastewater discharges, where they exist, are not counted as indirect reuse here. Final pass may revisit that classification.",
     "sources": [
       "http://evanstonwy.org/DocumentCenter/View/5935/CCR-Report-March-2025"
     ]
   },
   "local_knowledge": "Utah-border river town: Bear River water banked in Sulphur Creek Reservoir, conventionally treated with UV, in a basin where every drop is argued over three states.",
   "open_questions": [
-    "Checker: confirm fluoride is not added, and whether city wells remain available as emergency backup or are irrigation-only now.",
-    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+    "Honest unknown: whether city wells remain available as emergency drinking-water backup or are irrigation-only now; 2001 material is historic and current sources checked do not confirm emergency availability.",
+    "Claude final pass: confirm the incidental upstream wastewater classification recorded in checker_notes."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity and EPA population 11,727 verified against master row. Latest report used: 2025 CCR for Bear River source, occasional Sulphur Creek supplement, treatment train, chlorine residual and fluoride absence; plant page opened for two sources, UV and five satellite reservoirs; 2001 state water plan opened for intake, storage and historic wells. Fixes dated 2026-12-30: sourced GNIS pin added for Sulphur Creek Reservoir only, no intake or well pin, secondary fluoride summary removed as packet source, sodium hypochlorite softened to chlorine disinfection, consecutive-system sale claim preserved here rather than carried without a current source, wells classified historic with emergency availability honest unknown. Fluoride no stands on the 2025 train and table. Reuse none stands. Remaining final blockers: none in this packet except Claude final pass and the reuse classification note.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

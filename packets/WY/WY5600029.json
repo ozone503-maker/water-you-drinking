@@ -24,28 +24,16 @@
       "step": 1
     },
     {
-      "kind": "treatment_plant",
-      "name": "Laramie water treatment plant",
-      "what_happens_here": "River water is treated through coagulation, flocculation, clarification, ozonation, filtration, disinfection and fluoridation, with dual-media filters.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
-      "sources": [
-        "https://www.cityoflaramie.org/284/About-Our-Water"
-      ],
-      "step": 2
-    },
-    {
       "kind": "aquifer",
       "name": "Casper Aquifer",
-      "what_happens_here": "Well fields draw from the Casper Aquifer, protected by a city/county aquifer protection plan since 2002. The aquifer provides roughly half or more of city supply.",
+      "what_happens_here": "Well fields draw from the Casper Aquifer, protected by a city and county aquifer protection plan since 2002. The 2024 CCR says about 50 percent of drinking water comes from Casper Aquifer well fields and, in its source-water section, that the aquifer provides 60 percent of city drinking water; both figures are reported rather than false precision chosen.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
       ],
-      "step": 3
+      "step": 2
     },
     {
       "kind": "well_field",
@@ -56,6 +44,18 @@
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
+        "https://www.cityoflaramie.org/284/About-Our-Water"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "Laramie water treatment plant",
+      "what_happens_here": "River water is treated through coagulation, flocculation, clarification, ozonation, filtration, disinfection and fluoridation, with dual-media filters.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
         "https://www.cityoflaramie.org/284/About-Our-Water"
       ],
       "step": 4
@@ -75,11 +75,12 @@
     {
       "kind": "service_area",
       "name": "Laramie taps",
-      "what_happens_here": "River water and aquifer water are blended into distribution. All sources are treated with fluoride and chlorine before entering the system.",
+      "what_happens_here": "River water and aquifer water are blended into distribution. Corrected 2026-12-30: the opened 2024 CCR does not state that all sources are treated with fluoride; fluoridation is named in the river plant process on the city About Our Water page, and well water is described there as disinfected with weak chlorine bleach solution.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
+        "https://www.cityoflaramie.org/284/About-Our-Water",
         "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
       ],
       "step": 6
@@ -104,8 +105,8 @@
       "Chlorine disinfection",
       "Fluoridation"
     ],
-    "filtered": "yes",
-    "notes": "The river share is filtered at the plant; the well share is disinfected only, so filtered yes describes the plant leg, not every glass.",
+    "filtered": "partly",
+    "notes": "Corrected 2026-12-30: filtered is partly, not yes. The river share is filtered at the plant through dual-media filters; the Casper Aquifer well share is disinfected only.",
     "sources": [
       "https://www.cityoflaramie.org/284/About-Our-Water",
       "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
@@ -113,15 +114,15 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "All sources are treated with fluoride and chlorine before distribution, per the city report. Laramie and Cheyenne are reported as the two of Wyoming's six largest cities that fluoridate.",
+    "notes": "Fluoridation is named among the river water treatment plant processes on the city About Our Water page. The 2024 CCR fluoride result was 0.2 ppm, with typical source listed as erosion of natural deposits and water additive, well below the 0.7 ppm recommended level, so no target level is claimed here. Whether the well leg is separately fluoridated is not stated in the sources checked. Builder note preserved: Laramie and Cheyenne were reported as the two of Wyoming six largest cities that fluoridate.",
     "sources": [
-      "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
-      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/"
+      "https://www.cityoflaramie.org/284/About-Our-Water",
+      "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named are the Big Laramie River and Casper Aquifer wells. Treated wastewater is UV-disinfected and discharged to the Laramie River downstream; no potable reuse project feeds the supply by design.",
+    "notes": "Sources named are the Big Laramie River and Casper Aquifer wells. The city page says treated wastewater is UV-disinfected and discharged to the Laramie River; no potable reuse project feeds the supply by design. Classified none for potable reuse: no intentional potable reuse project feeds this supply by design; incidental upstream treated wastewater discharges, where they exist, are not counted as indirect reuse here. Final pass may revisit that classification.",
     "sources": [
       "https://www.cityoflaramie.org/DocumentCenter/View/31474/2024-COL-CCR",
       "https://www.cityoflaramie.org/284/About-Our-Water"
@@ -129,18 +130,17 @@
   },
   "local_knowledge": "Half mountain river, half limestone aquifer, and one of only two big Wyoming cities that add fluoride. The Casper Aquifer under the city is protected like a reservoir because it is one.",
   "open_questions": [
-    "Checker: confirm current river/aquifer split (reports say about 50/50, aquifer page says 60 percent aquifer).",
-    "Checker: confirm Monolith Ranch/Dowlin rights are future supply only, not current normal supply.",
-    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+    "Honest unknown: whether the Casper Aquifer well leg is separately fluoridated, and why the 2024 CCR fluoride result is 0.2 ppm despite fluoridation in the plant process list.",
+    "Claude final pass: confirm the incidental upstream wastewater classification recorded in checker_notes."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity and EPA population 32,395 verified against master row. Latest report used: 2024 CCR for split, treatment and fluoride result; About Our Water opened for plant process, well disinfection, storage and Monolith Ranch future supply. Fixes dated 2026-12-30: filtered yes changed to partly, chain reordered with parallel aquifer legs before the plant step, unsupported all-sources-fluoride claim removed and preserved as a correction, FluorideAlert removed as a packet source, 50/50 versus 60 percent aquifer figures both reported, Monolith Ranch and Dowlin rights confirmed future supply only and kept out of the normal chain. Fluoride yes stands on the city plant process list with the 0.2 ppm 2024 result and well-leg unknown named. Reuse none stands. Remaining final blockers: well-leg fluoridation unknown for Claude or city confirmation, plus final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

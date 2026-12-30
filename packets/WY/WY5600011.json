@@ -6,7 +6,7 @@
   "population_served": 64165,
   "population_note": "64,165 is the EPA master list number.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report",
+  "utility_website": "https://www.cheyennebopu.org/Water/Water-Supply/Source-Water",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -18,19 +18,21 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report"
+        "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
+        "https://www.cheyennebopu.org/Water/Water-Supply/Source-Water"
       ],
       "step": 1
     },
     {
       "kind": "reservoir",
       "name": "Little Snake River trade water: Hog Park and Seminoe Reservoirs",
-      "what_happens_here": "Water collected west of the Continental Divide from Little Snake River tributaries is tunneled under the Divide to Hog Park Reservoir and can be stored in Seminoe Reservoir. BOPU releases the same amount as trade water to replace what it stores at Rob Roy.",
+      "what_happens_here": "Water collected west of the Continental Divide from Little Snake River tributaries is tunneled under the Divide to Hog Park Reservoir and can be released to the North Platte and recaptured in Seminoe Reservoir. This is trade water, not water physically piped to Cheyenne taps: BOPU releases the same amount from Hog Park or Seminoe to replace what it stores at Rob Roy.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report"
+        "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
+        "https://www.cheyennebopu.org/Water/Water-Supply/Source-Water"
       ],
       "step": 2
     },
@@ -42,32 +44,33 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report"
+        "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf"
       ],
       "step": 3
     },
     {
-      "kind": "treatment_plant",
-      "name": "R.L. Sherard Water Treatment Plant",
-      "what_happens_here": "Crystal Reservoir and South Crow water is delivered by pipeline to the Sherard plant, which treats surface water and blends it with groundwater. Disinfection converted from chlorine gas to on-site generated sodium hypochlorite in 2026.",
+      "kind": "well_field",
+      "name": "About 36 wells in four well fields",
+      "what_happens_here": "Bell, Borie, Federal and Happy Jack well fields west and northwest of Cheyenne pump from the High Plains, Ogallala and White River, aquifers. The BOPU source-water page says about 30 percent of Cheyenne water comes from wells and names 35 wells in four fields; the 2024 CCR says about 36 wells and notes a 2020 study showing operators can reduce the groundwater blend from 25 percent to 15 percent. This leg runs in parallel with the reservoir leg.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report",
-        "https://www.cheyennebopu.org/News-Articles/Transitioning-from-Chlorine-Gas-to-Sodium-Hypochlorite-Disinfection"
+        "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
+        "https://www.cheyennebopu.org/Water/Water-Supply/Source-Water"
       ],
       "step": 4
     },
     {
-      "kind": "well_field",
-      "name": "About 36 wells in four well fields",
-      "what_happens_here": "Bell, Borie, Federal and Happy Jack well fields west and northwest of Cheyenne pump from the High Plains (Ogallala and White River) aquifers. Wells have supplied roughly 15 to 30 percent of the blend in recent reporting; this leg runs in parallel with the reservoir leg.",
+      "kind": "treatment_plant",
+      "name": "R.L. Sherard Water Treatment Plant",
+      "what_happens_here": "Crystal Reservoir, Lower North Crow Reservoir and South Crow Diversion water is delivered by pipeline to the Sherard plant, which treats and filters surface water and blends it with groundwater. Disinfection converted from chlorine gas to on-site generated sodium hypochlorite, delivered in 2026 per BOPU.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report"
+        "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
+        "https://www.cheyennebopu.org/News-Articles/Transitioning-from-Chlorine-Gas-to-Sodium-Hypochlorite-Disinfection"
       ],
       "step": 5
     },
@@ -79,7 +82,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report"
+        "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
+        "https://www.cheyennebopu.org/Water/Water-Supply/Source-Water"
       ],
       "step": 6
     }
@@ -92,42 +96,42 @@
       "Sodium hypochlorite disinfection (converted from chlorine gas, 2026)",
       "Supplemental fluoride addition at Sherard"
     ],
-    "filtered": "yes",
-    "notes": "The surface share is treated and filtered at Sherard; the well share is blended in, so filtered yes describes the plant leg, not every glass. Checker to confirm the plant's full process list from BOPU.",
+    "filtered": "partly",
+    "notes": "Corrected 2026-12-30: filtered is partly, not yes. The surface share is treated and filtered at Sherard, with filters and turbidity reported in the 2024 CCR; the well share is blended in alongside, with no evidence in the sources checked that well water passes the plant filters.",
     "sources": [
-      "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report",
+      "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
       "https://www.cheyennebopu.org/News-Articles/Transitioning-from-Chlorine-Gas-to-Sodium-Hypochlorite-Disinfection"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "BOPU adds supplemental fluoride at the Sherard plant on top of natural fluoride, normally about 0.7 mg/L total. Supply shortages have temporarily reduced levels to about 0.5 mg/L in past years.",
+    "notes": "BOPU adds supplemental fluoride on top of natural fluoride. Its current fluoride page says source water naturally averages about 0.5 mg/L and BOPU adds fluoride when source water is below 0.5 mg/L to reach the CDC recommended 0.7 mg/L. The 2024 CCR reported fluoride at 0.5 ppm with a daily process average of 0.6 and listed water additive among sources. Past supplier shortages temporarily reduced levels to about 0.5 mg/L.",
     "sources": [
+      "https://www.cheyennebopu.org/Water/Water-Quality/Fluoride",
+      "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
       "https://www.wyomingnews.com/news/local_news/fluoride-levels-to-be-reduced-in-cheyenne-s-drinking-water/article_c7842118-4e56-11ed-b6e8-2f5fa439de65.html"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Cheyenne runs a separate reclaimed-water system irrigating parks and landscapes, not the drinking supply. No potable reuse feeds the reservoirs or wells by design, so none for potable reuse.",
+    "notes": "Cheyenne runs a separate reclaimed-water system: the 2024 CCR says some reclaimed wastewater is piped back to water parks and athletic fields and the rest is returned to Crow Creek for downstream users. That is irrigation-only reclaimed water, not potable reuse feeding the drinking supply, so none for potable reuse. Classified none for potable reuse: no intentional potable reuse project feeds this supply by design; incidental upstream treated wastewater discharges, where they exist, are not counted as indirect reuse here. Final pass may revisit that classification.",
     "sources": [
-      "https://www.wyomingnews.com/news/savings-200-million-gallons-of-water-a-year/article_81e07d47-d210-531f-8583-a7d9a4da976c.html",
-      "https://www.cheyennebopu.org/Water/Water-Quality/Consumer-Confidence-Report"
+      "https://www.cheyennecity.org/files/assets/bopu/v/1/user-resources-division-documents/water-treatment/ccr-reports/2024-consumer-confidence-report.pdf",
+      "https://www.wyomingnews.com/news/savings-200-million-gallons-of-water-a-year/article_81e07d47-d210-531f-8583-a7d9a4da976c.html"
     ]
   },
   "local_knowledge": "One of the most engineered glasses in Wyoming: snowmelt traded across the Continental Divide, stored in mountain reservoirs, then blended with High Plains well water. Fluoride is added, and a separate purple-pipe system waters the parks.",
   "open_questions": [
-    "Checker: confirm current surface/groundwater blend percent and Sherard filtration steps from the latest CCR.",
-    "Checker: confirm supplemental fluoride supply is currently being added, given past supplier shortages.",
-    "Checker and Claude: rule on incidental treated wastewater discharges upstream of the source versus intentional potable reuse. Classified none here because no reuse project feeds the supply by design."
+    "Claude final pass: confirm the incidental upstream wastewater classification recorded in checker_notes. Irrigation-only reclaimed water is documented and is not counted as potable reuse."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity and EPA population 64,165 verified against master row. Latest report used: 2024 CCR, the latest BOPU report found and opened, for sources, blend, filtration and fluoride; current BOPU source-water and fluoride pages also opened. Fixes dated 2026-12-30: dead packet CCR page replaced with the opened 2024 CCR and source-water page as utility website, filtered yes changed to partly, chain reordered with the parallel well leg before the plant, trade-water step made explicit that Hog Park and Seminoe water is not physically piped to taps, well count and blend presented with both BOPU figures, about 35 to 36 wells and about 30 percent wells with a 15 to 25 percent blend study range. Fluoride yes stands on current BOPU page plus 2024 CCR. Reuse none stands, irrigation-only reclaimed documented. Remaining final blockers: none in this packet except Claude final pass and the reuse classification note.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

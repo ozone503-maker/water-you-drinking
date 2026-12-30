@@ -6,15 +6,15 @@
   "population_served": 59000,
   "population_note": "59,000 is the EPA master list number.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.casperwy.gov/services/central_wyoming_regional_water_system/faq.php",
+  "utility_website": "https://www.casperwy.gov/services/utilities/residential_utility_billing_rates.php",
   "special": "",
   "buys_water_from": [
     {
       "pwsid": "WY5600009",
       "name": "Central Wyoming Regional Water System Joint Powers Board",
       "share_type": "all",
-      "share_percent": 100,
-      "notes": "All Casper water is purchased wholesale from CWRWS. Extra seller packet built in this folder.",
+      "share_percent": null,
+      "notes": "All normal Casper water is purchased wholesale from the Central Wyoming Regional Water System Joint Powers Board; the 2025 wholesale report says the City purchases wholesale water from CWRWS. Share percent is null because no official source checked publishes a percent; share_type all carries the answer. Extra seller packet WY5600009 is checked in this folder.",
       "sources": [
         "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
         "https://www.casperwy.gov/services/central_wyoming_regional_water_system/rates.php"
@@ -38,12 +38,13 @@
     {
       "kind": "service_area",
       "name": "Casper taps",
-      "what_happens_here": "The city distributes the purchased water and also sells on to consecutive systems. Casper does not treat its own water.",
+      "what_happens_here": "The city distributes purchased water across Casper and sells on to consecutive and wholesale customers. Casper is majority member and contractual operator of the seller board, which is seller treatment, not separate city distribution treatment.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
+        "https://www.usbr.gov/watersmart/ewrp/docs/2023/EWRP-74_CityofCasperWyoming_508.pdf"
       ],
       "step": 2
     }
@@ -51,10 +52,10 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "No local treatment; finished water purchased wholesale"
+      "No local filtration; finished water purchased wholesale"
     ],
     "filtered": "n/a",
-    "notes": "Casper passes bought water through. Filtering happens at the seller: river share filtered, well share riverbank-filtered and ozonated. See seller packet WY5600009.",
+    "notes": "Casper passes bought water through its distribution system. Filtering is at the seller and is partly there: river share filtered, well share riverbank-filtered through collectors and ozonated, see WY5600009. Whether Casper adds booster disinfectant in distribution is not stated in the 2025 wholesale report or FAQ checked, so no absolute no-local-treatment claim is made.",
     "sources": [
       "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
       "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570"
@@ -62,30 +63,31 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Casper adds no fluoride locally and is reported among Wyoming's large cities that do not fluoridate. The seller's fluoride is picked up from its packet.",
+    "notes": "Casper adds no fluoride locally on the sources checked: finished water is purchased wholesale and the 2025 report lists fluoride about 0.30 ppm in surface water and 0.40 ppm in groundwater with no local addition step. Builder note preserved: Casper was reported among Wyoming large cities that do not fluoridate. Seller fluoride is picked up from WY5600009, not copied into this local answer.",
     "sources": [
-      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/"
+      "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
+      "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Casper's own sources are none; it buys finished water. No local potable reuse. Seller reuse is picked up from WY5600009.",
+    "notes": "Casper own sources are none; it buys finished water wholesale. No local potable reuse. Seller reuse is picked up from WY5600009.",
     "sources": [
       "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
     ]
   },
   "local_knowledge": "Casper's glass is North Platte water bought wholesale from the regional board it majority-owns and operates: river water ozonated and filtered, well water ozonated, no added fluoride.",
   "open_questions": [
-    "Checker: confirm no local booster chlorination or fluoride addition in city distribution."
+    "Honest unknown: whether Casper adds booster disinfectant in city distribution; not stated in the 2025 wholesale report or CWRWS FAQ checked. Filtered local remains n/a either way."
   ],
   "review": {
     "built_by": "Muse builder WY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity and EPA population 59,000 verified against master row. Latest report used: 2025 wholesale CCR for purchased water, 29 wells plus North Platte surface source, plant address and fluoride levels; rates page and city utilities page opened. Fixes dated 2026-12-30: share_percent 100 changed to null, utility website changed from the seller FAQ to the City of Casper utilities page, FluorideAlert replaced with the 2025 and 2024 reports, local treatment softened to no local filtration with booster unknown, seller filtered answer corrected to partly in WY5600009 and reflected here only as inheritance context. Local fluoride no and reuse none stand without copying seller answers. Remaining final blockers: seller WY5600009 not final yet, booster unknown for Claude or city confirmation, plus final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
