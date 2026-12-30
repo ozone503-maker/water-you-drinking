@@ -14,7 +14,7 @@
       "name": "Cary, Town of",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Durham's state Local Water Supply Plan lists Cary as an emergency purchase, and its annual report says it purchased water from Cary during the year. The water is Durham's Jordan Lake allocation treated and sold through Cary, used as needed, not the usual glass. No share percent is published in the sources checked, so share_percent is null.",
+      "notes": "Durham's state Local Water Supply Plan lists Cary as an emergency purchase, and its annual report says it purchased water from Cary during the year. The water is Durham's Jordan Lake allocation treated and sold through Cary, used as needed, not the usual glass. No share percent is published in the sources checked, so share_percent is null. Checker: 2024 state plan lists Cary purchase at 0.0000 MGD for zero days with emergency use type; 2025 CCR says Durham purchased water from Cary during that year, but amount and days were not published in sources opened, so emergency share_type and null share_percent stand.",
       "sources": [
         "https://www.ncwater.org/WUDC/app/LWSP/report.php?pwsid=03-32-010&year=2024",
         "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
@@ -100,21 +100,21 @@
       "Orthophosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Durham treats Lake Michie and Little River water at Williams and Brown, disinfects with chloramines, and adds fluoride and phosphate before distribution.",
+    "notes": "Durham treats Lake Michie and Little River water at Williams and Brown, disinfects with chloramines, and adds fluoride and phosphate before distribution. Checker: 2021 report supports conventional coagulation, flocculation, sedimentation, sand and anthracite filtration, phosphate and fluoride addition and chloramines.",
     "sources": [
       "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Durham has added fluoride since the 1950s and targets about 0.7 mg/L, reported at 0.69 to 0.70 ppm in recent annual reports.",
+    "notes": "Durham has added fluoride since 1957 and targets about 0.7 mg/L; the 2025 CCR reports average 0.70 ppm, range 0.67 to 0.77.",
     "sources": [
       "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found. Durham's reclaimed water is for irrigation, manufacturing, cooling, street washing and other non-potable uses.",
+    "notes": "No potable reuse supply was found. Durham's reclaimed water is for irrigation, manufacturing, cooling, street washing and other non-potable uses. Checker: reclaimed water is non-potable irrigation, manufacturing, cooling and similar uses; no potable reuse project aimed at drinking supply was found.",
     "sources": [
       "https://www.durhamnc.gov/1141/Reclaimed-Water",
       "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation"
@@ -122,17 +122,16 @@
   },
   "local_knowledge": "Durham drinks water from Lake Michie and Little River Reservoir, with a Jordan Lake allocation through Cary as the backup.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
-    "Checker: confirm how often Durham actually took Cary/Jordan Lake water in the latest year, to keep the emergency share type honest."
+    "Final pass: confirm amount and days of Durham purchases from Cary in the latest year if published; 2025 CCR confirms a purchase, 2024 state plan lists emergency use at zero days."
   ],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 333,490 and surface-water type against master row and 2024 state plan; opened all packet links. 2025 CCR confirms Lake Michie and Little River sources and purchase from Cary NC0392020 during the year. Fixed fluoride history to since 1957 with 2025 average 0.70 ppm, and clarified Cary seller as emergency per state plan with 2025 purchase amount unpublished. Remaining final blocker: confirm latest Cary purchase amount and frequency if published elsewhere; emergency classification rests on the state plan. Coordinates null, no estimates.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

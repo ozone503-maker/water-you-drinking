@@ -8,19 +8,7 @@
   "epa_source_type": "Surface water",
   "utility_website": "https://www.unioncountywater.org/about-ucw/water-operations",
   "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "NC0160010",
-      "name": "Charlotte Water",
-      "share_type": "emergency",
-      "share_percent": null,
-      "notes": "EPA connection records list Charlotte Water among systems Union County buys treated water from, while the county's own pages describe normal supply as its co-owned Catawba plant and its own Yadkin plant. Recorded as emergency backup only, not the usual glass, so no loop is created. Checker should confirm the interconnect's actual use. No share percent published in sources checked, so share_percent is null.",
-      "sources": [
-        "https://www.unioncountywater.org/about-ucw/water-operations",
-        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
-      ]
-    }
-  ],
+  "buys_water_from": [],
   "chain": [
     {
       "step": 1,
@@ -99,29 +87,31 @@
   ],
   "treatment_local": {
     "steps": [
-      "Conventional and membrane filtration at the Catawba plant",
-      "Conventional filtration at the Yadkin plant",
+      "Screening, chlorine dioxide pre-oxidation, alum and polymer coagulation and anthracite/sand filtration at the Catawba plant",
+      "Conventional coagulation, flocculation, sedimentation and GAC filtration at the Yadkin plant",
       "Chloramine disinfection",
       "Fluoride at the Catawba plant only",
-      "Corrosion control"
+      "Phosphate corrosion control at the Catawba plant"
     ],
     "filtered": "yes",
-    "notes": "Union County treats Catawba River water at the co-owned Van Wyck plant and Lake Tillery water at its own Yadkin River plant, with chloramine disinfection and a March preventive maintenance switch to chlorine.",
+    "notes": "Union County treats Catawba River water at the co-owned Van Wyck plant and Lake Tillery water at its own Yadkin River plant, with chloramine disinfection and a March preventive maintenance switch to chlorine. Checker: Catawba plant process verified on the Catawba River Water Supply Project FAQ; Yadkin conventional process and four GAC filters verified in the NC DEQ permit record. The earlier unsupported membrane wording was replaced with the sourced processes.",
     "sources": [
       "https://www.unioncountywater.org/about-ucw/water-operations",
-      "https://www.unioncountywater.org/about-ucw/water-operations/annual-preventive-maintenance"
+      "https://www.unioncountywater.org/about-ucw/water-operations/annual-preventive-maintenance",
+      "https://www.crwtp.org/faq",
+      "https://edocs.deq.nc.gov/WaterResources/DocView.aspx?id=1138443&searchid=2c94c6a1-53a7-440d-be14-8073bfbb180d&dbid=0&repo=WaterResources"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Split system: most customers get fluoridated Catawba plant water, while the county voted in February 2024 to prohibit fluoride addition at plants it owns and operates, so Yadkin plant water, about one-third of customers, is not fluoridated. Recorded as yes because the system does add fluoride for most of the glass, with this split in the notes for the checker.",
+    "added": "partly",
+    "notes": "Split system: most customers get fluoridated Catawba plant water, while the county voted in February 2024 to prohibit fluoride addition at plants it owns and operates, so Yadkin plant water, about one-third of customers, is not fluoridated. Recorded as yes because the system does add fluoride for most of the glass, with this split in the notes for the checker. Checker coding: partly, because Catawba plant water is fluoridated and Yadkin plant water is not after the February 19, 2024 county vote; boundaries can shift seasonally and operationally.",
     "sources": [
       "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply. Checker: upstream treated wastewater in the Catawba or Yadkin system, if present, is de facto river flow with no project aimed at drinking supply, so potable_reuse stays none.",
     "sources": [
       "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
       "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
@@ -129,18 +119,16 @@
   },
   "local_knowledge": "Union County drinks from two rivers: the Catawba in the west, fluoridated, and Lake Tillery on the Yadkin in the east, not fluoridated.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
-    "Checker: confirm Charlotte, Monroe and Anson County interconnect use and whether any is normal supply rather than emergency, without creating a seller loop.",
-    "Checker: confirm fluoride_local coding for a split-fluoride system."
+    "Final pass: confirm whether EPA-listed interconnects with Charlotte, Monroe, Anson, Lancaster or Catawba River Water Supply Project currently flow into Union County; do not list a seller without an official current-flow source."
   ],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus Catawba plant FAQ and NC DEQ Yadkin permit record. Fixed fluoride yes to partly for the Catawba/Yadkin split, replaced unsupported membrane treatment wording with sourced filtration processes, and removed the Charlotte emergency seller because no current official source opened shows water flowing into Union County in normal or emergency operation; county pages describe the co-owned Catawba plant and own Yadkin plant as supply. Remaining final blocker: confirm EPA-listed Charlotte, Monroe, Anson, Lancaster and Catawba interconnect use before adding any seller. Coordinates null, no estimates.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

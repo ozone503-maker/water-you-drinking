@@ -4,7 +4,7 @@
   "state": "NC",
   "city_or_area": "Charlotte and greater Mecklenburg County",
   "population_served": 1206285,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count 1,206,285 retained exactly. The 2025 CCR says the Catawba River Basin provides water for more than 1.5 million people in the region; that regional basin figure is not used as the retail population.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.charlottenc.gov/water/Water-Quality",
   "special": "",
@@ -93,25 +93,23 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found in the sources checked. Charlotte Water's reclaimed water is distributed for irrigation and cooling, and North Carolina reclaimed water rules cover non-potable uses.",
+    "notes": "No potable reuse supply was found in the sources checked. Charlotte Water's reclaimed water is distributed for irrigation and cooling, and North Carolina reclaimed water rules cover non-potable uses. Checker: QC Water is a demonstration and beverage project using recycled wastewater with carbon filtering, reverse osmosis and advanced oxidation; it is not a drinking-water supply to taps and does not change potable_reuse from none. Reclaimed water remains irrigation and cooling.",
     "sources": [
       "https://cltwaterblog.org/charlotte-water-is-back-in-the-reclaimed-water-business/",
-      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation"
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
+      "https://www.charlottenc.gov/water/Water-Quality/Recycled-Water"
     ]
   },
   "local_knowledge": "Charlotte drinks Catawba River water stored in Lake Norman and Mountain Island Lake, filtered at three city plants.",
-  "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
-    "Checker: confirm the status of Charlotte Water's QC Water potable reuse demonstration and whether it should change potable_reuse from none to planned."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus official QC Water page. 2025 CCR confirms Lake Norman and Mountain Island Lake, three plants, filtration and fluoride added to promote dental health. Fixed population note to separate EPA retail count from regional basin figure and resolved QC Water question: demonstration and beverage only, potable_reuse stays none. Remaining final blockers: none identified. Coordinates null, no estimates.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

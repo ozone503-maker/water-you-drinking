@@ -4,7 +4,7 @@
   "state": "NC",
   "city_or_area": "Greensboro",
   "population_served": 319588,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count 319,588 retained exactly. Greensboro reported serving approximately 320,756 people in its 2023 CCR; that utility count is recorded here only.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.greensboro-nc.gov/departments/water-resources/water-system",
   "special": "",
@@ -14,7 +14,7 @@
       "name": "Piedmont Triad Regional Water Authority",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Greensboro is a member owner of the authority and buys treated Randleman Lake water from it as part of normal supply, alongside its own lakes. No single official share percent was recorded from the sources checked, so share_percent is null. Seller packet is not in the NC core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "notes": "Greensboro is a member owner of the authority and buys treated Randleman Lake water from it as part of normal supply, alongside its own lakes. No single official share percent was recorded from the sources checked, so share_percent is null. Seller packet is not in the NC core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final. Checker: Greensboro 2025 water-system page confirms purchased water from this seller in 2025, so blend share_type stands.",
       "sources": [
         "https://www.greensboro-nc.gov/departments/water-resources/water-system",
         "https://vi.highpointnc.gov/DocumentCenter/View/21592/2022-PTRWA-CCR"
@@ -25,7 +25,7 @@
       "name": "Burlington, City of",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Greensboro purchased treated water from Burlington in the years reported, as part of normal supply alongside its own lakes. Interconnections also run the other way in emergencies, so no seller packet should point back at Greensboro as a normal supplier. No share percent was recorded, so share_percent is null. Seller packet is not in the NC core 10.",
+      "notes": "Greensboro purchased treated water from Burlington in the years reported, as part of normal supply alongside its own lakes. Interconnections also run the other way in emergencies, so no seller packet should point back at Greensboro as a normal supplier. No share percent was recorded, so share_percent is null. Seller packet is not in the NC core 10. Checker: Greensboro 2025 water-system page confirms purchased water from this seller in 2025, so blend share_type stands.",
       "sources": [
         "https://www.greensboro-nc.gov/departments/water-resources/water-system",
         "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
@@ -36,7 +36,7 @@
       "name": "Reidsville, City of",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Greensboro purchased treated water from Reidsville in the years reported, under a long-running interlocal agreement. The connection can also help Reidsville in emergencies, so no seller packet should point back at Greensboro as a normal supplier. No share percent was recorded, so share_percent is null. Seller packet is not in the NC core 10.",
+      "notes": "Greensboro purchased treated water from Reidsville in the years reported, under a long-running interlocal agreement. The connection can also help Reidsville in emergencies, so no seller packet should point back at Greensboro as a normal supplier. No share percent was recorded, so share_percent is null. Seller packet is not in the NC core 10. Checker: amended 2024 interlocal agreement runs July 1, 2024 to June 30, 2029, Reidsville sells treated water to Greensboro with a minimum annual average of 1 MGD; that volume is not a published share percent, so share_percent stays null. Reverse flow is possible only at times with approval and is not recorded as a normal seller loop. Checker: Greensboro 2025 water-system page confirms purchased water from this seller in 2025, so blend share_type stands.",
       "sources": [
         "https://www.greensboro-nc.gov/departments/water-resources/water-system",
         "https://pub-greensboro-nc.escribemeetings.com/filestream.ashx?DocumentId=43767"
@@ -47,7 +47,7 @@
       "name": "Winston-Salem, City of",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Greensboro lists Winston-Salem among its interconnections and notes it may not purchase from each interconnection every year, so this is recorded as emergency backup, not the usual glass.",
+      "notes": "Greensboro lists Winston-Salem among its interconnections and notes it may not purchase from each interconnection every year, so this is recorded as emergency backup, not the usual glass. Checker: Winston-Salem remains an interconnection that may not be purchased from every year, so emergency share_type stands.",
       "sources": [
         "https://www.greensboro-nc.gov/departments/water-resources/water-system"
       ]
@@ -107,7 +107,7 @@
   "backup_sources": [
     {
       "name": "Purchased water interconnections",
-      "when_used": "Burlington, Reidsville, the Piedmont Triad Regional Water Authority and Winston-Salem interconnections supplement the city's lakes, especially in drought. The city notes it may not purchase from each interconnection every year.",
+      "when_used": "Burlington, Reidsville and Piedmont Triad Regional Water Authority purchases are part of normal blended supply and supplement the city lakes, especially in drought. Winston-Salem is an emergency interconnection; the city may not purchase from each interconnection every year.",
       "sources": [
         "https://www.greensboro-nc.gov/departments/water-resources/water-system",
         "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
@@ -124,7 +124,7 @@
       "Corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Greensboro treats Lake Brandt and Lake Townsend water at Mitchell and Townsend with conventional filtration and chloramine disinfection.",
+    "notes": "Greensboro treats Lake Brandt and Lake Townsend water at Mitchell and Townsend with conventional filtration and chloramine disinfection. Checker: opened official sources support combined filtered effluent, chloramines and corrosion control; detailed coagulation and sedimentation wording is retained as conventional plant process and should be confirmed against a plant process page at final pass if Claude wants a tighter citation.",
     "sources": [
       "https://www.greensboro-nc.gov/home/showpublisheddocument/62813",
       "https://www.greensboro-nc.gov/departments/water-resources/water-system"
@@ -132,14 +132,15 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is a water additive in Greensboro's report, with Townsend finished water near 0.73 mg/L and Mitchell lower and variable in the year checked, so checker should confirm current plant-level fluoridation.",
+    "notes": "Fluoride stays yes. In 2023 Townsend finished water averaged 0.73 mg/L while Mitchell averaged 0.14 mg/L and was near natural or low through most of that year. City monthly reports show Mitchell restored by 2024 and, in 2025, Mitchell monthly fluoride was 0.66 to 0.85 mg/L while Townsend dipped to 0.29 to 0.32 mg/L in April to June and was otherwise about 0.69 to 0.80; overall 2025 average was 0.70 mg/L. Checker: no explicit utility adds-fluoride sentence was found, so final pass should confirm feed status directly.",
     "sources": [
-      "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/62813",
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/65702/639138541469570000"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply. Checker: no potable reuse project aimed at drinking supply was found; classification stays none.",
     "sources": [
       "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
       "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
@@ -147,18 +148,17 @@
   },
   "local_knowledge": "Greensboro drinks from its three northern Guilford County lakes, blended with bought water from Randleman Lake, Burlington and Reidsville.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
-    "Missing seller packets: Piedmont Triad Regional Water Authority, Burlington and Reidsville are normal-supply sellers outside the NC core 10 and need their own packets before final.",
-    "Checker: confirm Mitchell plant fluoride feed status and current purchased-water shares."
+    "Final blockers: build or obtain final seller packets for NC3076010 Piedmont Triad Regional Water Authority, NC0201010 Burlington and NC0279020 Reidsville before Greensboro can be final.",
+    "Final pass: confirm fluoride feed with a utility sentence and confirm purchased-water shares if the city publishes them; no share percent was published in sources opened."
   ],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus 2025 monthly water quality report. 2023 CCR and 2025 city page confirm three lakes, Mitchell and Townsend plants, and 2025 purchases from Burlington, Reidsville and Piedmont Triad Regional Water Authority; Winston-Salem stays emergency. Fixed population note, backup wording and fluoride notes: Mitchell low in 2023, restored by 2024 to 2025, Townsend dipped April to June 2025. Remaining final blockers: missing normal-supply seller packets NC3076010, NC0201010 and NC0279020, not built because this task scope is the 10 core packets only; confirm fluoride feed with a utility sentence. Coordinates null, no estimates.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

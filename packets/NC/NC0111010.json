@@ -88,7 +88,7 @@
   "backup_sources": [
     {
       "name": "French Broad River intake and three treatment plants",
-      "when_used": "The Mills River plant's French Broad River intake and the three-plant system back up the North Fork and Bee Tree reservoir supply, including after storm damage to the mountain watersheds.",
+      "when_used": "The French Broad River intake is used only during extreme drought or if Mills River water quality is affected by fire or chemical release upstream, per the 2025 report. The three-plant system backs up the North Fork and Bee Tree reservoir supply.",
       "sources": [
         "https://www.ashevillenc.gov/department/water/water-quality-report/",
         "https://www.ashevillenc.gov/department/water/additional-information/"
@@ -101,12 +101,13 @@
       "Alum coagulation",
       "Direct filtration at North Fork and DeBruhl",
       "Sedimentation and ozone at Mills River",
+      "Granular activated carbon filtration at Mills River",
       "Chlorine disinfection",
       "Fluoride addition",
       "Zinc orthophosphate and sodium bicarbonate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "North Fork and DeBruhl use direct filtration on pristine reservoir water. Mills River adds sedimentation and ozone. All finish with chlorine, fluoride and corrosion control.",
+    "notes": "North Fork and DeBruhl use direct filtration on pristine reservoir water. Mills River adds sedimentation and ozone. All finish with chlorine, fluoride and corrosion control. Checker: Mills River also uses granular activated carbon filtration per the 2015 report. Post-Helene pretreatment for North Fork and DeBruhl was at design-contract stage in the 2025 report, so it is not recorded as current treatment.",
     "sources": [
       "https://www.ashevillenc.gov/department/water/additional-information/",
       "https://www.locustec.com/wp-content/uploads/2018/08/2015_City_of_Asheville_Water_Quality_Report.pdf"
@@ -114,7 +115,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Asheville adds fluoride after filtration for dental health, a practice voters approved in the 1960s and the city later set near 0.7 mg/L.",
+    "notes": "Asheville adds fluoride after filtration for dental health, a practice voters approved in the 1960s and the city later set near 0.7 mg/L. Checker: the explicit fluoride-added sentence is in the 2015 report; the 2025 report page opened had no fluoride row, so current feed should be confirmed at final pass before this is treated as settled.",
     "sources": [
       "https://www.locustec.com/wp-content/uploads/2018/08/2015_City_of_Asheville_Water_Quality_Report.pdf",
       "https://www.ashevillenc.gov/department/water/water-quality-report/"
@@ -122,7 +123,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply. Checker: protected mountain watersheds and no potable reuse project found; classification stays none.",
     "sources": [
       "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
       "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
@@ -130,17 +131,16 @@
   },
   "local_knowledge": "Asheville drinks protected mountain reservoir water from North Fork and Bee Tree, plus Mills River water from the Pisgah forest edge.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
-    "Checker: confirm post-Helene pre-treatment status at North Fork and DeBruhl before final."
+    "Final pass: confirm current fluoride feed at all three plants; 2025 CCR page opened had no fluoride row, while 2015 report explicitly said fluoride added."
   ],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links. Fixed French Broad backup trigger to extreme drought, fire or chemical release upstream per 2025 CCR, added Mills River GAC filtration, and resolved pretreatment question as design stage only in 2025 CCR. Fluoride stays yes on explicit 2015 utility sentence. Remaining final blocker: confirm current fluoride feed because 2025 CCR page opened omitted a fluoride row. Coordinates null, no estimates, not a final blocker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

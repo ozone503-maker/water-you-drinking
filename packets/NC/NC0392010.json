@@ -4,7 +4,7 @@
   "state": "NC",
   "city_or_area": "Raleigh, Garner, Rolesville, Wake Forest, Knightdale, Wendell and Zebulon",
   "population_served": 650000,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count 650,000 retained exactly. The 2025 CCR also reports approximately 650,000 residents; the city plants page says approximately 600,000 throughout the listed towns, recorded here only.",
   "epa_source_type": "Surface water",
   "utility_website": "https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports",
   "special": "",
@@ -103,25 +103,31 @@
       "Filtration",
       "Ultraviolet disinfection at Dempsey E. Benton",
       "Chloramine disinfection",
-      "Fluoride addition"
+      "Fluoride addition",
+      "Carbon for taste, odor and organics",
+      "Permanganate pre-oxidation",
+      "Silicate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Both Raleigh plants filter surface water and disinfect with chloramines, with ozone at both and ultraviolet light at Dempsey E. Benton. Raleigh's annual report is published through its water reports page.",
+    "notes": "Both Raleigh plants filter surface water and disinfect with chloramines, with ozone at both and ultraviolet light at Dempsey E. Benton. Raleigh's annual report is published through its water reports page. Checker: 2025 finished water report lists ozone, permanganate, ferric sulfate, polymer, sodium hydroxide, carbon, silicate corrosion control, chlorine and ammonia chloramines and filter aid at both plants.",
     "sources": [
       "https://raleighnc.gov/water-and-sewer/services/water-wastewater-treatment-plants",
-      "https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports"
+      "https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports",
+      "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR25/annual-water-quality-report-2025.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Raleigh adds fluoride at its treatment plants, reported at about 0.7 ppm in its annual water quality reporting.",
+    "added": "partly",
+    "notes": "Partly in 2025 finished-water evidence: E.M. Johnson fluoride averaged 0.71 mg/L, while Dempsey E. Benton averaged 0.14 mg/L. Both plant chemical tables list hydrofluorosilicic acid at 0.6 to 0.7 ppm as fluoride additive, so the Benton leg may reflect feed status or offline periods; final pass should confirm Benton feed status directly. The 2025 CCR reports fluoride amount detected 0.71, range 0.14 to 0.71.",
     "sources": [
-      "https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports"
+      "https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports",
+      "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR25/water-consumer-confidence-report-2025.pdf",
+      "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR25/annual-water-quality-report-2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found in the sources checked. Raleigh and neighboring Triangle utilities run reclaimed water programs for irrigation, cooling and other non-potable uses, which is the use North Carolina rules allow.",
+    "notes": "No potable reuse supply was found in the sources checked. Raleigh and neighboring Triangle utilities run reclaimed water programs for irrigation, cooling and other non-potable uses, which is the use North Carolina rules allow. Checker: upstream treated wastewater in the Neuse River is de facto river flow with no project aimed at drinking supply, so potable_reuse stays none; reclaimed programs are non-potable.",
     "sources": [
       "https://www.ncwater.org/Water_Allocation_Committee/20200108/Approved-WAC-Minutes_Jan-2020.pdf",
       "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation"
@@ -129,17 +135,16 @@
   },
   "local_knowledge": "Raleigh mostly drinks Neuse River water stored in Falls Lake, with Lake Benson as the second source.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
-    "Checker: pull the current Consumer Confidence Report fluoride table from the Raleigh reports page to confirm the plant-level fluoride values."
+    "Final pass: confirm Dempsey E. Benton fluoride feed status in 2025; finished water averaged 0.14 mg/L there versus 0.71 mg/L at E.M. Johnson, while both chemical tables list hydrofluorosilicic acid."
   ],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus 2025 CCR and 2025 finished water report. Fixed population note, added carbon, permanganate and silicate corrosion steps, and changed fluoride yes to partly because 2025 finished water shows Johnson at 0.71 mg/L and Benton at 0.14 mg/L. Remaining final blocker: confirm Benton fluoride feed status and any offline period, because both plant tables list hydrofluorosilicic acid dosage. Coordinates null, no estimates.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
