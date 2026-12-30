@@ -1,0 +1,145 @@
+{
+  "pwsid": "DE0000634",
+  "system_name": "MUNICIPAL SERVICES COMMISSION",
+  "state": "DE",
+  "city_or_area": "City of New Castle",
+  "population_served": 5549,
+  "population_note": "Extra seller packet, not in the 500 core list. EPA SDWIS population 5,549 through 2,525 service connections, groundwater.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "DE0000552",
+      "name": "Artesian Water Company",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "MSC bought Artesian water when wells were shut for PFC in 2014 and again during carbon filter rebuilds, including August 2026 reporting. Normal glass is MSC well water, and Artesian normally buys a small average volume from MSC.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf",
+        "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Potomac Aquifer",
+      "what_happens_here": "Rain recharges the Potomac Aquifer. MSC source is semi confined to confined Potomac groundwater with natural filtering.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "New Castle MSC wells",
+      "what_happens_here": "City wells pump Potomac Aquifer water. Checker to confirm current well count and names.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "School Lane Treatment Facility",
+      "what_happens_here": "Granular activated carbon filtration removes PFAS. Chlorinated water passes a 32,000 gallon clear well for contact time, lime raises pH to about 7.5 for corrosion control, fluoride added as required by the State Office of Drinking Water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "32,000 gallon clear well and distribution storage",
+      "what_happens_here": "Clear well holds treated water for chlorine contact time before distribution. Other tank specifics not sourced in this build.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "New Castle taps",
+      "what_happens_here": "City of New Castle customers get treated Potomac well water. Artesian also buys a small average volume from this system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf",
+        "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Artesian Water Company interconnection",
+      "when_used": "Used during PFAS events and carbon filter rebuilds when MSC wells or treatment are out of service.",
+      "sources": [
+        "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf",
+        "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Granular activated carbon filtration for PFAS",
+      "Chlorine disinfection with clear well contact time",
+      "Lime pH adjustment and corrosion control",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "School Lane Treatment Facility carbon filtration returned wells to service after 2014 PFC shutdown.",
+    "sources": [
+      "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "MSC report: fluoride added as required by the State Office of Drinking Water.",
+    "sources": [
+      "https://newcastlemsc.delaware.gov/files/2023/06/2023-CCR-Newsletter-Final-Draft.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No intentional potable reuse in this system supply. Delaware reclaimed water use found is spray irrigation of fields, golf courses, parks and medians, not drinking water.",
+    "sources": [
+      "https://dnrec.delaware.gov/water/commercial-government/spray-irrigation-systems/",
+      "https://www.epa.gov/waterreuse/summary-delawares-water-reuse-guideline-or-regulation-landscaping"
+    ]
+  },
+  "local_knowledge": "Built as a seller extra because Artesian main system buys a small average daily volume from New Castle. The tie runs both ways in emergencies.",
+  "open_questions": [
+    "Confirm current well count, current report and storage tanks.",
+    "Checker to add published or GNIS coordinates for named public places only."
+  ],
+  "review": {
+    "built_by": "Muse builder DE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
