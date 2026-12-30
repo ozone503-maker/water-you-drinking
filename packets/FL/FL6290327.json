@@ -13,14 +13,13 @@
       "pwsid": "FL6296139",
       "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
       "share_type": "seasonal",
-      "share_percent": null,
-      "notes": "Tampa buys treated regional groundwater, surface water and desalinated seawater from Tampa Bay Water when the Hillsborough River cannot meet demand during extended or extreme dry periods. No share percent is claimed here. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "share_percent": 2.7,
+      "notes": "Seasonal and dry period purchase only. Tampa primary supply is its own Hillsborough River Reservoir plus aquifer storage and recovery. City 2025 Water Quality Report figure: 2.7 percent of 2025 water purchased from Tampa Bay Water, treated regional groundwater, surface water and desalinated seawater, bought when the river cannot meet demand in extended or extreme dry periods. Percent varies by year. Seller packet FL6296139 missing, final blocker.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report",
-        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
         "https://www.tampabaywater.org/water-quality-report-2025/",
-        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
       ]
     }
   ],
@@ -32,7 +31,7 @@
       "what_happens_here": "Rainfall in the Hillsborough River basin is Tampa primary source.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report"
@@ -45,7 +44,7 @@
       "what_happens_here": "Primary raw water source for the city.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report"
@@ -55,24 +54,25 @@
       "step": 3,
       "kind": "reservoir",
       "name": "Hillsborough River Reservoir",
-      "what_happens_here": "River water is held behind the dam for withdrawal to treatment; Tampa Bypass Canal and aquifer storage supplement in dry periods.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "what_happens_here": "Hillsborough River Reservoir behind the Tampa dam is the primary raw water source. In drought, Tampa Bypass Canal water can be pumped to augment the reservoir, and Sulphur Springs and Blue Sink flows support lower river minimum flows.",
+      "lat": 28.023611,
+      "lon": -82.427778,
+      "coords_from": "NOAA HADS published point for Hillsborough River at Tampa Dam, 28 degrees 01 minutes 25 seconds N, 82 degrees 25 minutes 40 seconds W, converted to decimal. Dam point, not reservoir centroid.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report",
-        "https://townwatercheck.com/fl/tampa"
-      ]
+        "https://hads.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displayMetaData.pl?table=dcp&nwsli=TMTF1"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 4,
-      "kind": "intake",
-      "name": "David L. Tippin intake",
-      "what_happens_here": "Raw river water enters the Tippin facility. Intake coordinates are not pinned here.",
+      "kind": "storage",
+      "name": "Tampa Aquifer Storage and Recovery System",
+      "what_happens_here": "Excess treated drinking water, up to 1.2 billion gallons, is stored underground in wet periods and recovered in dry periods. Stored water is treated river water, not reclaimed wastewater.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report"
@@ -80,26 +80,25 @@
     },
     {
       "step": 5,
-      "kind": "treatment_plant",
-      "name": "David L. Tippin Water Treatment Facility",
-      "what_happens_here": "Surface-water treatment plant with peak capacity about 120 MGD. Treatment summarized from the city report includes coagulation and clarification, ozone, biologically activated carbon filtration, pH and corrosion adjustment, and chloramine disinfection.",
+      "kind": "intake",
+      "name": "David L. Tippin intake",
+      "what_happens_here": "Raw reservoir water enters the Tippin facility through intake screens. Intake point not pinned.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
-        "https://www.tampa.gov/water/water-quality-report",
-        "https://townwatercheck.com/fl/tampa"
+        "https://www.tampa.gov/water/water-quality-report"
       ]
     },
     {
       "step": 6,
-      "kind": "pipeline",
-      "name": "Tampa distribution mains",
-      "what_happens_here": "More than 2,200 miles of water mains in a 220 square mile service area.",
+      "kind": "treatment_plant",
+      "name": "David L. Tippin Water Treatment Facility",
+      "what_happens_here": "Peak capacity about 120 MGD, average about 82 MGD. Coagulation and clarification, ozone primary disinfection, biologically activated carbon filtration, lime and caustic pH and corrosion adjustment, chloramine secondary disinfection.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report"
@@ -107,12 +106,25 @@
     },
     {
       "step": 7,
+      "kind": "pipeline",
+      "name": "Tampa distribution mains",
+      "what_happens_here": "More than 2,200 miles of water mains in a 220 square mile service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Grouped or areal step, no single public point pinned.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    },
+    {
+      "step": 8,
       "kind": "service_area",
       "name": "Tampa taps",
       "what_happens_here": "Homes and businesses in Tampa and parts of unincorporated Hillsborough County, more than 733,000 people by the city count.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampa.gov/water/about-us",
         "https://www.tampa.gov/water/water-quality-report"
@@ -139,7 +151,8 @@
   ],
   "treatment_local": {
     "steps": [
-      "Screening and coagulation/flocculation",
+      "Intake screening",
+      "Coagulation and flocculation",
       "Clarification and sedimentation",
       "Ozone primary disinfection",
       "Biologically activated carbon filtration",
@@ -150,41 +163,37 @@
     "notes": "Tippin is a filtered surface-water plant.",
     "sources": [
       "https://www.tampa.gov/water/about-us",
-      "https://www.tampa.gov/water/water-quality-report",
-      "https://townwatercheck.com/fl/tampa"
+      "https://www.tampa.gov/water/water-quality-report"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "City states that in accordance with a 2025 state law it no longer adds fluoride. Only naturally occurring fluoride remains.",
+    "notes": "No longer added. City states in accordance with 2025 state law, Senate Bill 700 effective July 1, 2025, it no longer adds fluoride. 2025 report fluoride result was a pre-stop May 2025 sample. Only naturally occurring fluoride remains.",
     "sources": [
-      "https://www.tampa.gov/water/about-us",
-      "https://www.tampa.gov/water/water-quality-report",
-      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+      "https://www.tampa.gov/water/water-quality-report"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "planned",
-    "notes": "PURE would redirect up to 50 MGD of highly treated reclaimed water to aquifer recharge and recovery, Hillsborough River Reservoir delivery, sale, injection or direct potable reuse options. It is a proposal under study and design, not the current glass.",
+    "potable_reuse": "none",
+    "notes": "No current potable reuse. PURE, the up to 50 MGD reclaimed water aquifer recharge and recovery and reservoir proposal, was killed by Tampa City Council after public opposition. The replacement Howard F. Curren aquifer recharge project conveys highly treated reclaimed water to a saltwater intrusion zone with no recovery component and no delivery to the Hillsborough River Reservoir or drinking supply, so it is not potable reuse. Tampa ASR stores treated drinking water, not wastewater.",
     "sources": [
       "https://www.tampabaywater.org/blog/tampa-bay-water-monitors-tampas-pure-project/",
-      "https://www.tampa.gov/sites/default/files/rfq/docs/21-C-00044%20RFQ%20jU.pdf"
+      "https://tampamonitor.com/news/just-dont-call-it-pure/",
+      "https://www.tampa.gov/water/about-us"
     ]
   },
-  "local_knowledge": "Glass story: Hillsborough River water treated at Tippin, backed by underground stored water and Tampa Bay Water in drought. PURE reclaimed water is the planned future twist.",
+  "local_knowledge": "Glass story: Hillsborough River Reservoir water treated at Tippin, backed by underground stored treated water and a small dry period Tampa Bay Water purchase, 2.7 percent in 2025. PURE toilet to tap plan was killed, current reclaimed recharge has no recovery.",
   "open_questions": [
-    "Confirm current PURE alternative selected and construction status; sources found options and design, not operating potable reuse.",
-    "Confirm a utility-published Tampa Bay Water share percent for a normal year before adding share_percent; a secondary 2025 figure was not used as the packet percent.",
-    "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+    "Final blocker: seller packet FL6296139 Tampa Bay Water missing. Tampa share is seasonal, 2.7 percent in 2025, varies by year."
   ],
   "review": {
     "built_by": "Muse builder FL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker FL 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened city About Us and Water Quality Report pages, Tampa Bay Water 2025 CCR and sources and PURE pages, Tampa Monitor PURE update, NOAA dam point. Report years: Tampa 2025 report, Tampa Bay Water 2025 CCR (2025 blend 63.1 percent groundwater, 30.5 river, 6.4 seawater). Fixes: added ASR step, Bypass Canal augmentation, 2.7 percent 2025 share, fluoride stop July 2025, reuse changed planned to none because PURE killed and Curren recharge has no recovery, removed weak commercial and Federal Register sources, pinned reservoir dam. One builder URL, Tampa PURE RFQ PDF, was not opened and was removed as superseded. Final blocker: missing seller FL6296139. Filtered yes, fluoride no, reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

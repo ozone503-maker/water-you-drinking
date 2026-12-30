@@ -8,144 +8,156 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.miamidade.gov/water",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "FL4131618",
+      "name": "City of North Miami Beach",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Normal supply for the bounded North Miami Beach pocket inside WASD lines, NE 181 Street to NE 163 Street between NE 6 Avenue and NE 15 Avenue, per 2025 CCR. Share percent not published. Missing seller packet FL4131618 is a final blocker.",
+      "sources": [
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
+      ]
+    },
+    {
+      "pwsid": "FL4130645",
+      "name": "City of Homestead",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Normal supply for the Redavo pocket inside WASD lines, SW 288 Street to SW 296 Street between SW 184 Court and SW 189 Avenue, per 2025 CCR. Share percent not published. Missing seller packet FL4130645 is a final blocker.",
+      "sources": [
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
       "kind": "aquifer",
-      "name": "Biscayne Aquifer",
-      "what_happens_here": "Main source. Most wells draw from the shallow Biscayne Aquifer; a limited number draw from the deeper Floridan Aquifer.",
+      "name": "Biscayne Aquifer, with limited Floridan wells",
+      "what_happens_here": "Main source. Most wells draw from the shallow Biscayne Aquifer just below the surface. A limited number draw from the deeper Floridan Aquifer.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "Miami-Dade wellfields",
-      "what_happens_here": "Groundwater wells feed the three regional plants. Well locations are not pinned here.",
+      "what_happens_here": "On-site and remote wells pump groundwater to the regional plants. Individual wells are not pinned.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Alexander Orr Jr., Hialeah and John E. Preston plants",
-      "what_happens_here": "Three regional plants feed a common main distribution system. Orr generally serves south of SW 8 Street to about SW 264 Street; Hialeah and Preston generally serve north of SW 8 Street to the Broward line. Lime or enhanced softening, disinfection and filtration; Hialeah and Preston also air-strip volatile organics.",
+      "what_happens_here": "Three regional plants feed a common main distribution system through most of the county. Orr generally serves south of SW 8 Street to about SW 264 Street. Hialeah and Preston generally serve north of SW 8 Street to the Broward line. Lime or enhanced softening, disinfection and sand and anthracite filtration. Hialeah and Preston also air-strip volatile organics.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "desalination",
-      "name": "Hialeah Reverse Osmosis Plant (shared)",
-      "what_happens_here": "Brackish Upper Floridan Aquifer water from about 1,400 feet down is reverse-osmosis treated and a portion enters the county distribution system. This is brackish groundwater desalination, not seawater.",
+      "name": "Hialeah Reverse Osmosis Plant, shared with City of Hialeah",
+      "what_happens_here": "Brackish Upper Floridan Aquifer water from about 1,400 feet down is reverse-osmosis treated. Initial phase capacity is 7.5 million gallons a day, with 3.75 million gallons a day to the county system and 3.75 to the City of Hialeah system. This is brackish groundwater desalination, not seawater.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "pipeline",
       "name": "Main distribution system",
-      "what_happens_here": "Treated water from the regional plants moves through the common main system to retail and wholesale customers.",
+      "what_happens_here": "Treated water from the regional plants and the county share of Hialeah RO moves through the common main system to retail and wholesale customers. Chlorine then ammonia forms chloramine. A phosphorus compound is used for corrosion control.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "service_area",
-      "name": "Miami-Dade main-system taps",
-      "what_happens_here": "Retail taps in most of Miami-Dade County plus wholesale municipal customers. The five-plant South Dade system south of about SW 264 Street is separate and is not this packet.",
+      "name": "Miami-Dade main-system taps, plus two bought-water pockets",
+      "what_happens_here": "Retail taps in most of Miami-Dade County plus wholesale municipal customers. The five-plant South Dade system south of about SW 264 Street is separate. Two pockets inside WASD lines get normal supply from North Miami Beach and Homestead, see buys_water_from.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Upper Floridan brackish reverse osmosis supply",
-      "when_used": "Supplemental alternative supply through the shared Hialeah RO plant, reducing reliance on the Biscayne Aquifer.",
+      "when_used": "Normal supplemental alternative supply through the shared Hialeah RO plant, reducing reliance on the Biscayne Aquifer. County share capacity 3.75 million gallons a day, share percent of total supply not published.",
       "sources": [
-        "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-        "https://tappedoutwater.com/tap-water/miami-fl/"
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Lime softening at Alexander Orr Jr. and Hialeah; enhanced softening at John E. Preston",
+      "Lime softening at Alexander Orr Jr. and Hialeah, enhanced softening at John E. Preston",
       "Air stripping at Hialeah and Preston",
-      "Filtration",
+      "Sand and anthracite filtration",
       "Chlorine then ammonia to form chloramine on the main system",
       "Corrosion control with a phosphorus compound",
       "Reverse osmosis for the Hialeah brackish Floridan portion"
     ],
     "filtered": "yes",
-    "notes": "This system filters at its regional plants and membrane-treats the RO portion.",
+    "notes": "Regional plants filter with sand and anthracite. The RO portion is membrane treated. Bought pocket water is treated in the seller packets.",
     "sources": [
-      "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-      "https://tappedoutwater.com/tap-water/miami-fl/"
+      "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "The three regional plants stopped adding fluoride on June 6, 2025 under county resolution and Florida Senate Bill 700. Natural fluoride after the stop was reported at 0.1 to 0.3 ppm.",
+    "notes": "Alexander Orr Jr., John E. Preston and Hialeah stopped adding fluoride on June 6, 2025, under County Resolution R-370-25 approved May 6, 2025 and Florida Senate Bill 700 effective July 1, 2025. Main system fluoride after the stop ranged 0.1 to 0.3 ppm from natural levels, per 2025 CCR.",
     "sources": [
-      "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-      "https://tappedoutwater.com/tap-water/miami-fl/",
-      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+      "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "planned",
-    "notes": "No current direct or indirect potable reuse in the main drinking supply was found. County reuse planning has covered irrigation, power-plant cooling and Floridan aquifer replenishment; current potable-reuse status needs checker confirmation, so this is planned, not indirect.",
+    "notes": "No operating direct or indirect potable reuse in the main drinking supply was found. County planning has covered irrigation, power plant cooling and future Floridan aquifer replenishment with reclaimed water. Checker searched the 2025 CCR drinking source description, the 2013 reuse progress report and the water use permit brochure. No operating aquifer replenishment feeding the drinking wells was confirmed, so planned, not indirect.",
     "sources": [
       "https://www.miamidade.gov/water/library/reports/water-supply-reuse-plan-report-2013.pdf",
-      "https://www.miamidade.gov/water/library/brochures/water-use-permit.pdf"
+      "https://www.miamidade.gov/water/library/brochures/water-use-permit.pdf",
+      "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
   },
   "local_knowledge": "Glass story: rain into the shallow Biscayne limestone, lime-softened and filtered at Orr, Hialeah or Preston, with a small brackish Floridan RO stream in the northwest. Fluoride addition ended in June 2025.",
   "open_questions": [
-    "Verify current status and scale of any aquifer-replenishment potable reuse; searched county reuse plan and 2024/2025 report summaries, found irrigation, cooling and planned replenishment, no operating potable reuse.",
-    "Confirm the exact current share from Hialeah RO in the main system; no published share percent was used.",
-    "Add sourced pins for the three regional plants at check stage; coordinates left null here."
+    "Final blocker, missing normal-supply seller packets FL4131618 North Miami Beach and FL4130645 Homestead for the two bought-water pockets. Build and check both before final.",
+    "Confirm before final whether any reclaimed aquifer replenishment has entered routine operation feeding drinking wells. Checker found planned replenishment only.",
+    "Hialeah RO county capacity is 3.75 million gallons a day. No published share percent of total main-system supply was found, so no percent is claimed."
   ],
   "review": {
     "built_by": "Muse builder FL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker FL 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Opened all 6 unique packet links, plus official 2025 CCR and reports page. Replaced 2024 CCR, tappedoutwater and pureharbor with 2025 CCR for chain, treatment and fluoride. Fluoride no, stopped June 6, 2025 under R-370-25 and SB 700, natural 0.1 to 0.3 ppm. Filtered yes. Reuse planned, no operating potable reuse confirmed. Added bought-water pockets FL4131618 and FL4130645 as final blockers. Grouped steps, no pins. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

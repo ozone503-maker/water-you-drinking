@@ -14,12 +14,12 @@
       "step": 1,
       "kind": "aquifer",
       "name": "Floridan Aquifer",
-      "what_happens_here": "All JEA drinking water is drawn from the Floridan Aquifer, about 1,000 feet below land surface in the Major Grid report.",
+      "what_happens_here": "All JEA drinking water is drawn from the Floridan Aquifer, about 1,000 feet below land surface for the Major Grid. At St. Johns Forest plant, two pairs of Floridan and shallow wells are blended to reduce sulfates, with reduced shallow use.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf",
         "https://www.jea.com/About/Water_Supply/Constituents/"
       ]
     },
@@ -27,26 +27,24 @@
       "step": 2,
       "kind": "well_field",
       "name": "JEA wellfields",
-      "what_happens_here": "Over 130 wells in earlier reports pump groundwater to treatment plants. Individual wells are not pinned here.",
+      "what_happens_here": "Over 130 wells pump groundwater to treatment plants. Individual wells are not pinned.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-        "https://www.jea.com/About/Water_Supply/Constituents/"
+        "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "JEA water treatment plants",
-      "what_happens_here": "Water flows through an aerator to remove sulfur odor, is stored in reservoirs, then disinfected with chlorine. Ozone is used at two plants for sulfide removal and taste and odor.",
+      "what_happens_here": "Aeration for odor and sulfur control, ozone at two plants, then chloramination for disinfection. No filtration step is described.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-        "https://www.jea.com/About/Water_Supply/Constituents/"
+        "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
       ]
     },
     {
@@ -56,9 +54,8 @@
       "what_happens_here": "Treated water is held in reservoirs at the plants before distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
         "https://www.jea.com/About/Water_Supply/Constituents/"
       ]
     },
@@ -66,12 +63,11 @@
       "step": 5,
       "kind": "pipeline",
       "name": "Major Grid distribution pipelines",
-      "what_happens_here": "Chlorinated water enters thousands of miles of water lines for distribution.",
+      "what_happens_here": "Disinfected water enters thousands of miles of water lines for distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
         "https://www.jea.com/About/Water_Supply/Constituents/"
       ]
     },
@@ -79,13 +75,12 @@
       "step": 6,
       "kind": "service_area",
       "name": "Jacksonville Major Grid taps",
-      "what_happens_here": "The Major Grid supplies most of Duval County and the northwest part of St. Johns County. Smaller JEA grids have separate report tables.",
+      "what_happens_here": "The Major Grid supplies most of Duval County and the northwest part of St. Johns County. Smaller JEA grids have separate report tables. St. Johns County Northeast Utilities buys Major Grid water, which confirms JEA is a seller there, not a buyer.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-        "https://www.jea.com/About/Water_Supply/Constituents/"
+        "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
       ]
     }
   ],
@@ -93,45 +88,45 @@
   "treatment_local": {
     "steps": [
       "Aeration to remove sulfur odor",
-      "Ozone at two plants for sulfide removal",
-      "Chlorine disinfection after reservoir storage"
+      "Ozone at two plants for sulfide removal and taste and odor",
+      "Chloramination disinfection"
     ],
     "filtered": "no",
-    "notes": "The CCR process described is aeration, storage and chlorine, with ozone at two plants. No filtration step is described for the Major Grid.",
+    "notes": "Corrected chlorine to chloramination per St. Johns County 2025 report on purchased JEA Major Grid water, which states the only treatment is aeration and chloramination, with ozone at two plants. No filtration step is described.",
     "sources": [
-      "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+      "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf",
       "https://www.jea.com/About/Water_Supply/Constituents/"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "JEA states it does not and has never added fluoride. Fluoride occurs naturally in the Floridan Aquifer at low levels.",
+    "notes": "JEA states it does not and has never added fluoride. Fluoride occurs naturally in the Floridan Aquifer. Major Grid fluoride in May 2023 sampling was not detected to 1.06 ppm, natural, not added.",
     "sources": [
-      "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-      "https://www.jea.com/About/Water_Supply/Constituents/"
+      "https://www.jea.com/About/Water_Supply/Constituents/",
+      "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "planned",
-    "notes": "JEA H2.0 Purification Program is planned indirect potable reuse: further purify reclaimed water to drinking quality to replenish the aquifer. A 1 MGD demonstration center was under construction; this is not yet the usual glass.",
+    "notes": "JEA H2.0 Purification Program is planned indirect potable reuse, further purifying reclaimed water to replenish the aquifer. The 1 million gallon a day demonstration center was described in future tense on the JEA One Water page at check, and completion reports conflict. Checker searched JEA pages and found no confirmation that purified water routinely reaches the aquifer feeding drinking wells, so planned, not indirect.",
     "sources": [
-      "https://www.jea.com/purifiedwater",
-      "https://www.jea.com/about/building_for_the_community"
+      "https://www.jeaonewater.com/purification-center/",
+      "https://www.jea.com/purifiedwater"
     ]
   },
-  "local_knowledge": "Glass story: deep Floridan limestone water, aerated for sulfur, chlorinated, no added fluoride ever. Future H2.0 purified reclaimed water would recharge the same aquifer.",
+  "local_knowledge": "Glass story: deep Floridan limestone water, aerated for sulfur, chloraminated, no added fluoride ever. Future H2.0 purified reclaimed water would recharge the same aquifer.",
   "open_questions": [
-    "Confirm H2.0 demonstration center operating status and whether any purified water had reached the aquifer by the build date; utility pages described construction and expected completion, not routine supply.",
-    "No backup source was listed because no distinct emergency source was found in the CCR process description; checker to confirm interconnects."
+    "Confirm before final whether H2.0 purified water routinely reaches the aquifer. Checker found future-tense JEA One Water text and conflicting completion reports, no routine return confirmation, so planned stands.",
+    "No backup source listed. No distinct emergency source or normal seller was found in the 2025 purchased-water report or JEA constituents page searched. JEA Major Grid is itself the seller to St. Johns County Northeast Utilities."
   ],
   "review": {
     "built_by": "Muse builder FL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker FL 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Attempted all 4 unique packet links. Three jea.com links returned a human-check page and one failed with a rate limit, so facts were verified in the St. Johns County Northeast Utilities 2025 report on purchased JEA Major Grid water, JEA constituents search text, and the JEA One Water purification page, all opened or read in search results. Major fix, disinfection is chloramination, not chlorine alone. Added St. Johns Forest shallow well blending note. Fluoride no, never added, natural to 1.06 ppm in May 2023. Filtered no. Reuse planned. Grouped steps, no pins. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

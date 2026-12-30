@@ -2,7 +2,7 @@
   "pwsid": "FL3050223",
   "system_name": "City of Cocoa Utilities Department",
   "state": "FL",
-  "city_or_area": "Cocoa, Rockledge, Port St. John, Merritt Island, Cape Canaveral, Cocoa Beach, Suntree/Viera, Patrick Space Force Base and Kennedy Space Center area",
+  "city_or_area": "Cocoa, Rockledge, Port St. John, Merritt Island, Canaveral Groves, Cape Canaveral, Cocoa Beach, Suntree and Viera, Patrick Space Force Base and Kennedy Space Center area",
   "population_served": 294039,
   "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
   "epa_source_type": "Surface water",
@@ -17,116 +17,134 @@
       "what_happens_here": "Primary source is groundwater from the Intermediate and Floridan Aquifers, hundreds of feet underground. In 2025 Dyal treated 6.1 billion gallons of groundwater.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
         "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "Cocoa wellfield, east Orange County",
-      "what_happens_here": "Raw water from 48 wells in system overview: 34 wells 400 to 600 feet into the Floridan and 14 into the Intermediate Aquifer.",
+      "what_happens_here": "48 wells, 34 wells 400 to 600 feet into the Floridan Aquifer and 14 into the Intermediate Aquifer.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf",
-        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+        "https://www.cocoafl.gov/252/Drinking-Water"
       ]
     },
     {
       "step": 3,
-      "kind": "reservoir",
-      "name": "Taylor Creek Reservoir",
-      "what_happens_here": "Supplemental surface water three miles from Dyal plant; Taylor Creek is a St. Johns River tributary. In 2025 surface water treated was 1.3 billion gallons.",
+      "kind": "treatment_plant",
+      "name": "Wewahootee Water Treatment Plant, groundwater pretreatment",
+      "what_happens_here": "Groundwater is pumped to Wewahootee for pretreatment including aeration to remove sulfur, then to Dyal. This plant was missing from the build chain and is listed by the city as part of the drinking water system.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
         "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
       ]
     },
     {
       "step": 4,
-      "kind": "treatment_plant",
-      "name": "Claude H. Dyal Water Treatment Plant",
-      "what_happens_here": "Unusual dual plant treating ground and surface water. Groundwater: chlorine, lime, soda ash and coagulant, carbon dioxide stabilization, sand and anthracite filtration, chloramination. Surface water: ferric sulfate, hydrated lime and polymer, ozone, then lime, carbon dioxide, chlorine and ammonia before sand and anthracite filters.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "kind": "reservoir",
+      "name": "Taylor Creek Reservoir",
+      "what_happens_here": "Supplemental surface water three miles from the Dyal plant. Taylor Creek is a St. Johns River tributary. In 2025 surface water treated was 1.3 billion gallons.",
+      "lat": 28.321472,
+      "lon": -80.964694,
+      "coords_from": "Published coordinates for Taylor Creek Reservoir, 28 degrees 19 minutes 17.3 seconds north, 80 degrees 57 minutes 52.9 seconds west.",
       "sources": [
         "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
-      ]
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+        "https://fishbrain.com/fishing-waters/G97CH2uN/taylor-creek-reservoir"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 5,
-      "kind": "storage",
-      "name": "Storage tanks and Aquifer Storage and Recovery wells",
-      "what_happens_here": "Blended treated water goes to storage tanks. Ten ASR wells store finished treated water underground for high demand; in 2025 Cocoa injected 319.0 million gallons and recovered 281.1 million gallons.",
+      "kind": "treatment_plant",
+      "name": "Claude H. Dyal Water Treatment Plant",
+      "what_happens_here": "Dual plant treating ground and surface water. Groundwater, chlorine, lime, soda ash and coagulant, carbon dioxide stabilization, sand and anthracite filtration, chloramination. Surface water, ferric sulfate, hydrated lime and polymer, ozone, then lime, carbon dioxide, chlorine and ammonia before sand and anthracite filters. Streams are blended into storage.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+        "https://www.cocoafl.gov/252/Drinking-Water"
       ]
     },
     {
       "step": 6,
-      "kind": "pipeline",
-      "name": "Transmission to central Brevard County",
-      "what_happens_here": "Facilities are in east Orange County; transmission and distribution, storage and pumping are in central Brevard County.",
+      "kind": "storage",
+      "name": "Storage tanks and Aquifer Storage and Recovery wells",
+      "what_happens_here": "Blended treated water goes to storage tanks. Ten ASR wells at Dyal store finished treated water underground for high demand. In 2025 Cocoa injected 319.0 million gallons and recovered 281.1 million gallons.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
         "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
       ]
     },
     {
       "step": 7,
-      "kind": "service_area",
-      "name": "Cocoa regional taps",
-      "what_happens_here": "About 90,000 customers and roughly 300,000 population in report summaries across Cocoa and neighboring Brevard communities and space installations.",
+      "kind": "pipeline",
+      "name": "Transmission to central Brevard County",
+      "what_happens_here": "Wellfield, reservoir, ASR and plants are in east Orange County. Transmission, distribution, storage and pumping are in central Brevard County.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf",
-        "https://livingonmerrittisland.com/blog/posts/2026-11-28-merritt-island-tap-water/"
+        "https://www.cocoafl.gov/252/Drinking-Water"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "service_area",
+      "name": "Cocoa regional taps",
+      "what_happens_here": "About 90,000 customers and roughly 300,000 population across Cocoa and neighboring Brevard communities and space installations. Cocoa sells water to Titusville and The Great Outdoors, so Cocoa is a seller there, not a buyer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
+      "sources": [
+        "https://www.cocoafl.gov/252/Drinking-Water"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Aquifer Storage and Recovery wells",
-      "when_used": "Finished treated water stored underground and recovered during high demand.",
+      "when_used": "Finished treated water stored underground and recovered during high demand, pumped to the head of the plant or ground storage tanks.",
       "sources": [
         "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+        "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
       ]
     },
     {
       "name": "Taylor Creek Reservoir surface water",
-      "when_used": "Supplement to groundwater, larger share in 2025 than in some earlier years.",
+      "when_used": "Normal supplemental source blended with groundwater, 1.3 billion gallons treated in 2025 against 6.1 billion gallons of groundwater. Not emergency only.",
       "sources": [
-        "https://www.cocoafl.gov/252/Drinking-Water",
-        "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+        "https://www.cocoafl.gov/252/Drinking-Water"
+      ]
+    },
+    {
+      "name": "Emergency interconnects with Melbourne and Titusville",
+      "when_used": "Metered emergency interconnects described in the city water supply work plan, Melbourne through Wickham Road and Titusville through US Highway 1. Emergency only, not normal supply, so no buys_water_from seller is listed.",
+      "sources": [
+        "https://www.cocoafl.gov/DocumentCenter/View/1219"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
+      "Wewahootee groundwater pretreatment including aeration",
       "Groundwater lime and soda ash softening with coagulant",
       "Carbon dioxide pH stabilization",
-      "Sand and anthracite filtration",
+      "Sand and anthracite filtration, both streams",
       "Surface ferric sulfate, lime and polymer clarification",
       "Ozone disinfection and taste and odor control for surface water",
       "Chloramination disinfection"
@@ -134,41 +152,39 @@
     "filtered": "yes",
     "notes": "Both groundwater and surface streams pass sand and anthracite filters at Dyal.",
     "sources": [
-      "https://www.cocoafl.gov/252/Drinking-Water",
-      "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+      "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+      "https://www.cocoafl.gov/252/Drinking-Water"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Older Cocoa reports described adding fluoride, but Florida law barred fluoride additives from July 1, 2025 and 2025 fluoride was reported at 0.12 ppm, well below the dental-benefit level mentioned in summaries. Added is no under current state law.",
+    "notes": "Older Cocoa reports described adding fluoride. Florida Senate Bill 700 barred fluoride additives in public water systems from July 1, 2025, and Cocoa 2025 fluoride averaged 0.12 ppm, range 0.10 to 0.14, natural level well below the 0.7 ppm dental level. Added is no. Checker searched the city drinking water and reports pages and 2025 report summaries. No city stop date was found, state law date is used.",
     "sources": [
       "https://www.cocoafl.gov/252/Drinking-Water",
-      "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf",
-      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water",
-      "https://livingonmerrittisland.com/blog/posts/2026-11-28-merritt-island-tap-water/"
+      "https://www.livingonfloridasspacecoast.com/blog/posts/2026-12-12-fluoride-brevard-county-tap-water/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources are Intermediate and Floridan groundwater plus Taylor Creek surface water. ASR wells store finished treated drinking water, not wastewater, so that is storage, not potable reuse.",
+    "notes": "Sources are Intermediate and Floridan groundwater plus Taylor Creek surface water. ASR wells store finished treated drinking water, not wastewater, so that is storage, not potable reuse. No reclaimed recharge feeding the wellfield was found in sources searched.",
     "sources": [
       "https://www.cocoafl.gov/252/Drinking-Water",
-      "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+      "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
     ]
   },
   "local_knowledge": "Glass story: mostly east Orange County aquifer wells plus Taylor Creek reservoir water, both filtered at Dyal, with finished water banked underground in ASR wells for peak days, then piped east to Brevard taps.",
   "open_questions": [
-    "Confirm Cocoa fluoride stop date in a current city source; packet relies on state law and low 2025 reported level, while older reports described addition.",
-    "EPA source type is surface water in the master list even though groundwater was the larger 2025 volume; keep EPA type exact and note the blend for checker."
+    "EPA source type is surface water in the master list even though groundwater was the larger 2025 volume, 6.1 billion gallons against 1.3 billion surface. Keep EPA type exact.",
+    "City fluoride stop date was not found in a current city source. Packet uses the July 1, 2025 state law bar and the 0.12 ppm 2025 average. Confirm city date before final if Claude wants it."
   ],
   "review": {
     "built_by": "Muse builder FL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker FL 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Attempted all 5 unique packet links. Cocoa drinking water page and pureharbor opened. Adobe 2024 report, city overview PDF and Merritt Island blog failed with a rate limit and were not repeated. Facts were verified in the city drinking water page, city reports page, search-read city overview and work plan text, and 2025 report summaries. Major fix, added missing Wewahootee pretreatment plant, emergency interconnects, and Cocoa as seller to Titusville. Fluoride no under July 1, 2025 state bar, 2025 average 0.12 ppm. Filtered yes. Reuse none, ASR is finished water storage. Pin added, Taylor Creek Reservoir published coordinates. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
