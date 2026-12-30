@@ -1,0 +1,106 @@
+{
+  "pwsid": "DE0000825",
+  "system_name": "DEWEY BEACH WATER DEPARTMENT",
+  "state": "DE",
+  "city_or_area": "Dewey Beach",
+  "population_served": 31000,
+  "population_note": "EPA number kept as listed. Master list notes population likely includes summer visitors. EPA primary source is purchased groundwater.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf",
+  "special": "seasonal_population",
+  "buys_water_from": [
+    {
+      "pwsid": "DE0000723",
+      "name": "Rehoboth Beach Water Department",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Sussex County supplies Dewey Beach Water District users with drinking water purchased in bulk from the City of Rehoboth Beach. Rehoboth Beach audit confirms bulk delivery charges to Sussex County for Dewey Beach.",
+      "sources": [
+        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
+        "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf",
+        "https://cityofrehoboth.civicweb.net/document/260556/FY2025%20Auditor_s%20Report.pdf?handle=4D07A6F00C094849BB9B00733080E5CE"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Bulk water connection from Rehoboth Beach to Sussex County Dewey Beach Water District",
+      "what_happens_here": "Every glass is bought treated water. Chain stops at the seller here: follow the Rehoboth Beach packet for its wells and treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
+        "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "Dewey Beach taps",
+      "what_happens_here": "County distributes Rehoboth Beach water to Dewey Beach customers, year round and summer visitors.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "sources": [
+        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Rehoboth Beach system resilience",
+      "when_used": "No independent Dewey Beach source found in county reports. Backup is the seller system wells, treatment and storage, traced in the Rehoboth Beach packet.",
+      "sources": [
+        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
+        "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local treatment found. Treated water is purchased in bulk from Rehoboth Beach and distributed by Sussex County."
+    ],
+    "filtered": "n/a",
+    "notes": "Pass through buyer. Filtering answer is inherited from Rehoboth Beach packet.",
+    "sources": [
+      "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
+      "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Dewey Beach does not add fluoride locally in sources found. Seller fluoride is inherited from Rehoboth Beach packet.",
+    "sources": [
+      "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse. Seller answer inherited from Rehoboth Beach packet. Delaware reclaimed water use found is spray irrigation, not drinking water.",
+    "sources": [
+      "https://dnrec.delaware.gov/water/commercial-government/spray-irrigation-systems/",
+      "https://www.epa.gov/waterreuse/summary-delawares-water-reuse-guideline-or-regulation-landscaping"
+    ]
+  },
+  "local_knowledge": "Dewey Beach water is Rehoboth Beach well water, bought in bulk by Sussex County. Summer visitors drive the EPA population.",
+  "open_questions": [
+    "Find current Dewey Beach report URL.",
+    "Confirm any county local storage, booster pumping or chlorine addition.",
+    "Checker to add published or GNIS coordinates for named public places only."
+  ],
+  "review": {
+    "built_by": "Muse builder DE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
