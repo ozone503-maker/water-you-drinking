@@ -1,0 +1,125 @@
+{
+  "pwsid": "KS2017701",
+  "system_name": "City of Topeka",
+  "state": "KS",
+  "city_or_area": "Topeka, Kansas",
+  "population_served": 125963,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.topeka.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Kansas River at Topeka",
+      "what_happens_here": "The city withdraws surface water from the Kansas River using two intakes on the south bank, capable of up to 110 million gallons a day against average use around 21 million.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://s3.us-east-1.amazonaws.com/files.topeka.gov/utilities/water-quality/Reports/2026%20Topeka%20CCR%20-%20FINAL.pdf",
+        "https://admin.ks.gov/media/cms/2024_City_of_Topeka_Water_Report_36541274f0cf1_8046c63379dab.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Two south bank Kansas River intakes",
+      "what_happens_here": "River water is pumped from the intakes to the treatment plant. No pin: intake locations are not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://s3.us-east-1.amazonaws.com/files.topeka.gov/utilities/water-quality/Reports/2026%20Topeka%20CCR%20-%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Topeka Water Treatment Plant",
+      "what_happens_here": "Conventional treatment: polymer into pre-sedimentation basins, primary and secondary lime basins with chlorine, alum and lime for coagulation, flocculation, sedimentation and softening, ammonia to form chloramines, carbon dioxide and phosphate stabilization, then dual sand and anthracite filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://admin.ks.gov/media/cms/2024_City_of_Topeka_Water_Report_36541274f0cf1_8046c63379dab.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Clearwells, water towers and distribution",
+      "what_happens_here": "Filtered water moves into below-ground clearwells that feed the water towers and distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://admin.ks.gov/media/cms/2024_City_of_Topeka_Water_Report_36541274f0cf1_8046c63379dab.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Topeka taps",
+      "what_happens_here": "Homes and restaurants in Topeka and surrounding wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://s3.us-east-1.amazonaws.com/files.topeka.gov/utilities/water-quality/Reports/2026%20Topeka%20CCR%20-%20FINAL.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Pre-sedimentation with polymer",
+      "Lime and alum coagulation, flocculation and sedimentation",
+      "Lime softening",
+      "Chlorine disinfection and chloramine residual",
+      "Carbon dioxide and phosphate stabilization",
+      "Dual sand and anthracite filtration"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional lime-softening surface water plant with filtration.",
+    "sources": [
+      "https://admin.ks.gov/media/cms/2024_City_of_Topeka_Water_Report_36541274f0cf1_8046c63379dab.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "CCR lists fluoride with water additive which promotes strong teeth among its sources, up to 0.60 ppm in 2025.",
+    "sources": [
+      "https://s3.us-east-1.amazonaws.com/files.topeka.gov/utilities/water-quality/Reports/2026%20Topeka%20CCR%20-%20FINAL.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is the Kansas River only. No potable reuse in sources used.",
+    "sources": [
+      "https://s3.us-east-1.amazonaws.com/files.topeka.gov/utilities/water-quality/Reports/2026%20Topeka%20CCR%20-%20FINAL.pdf"
+    ]
+  },
+  "local_knowledge": "Topeka is a straight Kansas River city: two south bank intakes, one big lime-softening plant, sand and anthracite filters, chloramine to the tap.",
+  "open_questions": [
+    "Add GNIS or published pins for public named places; intakes stay unpinned unless the city publishes them.",
+    "Confirm wholesale customers for the derived sells list."
+  ],
+  "review": {
+    "built_by": "Muse builder KS",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

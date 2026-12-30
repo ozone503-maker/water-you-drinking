@@ -1,0 +1,158 @@
+{
+  "pwsid": "KS2020906",
+  "system_name": "Kansas City Board of Public Utilities (BPU)",
+  "state": "KS",
+  "city_or_area": "Kansas City, Kansas and Wyandotte County",
+  "population_served": 152960,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://bpu.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "KS2009110",
+      "name": "WaterOne (Water District No. 1 of Johnson County)",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "BPU keeps interconnections with WaterOne and Kansas City, Missouri. The WaterOne connection was used for emergency supply to the Argentine system several times in 2025. Emergency only, not the usual glass; the reciprocal ties are kept in backup_sources in the WaterOne packet to avoid a seller loop.",
+      "sources": [
+        "https://pureh2ola.com/areas/kansas/kansas-city/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "The Missouri River continually replenishes the alluvial aquifer beneath its bed; BPU does not draw straight from the river surface.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://bpu.com/customers/water-service/",
+        "https://bpu.com/every-drop-has-a-story/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Alluvial aquifer beneath the Missouri River",
+      "what_happens_here": "Sand and gravel below the riverbed naturally pre-filter river-fed water before it reaches the wells.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://bpu.com/customers/water-service/",
+        "https://bpu.com/every-drop-has-a-story/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Two horizontal collector wells beneath the Missouri River",
+      "what_happens_here": "Two of the nation's largest horizontal collector wells gather water deep below the riverbed.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://bpu.com/customers/water-service/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Nearman Water Treatment Plant",
+      "what_happens_here": "Collector well water passes through sediment basins and multiple stages of filtration; chlorine is added for disinfection and fluoride is added. No softening step is described, and finished hardness is about 280 ppm.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://bpu.com/customers/water-service/",
+        "https://pureh2ola.com/areas/kansas/kansas-city/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "BPU storage, pump stations and mains",
+      "what_happens_here": "Treated water moves through storage and about 1,004 miles of pipe across Wyandotte County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://bpu.com/customers/water-service/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Kansas City, Kansas taps",
+      "what_happens_here": "Homes and restaurants in Kansas City, Kansas, Edwardsville, parts of Bonner Springs, southern Leavenworth County and a portion of northern Johnson County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pureh2ola.com/areas/kansas/kansas-city/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Kansas City, Missouri interconnection",
+      "when_used": "BPU also keeps an interconnection with Kansas City, Missouri across the state line. Recorded as backup only; checker to confirm direction and emergency or normal use. Do not add a reciprocal seller link that forms a loop with the Missouri packet.",
+      "sources": [
+        "https://pureh2ola.com/areas/kansas/kansas-city/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Sediment basins",
+      "Multiple stages of filtration",
+      "Chlorine disinfection, chloramine residual"
+    ],
+    "filtered": "yes",
+    "notes": "Filtration at Nearman; no lime softening described in sources used.",
+    "sources": [
+      "https://bpu.com/customers/water-service/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "BPU states fluoride is added to help fight tooth decay; 2025 average about 0.74 ppm at the plant.",
+    "sources": [
+      "https://bpu.com/customers/water-service/",
+      "https://pureh2ola.com/areas/kansas/kansas-city/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is the Missouri River alluvial aquifer only. No potable reuse in sources used.",
+    "sources": [
+      "https://bpu.com/customers/water-service/"
+    ]
+  },
+  "local_knowledge": "Kansas City, Kansas does not drink river water straight: it drinks Missouri River water pulled down through the riverbed itself, then filtered but not softened, so it stays very hard.",
+  "open_questions": [
+    "Confirm Kansas City, Missouri interconnection direction and use.",
+    "Confirm Nearman treatment train in the current CCR, including any softening or Quindaro role.",
+    "Add GNIS or published pins for public named places; collector wells stay unpinned unless BPU publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder KS",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

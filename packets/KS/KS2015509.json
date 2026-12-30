@@ -1,0 +1,124 @@
+{
+  "pwsid": "KS2015509",
+  "system_name": "City of Hutchinson",
+  "state": "KS",
+  "city_or_area": "Hutchinson, Kansas",
+  "population_served": 39712,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.hutchinsonks.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Equus Beds Groundwater Aquifer",
+      "what_happens_here": "All Hutchinson water is Equus Beds groundwater, the same aquifer Wichita wells tap further east.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Municipal and remediation wells",
+      "what_happens_here": "Seven municipal wells inside the city, nine municipal wells in surrounding farm country, and four remediation wells at the 4th and Carey Remediation Site.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Hutchinson Water Treatment Center",
+      "what_happens_here": "A reverse osmosis plant designed to remove contaminants from source water. Treated water is blended with municipal well water and disinfected with chlorine, with pH adjustment and corrosion inhibitor.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Hutchinson storage and distribution",
+      "what_happens_here": "Blended, disinfected water moves through city storage and mains.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800",
+        "https://www.hutchinsonks.gov/utilities"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Hutchinson taps",
+      "what_happens_here": "Homes and restaurants in Hutchinson.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Reverse osmosis",
+      "Blending with municipal well water",
+      "pH adjustment and corrosion inhibitor",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Reverse osmosis is membrane filtration; finished water is a blend of RO-treated and well water.",
+    "sources": [
+      "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Hutchinson does not add fluoride: voters rejected a fluoridation grant ordinance, and reported fluoride around 0.26 ppm is natural. The CCR typical-source boilerplate mentions water additive, which the vote history and low level contradict; checker to confirm with the city.",
+    "sources": [
+      "https://fluoridealert.org/news/fluoride-addition-fails-in-hutchinson/",
+      "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is Equus Beds groundwater only, including remediation wells cleaning up groundwater contamination. No potable reuse of wastewater in sources used.",
+    "sources": [
+      "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
+    ]
+  },
+  "local_knowledge": "Hutchinson drinks Equus Beds well water through a reverse osmosis plant, blended back with well water, and its voters said no to added fluoride.",
+  "open_questions": [
+    "Confirm fluoride status directly with the city because CCR boilerplate implies an additive.",
+    "Confirm RO blend share and which wells feed the plant versus bypass it."
+  ],
+  "review": {
+    "built_by": "Muse builder KS",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

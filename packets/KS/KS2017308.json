@@ -1,0 +1,154 @@
+{
+  "pwsid": "KS2017308",
+  "system_name": "City of Wichita",
+  "state": "KS",
+  "city_or_area": "Wichita, Kansas",
+  "population_served": 395699,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.wichita.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Cheney Reservoir",
+      "what_happens_here": "Cheney Reservoir surface water is roughly half the supply, about 55 percent of usage in the report year, pumped by large transmission pipes toward Wichita.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Equus Beds Aquifer wellfield",
+      "what_happens_here": "Equus Beds groundwater wells supply most of the rest, about 45 percent of usage. The aquifer storage and recovery project also recharges the Equus Beds with Little Arkansas River water in wet periods for later recovery; that is river recharge, not wastewater reuse.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215",
+        "https://www.wichita.gov/1909/Wichitas-Water-Reuse-Master-Plan"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Cheney and Equus transmission pipelines",
+      "what_happens_here": "Large transmission pipes carry both raw sources to the treatment plant, where they are blended.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Wichita water treatment plant and Northwest Water Treatment Facility",
+      "what_happens_here": "Cheney and Equus water is clarified, filtered and disinfected with chloramine residual. The new Northwest facility at 21st and Hoover is being brought online to replace the old plant and can treat any blend of the two sources; checker to confirm which plant is primary at check time.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215",
+        "https://www.wichita.gov/739/Wichita-Water-Works"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Wichita storage and distribution",
+      "what_happens_here": "Treated water moves through city storage and more than 2,500 miles of water lines to homes, businesses and wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Wichita taps",
+      "what_happens_here": "Homes and restaurants in Wichita and wholesale suburbs such as Derby, Park City and Bel Aire, which inherit this packet's answers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215",
+        "https://www.wichita.gov/739/Wichita-Water-Works"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Valley Center reciprocal interconnection",
+      "when_used": "EPA wholesale data lists Wichita both buying from and selling to Valley Center. Recorded as a backup interconnect only, not a normal seller, to avoid a seller loop. Checker to confirm direction, share and emergency or normal use from utility sources.",
+      "sources": [
+        "https://taprecordatlas.com/kansas/wichita-city-of-ks2017308/"
+      ]
+    },
+    {
+      "name": "Equus Beds aquifer storage and recovery",
+      "when_used": "Little Arkansas River water is recharged into the Equus Beds in wet periods and recovered in dry periods, a drought buffer inside the normal source.",
+      "sources": [
+        "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Clarification and sedimentation",
+      "Filtration",
+      "Chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Multi-stage treatment including filtration of the blended reservoir and well water.",
+    "sources": [
+      "https://www.wichita.gov/ArchiveCenter/ViewFile/Item/215",
+      "https://windowwashingguide.com/states/kansas/wichita"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Wichita does not fluoridate. Fluoride around 0.3 ppm is naturally occurring; voters have rejected fluoridation and CDC lists the system as not fluoridated.",
+    "sources": [
+      "https://windowwashingguide.com/states/kansas/wichita"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "No potable reuse in the current glass: treated wastewater is discharged to the Arkansas River and non-potable recycled water is sold for industrial use. The city is developing a Water Reuse Master Plan investigating direct and indirect potable reuse for drought resilience, so planned, not none.",
+    "sources": [
+      "https://www.wichita.gov/1909/Wichitas-Water-Reuse-Master-Plan"
+    ]
+  },
+  "local_knowledge": "Wichita is a blend city: about half Cheney Reservoir lake water, about half Equus Beds well water, and one of the largest US cities that does not add fluoride.",
+  "open_questions": [
+    "Confirm Northwest Water Treatment Facility status and primary plant at check time.",
+    "Confirm Valley Center interconnection direction and use; do not add a reciprocal seller link that forms a loop.",
+    "Confirm reuse master plan status: planned until a potable project is approved and built."
+  ],
+  "review": {
+    "built_by": "Muse builder KS",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
