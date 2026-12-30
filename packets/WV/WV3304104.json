@@ -1,0 +1,130 @@
+{
+  "pwsid": "WV3304104",
+  "system_name": "Beckley Water Company",
+  "state": "WV",
+  "city_or_area": "Beckley and Raleigh and Fayette county customers",
+  "population_served": 47386,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Glade Creek Reservoir",
+      "what_happens_here": "Surface water reservoir holding about 1.3 billion gallons; part of the Lower New watershed around Beckley.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Sweeneysburg groundwater pool",
+      "what_happens_here": "Second source: groundwater from an entrapped subterranean pool about 275 feet below the surface, drawn by the Sweeneysburg plant. Customers south of Piney Creek receive water solely from Glade Creek.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://wvlegals.com/annual-drinking-water-quality-report-2018-6/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Glade Creek and Sweeneysburg treatment plants",
+      "what_happens_here": "At Glade Creek: oxidant and coagulant in an inline mixer, flocculation, dissolved air flotation, chlorine disinfection, filtration through fine coal and silicate sand, then caustic soda, fluoride and orthophosphate.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Beckley underground reservoirs and water towers",
+      "what_happens_here": "Treated water is pumped to sanitized underground reservoirs, water towers and distribution, including wholesale buyers such as the Glade Springs District.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf",
+        "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Beckley area taps",
+      "what_happens_here": "Homes and businesses receive Glade Creek Reservoir water, Sweeneysburg groundwater, or both by area.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
+        "https://wvlegals.com/annual-drinking-water-quality-report-2018-6/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Oxidation",
+      "Coagulation",
+      "Flocculation",
+      "Dissolved air flotation",
+      "Coal and silicate sand filtration",
+      "Chlorine disinfection",
+      "Fluoridation",
+      "Orthophosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Glade Creek plant treatment as described by its wholesale buyer report; Sweeneysburg groundwater treatment detail was not in the sources used.",
+    "sources": [
+      "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Beckley Water Company adds fluoride to the water; Glade Creek fluoride was 0.832 ppm in the 2025 report.",
+    "sources": [
+      "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Beckley runs two unlike sources: a creek reservoir in the hills and a deep entrapped groundwater pool at Sweeneysburg.",
+  "open_questions": [
+    "Confirm Sweeneysburg treatment steps and the Glade Creek versus Sweeneysburg share by area from Beckley own current report.",
+    "Pin Glade Creek Reservoir and the plants from GNIS or published coordinates; leave the well unpinned unless the utility publishes it.",
+    "Settle recycled_water_local classification for Glade Creek Reservoir."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

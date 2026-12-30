@@ -1,0 +1,127 @@
+{
+  "pwsid": "WV3301046",
+  "system_name": "West Virginia American Water New River Regional District",
+  "state": "WV",
+  "city_or_area": "Oak Hill, Fayetteville, Ansted, Hico, Lookout, Minden, Mossy, Scarbro and surrounding Fayette County areas",
+  "population_served": 25603,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "New River",
+      "what_happens_here": "Drinking water is supplied by surface water from the lower New River, which flows north through West Virginia and joins the Gauley River at Gauley Bridge to form the Kanawha River.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "New River intake",
+      "what_happens_here": "Raw New River water enters the New River Regional treatment plant. No pin: intake location not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "New River Regional Water Treatment Plant",
+      "what_happens_here": "Coagulation and settling followed by filtration and disinfection, with a corrosion inhibitor and fluoridation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "New River Regional distribution storage",
+      "what_happens_here": "Treated water moves into distribution for Fayette County communities.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fayette County taps",
+      "what_happens_here": "Homes and businesses receive treated New River water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf",
+        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Settling",
+      "Filtration",
+      "Disinfection",
+      "Corrosion inhibitor",
+      "Fluoridation"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional surface water treatment at the New River Regional plant.",
+    "sources": [
+      "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "West Virginia American Water adds fluoride to a level near 0.7 ppm in the New River system.",
+    "sources": [
+      "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Fayette County drinks the New River, one of the oldest rivers on the continent, on its way north to become the Kanawha.",
+  "open_questions": [
+    "Confirm current treatment steps and fluoride level from the latest report, and any backup source or interconnection.",
+    "Pin New River and the plant from GNIS or published coordinates; leave the intake unpinned unless the utility publishes it.",
+    "Settle recycled_water_local classification for the New River source."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

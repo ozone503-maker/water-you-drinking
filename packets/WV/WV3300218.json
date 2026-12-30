@@ -1,0 +1,144 @@
+{
+  "pwsid": "WV3300218",
+  "system_name": "Berkeley County Public Service Water District Potomac River Plant",
+  "state": "WV",
+  "city_or_area": "Berkeley County including the Martinsburg area",
+  "population_served": 69372,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WV3300212",
+      "name": "City of Martinsburg",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "The district report lists Martinsburg City Of as a seller alongside its own Potomac River and well sources, so this is a blend. Share percent is not published in the sources used.",
+      "sources": [
+        "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Potomac River",
+      "what_happens_here": "Surface water source for the Potomac River Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Spring Mills Wells A, B and D",
+      "what_happens_here": "Groundwater from three wells supplements the Potomac River supply. No pin: well locations not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Berkeley County PSWD Potomac River Plant",
+      "what_happens_here": "Chemical oxidation and coagulation, rapid mix, three-stage flocculation, sedimentation, prestrainers, submerged membrane filters, ultraviolet disinfection, then chlorine, fluoride and corrosion inhibitor before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.berkeleywater.org/sites/default/files/2025-06/wv019184-1.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Berkeley County distribution storage and clearwell",
+      "what_happens_here": "Treated water passes the clearwell and is pumped to the distribution system; bought Martinsburg water blends in the system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.berkeleywater.org/sites/default/files/2025-06/wv019184-1.pdf",
+        "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Berkeley County taps",
+      "what_happens_here": "Homes and businesses receive Potomac River and well water treated by the district, blended with bought Martinsburg water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf",
+        "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chemical oxidation",
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Submerged membrane filtration",
+      "Ultraviolet disinfection",
+      "Chlorine disinfection",
+      "Fluoridation",
+      "Corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Membrane filtration plus ultraviolet and chlorine disinfection at the Potomac River Plant. Plant expansion from 6 to 10 million gallons a day was scheduled for completion in fall 2026 in the 2025 report.",
+    "sources": [
+      "https://www.berkeleywater.org/sites/default/files/2025-06/wv019184-1.pdf",
+      "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added before water is pumped to distribution, to prevent tooth decay. Report fluoride was 0.72 ppm in 2024 testing.",
+    "sources": [
+      "https://www.berkeleywater.org/sites/default/files/2025-06/wv019184-1.pdf",
+      "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Berkeley County mixes Potomac River water, Spring Mills well water and bought City of Martinsburg water.",
+  "open_questions": [
+    "Confirm the Martinsburg share and whether EPA-listed interconnections with the district Hedgesville and Bunker Hill systems are normal supply or emergency only; the district report used lists only Martinsburg as seller.",
+    "Pin Potomac River and the plant from GNIS or published coordinates; leave wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local classification for the Potomac River source."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
