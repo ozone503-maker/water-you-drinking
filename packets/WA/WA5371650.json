@@ -1,0 +1,147 @@
+{
+  "pwsid": "WA5371650",
+  "system_name": "Redmond Water System, City of Redmond",
+  "state": "WA",
+  "city_or_area": "Redmond, Washington, including Redmond Ridge and Trilogy",
+  "population_served": 163335,
+  "population_note": "EPA master list count kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.redmond.gov/m/faq?cat=37",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WA5377050",
+      "name": "Seattle Public Utilities",
+      "share_type": "blend",
+      "share_percent": 60,
+      "notes": "About 60 percent of Redmond's water comes through Cascade Water Alliance from Seattle Public Utilities' South Fork Tolt River source, and about 40 percent from city wells. A 2022 city report gives a 35 percent city and 65 percent Cascade average, so the split varies by year.",
+      "sources": [
+        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities",
+        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Redmond aquifer east of the Sammamish River",
+      "what_happens_here": "Residents east of the Sammamish River drink mostly well water pumped from aquifers. The city maintains five municipal supply wells.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://www.redmond.gov/m/faq?cat=37",
+        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Five city supply wells",
+      "what_happens_here": "City wells provide roughly 40 percent of Redmond's drinking water needs.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "watershed",
+      "name": "South Fork Tolt River Watershed",
+      "what_happens_here": "West side and Redmond Ridge and Trilogy customers receive Seattle Tolt Reservoir surface water through Cascade Water Alliance.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://www.redmond.gov/m/faq?cat=37",
+        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Cascade Water Alliance supply",
+      "what_happens_here": "During summer, Tolt water is blended with groundwater to help meet peak summer demand.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Redmond well treatment",
+      "what_happens_here": "Redmond adds fluoride to its well water to reach an optimum level of 0.7 to 0.8 ppm, with low chlorine dosages in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://www.redmond.gov/m/faq?cat=37"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Redmond taps",
+      "what_happens_here": "East side taps are mostly groundwater and west side taps are mostly Tolt surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://www.redmond.gov/m/faq?cat=37"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection",
+      "Fluoride addition to well water"
+    ],
+    "filtered": "no",
+    "notes": "Redmond's own well water is chlorinated and fluoridated with no local filtration step described. The bought Tolt portion is filtered by Seattle.",
+    "sources": [
+      "https://www.redmond.gov/m/faq?cat=37"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "A small amount of fluoride occurs naturally in Redmond groundwater and the city adds additional fluoride to achieve 0.7 to 0.8 ppm.",
+    "sources": [
+      "https://www.redmond.gov/m/faq?cat=37"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Redmond lists city wells and Seattle Tolt surface water through Cascade as its sources. No potable reuse source is listed.",
+    "sources": [
+      "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities"
+    ]
+  },
+  "local_knowledge": "Split city: east side wells, west side Seattle Tolt water, blended in summer.",
+  "open_questions": [
+    "Backup or emergency interties were not found in the Redmond FAQ and utilities documents tried for this packet.",
+    "Pin aquifer and well area coordinates from a published source, without pinning unpublished wells."
+  ],
+  "review": {
+    "built_by": "Muse builder WA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
