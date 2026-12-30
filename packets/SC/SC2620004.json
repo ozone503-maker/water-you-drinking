@@ -4,9 +4,9 @@
   "state": "SC",
   "city_or_area": "Horry County and the Grand Strand",
   "population_served": 252840,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list retail 252840 retained. SC DWW detail also lists wholesale population 81083.",
   "epa_source_type": "Surface water",
-  "utility_website": "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
+  "utility_website": "https://www.gswsa.com/products_and_services.cfm?page=19",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -19,37 +19,59 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
-        "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+        "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
+        "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "treatment_plant",
       "name": "Bull Creek Regional Water Treatment Plant",
-      "what_happens_here": "Regional surface water plant treating Bull Creek water for GSWSA customers and wholesale buyers including Conway, Little River and Loris.",
+      "what_happens_here": "45 MGD regional surface plant treating Bull Creek water for GSWSA retail and wholesale buyers including Conway, Little River and Loris.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
-        "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+        "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
+        "https://www.gmcnetwork.com/offices/gmc-office-charleston/"
       ]
     },
     {
       "step": 3,
+      "kind": "well_field",
+      "name": "Active blend wells and ASR wells",
+      "what_happens_here": "Parallel groundwater leg: state detail lists many active wells and ASR wells; engineering project page lists 4 blend wells and 17 ASR wells. ASR wells store treated surface water off peak for peak and emergency withdrawal; blend well treatment not shown filtered.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; wells not pinned.",
+      "sources": [
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=2674&tinwsys_st_code=SC&wsnumber=SC2620004",
+        "https://www.gswsa.com/products_and_services.cfm?page=19",
+        "https://www.gmcnetwork.com/offices/gmc-office-charleston/"
+      ]
+    },
+    {
+      "step": 4,
       "kind": "service_area",
       "name": "Grand Strand Bull Creek taps",
-      "what_happens_here": "Treated Bull Creek water serves GSWSA retail and wholesale customers.",
+      "what_happens_here": "Bull Creek treated water, ASR recovered water and blend well water serve GSWSA retail and wholesale taps.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report"
+        "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Aquifer storage and recovery wells",
+      "when_used": "GSWSA stores treated surface water in ASR wells off peak for emergencies and peak demand; 17 ASR wells in operation or development, nearly 2 billion gallons storage, 11 MGD withdrawal per GSWSA.",
+      "sources": [
+        "https://www.gswsa.com/products_and_services.cfm?page=19"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Surface water treatment",
@@ -57,42 +79,43 @@
       "Chloramine and chlorine disinfection",
       "Fluoride addition"
     ],
-    "filtered": "yes",
-    "notes": "Bull Creek is a surface water treatment plant; buyer reports list chloramine and chlorine disinfectants and treated surface water from the Great Pee Dee watershed.",
+    "filtered": "partly",
+    "notes": "Bull Creek surface plant filters river water and ASR water was treated before storage. Filtered changed yes to partly 2026-12-30 because active blend wells enter system and opened sources do not show that groundwater leg filtered.",
     "sources": [
-      "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
-      "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+      "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
+      "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=2674&tinwsys_st_code=SC&wsnumber=SC2620004",
+      "https://www.gswsa.com/products_and_services.cfm?page=19",
+      "https://www.gmcnetwork.com/offices/gmc-office-charleston/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is listed as a drinking water additive to prevent tooth decay in Bull Creek water in buyer reports.",
+    "notes": "Fluoride added at surface plant and natural groundwater fluoride can raise entry point range. Conway 2025 buyer report GSWSA table: fluoride 0.50 ppm RAA, range 0.49 to 1.80, erosion plus water additive promoting strong teeth. Table sample date is labeled 2026 in that report, noted as inconsistency.",
     "sources": [
-      "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report"
+      "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
     "sources": [
-      "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf",
+      "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
       "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
     ]
   },
   "local_knowledge": "Bull Creek water is Great Pee Dee watershed water, not Waccamaw River water; the Waccamaw feeds the separate Myrtle Beach plant via the Intracoastal Waterway.",
   "open_questions": [
-    "Checker: pull GSWSA's own current Bull Creek CCR to confirm treatment steps, fluoride level and any groundwater blending in this system before final.",
-    "No backup source was confirmed in the sources checked.",
+    "Checker: GSWSA own Bull Creek CCR still not opened; confirm blend well treatment and current well count before final.",
     "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Buyer report year 2025 Conway used, failed North Myrtle Beach source removed. Major fixes: active blend and ASR wells added to chain, ASR backup added, wholesale population note, fluoride natural plus added range, filtered yes to partly. Reuse none; ASR is treated drinking water storage, not wastewater reuse. Final blockers: GSWSA own CCR, blend well treatment. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

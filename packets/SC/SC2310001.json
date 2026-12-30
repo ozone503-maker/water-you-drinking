@@ -6,7 +6,7 @@
   "population_served": 426057,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.greenvillewater.com/documents/CCR-2025.pdf",
+  "utility_website": "https://www.greenvillewater.com/water-resources/water-quality",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -14,24 +14,24 @@
       "step": 1,
       "kind": "reservoir",
       "name": "Table Rock Reservoir and North Saluda Reservoir",
-      "what_happens_here": "Protected Blue Ridge foothill reservoirs in northern Greenville County supply the Stovall plant.",
+      "what_happens_here": "Parallel leg: protected Blue Ridge foothill reservoirs in northern Greenville County supply Stovall plant.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+        "https://www.greenvillewater.com/water-resources/water-quality"
       ]
     },
     {
       "step": 2,
       "kind": "lake",
       "name": "Lake Keowee",
-      "what_happens_here": "Lake Keowee supplies the Adkins plant under a state surface water withdrawal permit.",
+      "what_happens_here": "Parallel leg: Lake Keowee supplies Adkins plant, not Stovall.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+        "https://www.greenvillewater.com/water-resources/water-quality"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+        "https://www.greenvillewater.com/water-resources/water-quality"
       ]
     },
     {
@@ -55,7 +55,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+        "https://www.greenvillewater.com/water-resources/water-quality"
       ]
     },
     {
@@ -67,7 +67,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+        "https://www.greenvillewater.com/water-resources/water-quality"
       ]
     }
   ],
@@ -76,7 +76,7 @@
       "name": "Three-source, two-plant supply",
       "when_used": "Table Rock, North Saluda and Lake Keowee feed two separate plants, so no single reservoir or plant is the whole supply.",
       "sources": [
-        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+        "https://www.greenvillewater.com/water-resources/water-quality"
       ]
     }
   ],
@@ -93,21 +93,21 @@
     "filtered": "yes",
     "notes": "Stovall uses dissolved air flotation instead of sedimentation; Adkins is conventional filtration. Both filter and disinfect.",
     "sources": [
-      "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      "https://www.greenvillewater.com/water-resources/water-quality"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is provided to prevent tooth decay; 2025 report lists about 0.6 ppm at both plants.",
+    "notes": "Fluoride added as final treatment step per Greenville Water quality page. Builder 0.6 ppm 2025 CCR value removed 2026-12-30 because CCR PDF fetch was rate limited in checker session and value was not checker-verified from opened page.",
     "sources": [
-      "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      "https://www.greenvillewater.com/water-resources/water-quality"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
     "sources": [
-      "https://www.greenvillewater.com/documents/CCR-2025.pdf",
+      "https://www.greenvillewater.com/water-resources/water-quality",
       "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
     ]
   },
@@ -119,11 +119,11 @@
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Greenville CCR-2025 PDF fetch failed rate limited and was replaced in packet with opened official water quality and treatment page confirming Adkins 90 MGD conventional, Stovall 75 MGD DAF, anthracite filtration, chloramines, fluoride added, corrosion control. Report year gap: latest CCR itself not opened. Reuse none. Final blocker: Claude confirm 2025 CCR fluoride level and capacities at final. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -4,9 +4,9 @@
   "state": "SC",
   "city_or_area": "Columbia, Richland and Lexington counties",
   "population_served": 354068,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list 354068 retained. Columbia Water page says approximately 409,000 customers in Richland and Lexington counties; customers are not converted to population.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf",
+  "utility_website": "https://columbiascwater.net/about-drinking-water/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "river",
       "name": "Broad River via the Columbia Canal",
-      "what_happens_here": "Broad River water reaches the Canal plant through the historic Columbia Canal.",
+      "what_happens_here": "Parallel leg: Broad River water reaches Canal plant through Columbia Canal.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -26,7 +26,7 @@
       "step": 2,
       "kind": "lake",
       "name": "Lake Murray",
-      "what_happens_here": "Lake Murray, impounding the Saluda River, supplies the Lake Murray plant.",
+      "what_happens_here": "Parallel leg: Lake Murray impounding Saluda River supplies Lake Murray plant.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -74,16 +74,17 @@
   "backup_sources": [
     {
       "name": "Alternate Congaree River intake",
-      "when_used": "Under construction to supply the Canal plant from the Congaree River and reduce sole reliance on the Columbia Canal after the 2015 flood.",
+      "when_used": "Under construction in 2024 report to supply Canal plant from Congaree River, up to 80 MGD pumping capacity in that report, reducing sole reliance on Columbia Canal. Not recorded as current supply.",
       "sources": [
         "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf"
       ]
     },
     {
       "name": "Two plants on two sources",
-      "when_used": "Canal and Lake Murray plants back each other up; the city increased Lake Murray pumping during a 2024 chlorite event at the Canal plant.",
+      "when_used": "Canal and Lake Murray plants on two sources back each other up. Builder claim about increased Lake Murray pumping during 2024 chlorite event removed 2026-12-30 as not verified in opened sources.",
       "sources": [
-        "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf"
+        "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf",
+        "https://columbiascwater.net/about-drinking-water/"
       ]
     }
   ],
@@ -97,17 +98,18 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Conventional surface water treatment at both plants, with chlorine dioxide and chloramines reported in the CCR.",
+    "notes": "Conventional surface treatment steps retained from builder; opened CCR text confirms chlorine dioxide, chloramines, turbidity treatment technique and fluoride, but filtration diagram text was not extracted. Final blocker: confirm exact filtration media from Columbia treatment page or 2025 report.",
     "sources": [
       "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf",
-      "https://columbiascwater.net/wp-content/uploads/2024/12/2023-Columbia-Water-Consumer-Confidence-Report.pdf"
+      "https://columbiascwater.net/wp-content/uploads/2024/12/2023-Columbia-Water-Consumer-Confidence-Report.pdf",
+      "https://columbiascwater.net/about-drinking-water/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is a water additive in Columbia's supply, reported at 0.70 ppm highest level in 2023 to promote strong teeth.",
+    "notes": "Fluoride additive promoting strong teeth. 2024 report highest 0.83 ppm, range 0 to 0.83. Builder 0.70 ppm was 2023.",
     "sources": [
-      "https://columbiascwater.net/wp-content/uploads/2024/12/2023-Columbia-Water-Consumer-Confidence-Report.pdf"
+      "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf"
     ]
   },
   "recycled_water_local": {
@@ -126,11 +128,11 @@
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Report year 2024 latest opened own report. Fixes: parallel legs, fluoride updated, Congaree capacity and construction status, unverified chlorite pumping claim removed, utility customer count in population_note only. Reuse none. Open question classified: Congaree in-service date not settled in opened official sources. Final blockers: Congaree status, exact filtration media source. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

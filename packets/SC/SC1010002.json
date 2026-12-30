@@ -5,7 +5,7 @@
   "city_or_area": "Mount Pleasant",
   "population_served": 91500,
   "population_note": "EPA master list count retained exactly as listed.",
-  "epa_source_type": "Surface water and groundwater",
+  "epa_source_type": "Surface water",
   "utility_website": "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
   "special": "",
   "buys_water_from": [
@@ -17,7 +17,7 @@
       "notes": "Wholesale contract for treated surface water from Bushy Park Reservoir and the Edisto River, blended with local RO groundwater depending on address. No published share percent found.",
       "sources": [
         "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
-        "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+        "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
       ]
     }
   ],
@@ -56,7 +56,7 @@
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
-        "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+        "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
       ]
     },
     {
@@ -68,7 +68,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+        "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
       ]
     },
     {
@@ -91,19 +91,28 @@
       "sources": [
         "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
       ]
+    },
+    {
+      "name": "Deep Well 6 different aquifer",
+      "when_used": "Town minutes Aug 31 2026: MPW drilling Deep Well 6 into different previously untapped aquifer, intended primary supply for next hundred years. Future supply, not current normal glass.",
+      "sources": [
+        "https://www.tompsc.com/AgendaCenter/ViewFile/Minutes/_08312026-2254"
+      ]
     }
   ],
   "treatment_local": {
     "steps": [
+      "1.0 micron prefiltration",
       "Reverse osmosis",
       "Raw groundwater blend-back about 10 percent",
-      "Chloramine disinfection"
+      "Chloramine disinfection",
+      "Corrosion control pH and alkalinity"
     ],
-    "filtered": "yes",
-    "notes": "Local supply is reverse-osmosis-treated Charleston Aquifer groundwater with blend-back and chloramines.",
+    "filtered": "partly",
+    "notes": "Local RO leg is filtered, but about 10 percent raw groundwater blend-back is unfiltered by design to restore minerals and natural fluoride. Filtered changed yes to partly 2026-12-30. Purchased Charleston leg filtered in seller packet.",
     "sources": [
       "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
-      "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+      "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
     ]
   },
   "fluoride_local": {
@@ -115,9 +124,9 @@
   },
   "recycled_water_local": {
     "potable_reuse": "planned",
-    "notes": "No potable reuse is in the current supply. MPW has investigated direct potable reuse in a feasibility study as a potential future supply option; reclaimed effluent currently goes to landscape irrigation or discharge.",
+    "notes": "Planned retained: no potable reuse in current supply. MPW investigated direct potable reuse feasibility and Aug 31 2026 town minutes say MPW exploring potable reuse as long term strategy. Reclaimed effluent currently irrigation or discharge, not potable.",
     "sources": [
-      "https://seda.memberclicks.net/assets/site/Newsletters/2022%20February%20Recovery%20Zone%20FINAL.pdf",
+      "https://www.tompsc.com/AgendaCenter/ViewFile/Minutes/_08312026-2254",
       "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
       "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
     ]
@@ -130,11 +139,11 @@
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked buyer after Charleston seller. Report file named 2025 contains 2024 annual report content, recorded as report year 2024. Failed 2018 CCR and SEDA sources removed, town minutes 2026 added. Fixes: EPA source type master Surface water with groundwater mix in chain, prefiltration and corrosion steps, filtered yes to partly for raw blend-back, Deep Well 6 future backup, planned reuse retained with current exploring status. Local fluoride no natural blend-back, seller fluoride separate. Final blockers: groundwater versus purchased share, DPR project status, ASR4 and Gramling status. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

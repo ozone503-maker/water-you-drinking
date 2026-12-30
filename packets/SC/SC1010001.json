@@ -14,24 +14,24 @@
       "step": 1,
       "kind": "reservoir",
       "name": "Bushy Park Reservoir",
-      "what_happens_here": "Primary surface source in Berkeley County.",
+      "what_happens_here": "Parallel surface source in Berkeley County; not sequential with Edisto River.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+        "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "river",
       "name": "Edisto River",
-      "what_happens_here": "Second surface source, in Dorchester County.",
+      "what_happens_here": "Parallel second surface source in Dorchester County; both sources feed Hanahan.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+        "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
       ]
     },
     {
@@ -50,7 +50,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Hanahan Water Treatment Plant",
-      "what_happens_here": "pH adjustment, alum coagulation, sedimentation, filtration, chlorine dioxide and chloramine disinfection, fluoride addition.",
+      "what_happens_here": "pH adjustment, alum coagulation, flocculation, sedimentation, sand gravel and anthracite filtration, chlorine dioxide, chloramine residual, fluoride addition.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -76,7 +76,8 @@
       "name": "Bushy Park Reservoir and Edisto River",
       "when_used": "Two surface sources feed one plant through deep tunnels, so either source can carry more of the load.",
       "sources": [
-        "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+        "https://www.charlestonwater.com/149/Water-Treatment",
+        "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
       ]
     }
   ],
@@ -84,8 +85,9 @@
     "steps": [
       "pH adjustment",
       "Alum coagulation",
+      "Flocculation",
       "Sedimentation",
-      "Filtration",
+      "Sand, gravel and anthracite filtration",
       "Chlorine dioxide disinfection",
       "Chloramine residual",
       "Fluoride addition"
@@ -98,9 +100,10 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added at Hanahan to support dental health.",
+    "notes": "Fluoride added at Hanahan for dental health. Buyer St Johns 2025 report table for Charleston SC1010001: fluoride 0.24 ppm, range 0.07 to 0.24, additive to reduce tooth decay.",
     "sources": [
-      "https://www.charlestonwater.com/149/Water-Treatment"
+      "https://www.charlestonwater.com/149/Water-Treatment",
+      "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
     ]
   },
   "recycled_water_local": {
@@ -119,11 +122,11 @@
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Latest fluoride evidence buyer 2025 report plus Charleston treatment page; old 2011 archive source removed. Fixes: parallel sources clarified, flocculation and filter media added, fluoride level updated. Reuse none. Open question classified honest unknown: current Bushy Park versus Edisto share, not published in opened sources. Final blocker: source share if Claude requires it. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

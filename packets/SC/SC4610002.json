@@ -4,9 +4,9 @@
   "state": "SC",
   "city_or_area": "Rock Hill and York County wholesale buyers",
   "population_served": 89850,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list 89850 retained. Rock Hill own 2025 report says treats and distributes to 75,798 within city, plus wholesale Fort Mill, Tega Cay, City of York, River Hills, Catawba Indian Nation and small private suppliers.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF",
+  "utility_website": "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "lake",
       "name": "Lake Wylie",
-      "what_happens_here": "Reservoir on the Catawba River in the Catawba-Wateree basin, on the North Carolina and South Carolina border north of Rock Hill.",
+      "what_happens_here": "Parallel source: reservoir on Catawba River in Catawba-Wateree basin north of Rock Hill, with surface intake.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -26,12 +26,13 @@
     {
       "step": 2,
       "kind": "intake",
-      "name": "Lake Wylie raw water intake",
-      "what_happens_here": "Raw water is pumped from the lake; the city maintains a 200-foot buffer around the intake structure. Intake location is not pinned.",
+      "name": "Lake Wylie and Catawba River raw water intakes",
+      "what_happens_here": "Raw water pumped from Lake Wylie and Catawba River intakes to Cherry Road plant; 200 foot buffer around Lake Wylie intake in buyer reports. Intake locations not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report",
         "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
       ]
     },
@@ -39,12 +40,12 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Cherry Road Water Filter Plant",
-      "what_happens_here": "City-owned filter plant filtering and treating Lake Wylie surface water.",
+      "what_happens_here": "Conventional surface plant: coagulation, flocculation, sedimentation, filtration, disinfection, corrosion control.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
+        "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report"
       ]
     },
     {
@@ -60,26 +61,37 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Dual raw water intakes",
+      "when_used": "Lake Wylie and Catawba River intakes both feed Cherry Road plant, giving source redundancy. No emergency trigger published in opened report.",
+      "sources": [
+        "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
-      "Coagulation and flocculation",
+      "Coagulation",
+      "Flocculation",
       "Sedimentation",
       "Filtration",
-      "Chlorine disinfection",
+      "Disinfection",
+      "Corrosion control",
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Conventional filtration at the Cherry Road plant; buyer reports list chlorine and fluoride in finished water.",
+    "notes": "Rock Hill own 2025 report confirms conventional treatment and corrosion control. Chlorine in finished water from buyer reports; chlorine dioxide not added as unsourced in opened 2025 report.",
     "sources": [
+      "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report",
       "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is listed as a water additive which promotes strong teeth, 0.64 ppm in 2025 buyer report data for Rock Hill water.",
+    "notes": "Fluoride additive promoting strong teeth, 0.64 ppm in Rock Hill own 2025 report and buyer reports.",
     "sources": [
-      "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
+      "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report"
     ]
   },
   "recycled_water_local": {
@@ -92,18 +104,16 @@
   },
   "local_knowledge": "Rock Hill drinks Lake Wylie water off the Catawba River, treated on Cherry Road.",
   "open_questions": [
-    "Checker: pull Rock Hill's own current CCR to confirm treatment train details and any Catawba River direct intake before final.",
-    "No backup source was confirmed in the sources checked.",
     "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked. Rock Hill own report year 2025 opened, resolving builder OQ. Major fixes: Catawba River intake added, dual intake backup, city and wholesale population note, own CCR source. Reuse none. Final blockers: none identified beyond Claude final pass. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
