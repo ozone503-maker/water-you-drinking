@@ -4,7 +4,7 @@
   "backup_sources": [
     {
       "name": "Buffalo Water interconnections",
-      "when_used": "Supplemental supply in high demand or emergencies; ECWA and Buffalo have several interconnections and studied a larger Hancock Tank interconnection for emergency supply during reduced Sturgeon Point output.",
+      "when_used": "Supplemental supply in high demand or emergencies, Buffalo supplying ECWA. ECWA 2025 report lists only Lake Erie and Niagara River as source waters, so this is not recorded as a normal purchase in buys_water_from. Several interconnections exist; a larger Hancock Tank interconnection was studied for emergency supply during reduced Sturgeon Point output.",
       "sources": [
         "https://www.ecwa.org/files/pdf/staff_operations_item_3_hancock_tank_study_staff_memo_-_city_of_buffalo.pdf"
       ]
@@ -14,19 +14,19 @@
   "review": {
     "built_by": "Muse builder NY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NY 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker NY 1. Opened all 3 unique packet links. Report year 2025, plus 2021 Buffalo interconnection memo. Fixes: service area wording so Genesee County is the MCWA interconnection border, not direct ECWA service; population note separates EPA direct figure from the wider 550,000 served figure; distribution step sourced to the 2025 report; Buffalo direction confirmed as supplemental or emergency into ECWA, not a normal purchase, so buys_water_from stays empty. Filtered yes, fluoride yes, reuse none. Grouped plant step, no pins. No missing seller. Final blockers: none identified at check; remaining open questions classified in packet. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   },
   "pwsid": "NY1400443",
   "system_name": "Erie County Water Authority (ECWA Direct)",
   "state": "NY",
-  "city_or_area": "Erie County municipalities and some communities in Chautauqua, Cattaraugus and Genesee-area supply",
+  "city_or_area": "Erie County municipalities, some communities in Chautauqua and Cattaraugus counties, and some MCWA customers through a Genesee County border interconnection",
   "population_served": 313380,
-  "population_note": "EPA master-list number kept. ECWA produced about 27.33 billion gallons in 2025 for thirty-six municipalities.",
+  "population_note": "EPA master-list number kept for ECWA Direct. ECWA 2025 report says the two plants serve more than 550,000 people through 174,701 service connections and produced about 27.33 billion gallons in 2025 for thirty-six municipalities; that wider figure is not substituted for the EPA direct population.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.ecwa.org/my-water/annual-water-quality-reports/",
   "chain": [
@@ -69,12 +69,13 @@
     {
       "step": 4,
       "kind": "storage",
-      "name": "ECWA tanks, pump stations and transmission mains",
-      "what_happens_here": "Treated water is stored and pumped through ECWA distribution to municipalities and wholesale customers.",
+      "name": "ECWA distribution system",
+      "what_happens_here": "Treated water is delivered through ECWA distribution to thirty-six municipalities, with interconnections to Buffalo for supplemental or emergency supply.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
       "sources": [
+        "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf",
         "https://www.ecwa.org/files/pdf/staff_operations_item_3_hancock_tank_study_staff_memo_-_city_of_buffalo.pdf"
       ]
     },
@@ -105,7 +106,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "ECWA adds a low level of fluoride to drinking water for consumer dental health protection.",
+    "notes": "ECWA adds a low level of fluoride to drinking water for consumer dental health protection; 2025 detected fluoride averaged 0.67 mg/L.",
     "sources": [
       "https://www.ecwa.org/files/pdf/2025_annual_water_quality_report.pdf"
     ]
@@ -118,8 +119,7 @@
     ]
   },
   "open_questions": [
-    "Confirm whether Buffalo interconnection water is ever a normal purchase or emergency-only, and whether it belongs in buys_water_from as emergency.",
-    "Pin Sturgeon Point and Van de Water plants from published or GNIS coordinates.",
-    "Confirm current wholesale list, including MCWA share if published."
+    "Checker classification, not a check blocker: pin Sturgeon Point and Van de Water plants only from published or GNIS coordinates; the grouped treatment step stays null until then.",
+    "Checker classification, final review only: confirm current wholesale list and MCWA share if ECWA or MCWA publishes it; no share was published in the 2025 report or interconnection memo opened at check."
   ]
 }

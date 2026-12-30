@@ -5,21 +5,34 @@
       "pwsid": "NY7003493",
       "name": "New York City System",
       "share_type": "blend",
-      "share_percent": null,
-      "notes": "Yonkers obtains drinking water from the New York City Water Supply System through Lower Catskill Aqueduct connections; most water originates in Catskill and Delaware watersheds.",
+      "share_percent": 84.7,
+      "notes": "Yonkers obtains drinking water from the New York City Water Supply System through Lower Catskill Aqueduct connections; most water originates in Catskill and Delaware watersheds. 2025 volumes: 7.352 billion gallons purchased from New York City of 8.677 billion total entering distribution, about 84.7 percent.",
       "sources": [
         "https://www.yonkersny.gov/DocumentCenter/View/9999",
         "https://www.yonkersny.gov/DocumentCenter/View/4917/2021-Water-Quality-Report-PDF?bidId="
       ]
     },
     {
-      "pwsid": "",
+      "pwsid": "NY5903488",
       "name": "Westchester County Water District #1",
       "share_type": "blend",
-      "share_percent": null,
-      "notes": "Water also enters Yonkers from eight interconnections to WCWD #1 Kensico-Bronx pipeline; southern interconnections are sourced from NYC Lower Delaware Aqueduct, upper pipeline treatment differs and does not add fluoride.",
+      "share_percent": 15.2,
+      "notes": "Water also enters Yonkers from eight interconnections to WCWD #1 Kensico-Bronx pipeline; seven southern interconnections are sourced from NYC Lower Delaware Aqueduct, northernmost from Kensico Reservoir, upper pipeline treatment differs and does not add fluoride. 2025 volume 1.320 billion gallons, about 15.2 percent. PWSID NY5903488 verified in NYSDOH Westchester County Public Drinking Water Supply Contact List 2026 (WESTCHESTER COUNTY WD #1, population 0 wholesale) and Westchester County 2019 notice. Note NY5903482 is Westchester County WD #3 in the same NYSDOH list, not WD #1.",
       "sources": [
-        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+        "https://www.yonkersny.gov/DocumentCenter/View/9999",
+        "https://www.health.ny.gov/environmental/water/drinking/pws_contacts/west_contacts.htm",
+        "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice20190104.pdf"
+      ]
+    },
+    {
+      "pwsid": "NY5903429",
+      "name": "Greenburgh Consolidated Water District #1",
+      "share_type": "blend",
+      "share_percent": 0.1,
+      "notes": "2025 Yonkers report: 4.84 million gallons purchased from Town of Greenburgh of 8.677 billion total, about 0.06 percent, rounded to 0.1 so shares sum to 100. Greenburgh Consolidated Water District #1 PWSID 5903429 per its 2025 annual report; it buys NYC Catskill and Delaware water and adds chlorine and corrosion control.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/9999",
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
       ]
     }
   ],
@@ -28,12 +41,12 @@
   "review": {
     "built_by": "Muse builder NY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NY 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 Muse checker NY 1: opened every packet URL plus utility website: Yonkers 2025 report DocumentCenter View 9999, Yonkers 2021 report View 4917, Yonkers archive page AMID 52, plus NYSDOH Westchester contact list 2026, Westchester County WCWD #1 notice 2019-01-04, Greenburgh 2025 report. WCWD PWSID finding: NY5903488, official NYSDOH 2026 list line WESTCHESTER COUNTY WD #1 NY5903488 population 0, corroborated by county notice Water System ID NY 5903488. NY5903482 in older county notices is WD #3 per NYSDOH list, do not use. Fixes: filled WCWD pwsid, added missing third seller Greenburgh NY5903429 found in 2025 volumes, set 2025 shares NYC 84.7, WCWD 15.2, Greenburgh 0.1 rounded, corrected local treatment to chlorine booster plus phosphoric acid and caustic soda corrosion control, updated chain and storage facts to 2025 report, fluoride mixture detail. Identity NY5903465 and 211,569 residents confirmed, EPA population kept. Filtered n/a local, fluoride local no, reuse none. Pins none, grouped null. Final blockers: missing seller packets NY5903488 and NY5903429. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   },
   "pwsid": "NY5903465",
   "system_name": "Yonkers City",
@@ -71,8 +84,8 @@
     {
       "step": 3,
       "kind": "pipeline",
-      "name": "NYC aqueduct connections and WCWD #1 Kensico-Bronx pipeline",
-      "what_happens_here": "Yonkers takes water from two NYC Lower Catskill Aqueduct connections and eight WCWD #1 Kensico-Bronx pipeline interconnections.",
+      "name": "NYC aqueduct connections, WCWD #1 Kensico-Bronx pipeline and Greenburgh interconnection",
+      "what_happens_here": "Yonkers takes water from two NYC Lower Catskill Aqueduct connections, eight WCWD #1 Kensico-Bronx pipeline interconnections, and a small Town of Greenburgh purchase.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
@@ -84,12 +97,12 @@
       "step": 4,
       "kind": "storage",
       "name": "Yonkers distribution storage and piping",
-      "what_happens_here": "Water enters 385 miles of distribution piping in older report descriptions and serves Yonkers metered connections.",
+      "what_happens_here": "Water enters 385 miles of distribution piping and serves 211,569 residents through about 29,600 metered connections per 2025 report.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
       "sources": [
-        "https://www.yonkersny.gov/DocumentCenter/View/4917/2021-Water-Quality-Report-PDF?bidId="
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
       ]
     },
     {
@@ -107,18 +120,20 @@
   ],
   "treatment_local": {
     "steps": [
-      "No local source treatment described; upstream NYC DEP chlorine, ultraviolet disinfection, corrosion control and fluoride for aqueduct and lower K-B water",
+      "Entry-point chlorine booster: chlorine gas or calcium hypochlorite at points of entry",
+      "Food grade phosphoric acid corrosion inhibitor with caustic soda for pH control",
+      "Upstream NYC DEP chlorine, ultraviolet disinfection and fluoride for aqueduct and lower K-B water",
       "WCWD #1 upper K-B water treated similarly by Westchester County except fluoride addition"
     ],
     "filtered": "n/a",
-    "notes": "Yonkers passes through purchased treated water; treatment is upstream by NYC DEP or Westchester County.",
+    "notes": "Yonkers has no own source water to filter; purchased Catskill and Delaware water is unfiltered surface water with disinfection upstream. Local treatment is chlorine booster and corrosion control at entry points, confirmed in 2025 report. Filtered n/a for local fields; seller packets carry source treatment.",
     "sources": [
       "https://www.yonkersny.gov/DocumentCenter/View/9999"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Yonkers itself does not add fluoride in the sources used. NYC DEP fluoridates Catskill/Delaware water; WCWD #1 upper K-B water is treated except for fluoride addition, so at-the-tap fluoride depends on entry point.",
+    "notes": "Yonkers itself does not add fluoride. NYC DEP fluoridates Catskill and Delaware water at 0.7 mg/L, 99.3 percent fluoridated in 2025; WCWD #1 upper K-B water is treated except for fluoride addition, so northeast high service sector received a mixture of unfluoridated and fluoridated water in 2025. At-the-tap fluoride depends on entry point.",
     "sources": [
       "https://www.yonkersny.gov/DocumentCenter/View/9999"
     ]
@@ -131,8 +146,8 @@
     ]
   },
   "open_questions": [
-    "Find WCWD #1 PWSID and build its seller packet; it is outside the 10 core packets in this build and blocks final.",
-    "Get current purchase percentages for NYC direct versus WCWD #1.",
-    "Confirm whether Yonkers adds any local chlorine booster or corrosion chemical after entry points."
+    "Final blocker: build seller packet for Westchester County Water District #1 NY5903488, outside the 10 core packets.",
+    "Final blocker: build seller packet for Greenburgh Consolidated Water District #1 NY5903429, outside the 10 core packets.",
+    "Builder question resolved 2026-12-30: WCWD #1 PWSID is NY5903488 per NYSDOH 2026 Westchester list and county 2019 notice; NY5903482 is WD #3. Purchase percentages resolved from 2025 volumes. Local chlorine booster and corrosion chemical confirmed: chlorine gas or calcium hypochlorite, phosphoric acid and caustic soda."
   ]
 }
