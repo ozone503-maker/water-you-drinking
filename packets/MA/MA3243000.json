@@ -1,0 +1,89 @@
+{
+  "pwsid": "MA3243000",
+  "system_name": "Quincy Water Department",
+  "state": "MA",
+  "city_or_area": "Quincy, Massachusetts",
+  "population_served": 106000,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.mwra.com/media/file/quincy2025pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MA6000000",
+      "name": "Massachusetts Water Resources Authority (MWRA)",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "The City of Quincy purchases its water directly from the MWRA, delivered through five MWRA master meters into the city distribution system.",
+      "sources": [
+        "https://www.mwra.com/media/file/quincy2025pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Five MWRA master meters",
+      "what_happens_here": "MWRA water is delivered through five master meters into Quincy's distribution system of about 238 miles of water mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwra.com/media/file/quincy2025pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "Quincy taps",
+      "what_happens_here": "City pipes, valves, hydrants and service lines deliver bought MWRA water to homes, businesses and other facilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwra.com/media/file/quincy2025pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Quincy passes bought MWRA water through its distribution system; treatment happens at MWRA and is inherited from the seller packet.",
+    "sources": [
+      "https://www.mwra.com/media/file/quincy2025pdf",
+      "https://www.mwra.com/your-water-system/water-treatment-facilities/john-j-carroll-water-treatment-plant"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Quincy does not add fluoride locally. Fluoride in Quincy water is added by MWRA at the Carroll plant and is inherited from the seller packet.",
+    "sources": [
+      "https://www.mwra.com/your-water-system/water-treatment-facilities/john-j-carroll-water-treatment-plant",
+      "https://www.mwra.com/media/file/quincy2025pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; Quincy's supply is bought MWRA reservoir water.",
+    "sources": [
+      "https://www.mwra.com/media/file/quincy2025pdf"
+    ]
+  },
+  "local_knowledge": "Quincy buys every gallon from MWRA through five master meters and runs about 238 miles of its own mains from there to the tap.",
+  "open_questions": [
+    "Checker to confirm any emergency interconnection or backup source beyond MWRA wholesale supply; none was found in the sources used.",
+    "Replace utility_website with the City of Quincy water page if checker finds the current official page."
+  ],
+  "review": {
+    "built_by": "Muse builder MA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

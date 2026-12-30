@@ -1,0 +1,121 @@
+{
+  "pwsid": "MA2348000",
+  "system_name": "Worcester DPW Water Operations",
+  "state": "MA",
+  "city_or_area": "Worcester, Massachusetts and wholesale customers",
+  "population_served": 206518,
+  "population_note": "EPA/master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.worcesterma.gov/water-sewer",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Worcester reservoir watershed",
+      "what_happens_here": "40 square mile watershed for ten surface water reservoirs outside the city, in Leicester, Paxton, Rutland, Holden and Princeton, with strict city control of watershed land it holds.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
+        "https://www.worcesterma.gov/water-sewer/drinking-water"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Ten Worcester reservoirs",
+      "what_happens_here": "Lynde Brook, Kettle Brook No. 1 to 4, Holden No. 1 and 2, Kendall, Pine Hill and Quinapoxet reservoirs, 7,379.9 million gallons combined. Primary supply is Lynde Brook Reservoir and the Holden reservoir system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
+        "https://www.worcesterma.gov/water-sewer/drinking-water"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Worcester Water Filtration Plant, Holden",
+      "what_happens_here": "50 million gallon per day filtration plant: on-site ozonation, alum and cationic polymer coagulation and flocculation, direct filtration through anthracite, lime pH adjustment, chlorine disinfection and blended phosphate corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
+        "https://www.worcesterma.gov/water-sewer/drinking-water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Worcester taps",
+      "what_happens_here": "Filtered water is delivered through Worcester distribution mains; the city also sells water wholesale, for example Paxton purchases 100 percent of its drinking water from Worcester.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.worcesterma.gov/water-sewer/drinking-water",
+        "https://www.paxtonma.gov/DocumentCenter/View/1014/2019-Consumer-Confidence-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Inactive Worcester supply sources",
+      "when_used": "In addition to the ten active reservoirs, other Worcester sources remain inactive but could be used in an emergency.",
+      "sources": [
+        "https://www.cvrwd.com/download/286/?tmstv=1796105121"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "On-site ozonation",
+      "Alum and cationic polymer coagulation and flocculation",
+      "Direct filtration through anthracite",
+      "Lime pH adjustment",
+      "Chlorine disinfection",
+      "Blended phosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Worcester lists this treatment sequence in its 2025 water quality report.",
+    "sources": [
+      "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Worcester does not fluoridate. Its treatment list has no fluoride step, and Worcester and Springfield are the large Massachusetts cities whose voters have consistently rejected fluoridation in the sources used. Any fluoride present is natural trace.",
+    "sources": [
+      "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
+      "https://bostonglobe-prod.cdn.arcpublishing.com/2025/01/13/metro/fluoridation-water-teeth-dental-kennedy-massachusetts-oral-health-swansea-somerset/?p1=Article_Recirc_InThisSection"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Supply is ten upland surface reservoirs. No potable reuse source is listed in the Worcester sources used.",
+    "sources": [
+      "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf",
+      "https://www.worcesterma.gov/water-sewer/drinking-water"
+    ]
+  },
+  "local_knowledge": "Worcester drinks from ten reservoirs in five neighboring towns, none inside the city, filtered at one Holden plant with ozone and anthracite and finished with free chlorine, not chloramine.",
+  "open_questions": [
+    "Pin the ten reservoirs and filtration plant from GNIS or published coordinates.",
+    "Checker: a small part of Worcester reportedly receives Holden water; confirm whether that is a blend purchase that belongs in buys_water_from."
+  ],
+  "review": {
+    "built_by": "Muse builder MA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
