@@ -1,0 +1,142 @@
+{
+  "pwsid": "GA0890001",
+  "system_name": "DeKalb County Department of Watershed Management",
+  "state": "GA",
+  "city_or_area": "DeKalb County, including Decatur",
+  "population_served": 743000,
+  "population_note": "EPA master list number kept exactly. DeKalb reports serving more than 780,000 residents in its 2026 report release; EPA number kept here.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://dekalbcountyga.gov/departments/watershed-management",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Upper Chattahoochee River basin",
+      "what_happens_here": "Rainfall in the Chattahoochee basin above Atlanta feeds the river at DeKalb intake north of the county.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://dekalbcountyga.gov/departments/watershed-management"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Chattahoochee River",
+      "what_happens_here": "DeKalb raw water source is the Chattahoochee River, upstream from the City of Atlanta.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://dekalbcountyga.gov/departments/watershed-management",
+        "https://dekalbcountyga.gov/news/2026-06-26/dekalb-county-releases-2026-drinking-water-quality-report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "DeKalb raw water pumping station on the Chattahoochee",
+      "what_happens_here": "River water is pumped to the Scott Candler plant. Intake coordinates are not pinned here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://dekalbcountyga.gov/departments/watershed-management"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Scott Candler Water Treatment Plant",
+      "what_happens_here": "The county sole drinking water plant treats Chattahoochee River water, up to about 150 million gallons per day, then distributes it county-wide.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://dekalbcountyga.gov/departments/watershed-management"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Scott Candler and distribution storage tanks",
+      "what_happens_here": "Storage tanks at the plant and around the county manage pressure during peak demand.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://dekalbcountyga.gov/departments/watershed-management"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "DeKalb County taps",
+      "what_happens_here": "DeKalb homes and businesses, including Decatur, receive treated Chattahoochee River water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://dekalbcountyga.gov/news/2026-06-26/dekalb-county-releases-2026-drinking-water-quality-report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Normally closed interconnections with Atlanta, Gwinnett, Rockdale, Henry and Clayton",
+      "when_used": "Emergency supply only. Georgia GEFA plan lists seven existing normally closed interconnections, three able to supply DeKalb, with Gwinnett the preferred donor. Not listed as a normal seller to avoid a reciprocal loop with Atlanta and Clayton.",
+      "sources": [
+        "https://gefa.georgia.gov/document/document/gefa-water-system-interconnection-supply-plan-2018-update/download"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Ozone treatment",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Scott Candler is a filtered surface water plant; county capital records list ozone generators among plant improvements, and the county calls it the Scott Candler Water Filter Plant.",
+    "sources": [
+      "https://dekalbcountyga.gov/departments/watershed-management"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is present at fluoridation levels in DeKalb finished water, averaging about 0.8 ppm in the 2026 report covering 2025, consistent with Georgia fluoridation requirements.",
+    "sources": [
+      "https://dekalbcountyga.gov/news/2026-06-26/dekalb-county-releases-2026-drinking-water-quality-report",
+      "https://rules.sos.ga.gov/gac/511-5-2"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is named for DeKalb own supply in the county sources read; drinking source is Chattahoochee River surface water. Upstream treated wastewater returns to Lake Lanier and the Chattahoochee were not counted as this system own reuse in this build.",
+    "sources": [
+      "https://dekalbcountyga.gov/departments/watershed-management",
+      "https://dekalbcountyga.gov/news/2026-06-26/dekalb-county-releases-2026-drinking-water-quality-report"
+    ]
+  },
+  "local_knowledge": "Glass story: Chattahoochee River water from north of the county, one big plant at Scott Candler, and normally closed emergency ties to five neighbors.",
+  "open_questions": [
+    "Checker: confirm Scott Candler current treatment train order, especially ozone placement, from the current CCR or plant page.",
+    "Checker: settle upstream indirect reuse classification for Chattahoochee basin returns, as with Atlanta."
+  ],
+  "review": {
+    "built_by": "Muse builder GA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "pwsid": "GA1350004",
+  "system_name": "Gwinnett County Department of Water Resources",
+  "state": "GA",
+  "city_or_area": "Gwinnett County",
+  "population_served": 975000,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Chattahoochee and Chestatee river watersheds",
+      "what_happens_here": "Rainfall in north Georgia river basins drains into Lake Sidney Lanier.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Sidney Lanier",
+      "what_happens_here": "The 38,000 acre reservoir is Gwinnett sole drinking water source; all Gwinnett tap water comes from Lake Lanier.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Lake Lanier underwater intakes",
+      "what_happens_here": "Water is drawn through two large underwater intake pipes. Intake coordinates are not pinned here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Shoal Creek and Lanier filter plants",
+      "what_happens_here": "Raw lake water travels to one of two filter plants, where it is filtered and disinfected through advanced processes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Gwinnett distribution mains",
+      "what_happens_here": "Chlorine keeps water clean as it travels through over 4,000 miles of pipes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Gwinnett County taps",
+      "what_happens_here": "Homes, schools and businesses around Gwinnett County receive treated Lake Lanier water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "F. Wayne Hill return flow to Lake Lanier",
+      "when_used": "Ongoing indirect reuse: highly treated wastewater, up to 40 million gallons per day, is returned to Lake Lanier, sustaining the source reservoir in drought and normal years.",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/countyconnection/2010/june_county_connection_2010.pdf"
+      ]
+    },
+    {
+      "name": "Two filter plants and two intakes",
+      "when_used": "Redundancy if one plant or intake is out of service; both plants draw the same lake source.",
+      "sources": [
+        "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Pre-ozonation",
+      "Coagulation and flocculation",
+      "Direct filtration on anthracite over sand, operated biologically",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Both filter plants use the same direct filtration process: pre-ozonation, coagulation and flocculation, deep bed anthracite over sand filtration, then disinfection.",
+    "sources": [
+      "https://www.tpomag.com/editorial/2019/02/reverse-osmosis-is-costly-heres-a-cost-effective-way-to-make-water-for-direct-portable-reuse",
+      "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Georgia law requires fluoride addition and Gwinnett adds the lowest allowable amount during drinking water production.",
+    "sources": [
+      "https://www.gwinnettcounty.com/static/departments/water/pdf/2024-DWR-water-quality-report-digital.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "Gwinnett practices indirect potable reuse: F. Wayne Hill Water Resources Center returns highly treated wastewater to Lake Lanier, the county sole drinking water source, for later withdrawal and treatment.",
+    "sources": [
+      "https://www.gwinnettcounty.com/static/countyconnection/2010/june_county_connection_2010.pdf",
+      "https://www.aaees.org/e3scompetition-2018grandprizeresearch"
+    ]
+  },
+  "local_knowledge": "Glass story: one lake, Lake Lanier, two filter plants, and the county own highly treated wastewater returned to the same lake. Indirect reuse is the headline here.",
+  "open_questions": [
+    "Checker: confirm current F. Wayne Hill return flow rate and whether any direct potable reuse pilot has moved beyond research.",
+    "Emergency interconnections with neighboring systems were not named in the CCR sources read; checker to confirm from Georgia GEFA emergency plan records."
+  ],
+  "review": {
+    "built_by": "Muse builder GA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
