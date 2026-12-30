@@ -1,0 +1,164 @@
+{
+  "pwsid": "NC0241010",
+  "system_name": "Greensboro, City of",
+  "state": "NC",
+  "city_or_area": "Greensboro",
+  "population_served": 319588,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.greensboro-nc.gov/departments/water-resources/water-system",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NC3076010",
+      "name": "Piedmont Triad Regional Water Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Greensboro is a member owner of the authority and buys treated Randleman Lake water from it as part of normal supply, alongside its own lakes. No single official share percent was recorded from the sources checked, so share_percent is null. Seller packet is not in the NC core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system",
+        "https://vi.highpointnc.gov/DocumentCenter/View/21592/2022-PTRWA-CCR"
+      ]
+    },
+    {
+      "pwsid": "NC0201010",
+      "name": "Burlington, City of",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Greensboro purchased treated water from Burlington in the years reported, as part of normal supply alongside its own lakes. Interconnections also run the other way in emergencies, so no seller packet should point back at Greensboro as a normal supplier. No share percent was recorded, so share_percent is null. Seller packet is not in the NC core 10.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system",
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
+      ]
+    },
+    {
+      "pwsid": "NC0279020",
+      "name": "Reidsville, City of",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Greensboro purchased treated water from Reidsville in the years reported, under a long-running interlocal agreement. The connection can also help Reidsville in emergencies, so no seller packet should point back at Greensboro as a normal supplier. No share percent was recorded, so share_percent is null. Seller packet is not in the NC core 10.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system",
+        "https://pub-greensboro-nc.escribemeetings.com/filestream.ashx?DocumentId=43767"
+      ]
+    },
+    {
+      "pwsid": "NC0234010",
+      "name": "Winston-Salem, City of",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Greensboro lists Winston-Salem among its interconnections and notes it may not purchase from each interconnection every year, so this is recorded as emergency backup, not the usual glass.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Upper Cape Fear River basin, Reedy Fork watershed",
+      "what_happens_here": "Greensboro's three reservoirs sit in northern Guilford County in the upper Cape Fear River basin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Higgins, Lake Brandt and Lake Townsend",
+      "what_happens_here": "The city's three surface water sources. Lake Higgins is used to refill Lake Brandt as needed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Mitchell and Townsend water treatment plants",
+      "what_happens_here": "Lake Brandt water is treated at Mitchell and Lake Townsend water at Townsend, by conventional treatment with filtration, chloramine disinfection and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/62813",
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Greensboro taps",
+      "what_happens_here": "Treated city water blends with purchased treated water from the Piedmont Triad Regional Water Authority, Burlington and Reidsville in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Purchased water interconnections",
+      "when_used": "Burlington, Reidsville, the Piedmont Triad Regional Water Authority and Winston-Salem interconnections supplement the city's lakes, especially in drought. The city notes it may not purchase from each interconnection every year.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system",
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Chloramine disinfection",
+      "Fluoride addition",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Greensboro treats Lake Brandt and Lake Townsend water at Mitchell and Townsend with conventional filtration and chloramine disinfection.",
+    "sources": [
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/62813",
+      "https://www.greensboro-nc.gov/departments/water-resources/water-system"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is a water additive in Greensboro's report, with Townsend finished water near 0.73 mg/L and Mitchell lower and variable in the year checked, so checker should confirm current plant-level fluoridation.",
+    "sources": [
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/62813"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "sources": [
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
+      "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
+    ]
+  },
+  "local_knowledge": "Greensboro drinks from its three northern Guilford County lakes, blended with bought water from Randleman Lake, Burlington and Reidsville.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
+    "Missing seller packets: Piedmont Triad Regional Water Authority, Burlington and Reidsville are normal-supply sellers outside the NC core 10 and need their own packets before final.",
+    "Checker: confirm Mitchell plant fluoride feed status and current purchased-water shares."
+  ],
+  "review": {
+    "built_by": "Muse builder NC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

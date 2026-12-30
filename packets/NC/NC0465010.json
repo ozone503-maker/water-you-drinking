@@ -1,0 +1,130 @@
+{
+  "pwsid": "NC0465010",
+  "system_name": "CFPUA-Wilmington",
+  "state": "NC",
+  "city_or_area": "Wilmington and New Hanover County",
+  "population_served": 212227,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cfpua.org/Archive.aspx?ADID=811",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Cape Fear River",
+      "what_happens_here": "The Sweeney plant draws surface water from the Cape Fear River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cfpua.org/Archive.aspx?ADID=811"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Sweeney Water Treatment Plant",
+      "what_happens_here": "The 44 million gallon a day Sweeney plant treats Cape Fear River water with ozone, biological filtration, deep-bed granular activated carbon for PFAS, ultraviolet disinfection and chlorine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cfpua.org/Archive.aspx?ADID=811"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Castle Hayne and Pee Dee aquifers",
+      "what_happens_here": "Groundwater from these aquifers feeds the Richardson plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cfpua.org/Archive.aspx?ADID=811"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Richardson Water Treatment Plant",
+      "what_happens_here": "The 7 million gallon a day Richardson plant treats groundwater with low-pressure reverse osmosis membranes, then chlorine and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cfpua.org/Archive.aspx?ADID=811",
+        "https://www.cfpua.org/CivicAlerts.asp?AID=1117&ARC=2278"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wilmington taps",
+      "what_happens_here": "Since 2023 the Sweeney and Richardson systems are consolidated as the CFPUA-Wilmington system, serving most CFPUA customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cfpua.org/Archive.aspx?ADID=811"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Second source: groundwater and the Richardson plant",
+      "when_used": "Castle Hayne and Pee Dee groundwater treated at Richardson backs up and supplements the Cape Fear River Sweeney supply, and the consolidated system can move water between the two.",
+      "sources": [
+        "https://www.cfpua.org/Archive.aspx?ADID=811"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ozone",
+      "Biological filtration",
+      "Granular activated carbon filtration at Sweeney",
+      "Ultraviolet disinfection at Sweeney",
+      "Reverse osmosis at Richardson",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Sweeney uses ozone, biological and granular activated carbon filtration and UV. Richardson uses reverse osmosis on groundwater. Both finish with chlorine and fluoride.",
+    "sources": [
+      "https://www.cfpua.org/Archive.aspx?ADID=811"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "CFPUA fluoridates at Sweeney and resumed adding fluoride at Richardson after feed modifications, so both plants add fluoride before distribution.",
+    "sources": [
+      "https://www.cfpua.org/CivicAlerts.asp?AID=1117&ARC=2278",
+      "https://www.cfpua.org/Archive.aspx?ADID=811"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "sources": [
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
+      "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
+    ]
+  },
+  "local_knowledge": "Wilmington mostly drinks Cape Fear River water through granular carbon at Sweeney, blended with reverse-osmosis groundwater from Richardson.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder NC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

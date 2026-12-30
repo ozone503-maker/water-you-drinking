@@ -1,0 +1,120 @@
+{
+  "pwsid": "NC0234010",
+  "system_name": "Winston-Salem, City of",
+  "state": "NC",
+  "city_or_area": "Winston-Salem and Forsyth County",
+  "population_served": 391900,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofws.org/3514/Water-Quality-Report-2023",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Yadkin River",
+      "what_happens_here": "The Yadkin River is the primary water source for Winston-Salem/Forsyth County Utilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofws.org/Archive.aspx?ADID=840",
+        "https://www.cityofws.org/DocumentCenter/View/14765"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Salem Lake and raw water reservoirs",
+      "what_happens_here": "Salem Lake is a second source, and raw water reservoirs hold up to about ten days of water for changing river conditions.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofws.org/Archive.aspx?ADID=840",
+        "https://www.cityofws.org/DocumentCenter/View/14765"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "R.W. Neilson, P.W. Swann and R.A. Thomas water treatment plants",
+      "what_happens_here": "Neilson (48 MGD) and Swann (25 MGD) treat Yadkin River water. Thomas (18 MGD) treats Salem Lake and Yadkin River water. Together they can produce up to 91 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofws.org/Archive.aspx?ADID=840"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Winston-Salem area taps",
+      "what_happens_here": "Finished water is pumped into distribution for Winston-Salem and Forsyth County customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.cityofws.org/DocumentCenter/View/14765"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Salem Lake and off-river raw water storage",
+      "when_used": "Salem Lake and up to ten days of raw water storage let the utility ride out changing Yadkin River conditions.",
+      "sources": [
+        "https://www.cityofws.org/DocumentCenter/View/14765",
+        "https://www.cityofws.org/Archive.aspx?ADID=840"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and mixing",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Zinc orthophosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Treatment takes about 16 hours from raw water reservoir to distribution, with mixing, settling and filtering, plus zinc orthophosphate to protect pipes.",
+    "sources": [
+      "https://www.cityofws.org/DocumentCenter/View/14765",
+      "https://www.cityofws.org/Archive.aspx?ADID=840"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is reported as a water additive that promotes strong teeth, averaging about 0.8 ppm in the annual report checked.",
+    "sources": [
+      "https://www.cityofws.org/Archive.aspx?ADID=840"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "sources": [
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
+      "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
+    ]
+  },
+  "local_knowledge": "Winston-Salem drinks Yadkin River water, with Salem Lake as the second source, treated at three plants.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder NC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
