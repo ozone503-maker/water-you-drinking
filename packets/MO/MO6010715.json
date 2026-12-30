@@ -1,0 +1,118 @@
+{
+  "pwsid": "MO6010715",
+  "system_name": "St. Louis City PWS (City of St. Louis Water Division)",
+  "state": "MO",
+  "city_or_area": "St. Louis, Missouri",
+  "population_served": 304709,
+  "population_note": "304,709 is the EPA master list number. The two plants together produce well over 100 million gallons a day, including water sold to neighboring systems.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.stlwater.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River at Howard Bend",
+      "what_happens_here": "The Howard Bend Plant, in west St. Louis County, draws its water from the Missouri River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stlwater.com/water-quality/ccr2023.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Mississippi River at Chain of Rocks",
+      "what_happens_here": "The Chain of Rocks Plant sits on the Mississippi River south of where the Missouri joins it. The two rivers have not fully mixed at the intake, so this water is primarily Missouri River water. This runs in parallel with Howard Bend, not after it.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stlwater.com/water-quality/ccr2023.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Howard Bend and Chain of Rocks treatment plants",
+      "what_happens_here": "Both plants treat river water with precipitative softening, sedimentation, flocculation, filtration and chlorine disinfection, with chloramine in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stlwater.com/wp-content/uploads/2026/02/ccr2018.pdf",
+        "https://www.stlwater.com/water-quality/ccr2023.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "City storage and distribution",
+      "what_happens_here": "Treated water moves through city storage, pumping stations and mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stlwater.com/water-quality/ccr2023.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "St. Louis taps",
+      "what_happens_here": "Homes and restaurants in the City of St. Louis. The same treated water is also sold to neighboring systems that list this packet as their seller.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.stlwater.com/water-quality/ccr2023.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Precipitative (lime) softening",
+      "Sedimentation and flocculation",
+      "Filtration",
+      "Chlorine disinfection",
+      "Chloramine residual"
+    ],
+    "filtered": "yes",
+    "notes": "Multi-stage treatment including filtration at both plants.",
+    "sources": [
+      "https://www.stlwater.com/wp-content/uploads/2026/02/ccr2018.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city has fluoridated since 1953 under city code, with a 0.6 mg/L goal since January 2012.",
+    "sources": [
+      "https://www.stlwater.com/water-quality/ccr2023.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources named are the Missouri and Mississippi Rivers only. No potable reuse.",
+    "sources": [
+      "https://www.stlwater.com/water-quality/ccr2023.pdf"
+    ]
+  },
+  "local_knowledge": "Both intakes mostly drink the Missouri River: Howard Bend directly, and Chain of Rocks just below the confluence where the Mississippi is still mostly Missouri water.",
+  "open_questions": [
+    "Checker: confirm the current split of production between Howard Bend and Chain of Rocks."
+  ],
+  "review": {
+    "built_by": "Muse builder MO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
