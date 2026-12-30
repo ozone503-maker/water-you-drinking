@@ -1,0 +1,116 @@
+{
+  "pwsid": "NE3100101",
+  "system_name": "Hastings",
+  "state": "NE",
+  "city_or_area": "Hastings",
+  "population_served": 24927,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.cityofhastings.org/241/ASR-Project",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Ogallala and Pleistocene sand-and-gravel aquifer",
+      "what_happens_here": "Hastings supplies potable water directly from the aquifer under the city; nitrate is highest at the top of the aquifer and cleaner water sits deeper.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.awwa.org/wp-content/uploads/Leading-Business-Practices-Asset-Management.pdf",
+        "https://www.cityofhastings.org/241/ASR-Project"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Aquifer Storage and Restoration (ASR) facility",
+      "what_happens_here": "High-nitrate water is treated, including reverse osmosis for the highest-nitrate stream, and cleaner water is injected back into the aquifer upstream of city wells to form a lower-nitrate bubble.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.upperbigblue.org/innovation-nitrate-treatment",
+        "https://www.cityofhastings.org/241/ASR-Project"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Hastings municipal wells",
+      "what_happens_here": "Dozens of production wells completed in the sand-and-gravel aquifer are the only supply source; ASR-treated water migrating through the aquifer has returned high-nitrate wells to service. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofhastings.org/DocumentCenter/View/214/Water-System-Master-Plan-Phase-II-PDF",
+        "https://www.upperbigblue.org/update-hastings-utilities-marty-stange"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Hastings taps",
+      "what_happens_here": "Well water goes directly into distribution; Hastings has historically had no central water treatment facility or storage tanks.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.awwa.org/wp-content/uploads/Leading-Business-Practices-Asset-Management.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "ASR injection bubble and restored wells",
+      "when_used": "Injected cleaner water stored in the aquifer intercepts municipal wells, bringing wells shut down for nitrate back into service and buffering drought and nitrate peaks.",
+      "sources": [
+        "https://www.upperbigblue.org/update-hastings-utilities-marty-stange"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aquifer Storage and Restoration treatment of high-nitrate groundwater (including reverse osmosis) before reinjection"
+    ],
+    "filtered": "no",
+    "notes": "No filtration of the distributed supply in the sources used: treatment happens underground through the ASR project, and wells feed distribution directly.",
+    "sources": [
+      "https://www.upperbigblue.org/innovation-nitrate-treatment",
+      "https://www.awwa.org/wp-content/uploads/Leading-Business-Practices-Asset-Management.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Hastings voters opted out of fluoridation in 2008; fluoride in the water is naturally occurring.",
+    "sources": [
+      "https://www.awwaneb.org/articles/2011 news/fluoride.1.8.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse: the ASR project treats and reinjects groundwater itself to cut nitrate, it does not recycle treated wastewater into the drinking supply.",
+    "sources": [
+      "https://www.cityofhastings.org/241/ASR-Project",
+      "https://www.upperbigblue.org/innovation-nitrate-treatment"
+    ]
+  },
+  "local_knowledge": "Hastings treats its aquifer instead of its tap water, scrubbing nitrate underground and storing the clean bubble where its wells can drink it.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm current operational well count, any disinfection or corrosion treatment added since the 2017 asset study, and current ASR injection volumes."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "pwsid": "NE3111910",
+  "system_name": "Norfolk",
+  "state": "NE",
+  "city_or_area": "Norfolk",
+  "population_served": 26147,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://norfolkne.gov/water-quality-reports.html",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Madison County underground aquifers",
+      "what_happens_here": "Groundwater aquifers under Madison County feed Norfolk's wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://norfolkne.gov/water-quality-reports.html"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "East and West well fields",
+      "what_happens_here": "Two well fields composed of 13 wells drawing from Madison County aquifers, with Well 14 expected to expand supply. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://norfolkne.gov/water-quality-reports.html"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "East and West Water Treatment Plants",
+      "what_happens_here": "Reaction basins and anthracite and sand filters treat the well water; the West plant is being expanded toward 14.5 million gallons a day with a new two-million-gallon treated storage tank.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://norfolkne.gov/water-quality-reports.html",
+        "https://norfolkne.gov/assets/site/documentcentral/water/east-plant-filter-media-replacement-2026.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Norfolk taps",
+      "what_happens_here": "Treated water is distributed across Norfolk pressure zones.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://norfolkne.gov/water-quality-reports.html"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Second well field and treatment plant",
+      "when_used": "East and West plants and well fields back each other up; Well 14 adds groundwater capacity.",
+      "sources": [
+        "https://norfolkne.gov/water-quality-reports.html"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Reaction basin treatment",
+      "Anthracite and sand filtration",
+      "Disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Norfolk filters at its East and West plants, with filter media and backwash improvements documented by the city.",
+    "sources": [
+      "https://norfolkne.gov/assets/site/documentcentral/water/east-plant-filter-media-replacement-2026.pdf",
+      "https://norfolkne.gov/water-quality-reports.html"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Norfolk voters rejected fluoridation, including the May 2010 opt-out vote placed on the ballot by the city council, so fluoride is not added.",
+    "sources": [
+      "https://fluoridealert.org/researchers/states/nebraska/",
+      "https://norfolkne.gov/assets/site/documentcentral/administrationdepart/misc-mtgs/2009/2009-work-session-minutes/work-session-minutes-august-24-2009.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://norfolkne.gov/water-quality-reports.html"
+    ]
+  },
+  "local_knowledge": "Norfolk filters Madison County groundwater at two plants and has repeatedly voted to keep fluoride out.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm the May 2010 Norfolk fluoridation vote result from a primary source and the current fluoride level in the CCR table.",
+    "Confirm disinfection chemical and whether lime softening is part of West plant treatment."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

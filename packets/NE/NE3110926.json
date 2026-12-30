@@ -1,0 +1,144 @@
+{
+  "pwsid": "NE3110926",
+  "system_name": "Lincoln",
+  "state": "NE",
+  "city_or_area": "Lincoln",
+  "population_served": 296000,
+  "population_note": "EPA and master-list number kept as is. Lincoln's 2025 report says the wells served 304,000 residents.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Platte River near Ashland",
+      "what_happens_here": "The river recharges the alluvial aquifer beside it; about half the supply is groundwater under the direct influence of Platte River surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
+        "https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/LWS/Water-Quality/General"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Platte River alluvial aquifer",
+      "what_happens_here": "Groundwater naturally filtered through sand and gravel; the other half of the supply is groundwater from smaller vertical wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
+        "https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/LWS/Water-Quality/General"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Ashland wellfields",
+      "what_happens_here": "Large horizontal collector wells close to the Platte plus many smaller vertical wells, about 20 miles northeast of Lincoln near Ashland, pump the source water. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/LWS/Water-Quality/General",
+        "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Ashland water treatment plants (East and West)",
+      "what_happens_here": "Two processes remove iron and manganese: aeration, chlorination, detention and sand filtration, or ozone with filtration; then chloramine disinfection and fluoride addition.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Transmission mains to Lincoln",
+      "what_happens_here": "Treated water travels more than 20 miles from Ashland into Lincoln reservoirs and distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
+        "https://www.lincoln.ne.gov/News/2025/8/14d"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Lincoln taps",
+      "what_happens_here": "Lincoln Water System distributes the treated Platte wellfield water across the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Missouri River second source (Water 2.0, planned)",
+      "when_used": "Future backup and growth supply: a Missouri River wellfield and treatment plant planned to merge with Platte supply by 2048; not in service in this build.",
+      "sources": [
+        "https://www.lincoln.ne.gov/News/2025/8/14d"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration or ozone oxidation",
+      "Chlorination and detention",
+      "Sand and anthracite filtration",
+      "Chloramine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Lincoln filters its own wellfield water at Ashland to remove iron and manganese before distribution.",
+    "sources": [
+      "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Lincoln adds fluoride to bring naturally occurring levels (about 0.4 ppm) into Nebraska's 0.5 to 0.9 ppm range.",
+    "sources": [
+      "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
+      "https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/LWS/Water-Quality/General"
+    ]
+  },
+  "local_knowledge": "Lincoln's glass starts as Platte River water filtered through the riverside aquifer at Ashland, then treated and piped 20-plus miles home; a Missouri River second source is planned by 2048.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Track Water 2.0: when the Missouri River wellfield enters service this becomes a two-source system and the chain and backup entry must be rebuilt."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

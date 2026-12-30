@@ -1,0 +1,113 @@
+{
+  "pwsid": "NE3107902",
+  "system_name": "Grand Island",
+  "state": "NE",
+  "city_or_area": "Grand Island",
+  "population_served": 51478,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Sand-and-gravel aquifer under Grand Island",
+      "what_happens_here": "Groundwater from the sand-and-gravel aquifer that underlies the area, in the Platte valley alluvium.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "City of Grand Island municipal wells",
+      "what_happens_here": "City-maintained wells, including the Platte River wellfield, pump groundwater to the distribution system. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Rogers and Kimball reservoirs and pumping stations",
+      "what_happens_here": "Wellfield water moves through collection and reservoir storage into the city system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://city2.grand-island.com/WebLink/DocView.aspx?id=408494&dbid=0&repo=City-of-GI"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Grand Island taps",
+      "what_happens_here": "Chlorinated well water is distributed across Grand Island.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Other municipal wells",
+      "when_used": "Individual wells rotate in and out of service; for example the Reed Well was taken out of service indefinitely in 2025 after uranium readings, with no customer water above the limit.",
+      "sources": [
+        "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorination disinfection",
+      "Corrosion control"
+    ],
+    "filtered": "no",
+    "notes": "No filtration plant in the sources used: disinfection by chlorination (its byproducts are reported in the CCR) and corrosion control, with the aquifer doing the filtering.",
+    "sources": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Grand Island voters opted out of fluoridation, most recently rejecting added fluoride in the 2008 opt-out vote; fluoride in the water is naturally occurring.",
+    "sources": [
+      "https://www.awwaneb.org/articles/2011 news/fluoride.1.8.html",
+      "https://fluoridealert.org/news/grand-island-rejects-fluoridation-of-citys-water/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5042/Giud/5ec3a762-5ef9-4e20-af14-5a0208a93fa7/2025-Annual-Water-Quality-Report.pdf"
+    ]
+  },
+  "local_knowledge": "Grand Island drinks Platte valley groundwater straight from city wells, chlorinated but not filtered and not fluoridated by voter choice.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm the current well count and whether the Platte River wellfield or in-town wells carry the normal load, and the present status of the Reed Well."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

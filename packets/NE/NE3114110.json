@@ -1,0 +1,130 @@
+{
+  "pwsid": "NE3114110",
+  "system_name": "Columbus",
+  "state": "NE",
+  "city_or_area": "Columbus",
+  "population_served": 24028,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://columbusne.us/234/About-Our-Water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Groundwater aquifer at the Loup and Platte river confluence",
+      "what_happens_here": "Groundwater under Columbus, where the Loup River meets the Platte, feeds the city wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.columbusne.us/DocumentCenter/View/8121/Columbus-NE-CCR-English-2025"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Columbus production wells (north and south well fields)",
+      "what_happens_here": "11 active production wells averaging 125 feet deep, including a southern well field near the south treatment plant. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://columbusne.us/234/About-Our-Water",
+        "https://permanent.fdlp.gov/websites/clu-in.org/2026/clu-in.org/download/remed/hyopt/application/rses/superfund_rses/10th_Street_RSE_Final_Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "North and South water treatment plants",
+      "what_happens_here": "Chemicals are added for disinfection, corrosion control, pH adjustment and cavity prevention; air stripping treats southern wellfield water affected by historic VOC contamination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://columbusne.us/234/About-Our-Water",
+        "https://www.tapwaterdata.com/ne/columbus"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Water towers and ground storage reservoirs",
+      "what_happens_here": "Two water towers, one ground storage reservoir and one below-ground reservoir hold treated water at distribution pressure.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://columbusne.us/234/About-Our-Water"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Columbus taps",
+      "what_happens_here": "Treated well water is distributed across Columbus.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://columbusne.us/234/About-Our-Water"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "North and south well fields and plants",
+      "when_used": "Two well fields and plants share supply, so one side can carry more load when wells or a plant are down.",
+      "sources": [
+        "https://columbusne.us/234/About-Our-Water"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Disinfection",
+      "Corrosion control and pH adjustment",
+      "Air stripping (southern wellfield VOC remedy)",
+      "Fluoride addition"
+    ],
+    "filtered": "no",
+    "notes": "No filtration in current operation in the sources used; a greensand filtration upgrade at the South plant to remove iron and manganese was in design in 2026, not yet the operating process.",
+    "sources": [
+      "https://columbusne.us/234/About-Our-Water",
+      "https://columbus.myopennebraska.org/meetings/2026-11-02-columbus-nebraska-city-council-november-2-2026-1154aaac-8e59-49e6-9b91-bc5ccf38d048?t=1037"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Columbus adds fluoride, listed among Nebraska fluoridating systems, with chemicals added to reduce cavities and tooth decay.",
+    "sources": [
+      "https://www.awwaneb.org/articles/2011 news/fluoride.1.8.html",
+      "https://columbusne.us/234/About-Our-Water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://www.columbusne.us/DocumentCenter/View/8121/Columbus-NE-CCR-English-2025"
+    ]
+  },
+  "local_knowledge": "Columbus drinks confluence groundwater from 11 wells, chemically treated and air-stripped on the south side, with iron and manganese filtration still on the drawing board.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm whether the South plant greensand filtration has entered service, which would flip filtered to yes, and the current status of the 10th Street groundwater extraction and treatment remedy."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
