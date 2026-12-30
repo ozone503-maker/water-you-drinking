@@ -1,0 +1,138 @@
+{
+  "pwsid": "MT0000241",
+  "system_name": "Helena Water System",
+  "state": "MT",
+  "city_or_area": "Helena",
+  "population_served": 32091,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.helenamt.gov/Departments/Public-Works/Drinking-Water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Tenmile Creek watershed",
+      "what_happens_here": "Helena's main mountain source west of town, gravity fed from the Tenmile Creek drainage off the Continental Divide.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a watershed polygon later, no pin.",
+      "sources": [
+        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000241.pdf",
+        "https://watertech.veolia.com/global/en/resources/case-studies/process-optimization-regulation-compliance-toc-monitoring-helena-mt"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Tenmile Water Treatment Plant",
+      "what_happens_here": "West of Helena. Contact absorption clarifiers, then sand and anthracite filtration, then sodium hypochlorite disinfection. In winter it can carry the whole city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf",
+        "https://watertech.veolia.com/global/en/resources/case-studies/process-optimization-regulation-compliance-toc-monitoring-helena-mt"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Missouri River and Canyon Ferry Reservoir",
+      "what_happens_here": "The second source, east of Helena. Missouri River water is pumped through the Helena Valley Regulating Reservoir to the Missouri River plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a line and reservoir later, no pin.",
+      "sources": [
+        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf",
+        "https://watertech.veolia.com/global/en/resources/case-studies/process-optimization-regulation-compliance-toc-monitoring-helena-mt"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Missouri River Treatment Plant",
+      "what_happens_here": "East of Helena. Flocculation, sedimentation, sand and anthracite filtration, activated carbon for taste and odor as needed, and sodium hypochlorite disinfection. Used for peaking and backup, and when Tenmile is down for maintenance.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf",
+        "https://www.mtpr.org/montana-news/2024-11-25/the-taste-has-changed-but-helena-water-is-safe-public-works-director-says?_amp=true"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Helena taps",
+      "what_happens_here": "Two filtered surface supplies, plus additional groundwater from the Eureka Well, feed Helena taps.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000241.",
+      "sources": [
+        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Eureka Well (Hale and Eureka groundwater)",
+      "when_used": "Additional groundwater produced inside the city alongside the two surface plants. The CCR describes it as a pure groundwater source that does not require further treatment.",
+      "sources": [
+        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf",
+        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000241.pdf"
+      ]
+    },
+    {
+      "name": "Missouri River Treatment Plant",
+      "when_used": "Peaking and backup supply, and full supply while the Tenmile plant is closed for maintenance, as in late 2024 into April 2025.",
+      "sources": [
+        "https://watertech.veolia.com/global/en/resources/case-studies/process-optimization-regulation-compliance-toc-monitoring-helena-mt",
+        "https://www.helenamt.gov/Departments/Public-Works/Drinking-Water"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Tenmile plant: clarifiers, sand and anthracite filtration, sodium hypochlorite",
+      "Missouri River plant: flocculation, sedimentation, sand and anthracite filtration, sodium hypochlorite",
+      "Eureka Well groundwater: no further treatment described"
+    ],
+    "filtered": "yes",
+    "notes": "Both surface plants filter. The Eureka Well groundwater portion is described as needing no further treatment, so that share is unfiltered.",
+    "sources": [
+      "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Helena is listed as non-fluoridated in Montana DEQ derived listings, and reported fluoride averages about 0.3 mg/L with no addition described in the CCR treatment process.",
+    "sources": [
+      "https://fluoridealert.org/researchers/states/montana/",
+      "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources listed are Tenmile Creek, the Missouri River, and Eureka Well groundwater. No potable reuse source is listed. Filter backwash recycling inside the plants is plant process water, not a drinking water reuse source.",
+    "sources": [
+      "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
+    ]
+  },
+  "local_knowledge": "Helena can drink from the mountains west of town or the Missouri River east of town, and switches between them with the seasons and maintenance.",
+  "open_questions": [
+    "Confirm current Eureka Well status and share, and whether Hale is a separate source name in the newest CCR.",
+    "Pin Canyon Ferry Reservoir, both plants, and any public storage from published or GNIS coordinates."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

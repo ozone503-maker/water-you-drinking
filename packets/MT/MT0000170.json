@@ -1,0 +1,163 @@
+{
+  "pwsid": "MT0000170",
+  "system_name": "Butte Silverbow Water Dept",
+  "state": "MT",
+  "city_or_area": "Butte and Walkerville",
+  "population_served": 33000,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.bsbmt.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Big Hole River",
+      "what_happens_here": "One of three surface sources serving Butte-Silver Bow, with the South Fork Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a line later, no pin.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "South Fork Reservoir",
+      "what_happens_here": "Storage on the Big Hole supply before treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Big Hole Water Treatment Plant",
+      "what_happens_here": "Conventional filtration plant southwest of Butte, 16 million gallons a day, serving mainly the south side and part of the northwest side.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Moulton Reservoir",
+      "what_happens_here": "Second source, north of Walkerville.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Moulton Water Treatment Plant",
+      "what_happens_here": "Direct filtration plant, 2.5 million gallons a day, serving Walkerville and the upper northwest side. It was shut down in February 2025 for a filter replacement project, with return to service planned in 2026.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "reservoir",
+      "name": "Basin Creek Reservoir System",
+      "what_happens_here": "Third source, south of Butte.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "treatment_plant",
+      "name": "Basin Creek Water Treatment Plant",
+      "what_happens_here": "Ceramic membrane filtration plant, 7 million gallons a day, serving mainly the south side.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "service_area",
+      "name": "Butte taps",
+      "what_happens_here": "Three reservoirs and three filtration plants feed different parts of Butte and Walkerville.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000170.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Three plant redundancy",
+      "when_used": "Big Hole, Moulton, and Basin Creek plants each serve set areas and back the system when one plant is down, as Moulton was in 2025 for filter replacement.",
+      "sources": [
+        "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Big Hole: conventional filtration",
+      "Moulton: direct filtration",
+      "Basin Creek: ceramic membrane filtration",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "All three supplies are filtered, by three different filtration types.",
+    "sources": [
+      "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report",
+      "https://co.silverbow.mt.us/DocumentCenter/View/18877/2021-Butte-Silver-Bow-Annual-Drinking-Water-Consumer-Quality-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Butte is listed as non-fluoridated in Montana DEQ derived listings, and CCR fluoride results are non-detect to about 0.08 mg/L, far below a fluoridation target. No fluoride addition is described.",
+    "sources": [
+      "https://fluoridealert.org/researchers/states/montana/",
+      "https://co.silverbow.mt.us/DocumentCenter/View/18877/2021-Butte-Silver-Bow-Annual-Drinking-Water-Consumer-Quality-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources listed are Big Hole River and South Fork Reservoir, Moulton Reservoir, and Basin Creek Reservoir. No potable reuse source is listed.",
+    "sources": [
+      "https://www.bsbmt.gov/DocumentCenter/View/37882/2025-Water-Quality-Report"
+    ]
+  },
+  "local_knowledge": "Butte runs three mountain reservoirs through three different kinds of filters. Which plant made your glass depends on which side of town you are on.",
+  "open_questions": [
+    "Confirm Moulton plant return to service date in 2026 reporting.",
+    "Pin the three reservoirs and plants from published or GNIS coordinates."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

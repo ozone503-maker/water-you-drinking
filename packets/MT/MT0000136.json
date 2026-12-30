@@ -1,0 +1,115 @@
+{
+  "pwsid": "MT0000136",
+  "system_name": "Belgrade City Of",
+  "state": "MT",
+  "city_or_area": "Belgrade",
+  "population_served": 10460,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.belgrademt.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Gallatin Valley groundwater",
+      "what_happens_here": "Belgrade water is groundwater from wells located throughout the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as an aquifer polygon later, no pin.",
+      "sources": [
+        "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Belgrade municipal wells",
+      "what_happens_here": "Seven wells in the 2024 source list: Broadway, Lewis and Clark, Stiles, Shop, Yukon Lane, Airport, and Well 7, serving three pressure zones.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells, no pins.",
+      "sources": [
+        "https://www.belgrademt.gov/DocumentCenter/View/2678",
+        "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Elevated storage tanks",
+      "what_happens_here": "Two elevated tanks of 0.5 million gallons each in the central pressure zone, 1.0 million gallons total, with a larger tank and new well in planning in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Belgrade taps",
+      "what_happens_here": "Untreated well water moves through storage and mains to Belgrade taps.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000136.",
+      "sources": [
+        "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId",
+        "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Seven wells across three pressure zones",
+      "when_used": "Multiple wells and two storage tanks give redundancy. Two additional wells were under construction in January 2025 city material.",
+      "sources": [
+        "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No treatment. The city states its water system is currently untreated."
+    ],
+    "filtered": "no",
+    "notes": "Groundwater with no disinfection or filtration described. City engineering material in 2025 says the system is currently untreated.",
+    "sources": [
+      "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId",
+      "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Belgrade is listed as non-fluoridated, CCR fluoride is about 0.10 ppm, and the untreated system adds nothing.",
+    "sources": [
+      "https://fluoridealert.org/researchers/states/montana/",
+      "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report",
+      "https://www.belgrademt.gov/DocumentCenter/View/2538/WO-25-01_Addendum-02?bidId"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources listed are groundwater wells. No potable reuse source is listed.",
+    "sources": [
+      "https://www.belgrademt.gov/DocumentCenter/View/3546/2025-Annual-Drinking-Water-Quality-Report"
+    ]
+  },
+  "local_knowledge": "Belgrade is the plainest glass in the set: Gallatin Valley groundwater, untreated, straight from city wells through storage tanks.",
+  "open_questions": [
+    "Confirm whether the two wells under construction in 2025 and the planned 3.0 million gallon tank have entered service.",
+    "Confirm no disinfection has been added since the January 2025 city statement that the system is untreated."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

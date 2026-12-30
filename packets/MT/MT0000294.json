@@ -1,0 +1,103 @@
+{
+  "pwsid": "MT0000294",
+  "system_name": "Missoula Water",
+  "state": "MT",
+  "city_or_area": "Missoula",
+  "population_served": 68200,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.ci.missoula.mt.us/2242/Water-Quality",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Missoula Valley and Clark Fork River recharge",
+      "what_happens_here": "Precipitation, snowmelt runoff, and leakage from the Clark Fork River recharge the valley aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a watershed or aquifer polygon later, no pin.",
+      "sources": [
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR",
+        "https://www.deq.mt.gov/files/Water/WPB/NRISReports/MT0003623.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Missoula Valley aquifer",
+      "what_happens_here": "Groundwater sits in sand, gravel, and cobbles under the valley floor. It is the city's drinking water source, not the river itself.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Missoula Water groundwater wells",
+      "what_happens_here": "Thirty seven groundwater wells draw from the aquifer. Chlorine is added at each well before water enters the mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells, no pins.",
+      "sources": [
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Missoula taps",
+      "what_happens_here": "Well water, disinfected at the wellhead, moves through city mains to homes and restaurants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000294.",
+      "sources": [
+        "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection at each well"
+    ],
+    "filtered": "no",
+    "notes": "Groundwater system. The CCR describes disinfection at each well and no filtration plant.",
+    "sources": [
+      "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Missoula Water states plainly in its CCR: it does not add fluoride to the water. Reported fluoride is low and naturally occurring.",
+    "sources": [
+      "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources listed are groundwater wells in the valley aquifer. No potable reuse source is listed.",
+    "sources": [
+      "https://www.ci.missoula.mt.us/DocumentCenter/View/74619/2025-Missoula-Water-CCR"
+    ]
+  },
+  "local_knowledge": "Missoula drinks from under its own valley floor. The Clark Fork runs through town, but the glass is aquifer water, recharged in part by the river leaking down.",
+  "open_questions": [
+    "Confirm current well count on the newest CCR, 37 in the 2025 report covering 2024, and whether any wells are held as backup only.",
+    "Name public storage reservoirs if the utility publishes them, with GNIS pins."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

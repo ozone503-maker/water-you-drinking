@@ -1,0 +1,121 @@
+{
+  "pwsid": "MT0000153",
+  "system_name": "Billings City Of",
+  "state": "MT",
+  "city_or_area": "Billings",
+  "population_served": 114000,
+  "population_note": "EPA master list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.billingsmt.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Yellowstone River",
+      "what_happens_here": "The Yellowstone River supplies 100 percent of the raw water for Billings through intakes adjacent to the treatment plant site, per the Montana DEQ source water report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Draw as a line later, no pin.",
+      "sources": [
+        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Yellowstone River intakes",
+      "what_happens_here": "Two intakes next to the plant pull river water in. A second, emergency intake is also listed in the city report data.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Intake, no pin.",
+      "sources": [
+        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
+        "https://www.billingsmtpublicworks.gov/Archive/ViewFile/Item/142"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Billings Water Treatment Plant (Belknap facility)",
+      "what_happens_here": "Conventional treatment: coagulation, settling, disinfection, and filtration through dual media filters. The plant dates to 1915 and is the city's one operating plant while the West End plant is built.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
+      "sources": [
+        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
+        "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Billings taps",
+      "what_happens_here": "Treated water goes into the city distribution system. Billings also sells treated water to neighboring systems, including the County Water District of Billings Heights.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "EPA service area polygon for MT0000153.",
+      "sources": [
+        "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story",
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "West End Water Treatment Plant and reservoirs (under construction)",
+      "when_used": "Not yet in service at build time. A second Yellowstone River intake about 20 miles upstream, a membrane plant, and two raw water reservoirs are being built for added capacity and redundancy if river flow at the existing intake is disrupted.",
+      "sources": [
+        "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story",
+        "https://www.burnsmcd.com/projects/west-end-water-treatment-plant"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Settling",
+      "Dual media filtration",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Existing plant is conventional filtration with chlorine. The West End plant under construction will use membrane filtration and chlorine.",
+    "sources": [
+      "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
+      "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Billings voters rejected adding fluoride in 1967, 1982, and again on November 5, 2002. Fluoride in finished water is naturally occurring from the Yellowstone River, around 0.4 to 0.5 ppm in reported samples.",
+    "sources": [
+      "https://fluoridealert.org/news/billings-voters-say-no-to-fluoride-for-3rd-time-in-35-years/",
+      "https://www.billingsmtpublicworks.gov/Archive/ViewFile/Item/142"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The listed source is the Yellowstone River only. No potable reuse source is listed in the city or DEQ source material.",
+    "sources": [
+      "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000153.pdf",
+      "https://www.billingsmtpublicworks.gov/DocumentCenter/View/1530/BBWA-and-City-of-Billings-Collab-to-Expand-Municipal-Water-Capacity-Story"
+    ]
+  },
+  "local_knowledge": "One river, one operating plant for a century. The West End project is the redundancy story: a second intake upstream plus raw water storage.",
+  "open_questions": [
+    "Confirm the current plant name on the latest CCR: sources use Belknap facility and Gerald D. Underwood Water Treatment Plant.",
+    "Get the latest CCR direct link from the city water quality reports page and confirm West End startup status at check time.",
+    "Pin the treatment plant and any public reservoir sites from published or GNIS coordinates."
+  ],
+  "review": {
+    "built_by": "Muse builder MT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
