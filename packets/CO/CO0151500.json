@@ -1,0 +1,153 @@
+{
+  "pwsid": "CO0151500",
+  "system_name": "Pueblo Board of Water Works",
+  "state": "CO",
+  "city_or_area": "Pueblo, Colorado",
+  "population_served": 114070,
+  "population_note": "114,070 is EPA's number in the master list. No different utility retail count is cited in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://pueblowater.org/your-water/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Rocky Mountain snowmelt above Leadville and across the Continental Divide",
+      "what_happens_here": "Pueblo supply originates high in the Rocky Mountains above Leadville. Sources are Arkansas River tributaries above Pueblo Reservoir and water imported across the Continental Divide from Roaring Fork, Fryingpan and Eagle River headwaters.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/your-water/",
+        "https://pueblowater.org/wp-content/uploads/2019/12/CCR2016.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Arkansas River",
+      "what_happens_here": "Mountain watershed water flows into canals, creeks and streams and eventually into the Arkansas River toward Pueblo Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/your-water/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Pueblo, Clear Creek, Twin Lakes and Turquoise reservoirs",
+      "what_happens_here": "Pueblo stores source water in four reservoirs: Pueblo, Clear Creek, Twin Lakes and Turquoise. Pueblo Reservoir is terminal storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/wp-content/uploads/2019/12/CCR2016.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Pipeline from Pueblo Dam to Whitlock Treatment Plant",
+      "what_happens_here": "Water is diverted via pipeline from Pueblo Reservoir and Pueblo Dam to Whitlock Treatment Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/your-water/",
+        "https://pueblowater.org/wp-content/uploads/2019/12/CCR2016.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Whitlock Treatment Plant",
+      "what_happens_here": "Treatment begins with activated carbon, disinfection with chlorine and ammonia, clarification with alum and polymers, then filtration through anthracite coal and sand. A small amount of fluoride is added as necessary.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/wp-content/uploads/2025/05/2025-CCR.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Transmission mains and storage tanks",
+      "what_happens_here": "Finished water is pumped through transmission mains to storage tanks and distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/your-water/"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Pueblo taps",
+      "what_happens_here": "Pueblo Water distribution delivers treated Arkansas River water to Pueblo homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
+      "sources": [
+        "https://pueblowater.org/your-water/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Arkansas River intakes below Pueblo Dam",
+      "when_used": "Redundancy intakes: Pueblo Water efficiency plan summary in search results describes two Arkansas River intakes downstream of Pueblo Dam available for redundancy; checker to confirm current status before final.",
+      "sources": [
+        "https://pueblowater.org/wp-content/uploads/2025/05/2025-CCR.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Activated carbon for organic, taste and odor compounds",
+      "Chlorine and ammonia disinfection, chloramination",
+      "Alum and polymer clarification",
+      "Anthracite coal and sand filtration",
+      "Small fluoride addition as necessary"
+    ],
+    "filtered": "yes",
+    "notes": "Whitlock process described in Pueblo water quality reports.",
+    "sources": [
+      "https://pueblowater.org/wp-content/uploads/2025/05/2025-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride occurs naturally, but a small amount is added to filtered water as necessary to meet state standards.",
+    "sources": [
+      "https://pueblowater.org/wp-content/uploads/2025/05/2025-CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking sources named are Arkansas River and imported Roaring Fork, Fryingpan and Eagle headwaters stored in Pueblo, Clear Creek, Twin Lakes and Turquoise reservoirs. No potable reuse source is named among drinking sources in reports checked.",
+    "sources": [
+      "https://pueblowater.org/wp-content/uploads/2019/12/CCR2016.pdf",
+      "https://pueblowater.org/your-water/"
+    ]
+  },
+  "local_knowledge": "Leadville snowmelt down the Arkansas, plus Western Slope imports, stored at Pueblo Reservoir and filtered at Whitlock with a small fluoride top-up.",
+  "open_questions": [
+    "Checker: confirm Arkansas River intake redundancy wording from current Pueblo report and add GNIS coordinates for Pueblo Reservoir and Twin Lakes.",
+    "Checker: confirm current Whitlock capacity and storage tank count if adding to chain."
+  ],
+  "review": {
+    "built_by": "Muse builder CO",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
