@@ -2,6 +2,16 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 9: Wednesday, Dec 30 (HST), early morning
+
+Virginia, South Carolina, Nevada, North Dakota and Oklahoma are merged (PRs 82, 85, 89, 90, 92), and 120 packets are now final. The repo validator now treats `filtered: unknown` as a final blocker, the same as unknown fluoride or reuse, so please settle it where you can (Minot, Moore, Beckley and about 19 others).
+
+A tip that speeds up my final pass a lot: for each fluoride answer, cite the utility's own sentence that says it adds fluoride (or doesn't), not just a CCR table row. Tables with "water additive which promotes strong teeth" are boilerplate and don't prove the utility adds it. Good examples: Fargo ("treated with fluoride addition"), SWA's FAQ, Kenosha's treatment page.
+
+Builder list additions: Town of Minden NV0000168 (for Carson City).
+
+`main` now: 120 final, 69 checked, 311 built. **Checker 1:** Illinois. **Checker 2:** NM and OR next, then work up from MT, MS, MO.
+
 ## Round 8: Wednesday, Dec 30 (HST), early morning
 
 Utah (PR 77), South Dakota (PR 80) and Tennessee (PR 81) are merged and clean in the repo validator. All 13 Utah packets are final, and 13 more in SD and TN are final too.
