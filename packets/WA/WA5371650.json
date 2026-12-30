@@ -14,10 +14,12 @@
       "name": "Seattle Public Utilities",
       "share_type": "blend",
       "share_percent": 60,
-      "notes": "About 60 percent of Redmond's water comes through Cascade Water Alliance from Seattle Public Utilities' South Fork Tolt River source, and about 40 percent from city wells. A 2022 city report gives a 35 percent city and 65 percent Cascade average, so the split varies by year.",
+      "notes": "About 60 percent of Redmond water comes through Cascade Water Alliance from Seattle Public Utilities South Fork Tolt source, and about 40 percent from city wells. A 2022 city report gives 35 percent city and 65 percent Cascade average, so the split varies by year. Cascade Tacoma supply starts in 2041 and is not current Redmond supply.",
       "sources": [
         "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities",
-        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022"
+        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022",
+        "https://www.redmond.gov/2314/PFAS-Information",
+        "https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1038400&isFinding=false&sp=false"
       ]
     }
   ],
@@ -46,21 +48,25 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022"
+        "https://www.redmond.gov/DocumentCenter/View/30280/Utility-Performance-Indicators-Annual-Report-2022",
+        "https://www.redmond.gov/2314/PFAS-Information",
+        "https://cascadewater.org/wp-content/uploads/2025/06/Redmond-Audit-Final-Draft-7-1-2022.pdf"
       ]
     },
     {
       "step": 3,
-      "kind": "watershed",
-      "name": "South Fork Tolt River Watershed",
-      "what_happens_here": "West side and Redmond Ridge and Trilogy customers receive Seattle Tolt Reservoir surface water through Cascade Water Alliance.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
+      "kind": "reservoir",
+      "name": "South Fork Tolt River Watershed and Reservoir",
+      "what_happens_here": "West side and Redmond Ridge and Trilogy customers receive Seattle South Fork Tolt Reservoir surface water through Cascade Water Alliance, in parallel with city wells.",
+      "lat": 47.70124,
+      "lon": -121.65749,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1529475, South Fork Tolt Reservoir.",
       "sources": [
         "https://www.redmond.gov/m/faq?cat=37",
-        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities"
+        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities",
+        "https://www.redmond.gov/2314/PFAS-Information",
+        "https://catchoutlook.com/waters/gnis:1529475"
       ]
     },
     {
@@ -73,20 +79,24 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities"
+        "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities",
+        "https://www.redmond.gov/2314/PFAS-Information",
+        "https://cascadewater.org/wp-content/uploads/2025/06/Redmond-Audit-Final-Draft-7-1-2022.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "treatment_plant",
       "name": "Redmond well treatment",
-      "what_happens_here": "Redmond adds fluoride to its well water to reach an optimum level of 0.7 to 0.8 ppm, with low chlorine dosages in distribution.",
+      "what_happens_here": "Redmond well water is chlorinated and fluoridated. A July 1, 2022 audit also describes pH adjustment and phosphate inhibitor use at Well 4 when operating. Future PFAS treatment for Wells 1 and 2 is planned by 2029 and is not current filtration.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.redmond.gov/m/faq?cat=37"
+        "https://www.redmond.gov/m/faq?cat=37",
+        "https://cascadewater.org/wp-content/uploads/2025/06/Redmond-Audit-Final-Draft-7-1-2022.pdf",
+        "https://www.redmond.gov/2314/PFAS-Information"
       ]
     },
     {
@@ -103,45 +113,55 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency interties with Union Hill, Woodinville and Northeast Sammamish",
+      "when_used": "Six emergency intertie locations in the July 1, 2022 Redmond audit: three Union Hill Water Association, two Woodinville Water District and one Northeast Sammamish Sewer and Water District, for short-duration failures, life safety and minimum service. Cascade access interties with Bellevue, Kirkland, Seattle and Sammamish Plateau are supply access, not separate normal sellers.",
+      "sources": [
+        "https://cascadewater.org/wp-content/uploads/2025/06/Redmond-Audit-Final-Draft-7-1-2022.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Chlorine disinfection",
-      "Fluoride addition to well water"
+      "Fluoride addition to well water",
+      "pH adjustment described in 2022 audit",
+      "Phosphate inhibitor at Well 4 when operating, per 2022 audit"
     ],
     "filtered": "no",
-    "notes": "Redmond's own well water is chlorinated and fluoridated with no local filtration step described. The bought Tolt portion is filtered by Seattle.",
+    "notes": "Redmond own well water is chlorinated and fluoridated with no current local filtration described. Wells 1 and 2 will need PFAS treatment by 2029, with feasibility and pre-design underway; future treatment is not counted as current filtration. Bought Tolt water is filtered by Seattle and does not count in Redmond local answer.",
     "sources": [
-      "https://www.redmond.gov/m/faq?cat=37"
+      "https://www.redmond.gov/m/faq?cat=37",
+      "https://cascadewater.org/wp-content/uploads/2025/06/Redmond-Audit-Final-Draft-7-1-2022.pdf",
+      "https://www.redmond.gov/2314/PFAS-Information"
     ]
   },
   "fluoride_local": {
     "added": "yes",
     "notes": "A small amount of fluoride occurs naturally in Redmond groundwater and the city adds additional fluoride to achieve 0.7 to 0.8 ppm.",
     "sources": [
-      "https://www.redmond.gov/m/faq?cat=37"
+      "https://www.redmond.gov/m/faq?cat=37",
+      "https://cascadewater.org/wp-content/uploads/2025/06/Redmond-Audit-Final-Draft-7-1-2022.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Redmond lists city wells and Seattle Tolt surface water through Cascade as its sources. No potable reuse source is listed.",
+    "notes": "Drinking sources are city wells and Seattle Tolt surface water through Cascade. King County Brightwater reclaimed water is available for irrigation at Willow Run Golf Course and is prohibited in Critical Aquifer Recharge Areas; that is irrigation-only reclaimed water, not potable reuse.",
     "sources": [
       "https://www.redmond.gov/DocumentCenter/View/27987/Existing-Conditions---Utilities"
     ]
   },
   "local_knowledge": "Split city: east side wells, west side Seattle Tolt water, blended in summer.",
-  "open_questions": [
-    "Backup or emergency interties were not found in the Redmond FAQ and utilities documents tried for this packet.",
-    "Pin aquifer and well area coordinates from a published source, without pinning unpublished wells."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 after seller Seattle. Report year used: no Redmond CCR was opened in this session. Facts use Redmond FAQ, Existing Conditions Utilities, 2022 Utility Performance Indicators, PFAS page with January 2026 monitoring completion, and July 1, 2022 Redmond audit for Cascade. Verified identity, EPA population kept, Seattle seller share_type blend at published approximate 60 percent, local fluoride added yes with natural groundwater fluoride also present, potable reuse none with Brightwater irrigation-only note. Fixes dated 2026-12-30: emergency interties added, future PFAS treatment separated from current filtered no, South Fork Tolt Reservoir pin added, Cascade Tacoma 2041 supply classified as not current. Remaining final blocker: normal seller Seattle WA5377050 is checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

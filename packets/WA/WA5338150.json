@@ -2,7 +2,7 @@
   "pwsid": "WA5338150",
   "system_name": "Kent Water Department, City of Kent",
   "state": "WA",
-  "city_or_area": "Kent, Washington",
+  "city_or_area": "Kent retail service area, about 23.7 square miles, mostly Kent plus areas of Auburn and unincorporated King County",
   "population_served": 166421,
   "population_note": "EPA master list count kept as is. Kent's 2025 report lists 78,860 water customers served and 15,914 service connections. Source: https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000",
   "epa_source_type": "Surface water",
@@ -14,9 +14,11 @@
       "name": "Tacoma Water Division, City of Tacoma",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Kent has partnerships with Tacoma Water, Covington Water District and Lakehaven Utility District to obtain surface water from the Green River, blended with Kent's own wells and springs.",
+      "notes": "Kent obtains Green River surface water from Tacoma Water through the Regional Water Supply System, blended with Kent wells and springs. Covington Water District and Lakehaven Utility District are regional partners in Kent report, not sellers to Kent. Tacoma share percent is not published in the 2025 Kent report checked, so share_percent stays null.",
       "sources": [
-        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000"
+        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000",
+        "https://www.kentwa.gov/home/showpublisheddocument/15168/637327532042500000",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:WA5338150"
       ]
     }
   ],
@@ -49,6 +51,21 @@
     },
     {
       "step": 3,
+      "kind": "reservoir",
+      "name": "Howard A. Hanson Reservoir",
+      "what_happens_here": "Upstream Green River storage for the Tacoma regional supply leg. The dam provides municipal water supply and low-flow augmentation in consultation with Tacoma Water.",
+      "lat": 47.25757,
+      "lon": -121.74439,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names coordinates for Howard A. Hanson Reservoir via TopoQuest.",
+      "sources": [
+        "https://www.nws.usace.army.mil/Media/News-Releases/Article/4659647/facing-record-low-flows-into-howard-a-hanson-dam-us-army-corps-of-engineers-man/",
+        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000",
+        "https://topoquest.com/map.php?lat=47.25757&lon=-121.74439&datum=nad83&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
+      ]
+    },
+    {
+      "step": 4,
       "kind": "river",
       "name": "Green River through Tacoma Water",
       "what_happens_here": "Through its regional partnership Kent obtains Green River surface water supplied by Tacoma Water.",
@@ -61,20 +78,22 @@
       ]
     },
     {
-      "step": 4,
+      "step": 5,
       "kind": "treatment_plant",
       "name": "Kent treatment",
-      "what_happens_here": "Primary treatment for Kent customers is chlorination, fluoridation and pH adjustment with sodium hydroxide.",
+      "what_happens_here": "Kent own-source treatment includes chlorination, fluoridation and pH adjustment. Part of Kent well water also passes through greensand pressure filtration at the South 212th Street iron and manganese treatment facility.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000"
+        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000",
+        "https://www.kentwa.gov/home/showpublisheddocument/15168/637327532042500000",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:WA5338150"
       ]
     },
     {
-      "step": 5,
+      "step": 6,
       "kind": "storage",
       "name": "10 water reservoirs",
       "what_happens_here": "Kent lists 10 water reservoirs with 30 million gallons of storage for peak demand and fire flow.",
@@ -87,7 +106,7 @@
       ]
     },
     {
-      "step": 6,
+      "step": 7,
       "kind": "service_area",
       "name": "Kent taps",
       "what_happens_here": "Water is delivered through 282 miles of pipe to Kent customers.",
@@ -102,28 +121,32 @@
   ],
   "backup_sources": [
     {
-      "name": "Interties with Auburn, Renton, Tacoma and Tukwila",
-      "when_used": "Kent lists interties linking its system with neighboring cities, used for emergency service among providers.",
+      "name": "Emergency interties with Auburn, Renton, Tukwila, Lake Meridian, Highline and Soos Creek",
+      "when_used": "Emergency service among neighboring providers. Kent 2025 report also lists Tacoma among interties, but Tacoma is recorded as the normal Green River seller, not only backup.",
       "sources": [
-        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000"
+        "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:WA5338150"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
+      "Greensand pressure filtration with potassium permanganate at South 212th Street plant for part of Kent well water",
       "Chlorination",
       "Fluoridation with sodium fluoride",
       "pH adjustment with sodium hydroxide"
     ],
-    "filtered": "no",
-    "notes": "Kent's own well and spring water is chlorinated, fluoridated and pH adjusted, with no local filtration step described. The Tacoma Green River portion is filtered by Tacoma.",
+    "filtered": "partly",
+    "notes": "Kent own-source water is partly filtered: the 212th Street plant uses greensand pressure filtration for iron, manganese and hydrogen sulfide removal for part of the wellfield, while other Kent wells and springs are described with chlorination, fluoridation and pH adjustment and no general filtration. Tacoma Green River water is filtered by Tacoma and does not count in Kent local filtered answer. Filtered corrected 2026-12-30 from no to partly.",
     "sources": [
-      "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000"
+      "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000",
+      "https://www.kentwa.gov/home/showpublisheddocument/15168/637327532042500000",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:WA5338150"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Kent adds sodium fluoride to aid prevention of tooth decay.",
+    "notes": "Kent adds sodium fluoride to aid prevention of tooth decay. Kent 2025 report gives average fluoride 0.70 ppm. Tacoma also fluoridates the seller leg, but Kent local answer is independently yes.",
     "sources": [
       "https://www.kentwa.gov/home/showpublisheddocument/25250/639177139080170000"
     ]
@@ -137,17 +160,16 @@
   },
   "local_knowledge": "Own wells and springs blended with Tacoma Green River water, fluoridated locally.",
   "open_questions": [
-    "The published share of Tacoma water in Kent's blend was not found in the 2025 Kent report tried for this packet, so share_percent is null.",
-    "Pin well field and reservoir area coordinates from a published source, without pinning unpublished wells."
+    "The published share of Tacoma water in Kent blend was not found in the 2025 Kent report checked, so share_percent is null. Classified 2026-12-30 as honest unknown, not calculated."
   ],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 after seller Tacoma. Report year used: Kent 2025 Water Quality Report, plus Kent Water System Plan chapter 2 and EPA SDWIS page for WA5338150. Verified identity, EPA population kept, Tacoma seller share_type blend with share_percent null, fluoride added yes and potable reuse none. Fixes dated 2026-12-30: service area expanded, Howard A. Hanson Reservoir step and sourced pin added, emergency interties expanded to Auburn, Renton, Tukwila, Lake Meridian, Highline and Soos Creek, Covington and Lakehaven classified as partners not sellers, filtered corrected from no to partly for Kent greensand filtration on part of its own well water. Open question classified: Tacoma share percent is honest unknown. Remaining final blocker: normal seller Tacoma WA5386800 is checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

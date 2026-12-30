@@ -4,7 +4,7 @@
   "state": "WA",
   "city_or_area": "Tacoma and wholesale customers in Pierce and south King County",
   "population_served": 446245,
-  "population_note": "EPA master list count kept as is.",
+  "population_note": "EPA master list count kept as is. Tacoma says it provides water to approximately 1 million people in Pierce and King counties counting direct, wholesale and partner areas. Source: https://www.mytpu.org/about-tpu/services/water/water-source/green-river-watershed/",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
   "special": "",
@@ -14,18 +14,34 @@
       "step": 1,
       "kind": "watershed",
       "name": "Green River Watershed",
-      "what_happens_here": "A 231-square-mile forested watershed in the Cascade Mountains between Chinook and Snoqualmie Passes collects melting snow and seasonal rainfall. Tacoma owns about 11 percent of the watershed.",
+      "what_happens_here": "A 231-square-mile forested watershed in the Cascade Mountains between Chinook and Snoqualmie Passes collects melting snow and seasonal rainfall. Tacoma owns approximately 12 percent of the watershed land.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
         "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
-        "https://www.mytpu.org/about-tpu/services/water/water-source/green-river-watershed/"
+        "https://www.mytpu.org/about-tpu/services/water/water-source/green-river-watershed/",
+        "https://www.mytpu.org/about-tpu/services/water/water-source/"
       ]
     },
     {
       "step": 2,
+      "kind": "reservoir",
+      "name": "Howard A. Hanson Reservoir",
+      "what_happens_here": "Upstream storage on the Green River. The dam provides municipal water supply and summer and fall low-flow augmentation, managed in consultation with Tacoma Water.",
+      "lat": 47.25757,
+      "lon": -121.74439,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names coordinates for Howard A. Hanson Reservoir via TopoQuest.",
+      "sources": [
+        "https://www.nws.usace.army.mil/Media/News-Releases/Article/4659647/facing-record-low-flows-into-howard-a-hanson-dam-us-army-corps-of-engineers-man/",
+        "https://www.mytpu.org/about-tpu/services/water/water-source/",
+        "https://topoquest.com/map.php?lat=47.25757&lon=-121.74439&datum=nad83&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
+      ]
+    },
+    {
+      "step": 3,
       "kind": "river",
       "name": "Green River",
       "what_happens_here": "The Green River has been Tacoma Water's primary water supply since 1913 and provides most of the drinking water.",
@@ -39,7 +55,7 @@
       ]
     },
     {
-      "step": 3,
+      "step": 4,
       "kind": "intake",
       "name": "Tacoma Headworks Diversion Dam",
       "what_happens_here": "The diversion dam is at the western end of the watershed, about three miles upstream of Kanaskat-Palmer State Park in King County.",
@@ -48,11 +64,12 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.mytpu.org/about-tpu/services/water/water-source/green-river-watershed/"
+        "https://www.mytpu.org/about-tpu/services/water/water-source/green-river-watershed/",
+        "https://www.mytpu.org/about-tpu/services/water/water-source/"
       ]
     },
     {
-      "step": 4,
+      "step": 5,
       "kind": "treatment_plant",
       "name": "Green River Filtration Facility",
       "what_happens_here": "River water is filtered and treated with ozone, chlorine, fluoride and caustic soda for pH and corrosion control. Filtration began with the facility completed in 2015.",
@@ -62,25 +79,27 @@
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
         "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf",
-        "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/"
+        "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
+        "https://www.mytpu.org/about-tpu/services/water/water-source/"
       ]
     },
     {
-      "step": 5,
+      "step": 6,
       "kind": "well_field",
-      "name": "Tacoma groundwater wells",
-      "what_happens_here": "Tacoma owns and operates 24 wells in and around Tacoma. Groundwater typically provides about 4 to 11 percent of total demand, mainly in summer and fall, and well water flows to a central treatment facility for caustic soda, fluoride and chlorine.",
+      "name": "Tacoma groundwater wells, parallel seasonal leg",
+      "what_happens_here": "Parallel groundwater leg: 24 wells in and around Tacoma typically provide 4 to 11 percent of demand, primarily in summer and fall, and supplement Green River supply in challenging years.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
         "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
-        "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf"
+        "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf",
+        "https://www.mytpu.org/about-tpu/services/water/water-source/"
       ]
     },
     {
-      "step": 6,
+      "step": 7,
       "kind": "service_area",
       "name": "Tacoma taps and wholesale customers",
       "what_happens_here": "Customers receive Green River water, groundwater, or a blend of both, fully treated.",
@@ -96,17 +115,18 @@
   "backup_sources": [
     {
       "name": "North Fork Green River wells",
-      "when_used": "Seven wells along the North Fork were formerly used when river water was too cloudy and can now be blended with river water to reduce filtration costs.",
+      "when_used": "Seven North Fork wells were formerly used when river water was too cloudy. Since the Green River Filtration Facility was built in 2015, North Fork well water can be blended with river water to reduce filtration costs. This is a supporting seasonal source, not only an emergency source.",
       "sources": [
         "https://www.mytpu.org/about-tpu/services/water/water-source/green-river-watershed/",
-        "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/"
+        "https://www.mytpu.org/about-tpu/services/water/water-source/"
       ]
     },
     {
       "name": "South Tacoma and other groundwater wells",
-      "when_used": "More than 20 additional wells supplement the Green River supply to meet peak summer demand.",
+      "when_used": "Local wells supplement Green River supply mainly in summer and fall and in particularly challenging years.",
       "sources": [
-        "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/"
+        "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
+        "https://www.mytpu.org/about-tpu/services/water/water-source/"
       ]
     }
   ],
@@ -115,40 +135,41 @@
       "Green River: filtration, ozone, chlorine disinfection, fluoride, caustic soda pH adjustment",
       "Groundwater: central treatment with caustic soda, fluoride and chlorine, air stripping at Well 12A for volatile organic compounds"
     ],
-    "filtered": "yes",
-    "notes": "Green River water is filtered at the Green River Filtration Facility.",
+    "filtered": "partly",
+    "notes": "Mixed own-source system: Green River water is filtered at the Green River Filtration Facility. In-town groundwater receives central caustic soda, fluoride and chlorine, with air stripping at Well 12A, and no general filtration step is described in the 2025 report. Filtered corrected 2026-12-30 from yes to partly. Future PFAS filtration is not counted as current.",
     "sources": [
       "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf",
-      "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/"
+      "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
+      "https://www.mytpu.org/about-tpu/services/water/water-source/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Tacoma adds fluoride as required by city ordinance to support dental health, with a treatment target of 0.7 ppm reported for 2025.",
-    "sources": [
-      "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "Tacoma lists Green River surface water and groundwater wells as its sources. No potable reuse source is listed.",
+    "notes": "Tacoma adds fluoride as required by city ordinance to support dental health. Tacoma 2025 report page says it currently fluoridates at 0.7 ppm; the 2025 report PDF lists treatment plant fluoride range 0.04 to 0.96 ppm as a treatment additive.",
     "sources": [
       "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf",
       "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/"
     ]
   },
-  "local_knowledge": "Green River watershed water filtered and ozonated, backed by Tacoma wells in summer and fall.",
-  "open_questions": [
-    "Pin watershed, headworks and filtration facility coordinates from a published or GNIS source."
-  ],
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Tacoma lists Green River surface water and groundwater wells as drinking sources in the 2025 report. No potable reuse source is listed.",
+    "sources": [
+      "https://www.mytpu.org/wp-content/uploads/5900_TW_2025WaterQualityReport_0526-WEB.pdf",
+      "https://www.mytpu.org/about-tpu/services/water/water-quality/2025-water-quality-report/",
+      "https://www.mytpu.org/about-tpu/services/water/water-source/"
+    ]
+  },
+  "local_knowledge": "Green River watershed water filtered and ozonated, with Tacoma wells as a parallel seasonal leg in summer and fall.",
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: Tacoma 2025 Water Quality Report and report page, plus Tacoma water source and watershed pages and a November 24, 2026 USACE Howard A. Hanson Dam release. Verified identity, EPA population kept with approximately 1 million regional count in population_note, fluoride added yes and potable reuse none. Fixes dated 2026-12-30: watershed ownership corrected from about 11 percent to approximately 12 percent, filtered corrected from yes to partly because the groundwater leg has no general filtration described, Howard A. Hanson Reservoir storage step and sourced pin added, wells clarified as parallel seasonal supply rather than emergency only, headworks intake left unpinned. Remaining final blockers: none identified in this packet; Claude final still required.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

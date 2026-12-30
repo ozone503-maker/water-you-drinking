@@ -2,11 +2,11 @@
   "pwsid": "WA5391200",
   "system_name": "City of Vancouver",
   "state": "WA",
-  "city_or_area": "Vancouver, Washington, 72-square-mile service area",
+  "city_or_area": "Vancouver and portion of urban unincorporated area, 72-square-mile service area",
   "population_served": 373047,
-  "population_note": "EPA master list count kept as is. Vancouver's 2023 report says it provided water to more than 270,000 customers that year. Source: https://www.cityofvancouver.us/wp-content/uploads/2024/12/Vancouver_CCR_2023_Report_accessible.pdf",
+  "population_note": "EPA master list count kept as is. Vancouver says in 2024 it delivered 9.85 billion gallons to more than 270,000 people in the city and a portion of the urban unincorporated area. Source: https://www.cityofvancouver.us/government/department/public-works/drinking-water/",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://www.cityofvancouver.us/government/department/public-works/drinking-water/drinking-water-source/",
+  "utility_website": "https://www.cityofvancouver.us/government/department/public-works/drinking-water/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -14,26 +14,30 @@
       "step": 1,
       "kind": "aquifer",
       "name": "Orchards, Troutdale and Sand-and-Gravel aquifers",
-      "what_happens_here": "All Vancouver drinking water comes from wells tapping these three underground aquifers, which make up the Troutdale Aquifer System covering most of Clark County, designated a Sole Source Aquifer in 2006.",
+      "what_happens_here": "All Vancouver drinking water comes from groundwater wells tapping the Orchards, Troutdale and Sand-and-Gravel aquifers.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/drinking-water-source/"
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/water-safety/",
+        "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf",
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "40 wells at nine water stations",
-      "what_happens_here": "The utility operates 40 wells at nine water stations across a 72-square-mile service area with more than 1,000 miles of water pipe.",
+      "what_happens_here": "Stations add chlorine and sodium fluoride. More than two-thirds of water is further treated to reduce corrosiveness. Stations 1 and 4 have air stripping for PCE, and some wells have greensand filtration for iron and manganese.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.cityofvancouver.us/wp-content/uploads/2024/12/Vancouver_CCR_2023_Report_accessible.pdf"
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/water-safety/",
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/fluoridation/",
+        "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf"
       ]
     },
     {
@@ -54,13 +58,14 @@
       "step": 4,
       "kind": "pipeline",
       "name": "Distribution system",
-      "what_happens_here": "Water is delivered through a closed, protected and monitored system.",
+      "what_happens_here": "Water stations are interconnected and water is delivered through the distribution system to maximize benefits and ensure supplies.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.cityofvancouver.us/wp-content/uploads/2024/12/Vancouver_CCR_2023_Report_accessible.pdf"
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/water-safety/",
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/"
       ]
     },
     {
@@ -73,51 +78,64 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.cityofvancouver.us/wp-content/uploads/2024/12/Vancouver_CCR_2023_Report_accessible.pdf"
+        "https://www.cityofvancouver.us/government/department/public-works/drinking-water/"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency interties with Clark Public Utilities and Camas",
+      "when_used": "Normally closed emergency interties meant to flow either direction. Vancouver is recorded as an emergency seller in the Clark packet. Camas PWSID was not verified in this session, so Camas is named here rather than invented as a seller entry.",
+      "sources": [
+        "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
-      "Trace chlorine disinfection",
-      "Sodium fluoride addition"
+      "Chlorine disinfection",
+      "Sodium fluoride addition",
+      "Corrosion treatment for more than two-thirds of water",
+      "Air stripping at Water Stations 1 and 4 for PCE",
+      "Greensand filtration at Station 7 Well 2 and Ellsworth for iron and manganese"
     ],
-    "filtered": "no",
-    "notes": "The city describes chlorine and fluoride addition for its groundwater and does not describe a filtration step.",
+    "filtered": "partly",
+    "notes": "Partly filtered own-source system: some Vancouver well water passes through existing greensand filtration, while most stations are described with chlorine, fluoride, corrosion treatment or air stripping and no general filtration. Future PFAS granular activated carbon at Station 14 is under construction with anticipated completion at the end of 2027, and other stations are in planning or design; future GAC is not counted as current filtration. Filtered corrected 2026-12-30 from no to partly.",
     "sources": [
-      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/drinking-water-source/",
-      "https://www.cityofvancouver.us/wp-content/uploads/2024/12/Vancouver_CCR_2023_Report_accessible.pdf"
+      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/water-safety/",
+      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/fluoridation/",
+      "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf",
+      "https://www.cityofvancouver.us/government/department/public-works/pfas-mitigation/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Vancouver fluoridates with sodium fluoride to about 0.6 to 0.8 milligrams per liter, dating to a 1961 council ordinance.",
+    "notes": "Vancouver fluoridates with sodium fluoride to 0.5 to 0.9 milligrams per liter. Fluoridation dates to a City Council ordinance adopted into code in late 1961 and a supportive early 1962 referendum.",
     "sources": [
-      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/drinking-water-source/"
+      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/fluoridation/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Vancouver relies 100 percent on groundwater from its three aquifers. No potable reuse source is listed.",
+    "notes": "Vancouver drinking water is all groundwater from its aquifers and wells. No potable reuse source is listed in the official drinking water pages or 2022 plan amendment checked.",
     "sources": [
-      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/drinking-water-source/",
-      "https://www.cityofvancouver.us/wp-content/uploads/2024/12/Vancouver_CCR_2023_Report_accessible.pdf"
+      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/water-safety/",
+      "https://www.cityofvancouver.us/government/department/public-works/drinking-water/",
+      "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf"
     ]
   },
-  "local_knowledge": "Entirely aquifer water from Orchards, Troutdale and Sand-and-Gravel wells, chlorinated and fluoridated.",
+  "local_knowledge": "Entirely aquifer water from Orchards, Troutdale and Sand-and-Gravel wells, chlorinated and fluoridated, with greensand filtration on part of the well supply.",
   "open_questions": [
-    "Backup or emergency intertie sources were not found in the city drinking water source page or 2023 report tried for this packet.",
-    "Pin aquifer and water station coordinates from a published or GNIS source."
+    "Latest Vancouver CCR PDF was not opened in this session. Classified 2026-12-30: the official reports page identifies a 2024 Water Quality Report, but extraction exposed no direct report link, so packet facts use current official Vancouver drinking water, fluoridation, safety and PFAS pages plus the 2022 Water System Plan amendment. Claude should confirm against the 2024 CCR at final if available."
   ],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: no Vancouver CCR PDF was opened in this session. Official reports page identifies the 2024 Water Quality Report, but no direct report link was exposed in extraction. Facts use current official Vancouver drinking water, fluoridation, water safety and PFAS mitigation pages plus the 2022 Water System Plan amendment. Verified identity, EPA population kept with 2024 more than 270,000 count in population_note, all-groundwater chain, fluoride added yes and potable reuse none. Fixes dated 2026-12-30: old source-page and 2023 CCR sources replaced with opened current official pages, fluoride range corrected to 0.5 to 0.9 mg/L, filtered corrected from no to partly for existing greensand filtration at some stations, future PFAS GAC separated from current treatment, emergency interties with Clark and Camas added, aquifer and station pin question classified as null pins do not block. Open question classified: confirm against 2024 CCR at final if available. Remaining final blockers: none identified for normal supply beyond that CCR confirmation.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

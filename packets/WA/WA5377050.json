@@ -4,7 +4,7 @@
   "state": "WA",
   "city_or_area": "Seattle and wholesale customers in the greater Seattle area",
   "population_served": 1161961,
-  "population_note": "EPA master list count kept as is. Seattle says its Cedar watershed supply serves 1.6 million people in the greater Seattle area counting wholesale customers. Source: https://www.seattle.gov/utilities/protecting-our-environment/our-water-sources/cedar-river-watershed/water-supply-and-treatment",
+  "population_note": "EPA master list count kept as is. Seattle's 2025 report says the regional system serves 1.6 million people counting wholesale customers. Source: https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf",
   "epa_source_type": "Surface water",
   "utility_website": "https://seattle.gov/utilities/your-services/water/water-system/infrastructure",
   "special": "",
@@ -14,14 +14,15 @@
       "step": 1,
       "kind": "watershed",
       "name": "Cedar River Municipal Watershed",
-      "what_happens_here": "90,563 acres owned by the City of Seattle. Seattle reports the Cedar provides about 65 percent of its supply and the South Fork Tolt about 35 percent.",
+      "what_happens_here": "Parallel Cedar leg: 90,563 acres owned by the City of Seattle. Seattle 2025 report gives 62 percent Cedar River and 38 percent South Fork Tolt River for 2025, replacing the older 65 and 35 split.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
         "https://www.seattle.gov/utilities/protecting-our-environment/our-water-sources/cedar-river-watershed/water-supply-and-treatment",
-        "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf"
+        "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf",
+        "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf"
       ]
     },
     {
@@ -29,12 +30,13 @@
       "kind": "reservoir",
       "name": "Chester Morse Lake and Masonry Pool",
       "what_happens_here": "Melting snow and rain are gathered and stored in Chester Morse Lake and the Masonry Pool created by the Masonry Dam.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
+      "lat": 47.3881773,
+      "lon": -121.6930392,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1517668, Chester Morse Lake. Pin is the Chester Morse Lake portion of this combined step.",
       "sources": [
-        "https://www.seattle.gov/utilities/protecting-our-environment/our-water-sources/cedar-river-watershed/water-supply-and-treatment"
+        "https://www.seattle.gov/utilities/protecting-our-environment/our-water-sources/cedar-river-watershed/water-supply-and-treatment",
+        "https://washington.hometownlocator.com/maps/feature-map,ftc,2,fid,1517668,n,chester%20morse%20lake.cfm"
       ]
     },
     {
@@ -66,16 +68,18 @@
     },
     {
       "step": 5,
-      "kind": "watershed",
-      "name": "South Fork Tolt River Watershed",
-      "what_happens_here": "Seattle's second protected Cascade watershed, providing roughly 35 percent of supply. Untreated water is gravity fed from Tolt Reservoir to the treatment facility.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
+      "kind": "reservoir",
+      "name": "South Fork Tolt River Watershed and Reservoir",
+      "what_happens_here": "Parallel Tolt leg: west side and regional customers receive South Fork Tolt Reservoir surface water, treated at the Tolt facility. This leg is parallel to the Cedar leg, not downstream of Cedar treatment.",
+      "lat": 47.70124,
+      "lon": -121.65749,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1529475, South Fork Tolt Reservoir.",
       "sources": [
         "https://seattle.gov/utilities/your-services/water/water-system/tolt-treatment-facility",
-        "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf"
+        "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf",
+        "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf",
+        "https://catchoutlook.com/waters/gnis:1529475"
       ]
     },
     {
@@ -88,7 +92,8 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://seattle.gov/utilities/your-services/water/water-system/tolt-treatment-facility"
+        "https://seattle.gov/utilities/your-services/water/water-system/tolt-treatment-facility",
+        "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf"
       ]
     },
     {
@@ -101,7 +106,8 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://seattle.gov/utilities/your-services/water/water-system/infrastructure"
+        "https://seattle.gov/utilities/your-services/water/water-system/infrastructure",
+        "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf"
       ]
     },
     {
@@ -121,7 +127,7 @@
   "backup_sources": [
     {
       "name": "Highline well field wells in Burien",
-      "when_used": "Seattle says the system has access to wells in Burien to meet peak summer demand and that they had not been used since 2015 in its 2024 report.",
+      "when_used": "Seattle 2024 report says the system has access to Burien wells to meet peak summer demand and that they had not been used since 2015. The 2025 report text checked for this QC did not restate Burien, so this backup is dated to the 2024 report.",
       "sources": [
         "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf"
       ]
@@ -132,42 +138,44 @@
       "Cedar: screening, chlorination, fluoridation, ozonation, ultraviolet disinfection, lime for corrosion control",
       "Tolt: ozone, conditioning and filtration, pH and alkalinity adjustment, chlorination, fluoridation"
     ],
-    "filtered": "yes",
-    "notes": "Mixed system: Cedar River water is unfiltered, South Fork Tolt water is filtered. Filtered is marked yes because part of the supply is filtered, with the Cedar exception stated here.",
+    "filtered": "partly",
+    "notes": "Mixed own-source system: Cedar River water is unfiltered and South Fork Tolt water is filtered. Filtered is partly, corrected 2026-12-30 from yes.",
     "sources": [
       "https://www.seattle.gov/utilities/protecting-our-environment/our-water-sources/cedar-river-watershed/water-supply-and-treatment",
       "https://seattle.gov/utilities/your-services/water/water-system/tolt-treatment-facility",
-      "https://seattle.gov/utilities/your-services/water/water-system/infrastructure"
+      "https://seattle.gov/utilities/your-services/water/water-system/infrastructure",
+      "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added to all of Seattle's water sources for dental health, about 0.7 ppm in finished Cedar and Tolt water in 2025 monitoring.",
+    "notes": "Fluoride is added to all Seattle water sources for dental health. Seattle 2025 report lists finished Cedar and Tolt fluoride averages of 0.7 ppm, with ranges 0.5 to 0.75 and 0.6 to 0.75 ppm, source water additive.",
     "sources": [
       "https://www.seattle.gov/utilities/protecting-our-environment/our-water-sources/cedar-river-watershed/water-supply-and-treatment",
       "https://www.seattle.gov/utilities/about/reports/water-quality/monitoring-results",
-      "https://seattle.gov/utilities/your-services/water/water-system/tolt-treatment-facility"
+      "https://seattle.gov/utilities/your-services/water/water-system/tolt-treatment-facility",
+      "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Seattle lists its drinking sources as the Cedar and South Fork Tolt watersheds plus Burien wells for peak demand. No potable reuse source is listed.",
+    "notes": "Seattle lists drinking sources as the Cedar and South Fork Tolt watersheds plus Burien wells for peak demand in the 2024 report. No potable reuse source is listed in the 2025 report or treatment pages.",
     "sources": [
-      "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf"
+      "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf",
+      "http://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/water-quality_HISTORICAL-CONTENT/SPU-Drinking-Water-Quality-Report_2024.pdf",
+      "https://seattle.gov/utilities/your-services/water/water-system/infrastructure"
     ]
   },
-  "local_knowledge": "Two protected Cascade watersheds, Cedar unfiltered and Tolt filtered, then covered city storage.",
-  "open_questions": [
-    "Pin watershed, reservoir and treatment plant coordinates from a published or GNIS source."
-  ],
+  "local_knowledge": "Two protected Cascade watersheds in parallel, Cedar unfiltered and Tolt filtered, then covered city storage.",
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: Seattle 2025 Drinking Water Quality Report, with 2024 report retained only for Burien peak wells. Verified identity, EPA population kept, parallel Cedar and Tolt legs, fluoride added yes and potable reuse none. Fixes dated 2026-12-30: filtered corrected from yes to partly because Cedar is unfiltered and Tolt is filtered, source split updated to 2025 report 62 percent Cedar and 38 percent Tolt, chain clarified as parallel legs, GNIS pins added for Chester Morse Lake and South Fork Tolt Reservoir. Remaining final blockers: none identified in this packet; Burien backup status is dated to 2024 because the 2025 report text did not restate it. Claude final still required.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

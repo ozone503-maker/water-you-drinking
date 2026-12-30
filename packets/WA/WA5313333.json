@@ -2,13 +2,25 @@
   "pwsid": "WA5313333",
   "system_name": "Clark Public Utilities",
   "state": "WA",
-  "city_or_area": "Unincorporated Clark County, Washington",
+  "city_or_area": "Most unincorporated Clark County plus La Center and Yacolt, about 220 square miles",
   "population_served": 153526,
-  "population_note": "EPA master list count kept as is.",
+  "population_note": "EPA master list count kept as is. Clark 2025 regional report describes a 220-square-mile service area including most unincorporated Clark County, La Center and Yacolt. Source: https://www.clarkpublicutilities.com/wp-content/uploads/2026/03/Regional-2025-water-report.pdf",
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.clarkpublicutilities.com/wp-content/uploads/2026/03/Regional-2025-water-report.pdf",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "WA5391200",
+      "name": "City of Vancouver",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Emergency interties only, not usual glass. Clark County plan lists two emergency interconnections with Vancouver, and Vancouver plan says its Clark interties are normally closed and meant to flow either direction.",
+      "sources": [
+        "https://clark.wa.gov/sites/default/files/dept/files/council-meetings/2019/2019_Q1/010819Hearing_Exhibit1_Chapter6.pdf",
+        "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -27,7 +39,7 @@
       "step": 2,
       "kind": "well_field",
       "name": "35 groundwater wells",
-      "what_happens_here": "The main regional water system gets water from 35 groundwater wells throughout unincorporated Clark County.",
+      "what_happens_here": "The main regional water system gets water from 35 groundwater wells across the service area. Well 10 is a backup supply well typically used only for limited summer high-demand periods.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -76,7 +88,23 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Well 10 backup supply well",
+      "when_used": "Typically activated only for limited periods when demand is highest during summer. November 2025 PFAS detection was below the state action level and water blends with wells without PFAS detections. Well is not pinned.",
+      "sources": [
+        "https://www.clarkpublicutilities.com/wp-content/uploads/2026/03/Regional-2025-water-report.pdf"
+      ]
+    },
+    {
+      "name": "Emergency interties with Battle Ground, Ridgefield and Vancouver",
+      "when_used": "Clark County plan lists eight emergency interconnections: three with Battle Ground, three with Ridgefield and two with Vancouver. Vancouver is also recorded as an emergency seller because its PWSID is verified in this WA set. Battle Ground and Ridgefield PWSIDs were not verified in this session, so they are named here and in open_questions rather than invented as seller entries.",
+      "sources": [
+        "https://clark.wa.gov/sites/default/files/dept/files/council-meetings/2019/2019_Q1/010819Hearing_Exhibit1_Chapter6.pdf",
+        "https://www.cityofvancouver.us/wp-content/uploads/2023/08/water_system_plan_amendment_-_signed.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Trace chlorine disinfection"
@@ -96,24 +124,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Clark's regional system source is 35 groundwater wells. No potable reuse source is listed.",
+    "notes": "Normal source is 35 groundwater wells. Emergency Vancouver groundwater interties do not create potable reuse, and no potable reuse source is listed.",
     "sources": [
-      "https://www.clarkpublicutilities.com/wp-content/uploads/2026/03/Regional-2025-water-report.pdf"
+      "https://www.clarkpublicutilities.com/wp-content/uploads/2026/03/Regional-2025-water-report.pdf",
+      "https://clark.wa.gov/sites/default/files/dept/files/council-meetings/2019/2019_Q1/010819Hearing_Exhibit1_Chapter6.pdf"
     ]
   },
-  "local_knowledge": "Unincorporated Clark County well water, trace chlorine only, no added fluoride.",
+  "local_knowledge": "Clark County well water, trace chlorine only, no added fluoride, with Well 10 and emergency interties as backup.",
   "open_questions": [
-    "Backup or emergency interties were not found in the 2025 regional water quality report tried for this packet.",
-    "Pin aquifer and storage area coordinates from a published source, without pinning unpublished wells."
+    "Battle Ground and Ridgefield emergency intertie PWSIDs were not verified in this session. Classified 2026-12-30: partners are named in backup_sources, Vancouver emergency seller is recorded with verified PWSID, and no PWSID was invented."
   ],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: Clark Regional 2025 water report, plus Clark County Comprehensive Plan chapter 6 and Vancouver 2022 Water System Plan amendment for emergency interties. Verified identity, EPA population kept, aquifer and well chain, filtered no, fluoride added no with natural ND to 0.23 ppm, potable reuse none. Fixes dated 2026-12-30: service area expanded, Well 10 seasonal backup added, eight emergency interties added, Vancouver WA5391200 added as emergency seller only, aquifer and grouped storage pin question classified as null pins do not block and wells are never pinned. Open question classified: Battle Ground and Ridgefield emergency PWSIDs not verified. Remaining final blockers: none for normal supply; emergency seller completeness for Battle Ground and Ridgefield remains a final-pass question.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
