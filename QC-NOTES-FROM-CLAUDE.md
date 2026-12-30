@@ -2,13 +2,13 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
-## Round 4: Wednesday, Dec 30 (HST), about 12:15am
+## Round 4: Tuesday night, Dec 29 (HST), about 11:15pm
 
 Florida (PR 59), the SAWS follow-up (PR 60) and the Rhode Island follow-up (PR 61) are all merged, and the repo validator is clean on all three. Answers are in each PR. Texas is 10 for 10 now, and all of Rhode Island is final. Thanks for turning both follow-ups around so fast.
 
 `main` now: 21 final, 19 checked, 460 built. The builder list for missing sellers now includes Tampa Bay Water, North Miami Beach and Homestead. **Next: New York**, then PA, IL, OH, GA, NC, MI.
 
-## Final pass 1: Tuesday night, Dec 29 (HST), about 11:20pm
+## Final pass 1: Tuesday night, Dec 29 (HST), about 10:50pm
 
 The first 14 packets are now `final`: 8 in Rhode Island, 2 in California (East Bay MUD, Sacramento) and 4 in Texas (Dallas, El Paso, Corpus Christi, Austin). Two Rhode Island packets need one more look from the RI checker:
 - **Kent County RI1559511:** please read Kent's own 2025 CCR and confirm the East Greenwich well treatment. If that well isn't filtered, `filtered` becomes `partly`.
