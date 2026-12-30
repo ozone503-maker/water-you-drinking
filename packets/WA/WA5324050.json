@@ -4,9 +4,9 @@
   "state": "WA",
   "city_or_area": "Everett and wholesale customers across Snohomish County",
   "population_served": 215774,
-  "population_note": "EPA master list count kept as is. Everett reports its utility serves over three quarters of Snohomish County population, over 650,000 people, through wholesale sales. Source: https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services",
+  "population_note": "EPA master list count kept as is. Everett's comprehensive plan says the utility serves over three quarters of Snohomish County population, over 650,000 people, through wholesale sales, while its January 2025 filtration plant plan says about 600,000 people. Sources: https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services and https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services",
+  "utility_website": "https://www.everettwa.gov/1287/Water-supply",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -20,6 +20,7 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
+        "https://www.everettwa.gov/1287/Water-supply",
         "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
       ]
     },
@@ -28,13 +29,15 @@
       "kind": "reservoir",
       "name": "Spada Lake Reservoir",
       "what_happens_here": "A 50-billion-gallon reservoir about 30 miles east of Everett at the headwaters of the Sultan River, created in 1964 with Snohomish County PUD.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
+      "lat": 47.9741614,
+      "lon": -121.6395303,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1529336, Spada Lake.",
       "sources": [
         "https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services",
-        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
+        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf",
+        "https://www.everettwa.gov/1287/Water-supply",
+        "https://washington.hometownlocator.com/maps/feature-map,ftc,2,fid,1529336,n,spada%20lake.cfm"
       ]
     },
     {
@@ -47,33 +50,40 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
+        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf",
+        "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997",
+        "https://www.everettwa.gov/DocumentCenter/View/54739/Everett-drinking-water-brochure-PDF"
       ]
     },
     {
       "step": 4,
       "kind": "reservoir",
       "name": "Lake Chaplain Reservoir",
-      "what_happens_here": "Lake Chaplain holds water in preparation for treatment at Everett's plant.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
+      "what_happens_here": "Lake Chaplain holds water in preparation for treatment at Everett plant. It is primarily filled from Spada Lake through the Jackson Hydroelectric Project and pipeline.",
+      "lat": 47.9592309,
+      "lon": -121.8447615,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1517626, Lake Chaplain.",
       "sources": [
-        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
+        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf",
+        "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997",
+        "https://washington.hometownlocator.com/maps/feature-map,ftc,1,fid,1517626,n,lake chaplain.cfm"
       ]
     },
     {
       "step": 5,
       "kind": "treatment_plant",
       "name": "Everett Water Filtration Plant",
-      "what_happens_here": "The plant uses coagulation and advanced filtration, adjusts pH, adds chlorine disinfectant and adds fluoride for dental protection.",
+      "what_happens_here": "Everett treats Lake Chaplain water with sedimentation, coagulation, flocculation, anthracite coal and sand filtration, sodium hypochlorite disinfection, fluoride and soda ash for pH and alkalinity.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
+        "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf",
+        "https://www.everettwa.gov/DocumentCenter/View/54739/Everett-drinking-water-brochure-PDF",
+        "https://www.everettwa.gov/DocumentCenter/View/40866/2024-Detailed-water-quality-summary",
+        "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997"
       ]
     },
     {
@@ -99,53 +109,66 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services"
+        "https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services",
+        "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Sultan River diversion dam and Tunnel 1 reverse flow",
+      "when_used": "Emergency source if the hydropower tunnel or pipelines fail: flow can be reversed from the Sultan River to Lake Chaplain for drinking water.",
+      "sources": [
+        "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
-      "Coagulation",
-      "Advanced filtration",
-      "pH adjustment",
-      "Chlorine disinfection",
-      "Fluoride addition"
+      "Sedimentation",
+      "Coagulation with alum and cationic polymer",
+      "Flocculation",
+      "Anthracite coal and sand filtration",
+      "Sodium hypochlorite disinfection",
+      "Fluoride addition",
+      "Soda ash pH and alkalinity adjustment"
     ],
     "filtered": "yes",
-    "notes": "Everett filters Spada Reservoir water at its Lake Chaplain Water Filtration Plant.",
+    "notes": "Everett filters Spada and Lake Chaplain water at its Water Filtration Plant. The 2025 summary reports combined filter effluent turbidity of 0.01 to 0.04 NTU.",
     "sources": [
+      "https://www.everettwa.gov/DocumentCenter/View/54739/Everett-drinking-water-brochure-PDF",
+      "https://www.everettwa.gov/DocumentCenter/View/40866/2024-Detailed-water-quality-summary",
+      "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997",
       "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Everett adds fluoride for dental protection at its treatment plant.",
+    "notes": "Everett adds fluoride for dental health. Its 2025 summary reports 0.2 to 0.7 ppm, average 0.6 ppm, and states fluoride is added in carefully controlled levels.",
     "sources": [
+      "https://www.everettwa.gov/DocumentCenter/View/40866/2024-Detailed-water-quality-summary",
+      "https://www.everettwa.gov/DocumentCenter/View/54739/Everett-drinking-water-brochure-PDF",
       "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Everett's source is Sultan River surface water stored in Spada Reservoir. No potable reuse source is listed.",
+    "notes": "Normal source is Sultan River surface water stored in Spada Lake, with emergency Sultan River reverse flow to Lake Chaplain. No potable reuse source is listed.",
     "sources": [
-      "https://www.everettwa.gov/DocumentCenter/View/44607/11-Public-Facilities-and-Services",
-      "https://www.snopud.com/wp-content/uploads/2026/05/MainAR_2025_web.pdf"
+      "https://www.everettwa.gov/1287/Water-supply",
+      "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997"
     ]
   },
   "local_knowledge": "Sultan Basin snowmelt and rain stored in Spada, filtered at Lake Chaplain, sold across Snohomish County.",
-  "open_questions": [
-    "Backup or emergency sources beyond Spada and Lake Chaplain storage were not found in the Everett and Snohomish County PUD sources tried for this packet.",
-    "Pin Spada, Lake Chaplain and filtration plant coordinates from a published or GNIS source."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: Everett 2025 Water Quality Summary, plus Everett water supply page, drinking water brochure and January 2025 filtration plant plan. Verified identity, EPA population kept with utility counts in population_note, Sultan to Spada to Jackson to Lake Chaplain to filtration chain, filtered yes, fluoride added yes and potable reuse none. Fixes dated 2026-12-30: utility website changed to Everett water supply page, official Everett sources added ahead of the Snohomish PUD source, emergency Sultan River diversion and Tunnel 1 reverse flow added, GNIS pins added for Spada Lake and Lake Chaplain, filtration plant left unpinned. Remaining final blockers: none identified in this packet; Claude final still required.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

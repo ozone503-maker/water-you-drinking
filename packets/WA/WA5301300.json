@@ -4,7 +4,7 @@
   "state": "WA",
   "city_or_area": "44 square miles in southwest Snohomish County, including Alderwood Manor, Martha Lake, North Creek, Picnic Point and Canyon Park",
   "population_served": 245715,
-  "population_note": "EPA master list count kept as is.",
+  "population_note": "EPA master list count kept as is. Alderwood also sells wholesale water to Edmonds, Lynnwood, Mountlake Terrace, Clearview Water Supply Agency, Mukilteo Water and Wastewater District and Silver Lake Water and Sewer District. Source: https://scs-public.s3-us-gov-west-1.amazonaws.com/env_production/oid100/did200016/pid_206636/assets/merged/uy0lia34inv_document.pdf?v=16351",
   "epa_source_type": "Surface water",
   "utility_website": "https://awwd.com/impact/healthy-water-draft/water-quality/",
   "special": "",
@@ -40,32 +40,21 @@
       "kind": "reservoir",
       "name": "Spada Reservoir",
       "what_happens_here": "Created in 1964 in partnership with Snohomish County PUD, Spada Reservoir holds about 50 billion gallons about 30 miles east of Everett.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
+      "lat": 47.9741614,
+      "lon": -121.6395303,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1529336, Spada Lake.",
       "sources": [
-        "https://awwd.com/impact/healthy-water-draft/water-quality/"
+        "https://awwd.com/impact/healthy-water-draft/water-quality/",
+        "https://yourwater.awwd.com/",
+        "https://washington.hometownlocator.com/maps/feature-map,ftc,2,fid,1529336,n,spada%20lake.cfm"
       ]
     },
     {
       "step": 3,
       "kind": "pipeline",
-      "name": "Pipeline to Chaplain Reservoir",
-      "what_happens_here": "From Spada Reservoir water travels through a pipeline to the City of Everett treatment facility at Chaplain Reservoir, about 8 miles downstream, holding about 4.5 billion gallons.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No sourced coordinates used; left null.",
-      "sources": [
-        "https://awwd.com/impact/healthy-water-draft/water-quality/"
-      ]
-    },
-    {
-      "step": 4,
-      "kind": "treatment_plant",
-      "name": "City of Everett Water Filtration Plant",
-      "what_happens_here": "Everett treats the water at Chaplain Reservoir before Alderwood purchases it.",
+      "name": "Pipeline to Lake Chaplain Reservoir",
+      "what_happens_here": "From Spada Reservoir water travels by pipeline toward Everett treatment at Lake Chaplain. Capacity is not stated here because Alderwood and Everett sources checked gave different Chaplain capacities.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -76,7 +65,38 @@
       ]
     },
     {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Lake Chaplain Reservoir",
+      "what_happens_here": "Lake Chaplain holds Spada water before Everett filtration and Alderwood purchase.",
+      "lat": 47.9592309,
+      "lon": -121.8447615,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1517626, Lake Chaplain.",
+      "sources": [
+        "https://yourwater.awwd.com/",
+        "https://apps.ecology.wa.gov/paris/DownloadDocument.aspx?id=538997",
+        "https://washington.hometownlocator.com/maps/feature-map,ftc,1,fid,1517626,n,lake chaplain.cfm"
+      ]
+    },
+    {
       "step": 5,
+      "kind": "treatment_plant",
+      "name": "City of Everett Water Filtration Plant",
+      "what_happens_here": "Everett treats the water at Chaplain Reservoir before Alderwood purchases it.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No sourced coordinates used; left null.",
+      "sources": [
+        "https://awwd.com/impact/healthy-water-draft/water-quality/",
+        "https://yourwater.awwd.com/",
+        "https://www.everettwa.gov/DocumentCenter/View/54739/Everett-drinking-water-brochure-PDF",
+        "https://www.everettwa.gov/DocumentCenter/View/40866/2024-Detailed-water-quality-summary"
+      ]
+    },
+    {
+      "step": 6,
       "kind": "service_area",
       "name": "Alderwood taps",
       "what_happens_here": "Alderwood serves 44 square miles in southwest Snohomish County.",
@@ -89,13 +109,22 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "AWWD well site and groundwater rights",
+      "when_used": "Backup and emergency supply in the event of catastrophic loss of the Spada Lake water supply system. Well site is not pinned.",
+      "sources": [
+        "https://scs-public.s3-us-gov-west-1.amazonaws.com/env_production/oid100/did200016/pid_206636/assets/merged/uy0lia34inv_document.pdf?v=16351"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
     "notes": "Alderwood purchases treated Everett water and distributes it. Filtration and treatment are done by Everett.",
     "sources": [
-      "https://awwd.com/impact/healthy-water-draft/water-quality/"
+      "https://awwd.com/impact/healthy-water-draft/water-quality/",
+      "https://yourwater.awwd.com/"
     ]
   },
   "fluoride_local": {
@@ -107,23 +136,22 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Alderwood's water is purchased Everett surface water from Spada Reservoir. No local potable reuse source is listed.",
+    "notes": "Normal water is purchased Everett surface water from Spada Reservoir. Emergency groundwater rights do not make this potable reuse, and no local potable reuse source is listed.",
     "sources": [
-      "https://awwd.com/impact/healthy-water-draft/water-quality/"
+      "https://awwd.com/impact/healthy-water-draft/water-quality/",
+      "https://scs-public.s3-us-gov-west-1.amazonaws.com/env_production/oid100/did200016/pid_206636/assets/merged/uy0lia34inv_document.pdf?v=16351"
     ]
   },
   "local_knowledge": "All bought Everett water from Spada Reservoir, distributed in southwest Snohomish County.",
-  "open_questions": [
-    "Emergency interties or backup supplies were not found on the Alderwood water quality page or 2025 report tried for this packet."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 after seller Everett. Report year used: Alderwood 2025 report, plus Alderwood water quality page and September 11, 2023 letter to Washington Ecology. Verified identity, EPA population kept, Everett seller share_type all with no invented percent, local treatment n/a, local fluoride added no because fluoride is added by Everett, potable reuse none. Fixes dated 2026-12-30: catastrophic-loss groundwater backup added, Lake Chaplain reservoir step split out, GNIS pins added for Spada Lake and Lake Chaplain, conflicting Chaplain capacity removed from chain text. Remaining final blocker: normal seller Everett WA5324050 is checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

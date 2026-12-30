@@ -2,11 +2,11 @@
   "pwsid": "WA5305575",
   "system_name": "City of Bellevue",
   "state": "WA",
-  "city_or_area": "Bellevue, Washington",
+  "city_or_area": "Bellevue plus Clyde Hill, Hunts Point, Medina, Yarrow Point and sections of Kirkland, over 37 square miles",
   "population_served": 321349,
-  "population_note": "EPA master list count kept as is.",
+  "population_note": "EPA master list count kept as is. Bellevue Utilities Business Profile 2026 lists about 37,000 customer accounts and a service area over 37 square miles. Source: https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/utl-26-67637-business-profile-web.pdf",
   "epa_source_type": "Surface water",
-  "utility_website": "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality",
+  "utility_website": "https://bellevuewa.gov/water-quality",
   "special": "",
   "buys_water_from": [
     {
@@ -14,9 +14,12 @@
       "name": "Seattle Public Utilities",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Bellevue is a Cascade Water Alliance member and its drinking water comes from Seattle Public Utilities, from the Cedar and Tolt river watersheds.",
+      "notes": "Bellevue is a Cascade Water Alliance member and its normal drinking water comes from Seattle Public Utilities, from the Cedar and Tolt river watersheds. Cascade Tacoma supply agreements start in 2041, so Tacoma is not a current normal seller to Bellevue.",
       "sources": [
-        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality",
+        "https://bellevuewa.gov/water-quality",
+        "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/utl-26-67637-business-profile-web.pdf",
+        "https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1038400&isFinding=false&sp=false"
       ]
     }
   ],
@@ -31,7 +34,9 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality",
+        "https://bellevuewa.gov/water-quality",
+        "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/utl-26-67637-business-profile-web.pdf"
       ]
     },
     {
@@ -44,20 +49,24 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality",
+        "https://bellevuewa.gov/emergency-water-supply-master-plan",
+        "https://portal.sao.wa.gov/ReportSearch/Home/ViewReportFile?arn=1038400&isFinding=false&sp=false"
       ]
     },
     {
       "step": 3,
       "kind": "storage",
       "name": "Bellevue storage and distribution system",
-      "what_happens_here": "Bellevue Utilities designs, operates and maintains the city's water storage and distribution system.",
+      "what_happens_here": "Bellevue operates storage and distribution, with 24 water reservoirs holding 41.5 million gallons and 22 pump stations in its 2026 business profile. Grouped storage is left unpinned.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality",
+        "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/utl-26-67637-business-profile-web.pdf",
+        "https://bellevuewa.gov/water-quality"
       ]
     },
     {
@@ -70,46 +79,57 @@
       "coords_quality": "",
       "coords_from": "No sourced coordinates used; left null.",
       "sources": [
-        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+        "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality",
+        "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/utl-26-67637-business-profile-web.pdf"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Existing Bellevue groundwater wells for emergency supply",
+      "when_used": "Emergency supply. Bellevue 2025 to 2030 capital program includes groundwater well improvements to rehabilitate existing wells for emergency supply, in case regional Seattle and Cascade service is unavailable after a major disaster. Wells are not pinned and no well count is asserted.",
+      "sources": [
+        "https://bellevuewa.gov/city-government/departments/utilities/utilities-projects-plans-standards/capital-projects/water-capital-investment-projects",
+        "https://bellevuewa.gov/emergency-water-supply-master-plan"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
-    "notes": "Bellevue passes through bought Seattle water and operates local storage and distribution. Treatment is done by Seattle Public Utilities.",
+    "notes": "Bellevue passes through bought Seattle water for normal supply and operates local storage and distribution. Treatment is done by Seattle Public Utilities. Emergency well treatment is not described in the official pages checked.",
     "sources": [
-      "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+      "https://bellevuewa.gov/water-quality",
+      "https://bellevuewa.gov/sites/default/files/media/pdf_document/2026/utl-26-67637-business-profile-web.pdf",
+      "https://bellevuewa.gov/city-government/departments/utilities/utilities-projects-plans-standards/capital-projects/water-capital-investment-projects"
     ]
   },
   "fluoride_local": {
     "added": "no",
     "notes": "Bellevue does not add fluoride locally. Fluoride in its water is added by Seattle Public Utilities, which follows state and federal fluoridation recommendations.",
     "sources": [
-      "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+      "https://bellevuewa.gov/water-quality",
+      "https://www.seattle.gov/documents/Departments/SPU/AboutUs/Reports/Water%20Quality/SPU-Drinking-Water-Quality-Report_2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Bellevue has no local drinking water source listed. Its water comes from Seattle's Cedar and Tolt watersheds through Cascade.",
+    "notes": "Normal supply is Seattle Cedar and Tolt watershed water through Cascade. Emergency groundwater wells are not potable reuse, and no local potable reuse source is listed.",
     "sources": [
-      "https://bellevuewa.gov/city-government/departments/utilities/manage-your-utility-services/water/drinking-water-quality"
+      "https://bellevuewa.gov/water-quality",
+      "https://bellevuewa.gov/city-government/departments/utilities/utilities-projects-plans-standards/capital-projects/water-capital-investment-projects"
     ]
   },
   "local_knowledge": "All bought Seattle watershed water through Cascade, stored and distributed by Bellevue.",
-  "open_questions": [
-    "Emergency interties or backup supplies were not found on the Bellevue water quality page tried for this packet.",
-    "Pin Bellevue storage coordinates from a published or GNIS source."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder WA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 after seller Seattle. Report year used: Seattle 2025 report for seller treatment and fluoride. A Bellevue CCR PDF was not opened in this session; Bellevue facts use its official water quality page, emergency supply page, capital projects page and Utilities Business Profile 2026. Verified identity, EPA population kept with account count in population_note, Seattle seller share_type all, local treatment n/a, local fluoride added no and potable reuse none. Fixes dated 2026-12-30: service area expanded, emergency groundwater wells added without a well count or pin, Cascade Tacoma supply noted as starting in 2041 and not current, grouped storage pin question classified as null pins do not block. Remaining final blocker: normal seller Seattle WA5377050 is checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
