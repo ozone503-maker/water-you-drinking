@@ -1,0 +1,146 @@
+{
+  "pwsid": "OR4100357",
+  "system_name": "City of Gresham",
+  "state": "OR",
+  "city_or_area": "Gresham, Oregon",
+  "population_served": 73932,
+  "population_note": "73,932 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.greshamoregon.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OR4100657",
+      "name": "Portland Water Bureau",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Former primary supply (Bull Run and Columbia South Shore). Gresham switched to Cascade groundwater as primary, now 100% groundwater per city page, and will use Bull Run and Columbia South Shore as backup sources.",
+      "sources": [
+        "https://www.greshamoregon.gov/water-quality",
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Sand and Gravel Aquifer",
+      "what_happens_here": "Deep, naturally protected aquifer, oldest sedimentary aquifer in Portland Basin. Year-round groundwater source for Gresham and Rockwood.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+        "https://www.greshamoregon.gov/water-quality"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Cascade well field",
+      "what_happens_here": "Jointly managed by City of Gresham and Rockwood PUD through Cascade Groundwater Alliance. Wells expanded to supply 100% groundwater, transition completed 2026.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.greshamoregon.gov/water-quality",
+        "https://rwpud.org/cascade-groundwater-alliance-faq/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Cascade Groundwater Alliance treatment facilities",
+      "what_happens_here": "Filtration removes naturally occurring iron and manganese, small free chlorine dose oxidizes iron/manganese, disinfects and maintains residual. No ammonia/chloramine.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://rwpud.org/cascade-groundwater-alliance-faq/",
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Cascade reservoirs and Gresham storage",
+      "what_happens_here": "Cascade Reservoir #1 (4 MG) and #2 (6 MG) plus transmission pipelines to Gresham Grant Butte and other storage.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Gresham taps",
+      "what_happens_here": "100% groundwater at the tap in 2026 per city report and water quality page.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+        "https://www.greshamoregon.gov/water-quality"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Portland Bull Run Watershed and Columbia South Shore Well Field",
+      "when_used": "Backup sources after switch to Cascade groundwater. Bull Run was primary in 2025, Columbia South Shore supplements/replaces Bull Run during turbidity, maintenance and emergencies.",
+      "sources": [
+        "https://www.greshamoregon.gov/water-quality",
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Iron and manganese filtration",
+      "Free chlorine oxidation and disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "CGA filtration for iron/manganese, free chlorine not chloramine.",
+    "sources": [
+      "https://rwpud.org/cascade-groundwater-alliance-faq/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoridation step in CGA treatment description. 2026 report lists fluoride among elements from natural deposits. No explicit does-not-add statement found on city pages searched.",
+    "sources": [
+      "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+      "https://rwpud.org/cascade-groundwater-alliance-faq/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Sand and Gravel Aquifer groundwater, Portland surface/groundwater as backup. No potable reuse.",
+    "sources": [
+      "https://www.greshamoregon.gov/water-quality"
+    ]
+  },
+  "local_knowledge": "Left Portland Bull Run in 2026 for its own deep aquifer with Rockwood. Harder, more mineral water, free chlorine taste instead of chloramine.",
+  "open_questions": [
+    "EPA master list still classifies source as surface water; system is now groundwater primary. Checker confirm EPA type update.",
+    "Fluoride: confirm explicit no-add statement from city; built no from natural-deposit listing and treatment description."
+  ],
+  "review": {
+    "built_by": "Muse builder OR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

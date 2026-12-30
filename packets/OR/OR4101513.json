@@ -1,0 +1,151 @@
+{
+  "pwsid": "OR4101513",
+  "system_name": "City of Hillsboro",
+  "state": "OR",
+  "city_or_area": "Hillsboro, Oregon",
+  "population_served": 92632,
+  "population_note": "92,632 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.hillsboro-oregon.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OR4100379",
+      "name": "Joint Water Commission",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Hillsboro city system is served by the JWC, jointly owned by Hillsboro, Forest Grove, Beaverton and TVWD. Oregon lists Hillsboro as a JWC purchaser. Hillsboro also owns the separate Cherry Grove upper system, a different system from this city PWSID.",
+      "sources": [
+        "https://YourWater.Oregon.gov/purch.php?pwsno=00379",
+        "http://www.hillsborowatersupply.org/currentsource.aspx"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Upper Tualatin River watershed, Tillamook State Forest",
+      "what_happens_here": "Most tap water begins as rainfall in the Tillamook State Forest about 50 river miles west of Hillsboro.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Barney Reservoir and Scoggins Reservoir (Hagg Lake)",
+      "what_happens_here": "Summer stored water: Barney in Trask River watershed, 14,886 acre-feet for drinking water; Scoggins/Hagg Lake near Gaston, 13,500 acre-feet for drinking water. Released to supplement low summer Tualatin flows.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Upper Tualatin River",
+      "what_happens_here": "Winter source since 1940. Summer river level drops too low, so reservoir releases supplement flow to the intake.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000",
+        "http://www.hillsborowatersupply.org/currentsource.aspx"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Joint Water Commission Water Treatment Plant, Forest Grove",
+      "what_happens_here": "Conventional treatment: chlorine and alum coagulation/flocculation, sedimentation, filtration and disinfection, pH adjustment. Largest conventional plant in Oregon, up to 75 MGD, co-owned by Hillsboro.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000",
+        "http://www.hillsborowatersupply.org/currentsource.aspx"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Hillsboro in-town reservoirs",
+      "what_happens_here": "24th Street (6 MG), Evergreen (15 MG) and Crandall (10 MG) reservoirs, plus partner agreement for three-day emergency supply.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "http://www.hillsborowatersupply.org/currentsource.aspx"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Hillsboro taps",
+      "what_happens_here": "City of Hillsboro water customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation/flocculation with chlorine and alum at JWC plant",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
+      "pH adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "Treatment happens at co-owned JWC plant. Cherry Grove Slow Sand Filter Plant serves Hillsboro's separate upper system, not this city system.",
+    "sources": [
+      "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000",
+      "http://www.hillsborowatersupply.org/currentsource.aspx"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Hillsboro does not fluoridate its water supply, the only non-fluoridated JWC partner as of 2024 evaluation. JWC partners fluoridate downstream of the plant, Hillsboro does not.",
+    "sources": [
+      "https://www.lawatercoop.org/about-us"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is upper Tualatin River and Barney/Scoggins stored surface water. Willamette Water Supply System is a future river source, not reuse. No potable reuse.",
+    "sources": [
+      "https://www.hillsboro-oregon.gov/home/showpublisheddocument/28508/638441282381530000"
+    ]
+  },
+  "local_knowledge": "Tillamook State Forest rain, two summer savings reservoirs, one big shared treatment plant in Forest Grove.",
+  "open_questions": [
+    "Willamette Water Supply System: Hillsboro is a partner, delivery expected mid to late 2027 per TVWD. Checker add as source/seller when operational.",
+    "Confirm Cherry Grove upper system PWSID separation so its slow sand plant is not merged into this packet."
+  ],
+  "review": {
+    "built_by": "Muse builder OR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

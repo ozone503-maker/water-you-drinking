@@ -1,0 +1,145 @@
+{
+  "pwsid": "OR4100081",
+  "system_name": "City of Beaverton",
+  "state": "OR",
+  "city_or_area": "Beaverton, Oregon",
+  "population_served": 88045,
+  "population_note": "88,045 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.beavertonoregon.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OR4100379",
+      "name": "Joint Water Commission",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Primary and effectively all supply via JWC plant south of Forest Grove. Beaverton owns 25% share, up to 18.75 MGD treated water. ASR wells store JWC water underground for summer, not a separate seller.",
+      "sources": [
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+        "https://www.beavertonoregon.gov/water-sources",
+        "https://YourWater.Oregon.gov/purch.php?pwsno=00379"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Scoggins Reservoir (Hagg Lake) and Barney Reservoir",
+      "what_happens_here": "Beaverton holds rights to 1.3 billion gallons in Scoggins and 1.4 billion gallons in Barney on the Trask River in the Coast Range. Summer releases support Tualatin River supply.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+        "https://www.beavertonoregon.gov/water-sources"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Upper Tualatin River",
+      "what_happens_here": "Primary source surface water, pumped downstream of reservoir releases to the JWC plant. Winter/spring 16 MGD natural streamflow right.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Joint Water Commission Water Treatment Plant",
+      "what_happens_here": "Filters upper Tualatin surface water, up to 75 MGD finished water. Sodium fluoride added after water leaves the plant, before city limits.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.beavertonoregon.gov/water-sources",
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Fern Hill Reservoirs and Beaverton terminal reservoirs",
+      "what_happens_here": "Finished water pumped half a mile to two 20 MG Fern Hill reservoirs, then about 20 miles by gravity via JWC South Transmission Line to Beaverton storage (28.25 MG in five reservoirs).",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.beavertonoregon.gov/water-sources"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Beaverton taps",
+      "what_happens_here": "Homes, businesses, schools, parks in Beaverton service area.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Aquifer storage and recovery wells",
+      "when_used": "Treated JWC water injected into basalt aquifers winter/spring, recovered summer for peak demand up to about 5 to 8 MGD depending on report year, conserving river flow. Up to 450 million gallons stored.",
+      "sources": [
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+        "https://www.beavertonoregon.gov/water-sources"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration at co-owned JWC plant",
+      "Sodium fluoride addition after JWC plant before distribution"
+    ],
+    "filtered": "yes",
+    "notes": "Beaverton co-owns JWC plant; its own local addition is fluoride.",
+    "sources": [
+      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+      "https://www.beavertonoregon.gov/water-sources"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Sodium fluoride added after JWC plant, target 0.7 ppm, continuously monitored.",
+    "sources": [
+      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is upper Tualatin surface water plus ASR storage of treated drinking water. No wastewater potable reuse.",
+    "sources": [
+      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+    ]
+  },
+  "local_knowledge": "Coast Range reservoir water released down the Tualatin, filtered at Forest Grove, fluoridated on the way into town, summer ASR wells as underground savings.",
+  "open_questions": [
+    "Willamette Water Supply System share up to 5 MGD, delivery now expected 2027. Checker add when operational.",
+    "ASR recovery capacity figures vary by report (5, 8, 17 MGD in different pages); checker pick current permitted figure."
+  ],
+  "review": {
+    "built_by": "Muse builder OR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
