@@ -195,7 +195,7 @@ def validate_packet(path, p, packets, master=None):
 
     # the three table answers
     fl = p.get("fluoride_local") or {}
-    if fl.get("added") not in YES_NO_UNKNOWN:
+    if fl.get("added") not in YES_NO_UNKNOWN | {"partly"}:
         f.append(Finding("error", "bad_enum", f"fluoride_local.added '{fl.get('added')}' not yes/no/unknown"))
     _check_sources(fl, "fluoride_local", f)
     if fl.get("added") == "unknown":
