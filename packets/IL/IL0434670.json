@@ -1,0 +1,119 @@
+{
+  "pwsid": "IL0434670",
+  "system_name": "City of Naperville Water Utility",
+  "state": "IL",
+  "city_or_area": "Naperville, Illinois",
+  "population_served": 156406,
+  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.naperville.il.us/515/Water-Supply",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "IL0435400",
+      "name": "DuPage Water Commission",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Naperville purchases all of its Lake Michigan drinking water through the DuPage Water Commission from the City of Chicago; the water comes through Chicago's Jardine Water Purification Plant. DuPage is the direct seller. Its packet is not in the IL core 10 and was not built in this packet set, so the seller chain is not traced yet.",
+      "sources": [
+        "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
+        "https://www.naperville.il.us/515/Water-Supply",
+        "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Michigan via Chicago and DuPage Water Commission",
+      "what_happens_here": "Naperville's supply is Lake Michigan water purchased through the DuPage Water Commission from the City of Chicago, treated at Chicago's Jardine plant. This packet does not retrace the seller chain.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
+        "https://www.naperville.il.us/515/Water-Supply"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "DuPage Water Commission transmission to Naperville",
+      "what_happens_here": "Treated water leaves Chicago's Jardine plant for DuPage County through the commission's pumping stations and transmission mains, then to member municipalities including Naperville.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF",
+        "https://www.naperville.il.us/515/Water-Supply"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Naperville taps",
+      "what_happens_here": "Purchased finished water is distributed to Naperville customers. Emergency wells were not pumped into the drinking water system in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Naperville emergency wells",
+      "when_used": "Maintained for a catastrophic loss of the Lake Michigan supply. Tested monthly, not pumped into the drinking water system, and none were used as a drinking water source in 2025.",
+      "sources": [
+        "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
+        "https://www.naperville.il.us/515/Water-Supply"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased finished Lake Michigan water",
+      "Emergency wells on standby, not used in 2025"
+    ],
+    "filtered": "n/a",
+    "notes": "Naperville buys finished water treated at Chicago's Jardine plant; no local filtration plant is described. Filtered is n/a locally because the system passes bought water through.",
+    "sources": [
+      "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
+      "https://www.naperville.il.us/515/Water-Supply"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown locally in this build. Naperville says its supply is chlorinated and fluoridated and its report lists fluoride added to the water supply with Chicago's fluoride results, but the sources used do not say whether Naperville itself adds any fluoride beyond what Chicago adds upstream. Tried Naperville water supply page and 2025 report.",
+    "sources": [
+      "https://www.naperville.il.us/515/Water-Supply",
+      "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local recycled source: Naperville's own sources are purchased Lake Michigan water and standby emergency wells. Any reuse answer for the usual glass comes from the seller chain, which is not traced yet.",
+    "sources": [
+      "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
+      "https://www.naperville.il.us/515/Water-Supply"
+    ]
+  },
+  "local_knowledge": "Naperville used to pump its own wells. Now every normal glass is Lake Michigan water treated in Chicago and delivered wholesale by the DuPage Water Commission; the old wells sit on emergency standby.",
+  "open_questions": [
+    "Seller packet missing: DuPage Water Commission IL0435400 is not in the IL core 10 and this build was limited to the 10 core packets. Build its packet as an extra so the at-the-tap answer can trace Chicago behind it.",
+    "Settle fluoride_local: does Naperville add fluoride or chlorine locally, or only pass through Chicago-treated water?",
+    "Pin DuPage transmission and Naperville storage from published sources if the checker wants map pins; none were published in the sources used."
+  ],
+  "review": {
+    "built_by": "Muse builder IL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

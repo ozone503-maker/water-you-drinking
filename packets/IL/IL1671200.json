@@ -1,0 +1,114 @@
+{
+  "pwsid": "IL1671200",
+  "system_name": "Springfield City Water, Light and Power",
+  "state": "IL",
+  "city_or_area": "Springfield, Illinois",
+  "population_served": 117444,
+  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cwlp.com/wqr",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Lake Springfield watershed, Sugar Creek and Lick Creek",
+      "what_happens_here": "A 265-square-mile watershed, primarily agricultural land, including the Sugar and Lick Creek drainage areas, feeds Lake Springfield.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.cwlp.com/wqr"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Springfield",
+      "what_happens_here": "The surface water source of Springfield drinking water, over 17 billion gallons covering about 3,965 acres.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.cwlp.com/wqr"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "CWLP Water Purification Plant",
+      "what_happens_here": "Lake water is pumped through the purification plant: chemical treatment removes algae, suspended solids, hardness and many chemical constituents, clarification basins remove the bulk, and final filter beds remove very small particles. Fluoride is added, chlorine disinfects, and ammonia stabilizes chlorine in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.cwlp.com/wqr"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Springfield taps",
+      "what_happens_here": "Purified Lake Springfield water is distributed to Springfield customers, monitored 24 hours a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.cwlp.com/wqr"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "South Fork of the Sangamon River at Horse Creek",
+      "when_used": "During times of low precipitation, water is pumped from the South Fork of the Sangamon River at its confluence with Horse Creek to supplement Lake Springfield.",
+      "sources": [
+        "https://www.cwlp.com/wqr"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chemical treatment and clarification",
+      "Final filter beds",
+      "Fluoride addition",
+      "Chlorine disinfection with ammonia to stabilize chlorine"
+    ],
+    "filtered": "yes",
+    "notes": "CWLP describes clarification basins and final filter beds in its purification process.",
+    "sources": [
+      "https://www.cwlp.com/wqr"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "CWLP adds fluoride to prevent tooth decay at its purification plant.",
+    "sources": [
+      "https://www.cwlp.com/wqr"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. CWLP describes Lake Springfield and its agricultural watershed, plus South Fork Sangamon River pumping in low precipitation, and does not describe a potable reuse program. Whether upstream treated wastewater in the watershed or river supplement counts as indirect reuse was not settled from a utility, state or EPA source. Tried CWLP water quality report page.",
+    "sources": [
+      "https://www.cwlp.com/wqr"
+    ]
+  },
+  "local_knowledge": "A city-owned lake on the edge of town, fed by farm-country creeks, with a river pump for dry times and one purification plant between the lake and the tap.",
+  "open_questions": [
+    "Settle recycled_water_local with a watershed source: any treated wastewater discharge into Lake Springfield tributaries or the South Fork supplement?",
+    "Pin Lake Springfield and the purification plant from GNIS or published CWLP coordinates.",
+    "Confirm storage tanks and pumping stations between the plant and taps for a storage step."
+  ],
+  "review": {
+    "built_by": "Muse builder IL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

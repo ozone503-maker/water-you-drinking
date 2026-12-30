@@ -1,0 +1,119 @@
+{
+  "pwsid": "IL1970450",
+  "system_name": "City of Joliet Department of Public Utilities",
+  "state": "IL",
+  "city_or_area": "Joliet, Illinois",
+  "population_served": 160000,
+  "population_note": "EPA/master-list number kept. Joliet's public utilities guide says it supplies drinking water to over 150,000 residents, a rounder utility count.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Deep bedrock aquifers and shallow gravel aquifers under Joliet",
+      "what_happens_here": "Groundwater aquifers located throughout the city. The source water naturally contains radium, iron, manganese, fluoride and other minerals.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "21 deep bedrock wells and 5 shallow gravel wells",
+      "what_happens_here": "Deep wells pump from about 1,000 feet below the surface and shallow gravel wells from about 80 feet. No pins: well locations are described only as throughout the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Eleven Joliet water treatment plants",
+      "what_happens_here": "Hydrous Manganese Oxide treatment binds naturally occurring radium so treatment equipment can remove it, up to 90 percent, along with iron and manganese. Blended orthopolyphosphate is added for corrosion control and sodium hypochlorite for disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Joliet water reservoirs",
+      "what_happens_here": "The city guide counts 10 water reservoirs alongside 26 active wells and 11 treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Joliet taps",
+      "what_happens_here": "Treated water is pumped to the distribution system and ultimately to Joliet taps, through 677 miles of water main per the city guide.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Hydrous Manganese Oxide treatment for radium, iron and manganese removal",
+      "Blended orthopolyphosphate corrosion control",
+      "Sodium hypochlorite disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Filtered is unknown in this build: Joliet's report names HMO treatment equipment removing the bound radium but does not use the word filtration in the passages found. Checker to confirm whether HMO removal here is a filtration step.",
+    "sources": [
+      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition is listed in Joliet's treatment description. Fluoride is naturally present in the deep well source water.",
+    "sources": [
+      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Joliet's report describes groundwater wells as the supply, with no recycled water source. A future switch to purchased Lake Michigan water is planned, which is not reuse.",
+    "sources": [
+      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
+      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf"
+    ]
+  },
+  "local_knowledge": "Today's glass is deep bedrock well water with natural radium removed at 11 small plants. Joliet is building toward Lake Michigan water through the Grand Prairie Water Commission by 2030 because the well supply is being depleted.",
+  "open_questions": [
+    "Confirm filtered yes or no for the HMO process from a city or Illinois EPA source.",
+    "Backup or emergency interconnection source was not found in the report and guide used; checker to confirm.",
+    "Future Lake Michigan purchase is planned for 2030, not a current buys_water_from seller; recheck status and seller PWSID when it starts."
+  ],
+  "review": {
+    "built_by": "Muse builder IL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

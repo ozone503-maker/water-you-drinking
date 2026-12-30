@@ -1,0 +1,122 @@
+{
+  "pwsid": "IL1435030",
+  "system_name": "Illinois American Water - Peoria",
+  "state": "IL",
+  "city_or_area": "Peoria, Illinois",
+  "population_served": 137575,
+  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Illinois River",
+      "what_happens_here": "One of four major sources for the Peoria district. The river is influenced by municipal, agricultural and some industrial activity, and farm chemicals may be seasonally elevated. Water from the river facility serves central Peoria.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/peoria_2020.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "San Koty Aquifer",
+      "what_happens_here": "Three well sites draw groundwater from the San Koty Aquifer, a porous sand and gravel formation. Generally the northern and southern portions of the service area receive groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/peoria_2020.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Three Peoria district well sites",
+      "what_happens_here": "Well sites supply groundwater to the northern and southern service area. No pins: well site locations not published in the reports used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/peoria_2020.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Illinois American Water Peoria treatment plant",
+      "what_happens_here": "Illinois requires mandatory treatment for surface water supplies: coagulation, sedimentation, filtration and disinfection. The Peoria plant was nationally recognized by the EPA Partnership for Safe Drinking Water Program.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/peoria_2020.pdf",
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Peoria district taps",
+      "what_happens_here": "River water and well water are distributed across the Peoria district, river water generally to central Peoria and groundwater to the north and south.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://amwater.com/resources/ccr/peoria_2020.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Mandatory Illinois surface-water treatment includes coagulation, sedimentation, filtration and disinfection for the Illinois River supply; well sites serve the north and south of the district.",
+    "sources": [
+      "http://amwater.com/resources/ccr/peoria_2020.pdf",
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Illinois American Water adds fluoride to the Peoria water supply as required by state and local law.",
+    "sources": [
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "De facto indirect reuse for the river portion: treated wastewater from the Chicago area is discharged to the Illinois River system and a large component of river flow is treated wastewater, especially at low flow, before the river reaches Peoria's intake. The well portion is groundwater. No direct reuse program is described.",
+    "sources": [
+      "https://geoapps.geosociety.org/abstracts/paper/131270",
+      "http://amwater.com/resources/ccr/peoria_2020.pdf"
+    ]
+  },
+  "local_knowledge": "Two waters in one system: Illinois River water for central Peoria and San Koty Aquifer well water for the north and south ends of the district.",
+  "open_questions": [
+    "River versus groundwater share percent was not published in the reports used; checker to look for a current split.",
+    "Confirm treatment steps at the three well sites, and whether well water is filtered.",
+    "Pin the river intake area and treatment plant from published sources; wells stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse builder IL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
