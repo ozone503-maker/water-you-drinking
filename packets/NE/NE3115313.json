@@ -1,0 +1,122 @@
+{
+  "pwsid": "NE3115313",
+  "system_name": "Papillion",
+  "state": "NE",
+  "city_or_area": "Papillion",
+  "population_served": 35000,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.papillion.gov/DocumentCenter/View/16666",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Platte River Alluvial Aquifer",
+      "what_happens_here": "Groundwater in the Platte River alluvium along the river south of Papillion.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.papillion.gov/DocumentCenter/View/16666"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Papillion municipal wells",
+      "what_happens_here": "11 city wells drilled 68 to 110 feet into the Platte River Alluvial Aquifer along the Platte River; they pumped about 2.028 billion gallons in 2025. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.papillion.gov/DocumentCenter/View/16666"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Papillion Water Treatment Plant (William R. Oliver WTP)",
+      "what_happens_here": "Oxidation with potassium permanganate and chlorine dioxide for manganese, coagulation and clarification, filtration through eight filters, then chlorine disinfection in the clearwell.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.waterworld.com/home/article/16190938/clarifying-treatment-dissolved-air-flotation-provides-alternative-for-treating-raw-water-with-light-particles",
+        "https://www.papillion.gov/DocumentCenter/View/16666"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Clearwell and treated water storage",
+      "what_happens_here": "Treated water storage at the plant, expanded with a new two-million-gallon clearwell tank tripling onsite storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.papillion.gov/ArchiveCenter/ViewFile/Item/195"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Papillion taps",
+      "what_happens_here": "Papillion distributes its own treated well water; it is not a Metropolitan Utilities District purchase in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.papillion.gov/DocumentCenter/View/16666"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Oxidation (potassium permanganate and chlorine dioxide)",
+      "Coagulation and clarification",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Papillion filters its own Platte alluvial well water at its treatment plant before the clearwell.",
+    "sources": [
+      "https://www.waterworld.com/home/article/16190938/clarifying-treatment-dissolved-air-flotation-provides-alternative-for-treating-raw-water-with-light-particles"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Papillion is listed among Nebraska systems that add fluoride; Nebraska law requires fluoridation for cities over 1,000 that did not vote to opt out.",
+    "sources": [
+      "https://www.awwaneb.org/articles/2011 news/fluoride.1.8.html",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-3305"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://www.papillion.gov/DocumentCenter/View/16666"
+    ]
+  },
+  "local_knowledge": "Papillion runs its own Platte River wellfield and treatment plant inside the Omaha metro, separate from M.U.D. next door.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm whether any emergency interconnect with Metropolitan Utilities District exists and, if so, that it is emergency-only and not a normal-supply purchase (listing it as a buy without that check risks a seller loop).",
+    "Confirm current fluoride level in the latest CCR table."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

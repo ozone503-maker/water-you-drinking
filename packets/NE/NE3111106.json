@@ -1,0 +1,102 @@
+{
+  "pwsid": "NE3111106",
+  "system_name": "North Platte",
+  "state": "NE",
+  "city_or_area": "North Platte",
+  "population_served": 25000,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://northplattene.gov/Archive.aspx?ADID=70",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Groundwater aquifer at the North and South Platte river confluence",
+      "what_happens_here": "Groundwater is the city's source, in the alluvial valley where the North Platte and South Platte rivers meet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://northplattene.gov/Archive.aspx?ADID=70"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "North Platte municipal wells",
+      "what_happens_here": "City wells pump groundwater into distribution; the city had 21 wells when fluoridation costs were debated in 2008. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://northplattene.gov/Archive.aspx?ADID=70",
+        "https://www.awwaneb.org/articles/2008%20news/fluoride.4.2.08.html"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "North Platte taps",
+      "what_happens_here": "Well water is distributed across North Platte, with periodic chlorination when coliform counts require it.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://northplattepost.com/posts/d3c4cf7d-7742-4b25-a0de-7e7376574681",
+        "https://northplattene.gov/Archive.aspx?ADID=70"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Other municipal wells",
+      "when_used": "Many wells share the load, so individual wells can rotate out of service.",
+      "sources": [
+        "https://www.awwaneb.org/articles/2008%20news/fluoride.4.2.08.html"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Periodic chlorination when required"
+    ],
+    "filtered": "no",
+    "notes": "No filtration plant in the sources used; the city chlorinates periodically, for example a mandatory 30-day chlorination period starting November 2023 after coliform positives, rather than continuously.",
+    "sources": [
+      "https://northplattepost.com/posts/d3c4cf7d-7742-4b25-a0de-7e7376574681"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "North Platte voters opted out of fluoridation in 2008, the third rejection in 30 years; fluoride has never been added to North Platte water.",
+    "sources": [
+      "https://www.awwaneb.org/articles/2011 news/fluoride.1.8.html",
+      "https://fluoridealert.org/news/north-platte-sutherland-reject-fluoride/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://northplattene.gov/Archive.aspx?ADID=70"
+    ]
+  },
+  "local_knowledge": "North Platte drinks untreated-feeling groundwater: many wells, no filter plant, no fluoride by repeated voter choice, chlorine only when the state makes them.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm current well count, whether chlorination is now continuous, and any corrosion control treatment."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

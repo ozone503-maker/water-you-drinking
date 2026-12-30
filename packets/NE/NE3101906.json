@@ -1,0 +1,128 @@
+{
+  "pwsid": "NE3101906",
+  "system_name": "Kearney",
+  "state": "NE",
+  "city_or_area": "Kearney",
+  "population_served": 34000,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cityofkearney.org/DocumentCenter/View/24035/Utilities-Infrastructure-Factors?bidId=",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Platte River",
+      "what_happens_here": "The Platte River wellfield sits close enough to the river that its water is groundwater under the direct influence of surface water, so surface water rules apply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Platte valley alluvial aquifer",
+      "what_happens_here": "Sand and gravel aquifer along the Platte; the city showed about 60 feet of natural media filters the wellfield water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Platte River Well Field and Northwest Well Field",
+      "what_happens_here": "Two wellfields supply the city: the Platte River field (about 24 million gallons a day capacity) and the Northwest field (about 7.5 million gallons a day). No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityofkearney.org/DocumentCenter/View/24035/Utilities-Infrastructure-Factors?bidId="
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Wellfield conditioning and UV disinfection",
+      "what_happens_here": "Water conditioning adds disinfectant and fluoride; ultraviolet disinfection was added at the Platte River Well Field for surface-water rule compliance.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId=",
+        "https://cityofkearney.org/Archive.aspx?ADID=1719"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Kearney taps",
+      "what_happens_here": "Conditioned well water enters Kearney distribution, including the 30th Avenue water tower.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://cityofkearney.org/Archive.aspx?ADID=1719"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Northwest Well Field",
+      "when_used": "Second wellfield alongside the Platte River field, giving the city an alternate groundwater source away from the river.",
+      "sources": [
+        "https://cityofkearney.org/DocumentCenter/View/24035/Utilities-Infrastructure-Factors?bidId="
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ultraviolet disinfection (Platte River Well Field)",
+      "Chlorination",
+      "Fluoride addition"
+    ],
+    "filtered": "no",
+    "notes": "No engineered filtration in the sources used: natural aquifer filtration is credited for part of surface-water compliance, with UV and chlorination added; no softening.",
+    "sources": [
+      "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Kearney adds fluoride at its water conditioning facility and is listed among Nebraska systems that fluoridate.",
+    "sources": [
+      "https://cityofkearney.org/Archive.aspx?ADID=1719",
+      "https://www.awwaneb.org/articles/2011 news/fluoride.1.8.html"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://cityofkearney.org/DocumentCenter/View/24035/Utilities-Infrastructure-Factors?bidId=",
+      "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
+    ]
+  },
+  "local_knowledge": "Kearney drinks Platte valley groundwater from two wellfields, river-influenced enough to need UV disinfection, but never put through a filter plant.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm the current split between Platte River and Northwest wellfields and whether UV now treats all Platte field flow."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

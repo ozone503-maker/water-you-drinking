@@ -1,0 +1,116 @@
+{
+  "pwsid": "NE3105312",
+  "system_name": "Fremont",
+  "state": "NE",
+  "city_or_area": "Fremont",
+  "population_served": 27230,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.fremontne.gov/969/Utility-Information",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Platte River alluvial and High Plains aquifer groundwater",
+      "what_happens_here": "Groundwater from the Platte River wellfield and other wells in the alluvial aquifer south of Fremont.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://fremontne.gov/ArchiveCenter/ViewFile/Item/1764"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Fremont well field and in-town wells",
+      "what_happens_here": "Eight wells at the well field south of town plus four in-town wells, about 22 million gallons a day total capacity. No well pins: locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fremontne.gov/922/History"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "5-million-gallon reservoir and treatment facility",
+      "what_happens_here": "Well water moves to the municipal water treatment and storage facility and a 5-million-gallon reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fremontne.gov/922/History",
+        "https://www.fremontne.gov/DocumentCenter/View/10414/2025-Utility-Year-in-Review"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Fremont taps",
+      "what_happens_here": "Treated water serves Fremont and the area adjacent to the city limits through over 150 miles of pipe.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fremontne.gov/922/History",
+        "https://www.fremontne.gov/969/Utility-Information"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "In-town wells",
+      "when_used": "Four in-town wells supplement the south well field wells in the same system.",
+      "sources": [
+        "https://www.fremontne.gov/922/History"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection",
+      "Polyphosphate corrosion control",
+      "Fluoride addition"
+    ],
+    "filtered": "no",
+    "notes": "Treatment consists of chlorine, polyphosphate and fluoride per the city history; no filtration step is described.",
+    "sources": [
+      "https://www.fremontne.gov/922/History"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is part of Fremont's listed treatment, consistent with Nebraska's fluoridation requirement for cities that did not opt out.",
+    "sources": [
+      "https://www.fremontne.gov/922/History",
+      "https://nebraskalegislature.gov/laws/statutes.php?statute=71-3305"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "sources": [
+      "https://www.fremontne.gov/922/History"
+    ]
+  },
+  "local_knowledge": "Fremont has run on wells since 1885: a south Platte-side wellfield plus in-town wells, chemically treated but not filtered.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
+    "Confirm current well count and whether any filtration has been added at the treatment facility since the city history page was written."
+  ],
+  "review": {
+    "built_by": "Muse builder NE",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
