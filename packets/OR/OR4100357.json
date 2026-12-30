@@ -10,14 +10,28 @@
   "special": "",
   "buys_water_from": [
     {
+      "pwsid": "OR4100668",
+      "name": "Rockwood Water People's Utility District",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Normal glass is Cascade groundwater. Oregon record lists Rockwood PUD as permanent seller to Gresham for Cascade wells 3, 4 and 5, and Cascade Groundwater Alliance is jointly owned and operated by Gresham and Rockwood. City says Gresham is now 100% groundwater.",
+      "sources": [
+        "https://yourwater.oregon.gov/purch.php?pwsno=00357",
+        "https://yourwater.oregon.gov/inventory.php?pwsno=00357",
+        "https://www.greshamoregon.gov/water-quality",
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
       "pwsid": "OR4100657",
       "name": "Portland Water Bureau",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Former primary supply (Bull Run and Columbia South Shore). Gresham switched to Cascade groundwater as primary, now 100% groundwater per city page, and will use Bull Run and Columbia South Shore as backup sources.",
+      "notes": "Former primary supply. Gresham switched to Cascade groundwater and will use Bull Run and Columbia South Shore as backup sources, so Portland is emergency only in normal operation.",
       "sources": [
         "https://www.greshamoregon.gov/water-quality",
-        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+        "https://yourwater.oregon.gov/purch.php?pwsno=00357"
       ]
     }
   ],
@@ -40,35 +54,38 @@
       "step": 2,
       "kind": "well_field",
       "name": "Cascade well field",
-      "what_happens_here": "Jointly managed by City of Gresham and Rockwood PUD through Cascade Groundwater Alliance. Wells expanded to supply 100% groundwater, transition completed 2026.",
+      "what_happens_here": "Cascade Groundwater Alliance well field, jointly owned and operated by Gresham and Rockwood PUD. Oregon record names Rockwood as seller of record to Gresham for Cascade wells. Expanded to supply 100% groundwater in 2026.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "",
       "sources": [
         "https://www.greshamoregon.gov/water-quality",
-        "https://rwpud.org/cascade-groundwater-alliance-faq/"
+        "https://rwpud.org/cascade-groundwater-alliance-faq/",
+        "https://yourwater.oregon.gov/purch.php?pwsno=00357",
+        "https://yourwater.oregon.gov/inventory.php?pwsno=00357"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Cascade Groundwater Alliance treatment facilities",
-      "what_happens_here": "Filtration removes naturally occurring iron and manganese, small free chlorine dose oxidizes iron/manganese, disinfects and maintains residual. No ammonia/chloramine.",
+      "what_happens_here": "Greensand filtration removes iron and manganese, with pre and residual hypochlorination and free chlorine, no ammonia. Treatment is counted in Rockwood seller packet.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "",
       "sources": [
         "https://rwpud.org/cascade-groundwater-alliance-faq/",
-        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+        "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Cascade reservoirs and Gresham storage",
-      "what_happens_here": "Cascade Reservoir #1 (4 MG) and #2 (6 MG) plus transmission pipelines to Gresham Grant Butte and other storage.",
+      "what_happens_here": "Cascade reservoirs and Gresham storage, with transmission pipelines into Gresham distribution.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -104,20 +121,21 @@
   ],
   "treatment_local": {
     "steps": [
-      "Iron and manganese filtration",
-      "Free chlorine oxidation and disinfection"
+      "No local treatment; distribution only"
     ],
-    "filtered": "yes",
-    "notes": "CGA filtration for iron/manganese, free chlorine not chloramine.",
+    "filtered": "n/a",
+    "notes": "Gresham treatment class is none in Oregon inventory. Cascade filtration belongs in Rockwood seller packet OR4100668, not copied here.",
     "sources": [
+      "https://yourwater.oregon.gov/inventory.php?pwsno=00357",
       "https://rwpud.org/cascade-groundwater-alliance-faq/"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoridation step in CGA treatment description. 2026 report lists fluoride among elements from natural deposits. No explicit does-not-add statement found on city pages searched.",
+    "notes": "No explicit does-not-add sentence was found on city pages opened. Answer no is based on 2026 report fluoride below 0.025 to 0.13 ppm from natural aquifer deposits and Oregon Rockwood treatment list showing greensand filtration and hypochlorination with no fluoridation process.",
     "sources": [
       "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf",
+      "https://yourwater.oregon.gov/inventory.php?pwsno=00668",
       "https://rwpud.org/cascade-groundwater-alliance-faq/"
     ]
   },
@@ -130,17 +148,17 @@
   },
   "local_knowledge": "Left Portland Bull Run in 2026 for its own deep aquifer with Rockwood. Harder, more mineral water, free chlorine taste instead of chloramine.",
   "open_questions": [
-    "EPA master list still classifies source as surface water; system is now groundwater primary. Checker confirm EPA type update.",
-    "Fluoride: confirm explicit no-add statement from city; built no from natural-deposit listing and treatment description."
+    "EPA source type stays Surface water as the master list label; current primary supply is Cascade groundwater and Portland surface water is backup only.",
+    "Final blockers: sellers OR4100668 and OR4100657 must reach final before this packet can be final. Fluoride no is evidence based as noted, no explicit city sentence found."
   ],
   "review": {
     "built_by": "Muse builder OR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 73932 matches Oregon inventory, chain, Portland backup trigger and reuse none against Gresham 2026 Drinking Water Quality Report (2025 data), city water quality page and Oregon inventory and purchaser records. Fixed seller correction: added Rockwood OR4100668 as all for normal Cascade groundwater glass, kept Portland OR4100657 emergency; treatment_local filtered yes changed to n/a because Gresham treatment class is none and Cascade filtration is Rockwood seller treatment; trimmed unsourced storage capacities. Fluoride no kept with natural-deposit and state treatment-list evidence. Remaining final blockers: sellers OR4100668 and OR4100657 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

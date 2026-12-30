@@ -4,7 +4,7 @@
   "state": "OR",
   "city_or_area": "Portland west side and Washington County communities including Aloha, Cedar Mill, Bethany and Cooper Mountain",
   "population_served": 224600,
-  "population_note": "224,600 is the EPA master list number. Oregon Drinking Water Services lists 226,241.",
+  "population_note": "224,600 is the EPA master list number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.tvwd.org",
   "special": "",
@@ -14,9 +14,10 @@
       "name": "Portland Water Bureau",
       "share_type": "blend",
       "share_percent": 73,
-      "notes": "73% of TVWD supply purchased from Portland last year (2025 data in 2026 report). Portland primary source Bull Run, augmented by Columbia South Shore Well Field. Willamette Water Supply System expected to replace Portland purchases starting mid to late 2027, not yet delivering.",
+      "notes": "73% of TVWD supply purchased from Portland last year (2025 data in 2026 report). Portland primary source Bull Run, augmented by Columbia South Shore Well Field. Willamette Water Supply System begins flowing to TVWD in mid-2027 and will replace Portland purchases; not delivering at check date.",
       "sources": [
-        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
+        "https://www.tvwd.org/m/newsflash/Home/Detail/45"
       ]
     },
     {
@@ -24,10 +25,11 @@
       "name": "Joint Water Commission",
       "share_type": "blend",
       "share_percent": 27,
-      "notes": "27% last year from JWC, jointly owned by TVWD and Hillsboro, Beaverton and Forest Grove. Sources Hagg Lake, Barney Reservoir and seasonal Tualatin River flow, treated and filtered at JWC plant near Forest Grove.",
+      "notes": "27% last year from JWC, jointly owned by TVWD and Hillsboro, Beaverton and Forest Grove. Sources Hagg Lake, Barney Reservoir and seasonal Tualatin River flow, treated and filtered at JWC plant near Forest Grove. Missing seller packet OR4100379 is a final blocker.",
       "sources": [
         "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
-        "https://YourWater.Oregon.gov/purch.php?pwsno=00379"
+        "https://YourWater.Oregon.gov/purch.php?pwsno=00379",
+        "https://jwcwater.org/about-us/"
       ]
     }
   ],
@@ -98,18 +100,17 @@
   ],
   "treatment_local": {
     "steps": [
-      "Blending of Portland and JWC supplies",
       "Sodium fluoride addition in fluoridated portion of service area"
     ],
-    "filtered": "unknown",
-    "notes": "Blend: JWC portion is filtered, Portland Bull Run portion is unfiltered, so no single yes/no fits. TVWD itself mainly distributes bought treated water.",
+    "filtered": "n/a",
+    "notes": "TVWD does not filter bought water. Portland portion is unfiltered and JWC portion is filtered, so at-tap filtered is partly once seller packets are final; local filtered is n/a.",
     "sources": [
       "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
       "http://www.tvwd.org/1327/Fluoride"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
+    "added": "partly",
     "notes": "TVWD fluoridates a significant portion of its service area including Cooper Mountain, Aloha, Cedar Mill, Bethany and West Hills at target 0.7 ppm with sodium fluoride. Metzger portion is not fluoridated. This is TVWD's own addition, not Portland's.",
     "sources": [
       "http://www.tvwd.org/1327/Fluoride",
@@ -125,17 +126,17 @@
   },
   "local_knowledge": "Two-seller blend that flips with season and demand, plus a big underground ASR savings account on Cooper Mountain. Willamette River supply coming mid to late 2027 will replace Portland purchases.",
   "open_questions": [
-    "Willamette Water Supply System delivery date slipped to mid to late 2027 per TVWD news; checker confirm still not delivering at check time and add as seller/source then.",
-    "Filtered enum for a filtered/unfiltered blend: built as unknown with explanation; checker decide convention."
+    "Final blocker: missing seller packet OR4100379 Joint Water Commission; builder session needed, then sellers OR4100657 and OR4100379 must reach final before this packet can be final.",
+    "Future update only: Willamette Water Supply System begins mid-2027 per TVWD September 17, 2026 news and replaces Portland purchases; add as seller or source only when operational."
   ],
   "review": {
     "built_by": "Muse builder OR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population kept and unsourced Oregon count removed, Portland 73 percent and JWC 27 percent blend shares, Grabhorn ASR backup trigger and reuse none against TVWD Water Quality Report 2026 (2025 data) and fluoride page. Fixed: fluoride yes changed to partly, naming fluoridated Cooper Mountain, Aloha, Cedar Mill, Bethany and West Hills and non-fluoridated Metzger; treatment_local filtered unknown changed to n/a because TVWD does not filter bought water; Willamette status resolved as mid-2027, not delivering. Remaining final blockers: missing seller packet OR4100379, seller OR4100657 not final and seller OR4100379 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
