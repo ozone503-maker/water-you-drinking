@@ -169,3 +169,9 @@ Suppliers with no PWSID (irrigation districts, private raw-water contracts) aren
 ## Dec 30 (HST), about 1:00am: de facto reuse is `none`
 
 When a system draws from a lake or river that other places' treated wastewater also flows into (Lake Michigan, the Ohio River, the Mississippi), and no project aims that water at a drinking supply, `recycled_water_local.potable_reuse` is `none`. Mention the upstream discharge in `notes`. `indirect` is only for a planned project that puts reclaimed or purified wastewater into a drinking source on purpose: barrier injection, recharge basins, permitted return-flow reuse, or wetlands that send treated effluent into a supply reservoir.
+
+## Dec 30 (HST), about 1:45am: fluoride can be `partly`
+
+`fluoride_local.added` takes `partly` when a system adds fluoride to some of its own water but not all, like York, where only West Manheim is fluoridated. Name the parts in `notes`.
+
+Sellers are listed only where a report shows water flowing into the buyer in normal operation. If the reports show it flowing the other way, leave the entry out and note it.
