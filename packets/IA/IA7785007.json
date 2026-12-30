@@ -1,0 +1,113 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "IA7727033",
+      "name": "Central Iowa Water Works (CIWW)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Since January 1, 2025 regional production sits with CIWW. This system keeps local distribution and buys its finished water wholesale. The seller packet carries source, treatment, fluoride and reuse.",
+      "sources": [
+        "https://ciww.gov/about-us/",
+        "https://www.wdmww.com/service-area.aspx"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "population_note": "",
+  "pwsid": "IA7785007",
+  "system_name": "West Des Moines Water Works",
+  "state": "IA",
+  "city_or_area": "West Des Moines, Iowa",
+  "population_served": 73959,
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.wdmww.com/service-area.aspx",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "CIWW wholesale supply",
+      "what_happens_here": "With the regional authority established in 2025, West Des Moines Water Works now purchases all water it distributes from CIWW. In 2024 about 40 percent was purchased from Des Moines Water Works, and the rest was its own production.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.wdmww.com/service-area.aspx"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "A.C. Ward plant operated for CIWW",
+      "what_happens_here": "West Des Moines operates A.C. Ward for the regional authority. Its 17 shallow Raccoon River alluvial wells, 40 to 50 feet deep, and four Jordan Aquifer wells about 2,500 feet deep now feed regional production. Customers in the northwest and southeast typically receive surface water from other CIWW plants, about 25 percent solely from surface sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.wdmww.com/service-area.aspx",
+        "https://www.wdmww.com/CMDocs/WDMWW/WaterQuality/2025/West%20Des%20Moines%20CCR%202025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "West Des Moines storage and distribution",
+      "what_happens_here": "Finished CIWW water, from A.C. Ward well water in part of the city and Raccoon and Des Moines River water in other parts, moves through local storage to customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.wdmww.com/CMDocs/WDMWW/WaterQuality/2025/West%20Des%20Moines%20CCR%202025.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "West Des Moines taps",
+      "what_happens_here": "Which plant made your glass depends on the neighborhood: deep and shallow well water from A.C. Ward, or treated river water from other CIWW operators.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.wdmww.com/service-area.aspx"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Passes bought CIWW finished water through local storage and distribution. Treatment happens at CIWW regional plants, traced in the seller packet.",
+    "sources": [
+      "https://ciww.gov/about-us/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself. Fluoride is adjusted at CIWW production plants, picked up from the seller packet.",
+    "sources": [
+      "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+      "https://ciww.gov/about-us/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local reuse source. Bought water source and reuse are traced in the CIWW seller packet.",
+    "sources": [
+      "https://ciww.gov/about-us/"
+    ]
+  },
+  "local_knowledge": "The split glass city: Jordan Aquifer water 2,500 feet down on one side, river water on the other, now both under CIWW.",
+  "open_questions": [
+    "Checker: the 2025 report lists PWS IDs IA7785007 and IA7785009. Confirm IA7785009 is the A.C. Ward production record under CIWW and whether it needs its own seller packet. Confirm fluoride added at A.C. Ward versus natural Jordan fluoride."
+  ],
+  "review": {
+    "built_by": "Muse builder IA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

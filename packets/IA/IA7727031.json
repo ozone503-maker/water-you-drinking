@@ -1,0 +1,101 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "IA7727033",
+      "name": "Central Iowa Water Works (CIWW)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Since January 1, 2025 regional production sits with CIWW. This system keeps local distribution and buys its finished water wholesale. The seller packet carries source, treatment, fluoride and reuse.",
+      "sources": [
+        "https://ciww.gov/about-us/",
+        "https://www.wdmww.com/service-area.aspx"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "population_note": "246,055 is EPA's retail count. The utility says the Raccoon and Des Moines Rivers provide drinking water to about 600,000 central Iowans counting wholesale and member systems.",
+  "pwsid": "IA7727031",
+  "system_name": "Des Moines Water Works",
+  "state": "IA",
+  "city_or_area": "Des Moines, Iowa",
+  "population_served": 246055,
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "CIWW wholesale connection",
+      "what_happens_here": "Des Moines Water Works continues as the retail utility for its customers and operates the Fleur Drive, McMullen and Saylorville plants as contract operator for CIWW, but production ownership and wholesale supply moved to the regional authority.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+        "https://ciww.gov/about-us/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Des Moines distribution and storage",
+      "what_happens_here": "Finished regional water enters the Des Moines distribution system, about 1,400 miles of main in the utility report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Des Moines taps",
+      "what_happens_here": "Homes and restaurants in Des Moines drink Raccoon and Des Moines River water treated at the regional plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Passes bought CIWW finished water through local storage and distribution. Treatment happens at CIWW regional plants, traced in the seller packet.",
+    "sources": [
+      "https://ciww.gov/about-us/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself. Fluoride is adjusted at CIWW production plants, picked up from the seller packet.",
+    "sources": [
+      "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+      "https://ciww.gov/about-us/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local reuse source. Bought water source and reuse are traced in the CIWW seller packet.",
+    "sources": [
+      "https://ciww.gov/about-us/"
+    ]
+  },
+  "local_knowledge": "Rank 1 in Iowa by EPA retail count, but no longer the producer on paper. The rivers still supply about 600,000 central Iowans through CIWW.",
+  "open_questions": [
+    "Checker: EPA now lists Des Moines Water Works as purchased surface water. Confirm no separate retail treatment step remains local."
+  ],
+  "review": {
+    "built_by": "Muse builder IA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
