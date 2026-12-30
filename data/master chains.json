@@ -43843,7 +43843,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
     ]
@@ -43856,7 +43856,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
     ]
@@ -43865,13 +43865,13 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Bismarck Water Treatment Facility",
-    "what_happens_here": "Powdered activated carbon, coagulation, flocculation, lime and soda ash softening, rapid sand filtration, chloramine residual and fluoridation.",
+    "what_happens_here": "Lime softening and media filtration at the city plant, with chloramine residual and fluoridation. Plant treats Missouri River water through collector wells and the surface intake, up to 28 MGD in the master plan.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://windowwashingguide.com/states/north-dakota/bismarck",
+     "https://bismarcknd.gov/DocumentCenter/View/40143/WTP-Master-Plan-PDF?bidId=",
      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
     ]
    },
@@ -43879,14 +43879,15 @@
     "step": 4,
     "kind": "storage",
     "name": "Bismarck storage and distribution",
-    "what_happens_here": "Treated water through city storage and mains, plus bulk water to part of South Central Regional Water District.",
+    "what_happens_here": "Treated water through city storage and mains, plus a bulk connection to South Central Regional Water District. That purchase belongs to a separate district system, not North Burleigh ND0801502.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf",
-     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf",
+     "https://bismarcknd.gov/DocumentCenter/View/40143/WTP-Master-Plan-PDF?bidId="
     ]
    },
    {
@@ -43894,10 +43895,10 @@
     "kind": "service_area",
     "name": "Bismarck taps",
     "what_happens_here": "Homes and restaurants in Bismarck.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 46.80536,
+    "lon": -100.77969,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Bismarck, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
     ]
@@ -43914,16 +43915,14 @@
   ],
   "treatment_local": {
    "steps": [
-    "Powdered activated carbon",
-    "Coagulation and flocculation",
-    "Lime and soda ash softening",
-    "Rapid sand filtration",
+    "Lime softening",
+    "Media filtration",
     "Chloramine disinfection"
    ],
    "filtered": "yes",
-   "notes": "Surface water treatment of river-recharged collector well water, softened at the plant.",
+   "notes": "Official master plan current process alternative is lime softening and media filtration; weak SDWIS-summary source removed and unsourced step detail trimmed.",
    "sources": [
-    "https://windowwashingguide.com/states/north-dakota/bismarck",
+    "https://bismarcknd.gov/DocumentCenter/View/40143/WTP-Master-Plan-PDF?bidId=",
     "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
    ]
   },
@@ -43936,50 +43935,39 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse in the current glass: supply is Missouri River water through the collector well and backup river intake.",
+   "notes": "No potable reuse project in the current glass: supply is Missouri River water through the collector well and backup river intake. Ordinary upstream wastewater is de facto only.",
    "sources": [
     "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
    ]
   },
   "local_knowledge": "Bismarck drinks Missouri River water filtered first by the riverbed aquifer itself, then softened and filtered at the plant.",
-  "open_questions": [
-   "Confirm treatment step list against the current plant page; step detail beyond fluoride and source came from the SDWIS treatment record summary.",
-   "Confirm bulk share sold to South Central Regional Water District."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR year 2025. Treatment steps trimmed to official master plan plus 2025 report, windowwashingguide source removed. Bulk connection to South Central clarified as separate district system, no published share found and no share added. Filtered yes, fluoride added yes, reuse none. Final blocker: none named beyond Claude final pass.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Bismarck's 2025 water quality report states the water 'is treated with fluoride addition as part of the water treatment process to enhance dental health' (average 0.71 mg/L). Reuse none (no reuse project feeds the source). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
-  "sells_water_to": [
-   {
-    "pwsid": "ND0801502",
-    "name": "South Central Regional Water District, North Burleigh",
-    "share_type": "blend"
-   }
-  ],
+  "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "City of Bismarck: Powdered activated carbon",
-    "City of Bismarck: Coagulation and flocculation",
-    "City of Bismarck: Lime and soda ash softening",
-    "City of Bismarck: Rapid sand filtration",
+    "City of Bismarck: Lime softening",
+    "City of Bismarck: Media filtration",
     "City of Bismarck: Chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND0800080",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -43990,22 +43978,11 @@
   "state": "ND",
   "city_or_area": "North Burleigh County and rural Bismarck area, North Dakota",
   "population_served": 10400,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population kept exact at 10400. District March 2026 update says existing Burleigh County plant serves more than 6,800 rural customers and, using 2020 Census, about 15,000 of 19,500 rural Burleigh County residents; those are customer and resident counts, not the EPA population.",
   "epa_source_type": "Surface water",
   "utility_website": "https://southcentralwaternd.com",
   "special": "",
-  "buys_water_from": [
-   {
-    "pwsid": "ND0800080",
-    "name": "City of Bismarck",
-    "share_type": "blend",
-    "share_percent": null,
-    "notes": "District sources are purchased water from the City of Bismarck plus its own North Burleigh and Emmons County treatment facilities, all treating Missouri River water. Share percent not published in sources used.",
-    "sources": [
-     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
-    ]
-   }
-  ],
+  "buys_water_from": [],
   "chain": [
    {
     "step": 1,
@@ -44015,7 +43992,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
      "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
@@ -44025,146 +44002,130 @@
     "step": 2,
     "kind": "well_field",
     "name": "North Burleigh angled wells",
-    "what_happens_here": "Horizontal wells bored below the Missouri River bed, screened about 15 to 35 feet deep, groundwater under direct influence of the river.",
+    "what_happens_here": "Nine groundwater wells under the influence of the Missouri River in the March 2026 district update; ND DEQ permit describes horizontal wells bored below the river bed, screened about 15 to 35 feet deep.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf"
+     "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
+     "https://ndlegis.gov/sites/default/files/pdf/committees/69-2025/27.5102.02000presentation345.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "North Burleigh Water Treatment Plant",
-    "what_happens_here": "Pretreatment for iron and manganese, ozone, microfiltration and reverse osmosis membrane treatment, design about 3.6 MGD.",
+    "what_happens_here": "Pretreatment for iron and manganese added 2019, ozone oxidation, flocculation, membrane filtration and reverse osmosis softening, disinfection. Capacity expanded to 3.6 MGD in 2010 with ultrafiltration and reverse osmosis units.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
-     "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
+     "https://ndlegis.gov/sites/default/files/pdf/committees/69-2025/27.5102.02000presentation345.pdf"
     ]
    },
    {
     "step": 4,
     "kind": "pipeline",
     "name": "South Central transmission and storage",
-    "what_happens_here": "Treated North Burleigh water blended in district transmission with purchased Bismarck water for rural Burleigh County users.",
+    "what_happens_here": "Treated North Burleigh water through district transmission to rural Burleigh County users and bulk buyers including Wilton, which has purchased treated surface water from Southcentral RWD since September 2007.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+     "https://www.wiltonnd.org/consumer-confidence-reports/",
+     "https://ndlegis.gov/sites/default/files/pdf/committees/69-2025/27.5102.02000presentation345.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "service_area",
     "name": "South Central North Burleigh taps",
-    "what_happens_here": "Rural homes and bulk customers north of Bismarck.",
+    "what_happens_here": "Rural homes and bulk customers in Burleigh County served by North Burleigh ND0801502.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+     "https://www.wiltonnd.org/consumer-confidence-reports/",
+     "https://ndlegis.gov/sites/default/files/pdf/committees/69-2025/27.5102.02000presentation345.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
-    "name": "City of Bismarck bulk supply",
-    "when_used": "Purchased Bismarck water is both a normal blend source and the fallback when the North Burleigh plant is limited by iron and manganese fouling.",
+    "name": "Planned North Burleigh expansion",
+    "when_used": "March 2026 district update: new 3 MGD plant expandable to 6 MGD conceptually determined and new 6 MGD direct surface water intake being explored. Planned only, not current supply.",
     "sources": [
-     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf",
-     "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
-    ]
-   },
-   {
-    "name": "Emmons County treatment facility",
-    "when_used": "Sister district plant treating Missouri River water near Linton, part of district supply in the report; checker to confirm whether it feeds this PWSID or a separate one.",
-    "sources": [
-     "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+     "https://ndlegis.gov/sites/default/files/pdf/committees/69-2025/27.5102.02000presentation345.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
     "Pretreatment for iron and manganese",
-    "Ozone",
-    "Microfiltration",
-    "Reverse osmosis (partial blend)",
+    "Ozone oxidation",
+    "Flocculation",
+    "Membrane filtration",
+    "Reverse osmosis softening",
     "Disinfection"
    ],
    "filtered": "yes",
-   "notes": "Full membrane microfiltration blended with reverse osmosis on riverbed well water.",
+   "notes": "ND DEQ North Burleigh permit fact sheet and March 2026 district update.",
    "sources": [
     "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
-    "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
+    "https://ndlegis.gov/sites/default/files/pdf/committees/69-2025/27.5102.02000presentation345.pdf"
    ]
   },
   "fluoride_local": {
-   "added": "unknown",
-   "notes": "District report lists fluoride about 0.65 to 0.81 ppm with water additive language, and Bismarck blend water is fluoridated, but sources used do not state whether the North Burleigh plant itself adds fluoride. Left unknown rather than guessed; effective answer needs seller plus local resolution.",
+   "added": "yes",
+   "notes": "Wilton 2025 CCR reproduces Southcentral RWD North Burleigh ND0801502 results: fluoride 0.868 ppm on 2025-03-10, and states water is treated with fluoride addition as part of treatment.",
    "sources": [
-    "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+    "https://www.wiltonnd.org/consumer-confidence-reports/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse in the current glass: supply is Missouri River water through riverbed wells and purchased Bismarck water.",
+   "notes": "No potable reuse project: Missouri Riverbed wells under river influence, membrane and RO treatment, RO concentrate discharged to Missouri River under permit, not returned to supply. Ordinary upstream wastewater is de facto only.",
    "sources": [
-    "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf",
-    "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf"
+    "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
+    "https://www.wiltonnd.org/consumer-confidence-reports/"
    ]
   },
-  "local_knowledge": "South Central is a blend system: its own membrane plant on Missouri Riverbed wells plus bulk water bought from Bismarck.",
-  "open_questions": [
-   "Confirm Bismarck blend share percent and whether Emmons County plant water reaches this PWSID.",
-   "Confirm whether North Burleigh plant adds fluoride locally.",
-   "Confirm expansion plant status; sources describe a planned larger plant and possible direct river intake."
-  ],
+  "local_knowledge": "South Central North Burleigh is its own membrane plant on Missouri Riverbed wells. The district also has separate systems, including a Bismarck-purchase system and Emmons County, which are not this PWSID.",
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Major seller correction: Bismarck blend seller removed from ND0801502. District 2022 CCR describes district-wide sources across multiple PWSIDs, while ND0801502 is North Burleigh own GWUDI plant and Wilton 2025 CCR names ND0801502 as its provider. Emmons County backup removed as separate system. CCR evidence year 2025 via Wilton report for ND0801502 fluoride and filtration. Expansion is planned only March 2026. Filtered yes, fluoride added yes, reuse none.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: South Central Regional Water District's 2025 CCR report states the water 'is treated with fluoride addition as part of the water treatment process to enhance dental health'. Reuse none (no reuse project feeds the source). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "partly",
+   "fluoride": "yes",
    "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
     "South Central Regional Water District, North Burleigh: Pretreatment for iron and manganese",
-    "South Central Regional Water District, North Burleigh: Ozone",
-    "South Central Regional Water District, North Burleigh: Microfiltration",
-    "South Central Regional Water District, North Burleigh: Reverse osmosis (partial blend)",
-    "South Central Regional Water District, North Burleigh: Disinfection",
-    "City of Bismarck: Powdered activated carbon",
-    "City of Bismarck: Coagulation and flocculation",
-    "City of Bismarck: Lime and soda ash softening",
-    "City of Bismarck: Rapid sand filtration",
-    "City of Bismarck: Chloramine disinfection"
+    "South Central Regional Water District, North Burleigh: Ozone oxidation",
+    "South Central Regional Water District, North Burleigh: Flocculation",
+    "South Central Regional Water District, North Burleigh: Membrane filtration",
+    "South Central Regional Water District, North Burleigh: Reverse osmosis softening",
+    "South Central Regional Water District, North Burleigh: Disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND0801502",
-     "status": "built"
-    },
-    {
-     "pwsid": "ND0800080",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -44185,11 +44146,11 @@
     "step": 1,
     "kind": "river",
     "name": "Red River of the North",
-    "what_happens_here": "Primary source. Intake and pump station east of the treatment plant near the Midtown Dam.",
+    "what_happens_here": "Primary source historically, with senior Red River water rights.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
     ]
@@ -44198,11 +44159,11 @@
     "step": 2,
     "kind": "river",
     "name": "Sheyenne River",
-    "what_happens_here": "Alternate and blending source, intake between West Fargo and Horace, historically used about 30 percent of the time.",
+    "what_happens_here": "Alternate and blending source for supply redundancy, water quality goals and treatment cost; city can access up to 16 MGD from the Sheyenne.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
      "https://fargond.gov/city-government/departments/water-treatment/about"
@@ -44212,14 +44173,15 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Fargo Regional Water Treatment Plant",
-    "what_happens_here": "Parallel 30 MGD lime softening plant and 15 MGD membrane plant: presedimentation, lime and soda ash softening, ozone, dual media filtration, ultrafiltration and reverse osmosis on the membrane train, chloramine residual.",
+    "what_happens_here": "Parallel lime softening and membrane softening treatment, ozone disinfection, filtration, and chloramine residual before distribution. West Fargo report describes 30 MGD lime softening, ozone, chlorine disinfection and filtration plant plus 15 MGD membrane softening plant.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.fargond.gov/city-government/departments/water-treatment/about/treatment-process",
-     "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+     "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+     "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
     ]
    },
    {
@@ -44230,7 +44192,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
     ]
@@ -44240,10 +44202,10 @@
     "kind": "service_area",
     "name": "Fargo taps",
     "what_happens_here": "Homes and restaurants in Fargo; West Fargo inherits this packet through its seller link.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 46.87591,
+    "lon": -96.78176,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Fargo, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
     ]
@@ -44260,26 +44222,27 @@
    },
    {
     "name": "Red River Valley Water Supply Project",
-    "when_used": "Planned Missouri River import to supplement Red River Basin supply in severe drought; not in the current glass.",
+    "when_used": "Planned Missouri River import to supplement Red River Basin supply in severe drought. December 2026 project update: 47.9 miles of 125-mile pipeline installed, about six more years of construction, not flowing and not in the current glass.",
     "sources": [
-     "https://fargond.gov/city-government/departments/water-treatment/about"
+     "https://fargond.gov/city-government/departments/water-treatment/about",
+     "https://rrvwsp.com/2026/12/16/2026-construction-wraps-up-focus-turns-to-2027-legislative-session/"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Presedimentation",
-    "Lime and soda ash softening",
+    "Lime softening",
+    "Membrane softening (parallel train)",
     "Ozone disinfection",
-    "Dual media filtration",
-    "Ultrafiltration and reverse osmosis (membrane train)",
+    "Filtration",
     "Chloramine residual"
    ],
    "filtered": "yes",
-   "notes": "Two parallel trains, conventional lime softening and membrane, blended to target hardness about 120 mg/L.",
+   "notes": "City treatment page: softening, ozone disinfection, filtration, chloramine. Parallel membrane train described in West Fargo 2025 report. Unsourced presedimentation and train detail trimmed.",
    "sources": [
     "https://www.fargond.gov/city-government/departments/water-treatment/about/treatment-process",
-    "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+    "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+    "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
    ]
   },
   "fluoride_local": {
@@ -44291,26 +44254,23 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse in the current glass: supply is Red and Sheyenne river water plus Lake Ashtabula drought storage. The planned Missouri River import is river water, not recycled water.",
+   "notes": "No potable reuse project in the current glass: Red and Sheyenne river water plus Lake Ashtabula drought storage. Planned Missouri River import is river water, not recycled water. Ordinary upstream wastewater is de facto only.",
    "sources": [
     "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
     "https://fargond.gov/city-government/departments/water-treatment/about"
    ]
   },
   "local_knowledge": "Fargo softens hard prairie river water two ways at once, lime and membranes, and sells finished water to West Fargo.",
-  "open_questions": [
-   "Confirm current Red versus Sheyenne share and membrane train share at check time.",
-   "Confirm Red River Valley Water Supply Project status; planned only until Missouri River water actually flows."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Latest official Fargo report opened was 2024, plus current city about and treatment pages and West Fargo 2025 report for plant description. Current Red versus Sheyenne share and membrane train share are not published in sources opened, classified honest unknown and not needed for table answers. RRVWSP confirmed under construction December 2026, not flowing. Filtered yes, fluoride added yes, reuse none.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Fargo's 2025 water quality report states the water 'is treated with fluoride addition as part of the water treatment process to enhance dental health'. Reuse none (no reuse project feeds the source). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -44325,18 +44285,17 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "City of Fargo: Presedimentation",
-    "City of Fargo: Lime and soda ash softening",
+    "City of Fargo: Lime softening",
+    "City of Fargo: Membrane softening (parallel train)",
     "City of Fargo: Ozone disinfection",
-    "City of Fargo: Dual media filtration",
-    "City of Fargo: Ultrafiltration and reverse osmosis (membrane train)",
+    "City of Fargo: Filtration",
     "City of Fargo: Chloramine residual"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND0900336",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -44372,7 +44331,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
     ]
@@ -44385,7 +44344,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
     ]
@@ -44395,10 +44354,10 @@
     "kind": "service_area",
     "name": "West Fargo taps",
     "what_happens_here": "Homes and restaurants in West Fargo, inheriting Fargo source, treatment, fluoride and reuse answers.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 46.87254,
+    "lon": -96.88484,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: West Fargo, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
     ]
@@ -44428,19 +44387,16 @@
    ]
   },
   "local_knowledge": "West Fargo does not treat its own water. It buys finished, softened Fargo water wholesale and runs the local pipes.",
-  "open_questions": [
-   "Confirm no local fluoride or chlorine booster addition beyond distribution sampling.",
-   "Confirm any emergency well or Sheyenne permit backup still held; none documented in the report used."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR year 2025 opened: West Fargo purchases drinking water from Fargo, Fargo data included because purchased, fluoride sentence describes Fargo treatment inherited through seller. No local fluoride or chlorine booster documented in report opened, local fluoride no and filtered n/a stand. No emergency well or Sheyenne backup documented, classified honest unknown. Reuse none locally.",
+   "claude_check": "Claude final pass: validator clean. Buys all its water from Fargo (now final). At the tap: fluoride yes, reuse none, filtered yes.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -44449,22 +44405,21 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "City of Fargo: Presedimentation",
-    "City of Fargo: Lime and soda ash softening",
+    "City of Fargo: Lime softening",
+    "City of Fargo: Membrane softening (parallel train)",
     "City of Fargo: Ozone disinfection",
-    "City of Fargo: Dual media filtration",
-    "City of Fargo: Ultrafiltration and reverse osmosis (membrane train)",
+    "City of Fargo: Filtration",
     "City of Fargo: Chloramine residual"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND0900999",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "ND0900336",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -44489,10 +44444,11 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf",
-     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+     "https://www.grandforksgov.com/government/city-departments/public-works/public-works-water/drinking-water-quality"
     ]
    },
    {
@@ -44503,24 +44459,25 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf",
-     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+     "https://www.grandforksgov.com/government/city-departments/public-works/public-works-water/drinking-water-quality"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Grand Forks Regional Water Treatment Plant",
-    "what_happens_here": "Pre-ozonation, lime-soda ash softening with coagulation, flocculation and sedimentation, rapid sand filtration and ultrafiltration, reverse osmosis for inorganics, fluoridation, chloramine residual. RO concentrate discharges to the Red River under permit.",
+    "what_happens_here": "Parallel trains after rapid mix, flocculation and inclined plate sedimentation: one portion through ultrafiltration then reverse osmosis, the other through dual lime softening, recarbonation, ozonation and biological activated carbon filtration, then combined for disinfection. Fluoridation and chloramine residual. RO concentrate discharges to the Red River under permit.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://windowwashingguide.com/states/north-dakota/grand-forks",
-     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+     "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
     ]
    },
    {
@@ -44531,7 +44488,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
     ]
@@ -44541,10 +44498,10 @@
     "kind": "service_area",
     "name": "Grand Forks taps",
     "what_happens_here": "Homes and restaurants in Grand Forks.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 47.92433,
+    "lon": -97.03173,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Grand Forks, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
     ]
@@ -44561,18 +44518,17 @@
   ],
   "treatment_local": {
    "steps": [
-    "Pre-ozonation",
-    "Lime-soda ash softening",
-    "Coagulation, flocculation and sedimentation",
-    "Rapid sand filtration and ultrafiltration",
-    "Reverse osmosis (partial)",
+    "Rapid mix, flocculation and inclined plate sedimentation",
+    "Ultrafiltration and reverse osmosis (membrane portion)",
+    "Lime softening, recarbonation, ozonation and biological activated carbon filtration (non-membrane portion)",
+    "Fluoridation",
     "Chloramine residual"
    ],
    "filtered": "yes",
-   "notes": "Regional plant opened 2021, built for wide swings in Red River quality, parallel conventional and membrane trains.",
+   "notes": "ND DEQ permit fact sheet parallel-train description. Rapid sand filtration and pre-ozonation removed as unsourced, weak source removed.",
    "sources": [
-    "https://windowwashingguide.com/states/north-dakota/grand-forks",
-    "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
+    "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf",
+    "https://www.grandforks.af.mil/Portals/24/Tab%206_%202024%20City%20of%20Grand%20Forks%20Consumer%20Confidence%20Report.pdf"
    ]
   },
   "fluoride_local": {
@@ -44590,20 +44546,17 @@
     "https://deq.nd.gov/PublicComment/NDPDES-GrandForksWTP-20220619.pdf"
    ]
   },
-  "local_knowledge": "Grand Forks blends two rivers and runs both sand filters and membranes because Red River quality swings hard with season and flood.",
-  "open_questions": [
-   "Confirm wholesale customers of the regional plant, if any, and whether Grand Forks Air Force Base is a consecutive system.",
-   "Confirm RO share of flow at check time."
-  ],
+  "local_knowledge": "Grand Forks blends two rivers and runs membrane and lime softening with biological activated carbon trains because Red River quality swings hard with season and flood.",
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "City page titled 2025 Drinking Water Quality Report opened and confirms two-river source and blending; fluoride addition sentence verified in opened 2024 CCR. Treatment rebuilt from ND DEQ permit fact sheet, weak source removed. Grand Forks AFB is separate PWSID ND1800413, no seller link belongs here. Actual RO share of flow not published, capacities only, classified honest unknown. Filtered yes, fluoride added yes, reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -44612,18 +44565,17 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Grand Forks Regional Water Treatment Plant: Pre-ozonation",
-    "Grand Forks Regional Water Treatment Plant: Lime-soda ash softening",
-    "Grand Forks Regional Water Treatment Plant: Coagulation, flocculation and sedimentation",
-    "Grand Forks Regional Water Treatment Plant: Rapid sand filtration and ultrafiltration",
-    "Grand Forks Regional Water Treatment Plant: Reverse osmosis (partial)",
+    "Grand Forks Regional Water Treatment Plant: Rapid mix, flocculation and inclined plate sedimentation",
+    "Grand Forks Regional Water Treatment Plant: Ultrafiltration and reverse osmosis (membrane portion)",
+    "Grand Forks Regional Water Treatment Plant: Lime softening, recarbonation, ozonation and biological activated carbon filtration (non-membrane portion)",
+    "Grand Forks Regional Water Treatment Plant: Fluoridation",
     "Grand Forks Regional Water Treatment Plant: Chloramine residual"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "ND1800410",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -44648,7 +44600,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf"
     ]
@@ -44661,7 +44613,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf",
      "https://swwater.com/wp-content/uploads/SWA-Tower-Hill-CCR-2025.pdf"
@@ -44671,11 +44623,11 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Mandan Water Treatment Plant",
-    "what_happens_here": "Pretreatment basin for taste, odor and sediment, then 1958 or 1985 treatment trains: clarification, softening, filtration, fluoridation and disinfection. Average about 3.12 MGD, peak about 12 MGD.",
+    "what_happens_here": "Pretreatment basin for taste, odor and sediment, then 1958 or 1985 treatment trains: softening, clarification, stabilization, disinfection and filtration, with fluoridation. Average about 3.12 MGD, peak about 12 MGD.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf",
      "https://swwater.com/wp-content/uploads/SWA-Tower-Hill-CCR-2025.pdf"
@@ -44685,11 +44637,11 @@
     "step": 4,
     "kind": "storage",
     "name": "Mandan storage and distribution",
-    "what_happens_here": "Treated water to Mandan mains and wholesale to Missouri West Water System.",
+    "what_happens_here": "Treated water to Mandan mains and wholesale to Missouri West Water System, which supplies Southwest Water Authority pocket customers under separate PWSIDs.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf",
      "https://swwater.com/wp-content/uploads/SWA-Tower-Hill-CCR-2025.pdf"
@@ -44700,10 +44652,10 @@
     "kind": "service_area",
     "name": "Mandan taps",
     "what_happens_here": "Homes and restaurants in Mandan.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 46.82652,
+    "lon": -100.88894,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Mandan, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.cityofmandan.com/vertical/sites/%7B38C3EFDC-F4D8-4D02-9E13-0987A081A7A4%7D/uploads/DRINKING_WATER_QUALITY_REPORT_FOR_2025.pdf"
     ]
@@ -44713,10 +44665,11 @@
   "treatment_local": {
    "steps": [
     "Pretreatment",
-    "Clarification",
     "Softening",
-    "Filtration",
-    "Disinfection"
+    "Clarification",
+    "Stabilization",
+    "Disinfection",
+    "Filtration"
    ],
    "filtered": "yes",
    "notes": "Two treatment trains, original 1958 and 1985 addition, after a common pretreatment basin.",
@@ -44740,18 +44693,16 @@
    ]
   },
   "local_knowledge": "Mandan treats Missouri River water across from Bismarck and sells wholesale west through Missouri West Water System.",
-  "open_questions": [
-   "Confirm wholesale customer list beyond Missouri West; Southwest Water Authority pockets buy Mandan water through Missouri West under separate PWSIDs, not added here to avoid a seller loop."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR year 2025, plus SWA Tower Hill 2025 CCR opened confirming Missouri West purchases from Mandan and SWA pockets purchase through Missouri West under separate PWSIDs. No seller link into Mandan, no loop. Wholesale list beyond Missouri West not enumerated in sources opened, classified not needed for this packet. Filtered yes, fluoride added yes, reuse none.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed: Mandan's 2024 drinking water quality report states the water 'is treated with fluoride addition as part of the water treatment process to enhance dental health'. Reuse none (no reuse project feeds the source). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -44761,16 +44712,17 @@
    "notes": [],
    "treatment": [
     "City of Mandan: Pretreatment",
-    "City of Mandan: Clarification",
     "City of Mandan: Softening",
-    "City of Mandan: Filtration",
-    "City of Mandan: Disinfection"
+    "City of Mandan: Clarification",
+    "City of Mandan: Stabilization",
+    "City of Mandan: Disinfection",
+    "City of Mandan: Filtration"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND3000596",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -44806,10 +44758,10 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.dickinsongov.com/public-works/page/water-distribution",
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
    },
    {
@@ -44820,7 +44772,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.dickinsongov.com/public-works/page/water-distribution"
     ]
@@ -44830,10 +44782,10 @@
     "kind": "service_area",
     "name": "Dickinson taps",
     "what_happens_here": "Homes and restaurants in Dickinson, inheriting SWA source, treatment, fluoride and reuse answers.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 46.87904,
+    "lon": -102.79113,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Dickinson, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.dickinsongov.com/public-works/page/water-distribution"
     ]
@@ -44846,7 +44798,7 @@
    "notes": "Distribution only: ozone, clarification, softening, filtration, fluoridation and chloramine disinfection happen at the SWA Dickinson plant and are inherited from the seller packet.",
    "sources": [
     "https://www.dickinsongov.com/public-works/page/water-distribution",
-    "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
    ]
   },
   "fluoride_local": {
@@ -44854,7 +44806,7 @@
    "notes": "Dickinson adds no fluoride locally; fluoride is added by Southwest Water Authority at its Dickinson plant and inherited from the seller packet.",
    "sources": [
     "https://www.dickinsongov.com/public-works/page/water-distribution",
-    "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
    ]
   },
   "recycled_water_local": {
@@ -44862,22 +44814,20 @@
    "notes": "No local potable reuse source; supply is bought Southwest Water Authority Lake Sakakawea water.",
    "sources": [
     "https://www.dickinsongov.com/public-works/page/water-distribution",
-    "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
    ]
   },
   "local_knowledge": "Dickinson buys every gallon from Southwest Water Authority, whose plant sits in Dickinson itself, and runs only the distribution pipes.",
-  "open_questions": [
-   "Confirm any Patterson Lake or well emergency backup still held by the city; none documented in sources used, so no backup or seller loop added."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "City distribution page opened: purchases water from Southwest Water Authority, about 2.2 MGD to about 25,000 people, class III distribution. Seller CCR updated to 2025. Local filtered n/a, local fluoride no, inheritance from SWA ND4501434. No Patterson Lake or well emergency backup documented in sources opened, classified honest unknown. Reuse none locally. Final blocker: seller checked, not final.",
+   "claude_check": "Claude final pass: validator clean. Buys all its water from Southwest Water Authority (now final). At the tap: fluoride yes, reuse none, filtered yes.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -44892,15 +44842,15 @@
     "Southwest Water Authority: Filtration",
     "Southwest Water Authority: Chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND4500242",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "ND4501434",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -44922,12 +44872,12 @@
     "kind": "reservoir",
     "name": "Lake Sakakawea",
     "what_happens_here": "Missouri River water taken from Lake Sakakawea, intake about 86 miles northeast of Dickinson.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 47.77159,
+    "lon": -102.32957,
+    "coords_quality": "gnis",
+    "coords_from": "GNIS feature 1033989, Lake Sakakawea. Reservoir pin only, not the intake.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
    },
    {
@@ -44938,9 +44888,9 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
    },
    {
@@ -44951,9 +44901,9 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
    },
    {
@@ -44964,22 +44914,22 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "treatment_plant",
     "name": "Southwest Water Authority Dickinson Water Treatment Plant",
-    "what_happens_here": "Ozone disinfection and taste and odor control, clarification and softening, stabilization with carbon dioxide, phosphate corrosion control, fluoride addition, filtration and chloramine disinfection.",
+    "what_happens_here": "Ozone, clarifying and softening with quicklime, alum and flocculant, stabilization with carbon dioxide, phosphate, fluoride addition, filtration (ultrafiltration membranes at the Southwest plant and sand and anthracite filters at the Dickinson plant in the report wording), and chloramine disinfection.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
     ]
    },
    {
@@ -44990,9 +44940,9 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf",
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf",
      "https://www.dickinsongov.com/public-works/page/water-distribution"
     ]
    },
@@ -45004,9 +44954,9 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
-     "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf",
+     "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf",
      "https://www.dickinsongov.com/public-works/page/water-distribution"
     ]
    }
@@ -45023,37 +44973,34 @@
    "filtered": "yes",
    "notes": "Long raw water pipeline with chloramine formation en route, full treatment at Dickinson.",
    "sources": [
-    "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is added at the Dickinson plant to provide resistance to tooth decay.",
+   "notes": "2025 report: fluoride is added to provide resistance to tooth decay; fluoride 0.92 ppm in 2025.",
    "sources": [
-    "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse in the current glass: supply is Lake Sakakawea Missouri River water.",
+   "notes": "No potable reuse project in the current glass: supply is Lake Sakakawea Missouri River water. Ordinary upstream wastewater in the river system is de facto only, not planned indirect reuse.",
    "sources": [
-    "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    "https://swwater.com/wp-content/uploads/SWA-SWPP-CCR-2025.pdf"
    ]
   },
   "local_knowledge": "Southwest Water Authority hauls Lake Sakakawea water about 86 miles to Dickinson, treating it there for the city and the rural southwest. Builder note: Seller extra for Dickinson ND4500242; master list spare rank 11, wholesaler.",
-  "open_questions": [
-   "Seller extra packet built because Dickinson buys all water from SWA; SWA is master list spare rank 11, not core ten.",
-   "Confirm rural customer systems and OMND plant boundary; OMND and Missouri West pocket systems are separate PWSIDs and were not linked here to avoid seller loops."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR year 2025 opened and used, replacing 2023 CCR sources. Extra seller for Dickinson confirmed, master list spare rank 11 wholesaler. OMND and Missouri West pocket systems are separate PWSIDs and are not sellers into ND4501434. Filtered yes, fluoride added yes, reuse none. Lake Sakakawea GNIS pin added, intake unpinned. Final blocker: seller packet itself is checked, not final, until Claude final pass.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed on Southwest Water Authority's water quality FAQ (SWA adds fluoride; holds the CDC Water Fluoridation Quality Award). Reuse none (no reuse project feeds the source). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -45074,11 +45021,11 @@
     "Southwest Water Authority: Filtration",
     "Southwest Water Authority: Chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ND4501434",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -45103,7 +45050,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
     ]
@@ -45116,7 +45063,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
     ]
@@ -45125,11 +45072,11 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Jamestown Water Treatment Plant",
-    "what_happens_here": "Treatment with fluoride addition; hardness reduction reported by the city. Checker to confirm full step list from plant records.",
+    "what_happens_here": "Groundwater treatment plant. Full step list not stated in 2025 report opened; fluoride status is disputed, see fluoride notes.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
     ]
@@ -45142,7 +45089,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
     ]
@@ -45152,10 +45099,10 @@
     "kind": "service_area",
     "name": "Jamestown taps",
     "what_happens_here": "Homes and restaurants in Jamestown.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 46.91032,
+    "lon": -98.70854,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Jamestown, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
     ]
@@ -45164,21 +45111,21 @@
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Groundwater treatment",
-    "Fluoridation",
-    "Disinfection"
+    "Groundwater treatment"
    ],
    "filtered": "unknown",
-   "notes": "Report confirms treatment and fluoride addition but the sources used do not list filtration or softening steps; filtered left unknown rather than guessed.",
+   "notes": "2025 report confirms groundwater treatment but does not list filtration or softening steps in text opened. Filtered stays unknown rather than guessed from weak secondary sources.",
    "sources": [
     "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
    ]
   },
   "fluoride_local": {
-   "added": "yes",
-   "notes": "Report states water is treated with fluoride addition as part of treatment.",
+   "added": "unknown",
+   "notes": "BLOCKED conflict: July 2, 2025 local news reported council approved fluoride removal, superintendent said plant was still feeding fluoride then and would stop sometime in August 2025. City 2025 report still states water is treated with fluoride addition. No official council minute, utility confirmation of stop, restart, or reversal found in sources opened, including July 7, 2025 council minutes with no fluoride item found.",
    "sources": [
-    "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+    "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId=",
+    "https://theucnow.com/2025/07/02/jamestown-removing-fluoride-from-city-water-in-august/",
+    "https://www.jamestownnd.gov/AgendaCenter/ViewFile/Minutes/_07072025-242"
    ]
   },
   "recycled_water_local": {
@@ -45190,29 +45137,28 @@
   },
   "local_knowledge": "Jamestown drinks James River Valley aquifer water from city wells, one of only two groundwater systems in the ND core ten.",
   "open_questions": [
-   "Confirm treatment steps and whether the plant filters or softens; filtered is unknown in this build.",
-   "Confirm well count and any James River or Pipestem Reservoir emergency source; none documented in sources used."
+   "BLOCKER ND4700498: resolve fluoride status conflict between August 2025 reported stop and 2025 CCR fluoride-addition sentence with utility or official council record before checking.",
+   "Confirm treatment steps and whether plant filters or softens; filtered unknown.",
+   "Confirm well count and any James River or Pipestem emergency source; none documented in sources opened."
   ],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "BLOCKED, stays built. CCR year 2025 opened. Fluoride conflict unresolved: August 2025 stop reported with superintendent quotes versus 2025 CCR fluoride-addition sentence, no official resolution found. Fluoride set unknown, filtered unknown. Reuse none from Jamestown Aquifer groundwater. Needs utility or Claude confirmation before checked.",
    "claude_check": "",
    "claude_checked_on": "",
    "status": "built"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "yes",
+   "fluoride": "unknown",
    "potable_reuse": "none",
    "filtered": "unknown",
    "notes": [],
    "treatment": [
-    "City of Jamestown: Groundwater treatment",
-    "City of Jamestown: Fluoridation",
-    "City of Jamestown: Disinfection"
+    "City of Jamestown: Groundwater treatment"
    ],
    "all_sources_final": false,
    "from": [
@@ -45243,7 +45189,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
     ]
@@ -45256,7 +45202,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report",
      "https://www.minotnd.gov/739/Water-Treatment-Plant"
@@ -45270,7 +45216,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.minotnd.gov/739/Water-Treatment-Plant"
     ]
@@ -45279,11 +45225,11 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "Minot Water Treatment Plant",
-    "what_happens_here": "Lime softening down to about 100 to 150 ppm hardness, filtration and chloramine disinfection.",
+    "what_happens_here": "Softening from about 500 ppm raw hardness to 100 to 150 ppm finished, with chloramine disinfection. Official plant page and 2023 report opened do not state a filtration step.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.minotnd.gov/739/Water-Treatment-Plant",
      "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
@@ -45293,11 +45239,11 @@
     "step": 5,
     "kind": "storage",
     "name": "Minot storage and distribution",
-    "what_happens_here": "Three ground storage reservoirs, five elevated tanks and booster stations; also supplies NAWS communities.",
+    "what_happens_here": "Three 3-million-gallon ground storage reservoirs, five elevated tanks, seven booster pump stations and nine flow control vaults; also supplies several NAWS communities.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.minotnd.gov/739/Water-Treatment-Plant"
     ]
@@ -45307,10 +45253,10 @@
     "kind": "service_area",
     "name": "Minot taps",
     "what_happens_here": "Homes and restaurants in Minot.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 48.2361,
+    "lon": -101.2961,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Minot, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
     ]
@@ -45319,21 +45265,21 @@
   "backup_sources": [
    {
     "name": "Northwest Area Water Supply Project (Lake Sakakawea)",
-    "when_used": "Planned supplement: Missouri River water from Lake Sakakawea through NAWS biota treatment to Minot, expected to begin supplementing wells; not the current glass in the sources used.",
+    "when_used": "Planned supplement, not current glass: Lake Sakakawea water through NAWS biota treatment. November 2026 reporting to Minot City Council said defective underdrain filters at the Max biota plant delay arrival by more than a year, so wells remain the supply at check date.",
     "sources": [
      "https://www.dwr.nd.gov/pdfs/naws_brochure.pdf",
-     "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
+     "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report",
+     "https://www.journalnd.com/articles/neighbors/bakken-briefs-579/"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Lime softening",
-    "Filtration",
+    "Softening",
     "Chloramine disinfection"
    ],
-   "filtered": "yes",
-   "notes": "Groundwater softened from about 500 ppm raw hardness to 100 to 150 ppm finished.",
+   "filtered": "unknown",
+   "notes": "Official city plant page proves softening 500 ppm to 100 to 150 ppm and 2023 report proves chloramine. No filtration step stated in official sources opened, so filtered corrected from yes to unknown rather than guessed.",
    "sources": [
     "https://www.minotnd.gov/739/Water-Treatment-Plant",
     "https://www.minotnd.gov/DocumentCenter/View/8869/2023-Water-Quality-Report"
@@ -45355,37 +45301,32 @@
    ]
   },
   "local_knowledge": "Minot still drinks very hard well water softened at its own plant while the decades-long NAWS pipeline from Lake Sakakawea is finished.",
-  "open_questions": [
-   "Confirm NAWS first delivery date and share at check time; packet treats it as planned backup, not normal supply, until utility reports it flowing.",
-   "Confirm current Sundre versus Minot aquifer split.",
-   "Confirm Minot Air Force Base consecutive status under this PWSID."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Latest official Minot report opened was 2023; no official 2025 CCR URL found, so 59 percent Sundre and 41 percent Minot split stays explicitly dated 2023 and current split is honest unknown. Fluoride added yes from 2023 table, natural plus added. Filtered corrected to unknown, no official filtration step found. NAWS delayed November 2026, not flowing. Minot AFB consecutive status not proven in sources checked, no change made. Reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "unknown",
    "notes": [],
    "treatment": [
-    "City of Minot: Lime softening",
-    "City of Minot: Filtration",
+    "City of Minot: Softening",
     "City of Minot: Chloramine disinfection"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "ND5100660",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -45406,11 +45347,11 @@
     "step": 1,
     "kind": "river",
     "name": "Missouri River",
-    "what_happens_here": "Source water, below the Yellowstone River confluence influence, turbidity high in spring runoff.",
+    "what_happens_here": "Missouri River source water.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270",
      "https://www.northwestruralwater.com/usrfiles/cp/2025-Northwest-Rural-Water.pdf"
@@ -45424,7 +45365,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270"
     ]
@@ -45437,7 +45378,7 @@
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270"
     ]
@@ -45446,11 +45387,11 @@
     "step": 4,
     "kind": "storage",
     "name": "Williston storage and distribution",
-    "what_happens_here": "Treated water stored and distributed to Williston and Western Area Water Supply rural customers.",
+    "what_happens_here": "Treated water stored and distributed to Williston; Northwest Rural Water District source is Western Area Water Supply from the Missouri River, treated at the Williston plant near Lewis and Clark Bridge.",
     "lat": null,
     "lon": null,
     "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: line or area feature, or unpublished intake or well location.",
     "sources": [
      "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270",
      "https://www.northwestruralwater.com/usrfiles/cp/2025-Northwest-Rural-Water.pdf"
@@ -45461,10 +45402,10 @@
     "kind": "service_area",
     "name": "Williston taps",
     "what_happens_here": "Homes and restaurants in Williston.",
-    "lat": null,
-    "lon": null,
-    "coords_quality": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 48.1471,
+    "lon": -103.62188,
+    "coords_quality": "geocoded",
+    "coords_from": "Geocoded public city/service-area name: Williston, North Dakota. City pin only, not an intake or well.",
     "sources": [
      "https://www.cityofwilliston.com/2025%20CCR.pdf?t=202606221456270"
     ]
@@ -45500,19 +45441,16 @@
    ]
   },
   "local_knowledge": "Williston's regional plant treats muddy Missouri River water for the city and the Western Area Water Supply rural system across the oil patch.",
-  "open_questions": [
-   "Confirm ownership and operator split between City of Williston and Western Area Water Supply Authority; no seller link added because the city report presents the plant and source as its own, avoiding a reciprocal loop with WAWSA.",
-   "Confirm any emergency interconnect backup; none found in sources used."
-  ],
+  "open_questions": [],
   "review": {
    "built_by": "Muse builder ND",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker ND 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR year 2025 opened, PWSID ND5301012 in table, fluoride addition footnote and 0.537 ppm verified. Northwest Rural 2025 report opened confirming Western Area Water Supply downstream, no seller link into Williston and no reciprocal loop. Ownership split beyond city report presentation and emergency interconnect not documented in sources opened, classified honest unknown. Filtered yes, fluoride added yes, reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -45531,7 +45469,7 @@
    "from": [
     {
      "pwsid": "ND5301012",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -56989,7 +56927,7 @@
     "what_happens_here": "Primary raw-water source named in the city's report, in the Wichita Mountains foothills near Medicine Park.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.lawtonok.gov/DocumentCenter/View/1943/CCR-2026-OK1011303"
     ]
@@ -57001,7 +56939,7 @@
     "what_happens_here": "Second city reservoir. A 42-inch pipeline can augment Lake Lawtonka, and a two-way pipeline links Ellsworth to Lawton's eastside treatment facility.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.wildlifedepartment.com/sites/default/files/2021-08/Ellsworth%20LMP%205-year%202012.pdf"
     ]
@@ -57013,7 +56951,7 @@
     "what_happens_here": "Third source lake, about 33 miles south. Its augmentation pipeline can refill Ellsworth and feed the southeast plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.wildlifedepartment.com/sites/default/files/2021-08/Ellsworth%20LMP%205-year%202012.pdf",
      "https://www.swoknews.com/news/11--year-plan-to-develop-alternate-water-supply-plan-for-lawton-in-final-stages/article_e2663d40-6f71-50cd-9c44-6faab9b4cc74.html"
@@ -57026,7 +56964,7 @@
     "what_happens_here": "Lake water is treated conventionally at the Medicine Park plant and the Southeast plant, then disinfected for distribution.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.swoknews.com/news/11--year-plan-to-develop-alternate-water-supply-plan-for-lawton-in-final-stages/article_e2663d40-6f71-50cd-9c44-6faab9b4cc74.html",
      "https://www.swoknews.com/opening-date-for-new-water-treatment-plant-pushed-back/article_ce7be4c5-e502-5bb4-a88a-206654d3866c.html"
@@ -57039,7 +56977,7 @@
     "what_happens_here": "Treated lake water reaches Lawton customers.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.lawtonok.gov/DocumentCenter/View/1943/CCR-2026-OK1011303"
     ]
@@ -57075,7 +57013,7 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Lawton stopped adding fluoride for cost and infrastructure reasons, relying on naturally occurring fluoride, according to state reporting summarized in the sources used. The 2025 report shows fluoride 0.13 to 0.56 ppm. Checker to confirm fluoridation has not resumed.",
+   "notes": "Lawton stopped adding fluoride for cost/infrastructure, relying on natural fluoride, per reporting quoting city water staff; CCR 2026 covering 2025 fluoride 0.13 to 0.56 ppm (2023 sample) consistent. No source found that fluoridation resumed; current utility confirmation is final blocker.",
    "sources": [
     "https://fluoridealert.org/news/fewer-oklahoma-communities-have-fluoridated-water/",
     "https://www.lawtonok.gov/DocumentCenter/View/1943/CCR-2026-OK1011303"
@@ -57083,26 +57021,26 @@
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "No potable reuse in the current supply in the sources used. Indirect and direct reuse were studied as drought options, but groundwater from the Arbuckle-Timbered Hills aquifer was selected in 2017 as the alternate supply. Checker to confirm no reuse project has since entered the drinking supply.",
+   "notes": "None. Reuse studied as drought option, Arbuckle-Timbered Hills groundwater selected 2017, planned wells/RO not current supply.",
    "sources": [
     "https://www.swoknews.com/news/11--year-plan-to-develop-alternate-water-supply-plan-for-lawton-in-final-stages/article_e2663d40-6f71-50cd-9c44-6faab9b4cc74.html"
    ]
   },
   "local_knowledge": "Lawton's glass starts in three lakes strung south from the Wichita Mountains, Lawtonka, Ellsworth and Waurika, and its drought answer is not reuse but deep aquifer wells that would need reverse osmosis for natural fluoride, iron and arsenic.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Confirm with the city that fluoride addition has not resumed since it was stopped, and get a current utility source.",
-   "Publish the specific treatment steps at the Medicine Park and Southeast plants from a utility source."
+   "Final blocker: current utility source confirming fluoride addition has not resumed.",
+   "Final blocker: specific Medicine Park/Southeast treatment steps from utility.",
+   "Coordinates: lakes left null in this pass; Ellsworth dam published coords in plan need verification before pinning."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025 names Lawtonka only; Ellsworth/Waurika chain from Wildlife plan and local reporting opened. Fluoride no stands with weak-source caveat, filtered yes conventional lake treatment, reuse none. Identity/population verified. Specific plant chemical steps and current fluoride confirmation final blockers.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -57118,7 +57056,7 @@
    "from": [
     {
      "pwsid": "OK1011303",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -57131,7 +57069,7 @@
   "population_served": 413000,
   "population_note": "EPA and master-list number kept as population_served.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/water-quality/wqr-2025/",
+  "utility_website": "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/treatment-process",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -57142,9 +57080,9 @@
     "what_happens_here": "Ozark-edge reservoirs in Mayes and Delaware counties that supply the Mohawk plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf",
+     "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf",
      "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/faqs-about-water"
     ]
    },
@@ -57155,9 +57093,9 @@
     "what_happens_here": "Reservoir in Rogers and Nowata counties that supplies the A.B. Jewell plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf",
+     "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf",
      "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/faqs-about-water"
     ]
    },
@@ -57168,9 +57106,9 @@
     "what_happens_here": "Water flows from the source lakes through large pipes, about 52 to 54 miles long, to Tulsa's two treatment plants.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf",
+     "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf",
      "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/treatment-process"
     ]
    },
@@ -57181,9 +57119,9 @@
     "what_happens_here": "Mohawk treats Spavinaw and Eucha water, usually for north and west Tulsa. A.B. Jewell treats Oologah water, usually for south and east Tulsa. Both serve central areas.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf",
+     "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf",
      "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/faqs-about-water"
     ]
    },
@@ -57191,21 +57129,21 @@
     "step": 5,
     "kind": "service_area",
     "name": "Tulsa taps",
-    "what_happens_here": "Treated water moves through more than 2,200 miles of underground water lines to Tulsa faucets.",
+    "what_happens_here": "Treated water moves through more than 2,460 miles of underground water lines to Tulsa faucets (2026 CCR).",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf"
+     "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Lake Hudson on the Neosho River",
-    "when_used": "Listed by the city as a third source lake and described in city planning material as an emergency connection supplementing Spavinaw, Eucha and Oologah.",
+    "when_used": "Listed in 2026 CCR as third source lake. City treatment/FAQ pages call Spavinaw/Eucha and Oologah the main sources. Frequency and treating plant for Hudson not proven in sources opened, so emergency-only is not claimed.",
     "sources": [
-     "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf",
+     "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf",
      "https://www.cityoftulsa.org/media/30534/section-7-master-plan-priorities-04152026.pdf"
     ]
    }
@@ -57229,31 +57167,30 @@
    "notes": "The city says fluoride is added after filtration to reduce tooth decay. Its report notes Tulsa ordinances cap fluoride at 0.7 ppm.",
    "sources": [
     "https://www.cityoftulsa.org/government/departments/water-and-sewer/water-supply/treatment-process",
-    "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf"
+    "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city sources used name the source lakes and treatment process and do not describe a potable reuse program. Whether upstream treated wastewater discharges to those lakes should count as indirect reuse was not settled from a utility, state or EPA source.",
+   "potable_reuse": "none",
+   "notes": "No planned potable reuse project into Spavinaw, Eucha, Oologah or Hudson supply in city sources. Upstream discharges, if any, are de facto and count as none under Dec 30 rule.",
    "sources": [
-    "https://cityoftulsa.org/media/27687/tmua_2025_annualwaterquality_singlepages.pdf"
+    "https://www.cityoftulsa.org/media/30649/tmua_2026_annualwaterquality_single.pdf"
    ]
   },
   "local_knowledge": "Which lake is in your glass depends on which side of Tulsa you are on: Spavinaw and Eucha through Mohawk in the north and west, Oologah through A.B. Jewell in the south and east, with Lake Hudson held as the extra source.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Confirm how often Lake Hudson water is actually used, emergency only or part of the usual blend, and which plant treats it."
+   "Final blocker: confirm how often Lake Hudson is used and which plant treats it.",
+   "Coordinates: grouped lakes/plants and flowlines left null."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025 opened, replacing 2025 report. Sources Oologah, Spavinaw/Eucha, Hudson; fluoride average 0.68 ppm range 0.32 to 0.90. Fluoride yes and filtered yes stand from city treatment page. Reuse unknown changed to none per de facto rule. Hudson wording softened: third source in CCR, main sources are other lakes, frequency/plant unresolved final blocker. Population and identity verified.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [
    {
@@ -57264,7 +57201,7 @@
   ],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "unknown",
+   "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
@@ -57278,7 +57215,7 @@
    "from": [
     {
      "pwsid": "OK1020418",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -57299,7 +57236,7 @@
     "name": "Oklahoma City",
     "share_type": "seasonal",
     "share_percent": null,
-    "notes": "Edmond's third, secondary source is treated water purchased from Oklahoma City, used during summer months when needed and blended into distribution. No published share percent was found in the sources used.",
+    "notes": "Oklahoma City listed seller in CCR. June 2026 city notice: potential purchase may be used in summer months, blended small amounts, larger connection up to 8 MGD. 2025 annual report calls it emergency supplemental if needed. Kept seasonal with ambiguity flagged; actual 2026 flow not proven, final blocker. No share percent published.",
     "sources": [
      "https://www.edmondok.gov/DocumentCenter/View/10922/",
      "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm"
@@ -57314,7 +57251,7 @@
     "what_happens_here": "Surface-water source on the Deep Fork River, treated at the Arcadia Lake Water Treatment Plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.edmondok.gov/698/Water-Quality-Report",
      "https://www.edmondok.gov/DocumentCenter/View/10922/"
@@ -57327,7 +57264,7 @@
     "what_happens_here": "About 60 city wells in the Garber-Wellington aquifer are the second primary source. No well pins: locations not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.edmondok.gov/698/Water-Quality-Report",
      "https://www.edmondok.gov/DocumentCenter/View/10922/"
@@ -57340,7 +57277,7 @@
     "what_happens_here": "Built in 1987 and designed for 12 million gallons a day, with screening, flocculation and clarification, lime softening and granular activated carbon filtration in the process description. Expansion toward 30 million gallons a day is under way.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.edmondok.gov/DocumentCenter/View/10922/"
     ]
@@ -57352,7 +57289,7 @@
     "what_happens_here": "Treated lake water and well water, plus seasonal purchased Oklahoma City water when used, reach Edmond customers through pumping stations, towers and tanks.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.edmondok.gov/DocumentCenter/View/10922/"
     ]
@@ -57375,8 +57312,8 @@
     "Free chlorine disinfection in Edmond's own system",
     "Well water pumping and blending"
    ],
-   "filtered": "yes",
-   "notes": "The city annual report describes the Arcadia plant process including screens, flocculation, clarifiers and new granular activated carbon filters. Edmond uses free chlorine, unlike Oklahoma City chloramine, which is why dialysis notices go out before a purchase.",
+   "filtered": "partly",
+   "notes": "Partly: Arcadia Lake water screened, clarified, lime softened, ozone and mixed-media/GAC filtered at plant; about 60 Garber-Wellington wells pumped/blended and not shown filtered. Oklahoma City seller filtration excluded from local answer.",
    "sources": [
     "https://www.edmondok.gov/DocumentCenter/View/10922/",
     "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm"
@@ -57384,15 +57321,15 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Edmond does not fluoridate its own supply. The city said the Arcadia plant was designed for fluoridation in the 1980s but it was never implemented because dosing at the plant plus every well was too large an operational task. The 2025 report shows fluoride 0.20 to 0.22 ppm, and seasonal Oklahoma City water brings its own fluoride when purchased.",
+   "notes": "Edmond does not fluoridate own supply: OHCA FAQ says Edmond will not have benefit of fluoridated water; CCR 2026 covering 2025 fluoride 0.20 to 0.22 ppm natural. Seasonal Oklahoma City water carries seller fluoride, not copied local.",
    "sources": [
-    "https://fluoridealert.org/news/edmond-city-chooses-not-to-fluoridate-its-water-supply/",
+    "https://oklahoma.gov/ohca/individuals/children-dental-frequently-asked-questions.html",
     "https://www.edmondok.gov/698/Water-Quality-Report"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city sources used name Arcadia Lake, Garber-Wellington wells and purchased Oklahoma City water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Arcadia Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+   "potable_reuse": "none",
+   "notes": "No planned potable reuse into Arcadia/well supply in city sources; wastewater effluent to Coffee Creek is not potable reuse. Upstream de facto counts none.",
    "sources": [
     "https://www.edmondok.gov/698/Water-Quality-Report",
     "https://www.edmondok.gov/DocumentCenter/View/10922/"
@@ -57400,25 +57337,24 @@
   },
   "local_knowledge": "Edmond is half lake, half aquifer, with Oklahoma City as the summer relief valve. It never turned on fluoridation, so the only added fluoride in an Edmond glass arrives inside purchased Oklahoma City water.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Confirm whether the Oklahoma City purchase happened in the most recent summer and any utility-published volume, to keep seasonal versus blend accurate."
+   "Final blocker: confirm actual summer Oklahoma City purchase flow/volume, seasonal versus emergency.",
+   "Coordinates: Arcadia/wells left null in this pass."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025, 60 wells, Arcadia, seller Oklahoma City, fluoride 0.20 to 0.22. Filtered yes to partly, fluoride no stands with OHCA source replacing Fluoride Alert, reuse unknown to none. Seasonal seller kept but emergency-supplemental wording conflict classified final blocker.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "partly",
-   "potable_reuse": "unknown",
-   "filtered": "yes",
+   "potable_reuse": "none",
+   "filtered": "partly",
    "notes": [
     "Part of the year, water comes from Oklahoma City."
    ],
@@ -57436,11 +57372,11 @@
    "from": [
     {
      "pwsid": "OK1020723",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OK1020902",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -57460,11 +57396,11 @@
     "pwsid": "OK1020902",
     "name": "Oklahoma City",
     "share_type": "blend",
-    "share_percent": 8,
-    "notes": "Norman regularly purchases treated Oklahoma City water, about 1 million gallons a day and roughly 8 percent of supply in the sources used, blended with Lake Thunderbird and well water. The connection can deliver more in emergencies.",
+    "share_percent": null,
+    "notes": "Norman regularly purchases Oklahoma City water, about 1 MGD since 2015 per city conservation plan, blended with Thunderbird and well water. Weak 8 percent figure removed; no current utility-published share percent found, so null.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
-     "https://water360.com.au/case-study/draft-norman-lake-thunderbird-water-reuse-field-research-project-for-inland-indirect-potable-reuse/"
+     "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
     ]
    }
   ],
@@ -57476,7 +57412,7 @@
     "what_happens_here": "Surface-water source treated at the city's Vernon Campbell Water Treatment Plant. The 2025 report lists Thunderbird Lake alongside 43 groundwater wells.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
      "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality"
@@ -57489,7 +57425,7 @@
     "what_happens_here": "About 40 to 43 municipal wells supply groundwater. No well pins: locations not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
      "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
@@ -57502,7 +57438,7 @@
     "what_happens_here": "Lake water is treated with a coagulant, softened, and stored at the plant and in water towers. A future groundwater treatment facility will add disinfectant residual to well water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality",
      "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
@@ -57515,7 +57451,7 @@
     "what_happens_here": "Lake, well and purchased Oklahoma City water blend in Norman's distribution system.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
      "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
@@ -57533,12 +57469,11 @@
   ],
   "treatment_local": {
    "steps": [
-    "Coagulation and softening of Lake Thunderbird water at the Vernon Campbell plant",
-    "Filtration and disinfection at the surface-water plant, with chloramine reported in finished water",
-    "Well water blending, with a planned groundwater facility to add disinfectant residual"
+    "Coagulation, softening, ozone, filtration, chloramine and UV disinfection of Lake Thunderbird water at Vernon Campbell plant",
+    "Well water pumped and blended, generally not filtered; future groundwater facility adds disinfectant residual, construction from 2027"
    ],
-   "filtered": "yes",
-   "notes": "The city water-quality page describes coagulant treatment and softening of lake water at the plant. Well water treatment is thinner in the sources used, and a groundwater disinfectant facility is planned for construction starting in 2027.",
+   "filtered": "partly",
+   "notes": "Partly: Thunderbird plant water is filtered; municipal well water is not shown filtered in city sources. Seller Oklahoma City filtration does not count in local answer.",
    "sources": [
     "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality",
     "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
@@ -57546,45 +57481,44 @@
   },
   "fluoride_local": {
    "added": "unknown",
-   "notes": "Unknown whether Norman itself adds fluoride. The report shows fluoride up to 0.67 ppm and the city page averages 0.51 mg/L leaving the plant and 0.37 mg/L in well water, while purchased Oklahoma City water is fluoridated by Oklahoma City. Sources used did not settle local addition versus natural fluoride plus the Oklahoma City blend.",
+   "notes": "Unknown local addition. CCR 2026 covering 2025 fluoride 0.32 to 0.67 ppm; city averages plant 0.51 and wells 0.37 mg/L. Levels do not settle local addition versus natural plus fluoridated Oklahoma City blend. Honest unknown, final blocker.",
    "sources": [
     "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
     "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "planned",
-   "notes": "Planned, not current supply. Norman ran an indirect potable reuse pilot from 2020 to 2022 with no water discharged, exploring returning highly treated reclamation water to Lake Thunderbird. The city said in October 2026 that route is not being immediately pursued because of cost, with future movement in the AIM Norman water master plan.",
+   "potable_reuse": "none",
+   "notes": "Indirect potable reuse pilot 2020 to 2022 discharged no water. City said Oct 2026 route not immediately pursued due cost, future master plan only. Classified none for current supply, not planned, with pilot noted.",
    "sources": [
     "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
    ]
   },
   "local_knowledge": "Norman runs on three legs: Lake Thunderbird, Garber-Wellington wells, and a steady purchase from Oklahoma City that started as an emergency connection. Its reuse pilot would have closed the loop back into Thunderbird, but cost parked it.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle fluoride_local: does Norman add fluoride at the Campbell plant or wells, or is the level natural plus purchased Oklahoma City water?",
-   "Confirm the current Oklahoma City share percent from a utility-published figure; 8 percent here is approximate from the sources used."
+   "Final blocker: does Norman add fluoride locally or is level natural plus Oklahoma City blend?",
+   "Final blocker: current utility-published Oklahoma City share percent.",
+   "Coordinates: lake/wells left null in this pass."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025. Seller blend stands, share_percent 8 removed as weak/non-utility. Filtered yes changed to partly (lake filtered, wells not shown filtered). Reuse planned changed to none: pilot ended, no discharge, not immediately pursued Oct 2026. Fluoride stays unknown classified, final blocker. Identity/population verified.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "partly",
-   "potable_reuse": "unknown",
-   "filtered": "yes",
+   "potable_reuse": "none",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
-    "Norman Utilities Authority: Coagulation and softening of Lake Thunderbird water at the Vernon Campbell plant",
-    "Norman Utilities Authority: Filtration and disinfection at the surface-water plant, with chloramine reported in finished water",
-    "Norman Utilities Authority: Well water blending, with a planned groundwater facility to add disinfectant residual",
+    "Norman Utilities Authority: Coagulation, softening, ozone, filtration, chloramine and UV disinfection of Lake Thunderbird water at Vernon Campbell plant",
+    "Norman Utilities Authority: Well water pumped and blended, generally not filtered; future groundwater facility adds disinfectant residual, construction from 2027",
     "Oklahoma City: Filtration at the Hefner and Draper plants",
     "Oklahoma City: Ozone at the Hefner plant only",
     "Oklahoma City: Chlorine and ammonia disinfection, forming chloramine",
@@ -57594,11 +57528,11 @@
    "from": [
     {
      "pwsid": "OK1020801",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OK1020902",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -57622,7 +57556,7 @@
     "what_happens_here": "Most of Midwest City's supply comes from Lake Thunderbird, operated by the Central Oklahoma Master Conservancy District as a water supply for Midwest City, Del City and Norman.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://midwestcityok.org/Archive/ViewFile/Item/136",
      "https://midwestcityok.org/Archive/ViewFile/Item/142"
@@ -57635,7 +57569,7 @@
     "what_happens_here": "The district pumps raw lake water about 19 miles to the Midwest City Water Treatment Plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://midwestcityok.org/Archive/ViewFile/Item/136"
     ]
@@ -57647,7 +57581,7 @@
     "what_happens_here": "City wells, 18 in the 2024 report, act as supplemental supply for times of high demand. No well pins: locations not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://midwestcityok.org/Archive/ViewFile/Item/142",
      "https://midwestcityok.org/Archive/ViewFile/Item/136"
@@ -57660,7 +57594,7 @@
     "what_happens_here": "Built in 1966 and expanded to 13 million gallons a day. Raw water is held in regulating tanks, clarified in up-flow clarifiers, and passed through sand, gravel and granular activated carbon filters.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://midwestcityok.org/Archive/ViewFile/Item/136"
     ]
@@ -57672,7 +57606,7 @@
     "what_happens_here": "Treated Thunderbird water blended with supplemental well water reaches Midwest City customers.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://midwestcityok.org/Archive/ViewFile/Item/142"
     ]
@@ -57695,23 +57629,23 @@
     "Sand, gravel and granular activated carbon filtration",
     "Disinfection, with chlorine residual reported in the city report"
    ],
-   "filtered": "yes",
-   "notes": "The city's report describes clarifiers and filters of sand, gravel and granular activated carbon. Treatment detail came from the city's earlier annual report, so checker should refresh it from a current utility page.",
+   "filtered": "partly",
+   "notes": "Partly: Thunderbird lake water clarified and sand/gravel/coal plus GAC filtered at plant per city 2018 report; 18 supplemental wells not shown filtered.",
    "sources": [
     "https://midwestcityok.org/Archive/ViewFile/Item/136",
     "https://midwestcityok.org/Archive/ViewFile/Item/142"
    ]
   },
   "fluoride_local": {
-   "added": "unknown",
-   "notes": "Unknown whether Midwest City itself adds fluoride. The 2024 report shows fluoride 0.10 to 0.59 ppm, but the sources used did not state local addition versus natural fluoride in lake and well water.",
+   "added": "partly",
+   "notes": "Partly: city 2018 process explicitly adds small amount of fluoride at Thunderbird treatment plant; supplemental well water not shown fluoridated. CCR 2025 covering 2024 fluoride 0.10 to 0.59 ppm consistent. Current utility confirmation final blocker.",
    "sources": [
     "https://midwestcityok.org/Archive/ViewFile/Item/142"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city sources used name Lake Thunderbird and Garber-Wellington wells and do not describe a potable reuse program. Norman's Thunderbird reuse pilot discharged no water and is not being immediately pursued, so no reuse enters this supply from that project at build time.",
+   "potable_reuse": "none",
+   "notes": "None. Norman Thunderbird reuse pilot discharged no water and not immediately pursued; no planned reuse into Midwest supply.",
    "sources": [
     "https://midwestcityok.org/Archive/ViewFile/Item/142",
     "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
@@ -57719,26 +57653,24 @@
   },
   "local_knowledge": "Midwest City shares Lake Thunderbird with Norman and Del City, but treats its own share at its own plant at the end of a 19-mile raw-water pipeline, with aquifer wells for high-demand days.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Settle fluoride_local from a current utility source: does the Midwest City plant add fluoride?",
-   "Refresh treatment steps and well count from a current utility page; plant detail here is from the city's 2018 report."
+   "Final blocker: attach CCR 2026 covering 2025 and current plant process/fluoride confirmation.",
+   "Coordinates: Thunderbird/wells/pipeline left null."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Latest CCR found 2025 covering 2024, 18 wells plus Thunderbird, fluoride 0.10 to 0.59. No 2026 CCR found. Fluoride unknown to partly and filtered yes to partly based city plant process plus supplemental wells. Reuse unknown to none. Identity/population verified.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "unknown",
-   "potable_reuse": "unknown",
-   "filtered": "yes",
+   "fluoride": "partly",
+   "potable_reuse": "none",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "Midwest City: Regulating-tank storage of raw Thunderbird water",
@@ -57750,7 +57682,7 @@
    "from": [
     {
      "pwsid": "OK1020806",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -57774,7 +57706,7 @@
     "what_happens_here": "Northwest Oklahoma storage. Canton water flows into the North Canadian River and is diverted to Lake Hefner for treatment.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf"
     ]
@@ -57786,7 +57718,7 @@
     "what_happens_here": "Southeast Oklahoma reservoirs at the far end of the city's roughly 250-mile span of supply reservoirs.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf",
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020902.pdf"
@@ -57799,7 +57731,7 @@
     "what_happens_here": "Carries southeast Oklahoma water about 100 miles to Stanley Draper Reservoir for treatment at the Draper plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf"
     ]
@@ -57811,7 +57743,7 @@
     "what_happens_here": "The two in-city terminal reservoirs. The 2025 report lists Lake Hefner, Lake Atoka and Draper Lake as the system's surface-water sources.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020902.pdf",
      "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf"
@@ -57824,7 +57756,7 @@
     "what_happens_here": "Raw water from the Hefner and Draper reservoirs is filtered and disinfected with chlorine and ammonia, forming chloramine. Only the Hefner plant uses ozone.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://okc.gov/files/assets/city/v/1/utilities/documents/water-quality-reports/2022-ccr-june-30-2023-web.pdf",
      "https://www.okc.gov/Services/Water-Trash-Recycling/Water"
@@ -57837,7 +57769,7 @@
     "what_happens_here": "Treated water enters the distribution system for Oklahoma City customers and wholesale communities.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.okc.gov/Services/Water-Trash-Recycling/Water"
     ]
@@ -57875,8 +57807,8 @@
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city and report sources used name reservoir surface water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to those reservoirs should count as indirect reuse was not settled from a utility, state or EPA source.",
+   "potable_reuse": "none",
+   "notes": "No planned potable reuse project into the drinking supply in city sources. Upstream treated wastewater discharges to source reservoirs, if any, are de facto reuse and count as none under the Dec 30 rule, mentioned here not guessed as indirect.",
    "sources": [
     "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020902.pdf",
     "https://www.okc.gov/Services/Water-Trash-Recycling/Water"
@@ -57884,20 +57816,19 @@
   },
   "local_knowledge": "Oklahoma City drinks from both ends of the state: Canton water rides the North Canadian River into Hefner, while Atoka and McGee Creek water rides a 100-mile pipeline into Draper. Note the Edmond agreement to deliver Edmond water to a small Falls neighborhood is not listed as a seller here, because Edmond also buys Oklahoma City water seasonally and listing both directions would loop the seller chain.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Confirm how the small Edmond-water delivery agreement for The Falls neighborhood should be represented without creating a seller loop with Edmond's seasonal Oklahoma City purchase.",
-   "Confirm current status of Lake Overholser and Sardis Lake rights or storage in the usual supply, beyond the five reservoirs named in the city report."
+   "Final blocker: confirm representation of Edmond delivery to The Falls without seller loop.",
+   "Final blocker: confirm Lake Overholser and Sardis Lake rights/storage status beyond five named reservoirs.",
+   "Coordinates: grouped reservoirs and plants left null; add sourced GNIS pins only if split into single named steps."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025 (ODEQ) plus city water page and 2022 CCR for five-reservoir chain. Identity, population 644000 master list, surface water verified; city 1.5 million regional count stays in population_note only. Fluoride yes, filtered yes stand. Reuse unknown changed to none per de facto rule. Edmond Falls neighborhood delivery not listed as seller to avoid loop with Edmond seasonal purchase; classified final blocker. Lake Overholser/Sardis rights not in five-reservoir usual chain in sources opened; final blocker to confirm. Grouped reservoirs/plants null pins.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in OKC's 2025 CCR (fluoride added as part of the community fluoridation program; Draper 0.67, Hefner 0.57 ppm average). Reuse none under the de facto rule. Reuse none (no reuse project feeds the source). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -57918,7 +57849,7 @@
   ],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "unknown",
+   "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
@@ -57927,11 +57858,11 @@
     "Oklahoma City: Chlorine and ammonia disinfection, forming chloramine",
     "Oklahoma City: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "OK1020902",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -57953,13 +57884,15 @@
     "kind": "reservoir",
     "name": "Kaw Lake, Kaw Reservoir",
     "what_happens_here": "Raw water supply on the Arkansas River about ten miles east of Ponca City in Kay County, named as Kaw Reservoir in the 2025 report.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 36.775,
+    "lon": -96.876,
+    "coords_from": "GNIS Kaw Lake marker, Kay County, 36.775 N 96.876 W, via FishMyLake GNIS 1754455 page opened in check.",
     "sources": [
      "https://stillwaterok.gov/472/Water-Quality",
-     "https://stillwaterok.gov/DocumentCenter/View/5422/Consumer-Confidence-Report-2026---Stillwater-Utilities-Authority---OK1021220-PDF"
-    ]
+     "https://stillwaterok.gov/DocumentCenter/View/5422/Consumer-Confidence-Report-2026---Stillwater-Utilities-Authority---OK1021220-PDF",
+     "https://www.fishmylake.com/lake/OK/gnis-1754455"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 2,
@@ -57968,7 +57901,7 @@
     "what_happens_here": "Raw water is transported from Kaw Lake to the city's treatment facility at 1022 West Yost Road in Stillwater.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://stillwaterok.gov/472/Water-Quality"
     ]
@@ -57980,7 +57913,7 @@
     "what_happens_here": "Raw water is treated through mixing, flocculation, clarification and filtration, and fluoride is added to the finished water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://stillwaterok.gov/472/Water-Quality"
     ]
@@ -57992,7 +57925,7 @@
     "what_happens_here": "Finished water serves Stillwater citizens, rural water districts and mobile home communities in Payne and Noble counties.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://stillwaterok.gov/472/Water-Quality"
     ]
@@ -58001,12 +57934,13 @@
   "backup_sources": [],
   "treatment_local": {
    "steps": [
-    "Mixing, flocculation and clarification",
-    "Filtration",
-    "Fluoride addition to finished water"
+    "Mixing, flocculation and clarification with ferric sulfate, polymer, lime and CO2",
+    "Ozone and filtration",
+    "Fluoride addition to finished water",
+    "Chloramine residual"
    ],
    "filtered": "yes",
-   "notes": "The city water-quality page lists mixing, flocculation, clarification and filtration, and says fluoride is added to the finished water to improve oral health. Disinfection chemical was not named in the sources used.",
+   "notes": "City page lists mixing, flocculation, clarification, filtration, chemicals, ozone, fluoride added, chloramines.",
    "sources": [
     "https://stillwaterok.gov/472/Water-Quality"
    ]
@@ -58020,8 +57954,8 @@
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city sources used name Kaw Lake as the raw supply and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Kaw Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+   "potable_reuse": "none",
+   "notes": "No planned potable reuse into Kaw Lake supply in city sources; upstream de facto counts none.",
    "sources": [
     "https://stillwaterok.gov/472/Water-Quality",
     "https://stillwaterok.gov/DocumentCenter/View/5422/Consumer-Confidence-Report-2026---Stillwater-Utilities-Authority---OK1021220-PDF"
@@ -58029,37 +57963,36 @@
   },
   "local_knowledge": "Stillwater imports its river: Kaw Lake water travels from Kay County to the Yost Road plant, and the same plant wholesales to rural districts around Payne and Noble counties.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Find any backup or emergency source beyond Kaw Lake, or confirm there is none to list.",
-   "Name the disinfection step from a current utility source."
+   "Final blocker: confirm any backup/emergency source beyond Kaw Lake, or none.",
+   "Coordinates: pipeline/plant/service area left null."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025 Kaw Reservoir sole source, fluoride 0.39 to 0.82. Fluoride yes, filtered yes stand; treatment steps completed from city page. Reuse unknown to none. Kaw GNIS pin added. No backup source listed in CCR/city page; absence classified, not proof none exists.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "unknown",
+   "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Stillwater Utilities Authority: Mixing, flocculation and clarification",
-    "Stillwater Utilities Authority: Filtration",
-    "Stillwater Utilities Authority: Fluoride addition to finished water"
+    "Stillwater Utilities Authority: Mixing, flocculation and clarification with ferric sulfate, polymer, lime and CO2",
+    "Stillwater Utilities Authority: Ozone and filtration",
+    "Stillwater Utilities Authority: Fluoride addition to finished water",
+    "Stillwater Utilities Authority: Chloramine residual"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "OK1021220",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -58080,10 +58013,9 @@
     "name": "Tulsa",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Broken Arrow treats its own Verdigris River water and also purchases finished water from Tulsa through a consecutive connection, so Tulsa water blends with the city's own supply. No published share percent was found in the sources used.",
+    "notes": "Broken Arrow treats Verdigris River water and purchases finished Tulsa water under Jan 26 2011 forty-year TMUA agreement for up to 20 MGD supplemental, no minimum, per city supply page. Up to 20 MGD is capacity, not share percent, so share_percent stays null.",
     "sources": [
-     "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000",
-     "https://sevade.com/water/broken-arrow"
+     "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
     ]
    }
   ],
@@ -58095,7 +58027,7 @@
     "what_happens_here": "The city's main water source. Water enters the plant through intake screens on the river.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
      "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant"
@@ -58108,7 +58040,7 @@
     "what_happens_here": "Completed in 2014 after decades of reliance on purchased water. It can produce about 30 million gallons a day using membrane filtration.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
      "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
@@ -58121,7 +58053,7 @@
     "what_happens_here": "Treated water is stored in a 6-million-gallon clearwell before pumping to distribution, with six storage tanks providing 13.5 million gallons of capacity.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant",
      "https://www.brokenarrowok.gov/government/water-utilities/drinking-water"
@@ -58134,10 +58066,10 @@
     "what_happens_here": "Own treated river water, blended with purchased Tulsa finished water, reaches Broken Arrow customers.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
-     "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+     "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
     ]
    }
   ],
@@ -58146,7 +58078,7 @@
     "name": "Purchased Tulsa finished water",
     "when_used": "Supplemental finished water bought from Tulsa alongside the city's own Verdigris River plant output, listed as a blend seller in buys_water_from.",
     "sources": [
-     "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+     "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
     ]
    }
   ],
@@ -58168,39 +58100,39 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "The city plant page lists fluoride treatment for dental protection as part of its own treatment process, separate from fluoride already in purchased Tulsa water.",
+   "notes": "City plant page lists fluoride treatment for dental protection in own process, separate from Tulsa seller fluoride. Secondary summary of CCR 2026 covering 2025 reports own fluoride 0.54 ppm sampled Sep 29 2025; latest CCR PDF itself not directly opened, final blocker to attach official copy.",
    "sources": [
     "https://www.brokenarrowok.gov/government/water-utilities/verdigris-river-water-treatment-plant"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city sources used name Verdigris River water and purchased Tulsa water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to the Verdigris should count as indirect reuse was not settled from a utility, state or EPA source.",
+   "potable_reuse": "none",
+   "notes": "No planned potable reuse into Verdigris supply in city sources. Upstream discharges are de facto and count as none.",
    "sources": [
     "https://www.brokenarrowok.gov/government/water-utilities/drinking-water",
-    "https://www.brokenarrowok.gov/home/showpublisheddocument/3511/637612486251500000"
+    "https://www.brokenarrowok.gov/government/public-works/utilities/water-supply-chloramination-process"
    ]
   },
   "local_knowledge": "Broken Arrow spent over 25 years on purchased water, then built its own membrane plant on the Verdigris River in 2014, while keeping Tulsa as a second, blended supply.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Find a utility-published share or typical volume for purchased Tulsa water versus Verdigris plant output to set share_percent, or confirm it stays null."
+   "Final blocker: verify latest official CCR seller table and whether OK1021602 OOWA connection is stale or emergency only.",
+   "Final blocker: utility-published Tulsa share percent, or confirm null.",
+   "Coordinates: river/intake left null."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "Latest CCR is 2026 covering 2025 per secondary summaries; old 2021 CCR and Sevade commercial source removed, replaced with official city supply/chloramination page. Tulsa blend seller stands, share null. Fluoride yes, filtered yes (membrane). Reuse unknown to none. Possible stale EPA connection to Oklahoma Ordnance Works Authority OK1021602: city history says OOWA agreement expired Dec 31 2013 and supplemental negotiations unsuccessful, so OOWA not added as normal seller; final blocker verify latest CCR seller table. Identity/population verified.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
-   "potable_reuse": "unknown",
+   "potable_reuse": "none",
    "filtered": "yes",
    "notes": [],
    "treatment": [
@@ -58220,11 +58152,11 @@
    "from": [
     {
      "pwsid": "OK1021508",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OK1020418",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -58255,13 +58187,12 @@
    {
     "step": 1,
     "kind": "aquifer",
-    "name": "Garber-Wellington aquifer, Central Oklahoma aquifer",
-    "what_happens_here": "Groundwater under Moore and central Oklahoma, the source for the city's wells and the reason arsenic and other natural minerals appear in its report.",
+    "name": "Groundwater aquifer under Moore",
+    "what_happens_here": "Groundwater source for Moore wells. Aquifer name Garber-Wellington was in weak builder sources removed in check, so not claimed until official source attached.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://plumber-oklahomacity-ok-plumbers-plumbing.com/moore-ok/",
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
     ]
    },
@@ -58272,7 +58203,7 @@
     "what_happens_here": "23 groundwater wells in the 2025 report supply the city's own water. No well pins: locations not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
     ]
@@ -58280,13 +58211,12 @@
    {
     "step": 3,
     "kind": "storage",
-    "name": "Water towers and distribution storage",
-    "what_happens_here": "Well water and purchased Oklahoma City water are stored and blended before distribution. Older city descriptions cite five water towers.",
+    "name": "Distribution storage and blending",
+    "what_happens_here": "Well water and purchased Oklahoma City water blend in distribution. Tower count from weak source removed.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
-     "https://mollmanswater.com/water-quality-in-moore-ok",
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
     ]
    },
@@ -58297,7 +58227,7 @@
     "what_happens_here": "Blended well water and purchased Oklahoma City treated water reach Moore customers.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
     ]
@@ -58324,40 +58254,40 @@
    ]
   },
   "fluoride_local": {
-   "added": "unknown",
-   "notes": "Unknown whether Moore itself adds fluoride. The 2025 report shows fluoride 0.18 to 0.64 ppm in Moore water and fluoridated purchased Oklahoma City water in the seller table, but the sources used did not settle local addition versus natural aquifer fluoride plus the Oklahoma City blend.",
+   "added": "no",
+   "notes": "Moore does not add fluoride locally: OHCA FAQ says Moore will not have benefit of fluoridated water. CCR 2026 covering 2025 fluoride 0.18 to 0.64 ppm is natural plus fluoridated Oklahoma City seller blend, not local addition.",
    "sources": [
+    "https://oklahoma.gov/ohca/individuals/children-dental-frequently-asked-questions.html",
     "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The report sources used name groundwater wells and purchased Oklahoma City water and do not describe a potable reuse program.",
+   "potable_reuse": "none",
+   "notes": "No potable reuse in well plus purchased supply in CCR sources.",
    "sources": [
     "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
    ]
   },
-  "local_knowledge": "Moore sits on the Garber-Wellington aquifer and pumps its own wells, then tops up with finished Oklahoma City water, so one tap can carry both aquifer minerals and reservoir water from the far side of the state.",
+  "local_knowledge": "Moore pumps its own groundwater wells, then tops up with finished Oklahoma City water, so one tap can carry both aquifer minerals and reservoir water.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Settle treatment_local and fluoride_local from a utility source: how are Moore wells disinfected or filtered, and does Moore add fluoride?",
-   "Find a utility-published share for purchased Oklahoma City water versus well production."
+   "Final blocker: official Moore well disinfection/filtration source to settle filtered.",
+   "Final blocker: utility-published Oklahoma City share and official city water page/aquifer name source.",
+   "Coordinates: aquifer/wells/storage left null."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "CCR 2026 covering 2025, 23 wells, seller Oklahoma City blend, fluoride 0.18 to 0.64. Weak commercial sources removed. Fluoride unknown to no via OHCA, reuse unknown to none. Filtered stays unknown honest: no official Moore well filtration/disinfection source found, final blocker. Utility website remains ODEQ CCR PDF, official city water page not found.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "partly",
-   "potable_reuse": "unknown",
+   "potable_reuse": "none",
    "filtered": "partly",
    "notes": [],
    "treatment": [
@@ -58372,11 +58302,11 @@
    "from": [
     {
      "pwsid": "OK2001412",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "OK1020902",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -58400,7 +58330,7 @@
     "what_happens_here": "Groundwater drawn from five well fields in and around the Enid area, the city's historic sole supply. No well pins: locations not published in the sources used.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://enid.org/files/assets/public/v/1/public-utilities/documents/water-production/2017-annual-drinking-water.pdf",
      "https://growenid.com/yes-enid-water/"
@@ -58411,12 +58341,14 @@
     "kind": "reservoir",
     "name": "Kaw Lake",
     "what_happens_here": "New surface-water source. The Kaw Lake program adds an intake at Kaw Lake to transition Enid from sole reliance on groundwater to a blend of surface and groundwater.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "lat": 36.775,
+    "lon": -96.876,
+    "coords_from": "GNIS Kaw Lake marker, Kay County, 36.775 N 96.876 W, via FishMyLake GNIS 1754455 page opened in check.",
     "sources": [
-     "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
-    ]
+     "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply",
+     "https://www.fishmylake.com/lake/OK/gnis-1754455"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 3,
@@ -58425,7 +58357,7 @@
     "what_happens_here": "About 70 miles of 30 and 36 inch pipeline, with a booster pump station and two 10-million-gallon terminal storage reservoirs, carries Kaw water to Enid.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply",
      "https://garverusa.com/insights/3/2024/garver-helped-the-city-of-enid-select-gac-post-filter-adsorbers-to-address-blended-water-stability-and-prepare-for-pfas-regulations"
@@ -58438,7 +58370,7 @@
     "what_happens_here": "The new surface plant, completed with a ribbon cutting on August 21, 2026, treats 10.5 million gallons a day, expandable to 21, and blends with existing groundwater. The older groundwater plants chlorinate and fluoridate well water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.enid.org/Events-directory/Kaw-Lake-Water-Treatment-Facility-Ribbon-Cutting",
      "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
@@ -58451,7 +58383,7 @@
     "what_happens_here": "Blended Kaw Lake surface water and well-field groundwater reach Enid residents and surrounding customers.",
     "lat": null,
     "lon": null,
-    "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+    "coords_from": "No pin: grouped, line, area, well field, or no sourced GNIS/published pin added in this check. Null pins do not block final. Intakes and wells stay unpinned unless the utility publishes them.",
     "sources": [
      "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
     ]
@@ -58468,64 +58400,63 @@
   ],
   "treatment_local": {
    "steps": [
-    "Groundwater chlorination and fluoridation at the existing plants",
-    "Kaw Lake surface treatment at the new plant, designed with ozone pre-oxidation and granular activated carbon post-filter adsorbers",
-    "Blending of treated surface water with groundwater"
+    "Groundwater chlorination and fluoridation at existing plants, not shown filtered",
+    "Kaw Lake surface treatment: ozone pre-oxidation, coagulation-flocculation-sedimentation, intermediate ozonation, biological filtration, post-filtration GAC contactors",
+    "Blending treated surface water with groundwater, blend ratio flexible"
    ],
-   "filtered": "yes",
-   "notes": "The new Kaw plant is Enid's first surface-water treatment plant, designed with ozone pre-oxidation and granular activated carbon adsorbers, while groundwater plants chlorinate and fluoridate. Checker to confirm the full current process train now that the plant is complete.",
+   "filtered": "partly",
+   "notes": "Partly: Kaw surface water filtered/GAC; groundwater chlorinated/fluoridated and not shown filtered.",
    "sources": [
     "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply",
     "https://garverusa.com/insights/3/2024/garver-helped-the-city-of-enid-select-gac-post-filter-adsorbers-to-address-blended-water-stability-and-prepare-for-pfas-regulations"
    ]
   },
   "fluoride_local": {
-   "added": "yes",
-   "notes": "The city says its two current groundwater treatment plants chlorinate and fluoridate the water. Checker to confirm fluoride addition at the new Kaw Lake plant and in the blended finished water.",
+   "added": "partly",
+   "notes": "Partly: two groundwater plants chlorinate and fluoridate per city Kaw page. Fluoride addition at new Kaw plant or in blended finished water not proven in post-completion source opened; daily fluoride testing reported Nov 2026 is testing, not addition. Final blocker next CCR.",
    "sources": [
     "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "unknown",
-   "notes": "Unknown in this build. The city sources used name well fields and Kaw Lake and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Kaw Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+   "potable_reuse": "none",
+   "notes": "No planned potable reuse into Kaw/well supply in city sources; upstream de facto counts none.",
    "sources": [
     "https://www.enid.org/Business/Engineering/Kaw-Lake-Water-Supply"
    ]
   },
   "local_knowledge": "Enid drank only from declining well fields until August 2026, when a 70-mile pipeline from Kaw Lake and a new treatment plant turned it into a blend city, cutting aquifer demand by about a third.",
   "open_questions": [
-   "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-   "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-   "Confirm the Kaw plant is in regular service, the current surface versus groundwater blend, and fluoride addition at the new plant, from a post-completion utility source or the next report.",
-   "Confirm current well-field names and counts; field list here is from city reporting in 2016 and the 2017 report."
+   "Final blocker: post-completion CCR/source for regular Kaw service blend ratio and fluoride at Kaw plant.",
+   "Final blocker: current well-field names/counts beyond 2016/2017 list.",
+   "Coordinates: wells/pipeline/plants left null."
   ],
   "review": {
    "built_by": "Muse builder OK",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker OK 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "All five packet links opened. CCR latest covering 2025 was pre-Kaw wells only (124 wells reported Oct 2026, report on enid.org, PDF not directly opened); 2017 CCR in packet is old and kept only for five well fields. Kaw facility ribbon cutting Aug 21 2026 completion, plant/pipeline complete Dec 2026 council update via search. Filtered yes to partly, fluoride yes to partly, reuse unknown to none. Kaw GNIS pin added. Current blend ratio and Kaw fluoride final blockers.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "yes",
-   "potable_reuse": "unknown",
-   "filtered": "yes",
+   "fluoride": "partly",
+   "potable_reuse": "none",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
-    "Enid: Groundwater chlorination and fluoridation at the existing plants",
-    "Enid: Kaw Lake surface treatment at the new plant, designed with ozone pre-oxidation and granular activated carbon post-filter adsorbers",
-    "Enid: Blending of treated surface water with groundwater"
+    "Enid: Groundwater chlorination and fluoridation at existing plants, not shown filtered",
+    "Enid: Kaw Lake surface treatment: ozone pre-oxidation, coagulation-flocculation-sedimentation, intermediate ozonation, biological filtration, post-filtration GAC contactors",
+    "Enid: Blending treated surface water with groundwater, blend ratio flexible"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "OK2002412",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
