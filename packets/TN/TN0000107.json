@@ -4,7 +4,7 @@
   "state": "TN",
   "city_or_area": "Chattanooga, East Ridge, Red Bank, Lookout Mountain and nearby communities, Tennessee",
   "population_served": 207046,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 207,046 kept exact. The 2025 CCR also lists Georgia wholesale communities (Catoosa Utility District Authority, Fort Oglethorpe, Walker County) plus Tennessee retail and wholesale towns, so the regional served population is larger than the EPA retail count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://amwater.com/tnaw/water-information/water-quality/water-quality-faqs",
   "special": "",
@@ -17,35 +17,38 @@
       "what_happens_here": "The Citico Water Treatment Plant in Chattanooga draws surface water from the Tennessee River, rated reasonably susceptible to potential contamination.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-      ]
+        "https://amwater.com/ccr/chattanooga.pdf"
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
       "kind": "treatment_plant",
       "name": "Citico Water Treatment Plant",
-      "what_happens_here": "Flocculation, sedimentation, filtration and disinfection, then water is pumped into the distribution system. About 40 million gallons a day on average in the company summary.",
+      "what_happens_here": "Flocculation, sedimentation, filtration and disinfection, then water is pumped into the distribution system. The 2025 CCR reports an average of 43 million gallons a day supplied.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "http://amwater.com/resources/files/am916i.pdf",
-        "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-      ]
+        "https://amwater.com/ccr/chattanooga.pdf"
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
       "kind": "pipeline",
       "name": "Chattanooga distribution system",
-      "what_happens_here": "The Chattanooga system serves Chattanooga, East Ridge, Elder Mountain, Lookout Mountain, Red Bank and Signal Mountain as a wholesale customer.",
+      "what_happens_here": "The Chattanooga system serves Chattanooga, East Ridge, Elder Mountain, Lookout Mountain, Red Bank and Signal Mountain (wholesale) in Tennessee, and Lookout Mountain plus wholesale Catoosa Utility District Authority, Fort Oglethorpe and Walker County in Georgia, per the 2025 CCR.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-      ]
+        "https://amwater.com/ccr/chattanooga.pdf"
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -54,10 +57,11 @@
       "what_happens_here": "Homes and businesses in the Chattanooga service area receive treated Tennessee River water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf"
-      ]
+        "https://amwater.com/ccr/chattanooga.pdf"
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [],
@@ -80,32 +84,32 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Local ordinances require fluoride in the communities served and the Citico report discusses adjusting fluoride to state fluoridation standards. Recent reports list about 0.69 mg/L average.",
+    "notes": "Tennessee American Water adds fluoride at the Citico plant as required by local law. The 2025 CCR lists fluoride at 0.69 ppm average, range 0.67 to 0.71 ppm, against natural source water fluoride of about 0.1 ppm reported in the 2024 CCR.",
     "sources": [
-      "https://amwater.com/tnaw/water-information/water-quality/water-quality-faqs",
-      "https://amwater.com/tnaw/resources/pdf/ccr/chattanooga_2024.pdf",
-      "https://tennesseedentalauthority.com/chattanooga-tn-fluoride"
+      "https://amwater.com/ccr/chattanooga.pdf",
+      "https://amwater.com/tnaw/water-information/water-quality/water-quality-faqs"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names the Tennessee River as the source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2025 CCR names the Tennessee River as the source and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://amwater.com/ccr/chattanooga.pdf",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Tennessee River water through the Citico plant, then to Chattanooga area taps.",
   "open_questions": [
-    "Confirm emergency interconnections and wholesale boundaries. Signal Mountain is a wholesale customer, not a seller to this system."
+    "Emergency interconnections not confirmed in official sources opened 2026-12-30; no seller added. Confirm with the utility before final if a normal or emergency purchase exists."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population, Tennessee River source, Citico treatment and filtered yes, fluoride added yes. Fixes dated 2026-12-30: replaced 2024 CCR links with the 2025 CCR, corrected average supply from about 40 to 43 MGD, added Georgia wholesale communities to the distribution step, updated fluoride to the 2025 value, removed the Tennessee Dental Authority secondary source. Open question classified: wholesale boundaries resolved from the 2025 CCR; emergency interconnections are an honest unknown, no official source opened confirms a normal or emergency seller, so none was added. Pins left null, no sourced public pin verified. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

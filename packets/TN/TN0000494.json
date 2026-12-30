@@ -6,7 +6,7 @@
   "population_served": 789969,
   "population_note": "789,969 is the EPA master list count. Metro reports more than 226,500 customer accounts, which is not a population count.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.nashville.gov/departments/water/community-education/reports/water-quality",
+  "utility_website": "https://www.nashville.gov/departments/water/water-quality",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -17,46 +17,63 @@
       "what_happens_here": "Metro Water Services collects and screens Cumberland River water before it enters treatment. TDEC rates the source highly susceptible to potential contamination.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
-      ]
+        "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
       "kind": "treatment_plant",
       "name": "K.R. Harrington and Omohundro Water Treatment Plants",
-      "what_happens_here": "Two plants treat the river water with alum coagulation, flocculation and sedimentation, then filtration, bleach disinfection and added fluoride.",
+      "what_happens_here": "Two plants treat the river water: Omohundro up to 90 million gallons a day and K.R. Harrington up to 112, averaging 109 combined. Alum coagulation, flocculation and sedimentation, then filtration, bleach disinfection and added fluoride.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
-      ]
+        "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
-      "kind": "pipeline",
-      "name": "Metro distribution system",
-      "what_happens_here": "Treated water is delivered to more than 226,500 customers throughout Metropolitan Nashville and Davidson County.",
+      "kind": "storage",
+      "name": "Metro reservoirs and pumping stations",
+      "what_happens_here": "Finished water moves through 35 reservoirs and 54 pumping stations into more than 3,100 miles of water mains, per the 2025 CCR.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_quality": null,
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+        "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
       ]
     },
     {
       "step": 4,
-      "kind": "service_area",
-      "name": "Nashville taps",
-      "what_happens_here": "Homes and businesses in Metropolitan Nashville and Davidson County receive the treated Cumberland River water.",
+      "kind": "pipeline",
+      "name": "Metro distribution system",
+      "what_happens_here": "Treated water is delivered to more than 226,500 customers in Davidson County and parts of Rutherford and Williamson counties.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
-      ]
+        "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+      ],
+      "coords_quality": null
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Nashville taps",
+      "what_happens_here": "Homes and businesses in Metropolitan Nashville, Davidson County and parts of Rutherford and Williamson counties receive the treated Cumberland River water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
+      "sources": [
+        "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
@@ -64,7 +81,7 @@
       "name": "Second treatment plant (Harrington or Omohundro)",
       "when_used": "Redundancy between the two Cumberland River plants. Metro says it can withdraw from more than one river level to minimize contamination chance.",
       "sources": [
-        "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+        "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
       ]
     }
   ],
@@ -81,35 +98,36 @@
     "filtered": "yes",
     "notes": "Conventional surface water treatment at Harrington and Omohundro.",
     "sources": [
-      "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+      "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Metro adds a small amount of fluoride as endorsed by the Metro Health Department. The 2024 report lists 0.68 ppm average.",
+    "notes": "Metro adds a small amount of fluoride as endorsed by the Metro Health Department. The 2025 CCR lists fluoride at 0.67 ppm, range 0.56 to 0.75 ppm.",
     "sources": [
-      "https://www.nashville.gov/sites/default/files/2025-05/2024_MWS_Consumer_Confidence_Report.pdf"
+      "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names the Cumberland River as the drinking water source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2025 CCR names the Cumberland River as the drinking water source, rated highly susceptible, and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://www.nashville.gov/sites/default/files/2026-05/2025_Consumer_Confidence_Report-FINAL.pdf?ct=1777986674",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Cumberland River water, treated at Omohundro and K.R. Harrington, then out to Nashville taps.",
   "open_questions": [
-    "Pin both plants and storage from GNIS or utility maps. Confirm any emergency interconnections with neighboring systems and whether any belong in buys_water_from as emergency."
+    "Emergency interconnections with neighboring systems not confirmed in official sources opened 2026-12-30; no seller added."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population with Metro customer accounts kept in population_note, Cumberland River source, two plant treatment, filtered yes, fluoride added yes. Fixes dated 2026-12-30: replaced the dead utility website URL, which returned 404, with the live Metro water quality page; replaced 2024 CCR links with the 2025 CCR; added plant capacities and combined average; added the storage step with reservoir, pumping station and mains counts; corrected the service area to include parts of Rutherford and Williamson counties; updated fluoride to the 2025 value. Open question classified: emergency interconnections are an honest unknown, no official source opened confirms one, so no emergency seller was added. Pins left null, no sourced public pin verified. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

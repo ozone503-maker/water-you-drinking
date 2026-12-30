@@ -17,10 +17,11 @@
       "what_happens_here": "Clarksville calls the lower Cumberland River its abundant, treatable source water. Raw water is pumped from the river to the plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.clarksvilletn.gov/324/Water"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -29,34 +30,50 @@
       "what_happens_here": "A 30 million gallon per day microfiltration membrane facility with conventional pretreatment: coagulation, flocculation and sedimentation before microfiltration. Sodium hypochlorite disinfects after filtration and fluoride is added to finished water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.clarksvilletn.gov/324/Water"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
-      "kind": "pipeline",
-      "name": "Clarksville distribution system",
-      "what_happens_here": "Water Operations treats and delivers clean water to the customer meter.",
+      "kind": "storage",
+      "name": "Clarksville storage and booster stations",
+      "what_happens_here": "Finished water moves through 15 storage facilities and 4 booster stations into more than 1,100 miles of water main serving more than 80,000 service connections, per the city water page.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_quality": null,
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.clarksvilletn.gov/324/Water"
       ]
     },
     {
       "step": 4,
+      "kind": "pipeline",
+      "name": "Clarksville distribution system",
+      "what_happens_here": "Treated Cumberland River water is delivered through the city distribution system to the customer meter.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
+      "sources": [
+        "https://www.clarksvilletn.gov/324/Water"
+      ],
+      "coords_quality": null
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Clarksville taps",
       "what_happens_here": "Homes and businesses in Clarksville receive treated Cumberland River water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.clarksvilletn.gov/324/Water"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
@@ -70,46 +87,51 @@
   ],
   "treatment_local": {
     "steps": [
+      "Sodium permanganate oxidation",
       "Coagulation",
       "Flocculation",
       "Sedimentation",
       "Microfiltration membrane filtration",
       "Sodium hypochlorite disinfection",
-      "Fluoride addition"
+      "Fluoride addition",
+      "Ortho-polyphosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "South Clarksville plant pretreatment plus 0.1 micron microfiltration.",
+    "notes": "South Clarksville plant: conventional pretreatment before 0.1 micron microfiltration membrane filtration, per the city water page and the 2025 water quality report.",
     "sources": [
-      "https://www.clarksvilletn.gov/324/Water"
+      "https://www.clarksvilletn.gov/324/Water",
+      "http://www.Clarksvilletn.gov/2025WaterQualityReport"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "The city says fluoride is added to finished water to help keep teeth strong and reduce cavities. Recent reports list about 0.46 mg/L.",
+    "notes": "The city says fluoride is added to finished water. The 2025 report lists fluoride at 0.46 ppm, range 0.38 to 0.56 ppm, below the 0.7 ppm CDC target.",
     "sources": [
       "https://www.clarksvilletn.gov/324/Water",
-      "https://tennesseedentalauthority.com/clarksville-tn-fluoride"
+      "http://www.Clarksvilletn.gov/2025WaterQualityReport"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The city names the lower Cumberland River as the source and lists no reclaimed drinking water source. A separate city reuse study is for non-potable industrial use. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The city and the 2025 report name the Cumberland River as the source and list no reclaimed drinking water source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "http://www.Clarksvilletn.gov/2025WaterQualityReport",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Lower Cumberland River water, membrane filtered at South Clarksville, then to city taps.",
   "open_questions": [
-    "Recheck North Clarksville plant status at check time and add it to the chain only once it is in service. Confirm emergency interconnections."
+    "North Clarksville plant in-service status unconfirmed at 2026-12-30: city page still says construction underway, anticipated mid to late 2026. Move it into the chain only on an official in-service source.",
+    "Emergency interconnections not confirmed in official sources opened 2026-12-30; no seller added."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 water quality report, plus the city water page. Verified identity, EPA population, Lower Cumberland River source, 30 MGD South Clarksville microfiltration plant, filtered yes, fluoride added yes. Fixes dated 2026-12-30: added sodium permanganate oxidation and ortho-polyphosphate steps the builder omitted, added the storage and distribution step with city counts, updated fluoride to the 2025 value, removed the Tennessee Dental Authority secondary source, dropped the unverified non-potable reuse study claim. Open questions classified: the North Clarksville plant stays in backup_sources as future capacity because the city page still says construction underway with operation anticipated mid to late 2026 and no official in-service announcement was opened, despite contractor pages suggesting completion; emergency interconnections are an honest unknown, none added. Pins left null. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

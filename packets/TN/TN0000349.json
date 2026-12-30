@@ -14,7 +14,7 @@
       "name": "Johnson City Water Department",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "EPA-derived records list Kingsport buying treated water from Johnson City, and EPA sampled a Johnson City WD Connection entry point for Kingsport. Share percent is not published in the sources found, so it is null. Checker to confirm whether this is normal blend supply or only an interconnect.",
+      "notes": "EPA SDWIS derived records (fiscal 2026 Q3 snapshot) list Kingsport buying treated water from Johnson City Water Department, and EPA UCMR5 sampling lists a Johnson City WD Connection entry point for Kingsport sampled in 2023. No share percent is published in the sources opened, so it is null. Kept as blend: the connection is in normal entry point monitoring and no official source opened says emergency only or seasonal. The Kingsport 2025 CCR does not mention Johnson City. Seller packet TN0000331 is not built yet, a final blocker.",
       "sources": [
         "https://taprecordatlas.com/tennessee/kingsport-water-dept-tn0000349/",
         "https://tnwatertech.com/areas-we-serve/gray-tn/"
@@ -29,10 +29,11 @@
       "what_happens_here": "Kingsport water is surface water from the South Fork Holston River, rated reasonably susceptible to potential contamination.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -41,11 +42,12 @@
       "what_happens_here": "Raw water is treated with chlorine and a coagulant in flash mix, settled in sedimentation basins, filtered, then disinfected with chlorine and treated with fluoride. Zinc orthophosphate corrosion inhibitor is added.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf",
         "https://tnwatertech.com/water-quality/kingsport-water/"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
@@ -54,11 +56,12 @@
       "what_happens_here": "Treated water goes into the city distribution system, with a Johnson City connection also sampled as an entry point.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://tnwatertech.com/areas-we-serve/gray-tn/",
         "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -67,10 +70,11 @@
       "what_happens_here": "Kingsport homes and businesses receive treated South Fork Holston River water, with Johnson City water in the blend at the connection.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
@@ -108,23 +112,26 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The city names the South Fork Holston River as its source and lists no reclaimed source. Johnson City supply is river and spring water in its own report summary. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2025 CCR names the South Fork Holston River as the source and lists no reclaimed source. Johnson City purchased water is not classified as reclaimed in any source opened. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://www.kingsporttn.gov/wp-content/uploads/2026/05/2025-CCR-Revised.pdf",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "South Fork Holston River water through Kingsport's plant, with a Johnson City connection in the system, then to city taps.",
   "open_questions": [
-    "Confirm Johnson City share and whether it is blend, seasonal or emergency. Johnson City TN0000331 is a master list spare with no packet yet, so a seller blocker is expected at built. Keep Bloomingdale out of buys_water_from unless the reciprocal sale is removed, to avoid a loop."
+    "Final blocker: seller packet TN0000331 Johnson City Water Department not built. Builder session needed, then seller must reach final.",
+    "Confirm with Kingsport whether Johnson City supply is normal blend, seasonal or emergency only, and any published share percent.",
+    "Bloomingdale connection direction and use unconfirmed; do not add as seller while Kingsport also sells to Bloomingdale, to avoid a loop."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population 107,739 (also confirmed in EPA Envirofacts), South Fork Holston River source, conventional treatment, filtered yes, fluoride added yes at 0.38 ppm average in 2025. Seller correction dated 2026-12-30: Johnson City TN0000331 kept as blend with share_percent null on EPA SDWIS derived buys list plus UCMR5 Johnson City WD Connection entry point evidence; this is the weakest seller classification in TN, the utility CCR is silent, and Claude may reclassify at final if the utility confirms emergency only. Bloomingdale stays in backup_sources as a reciprocal interconnect, Kingsport also sells to Bloomingdale, direction and use not confirmed by the utility, kept out of buys_water_from to avoid a loop. Final blocker: seller packet TN0000331 Johnson City not built and not final. Pins left null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

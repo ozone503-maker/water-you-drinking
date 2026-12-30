@@ -17,10 +17,11 @@
       "what_happens_here": "KUB's source is surface water from the Tennessee River, rated reasonably susceptible to potential contamination by TDEC.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.kub.org/uploads/2015+Water+Quality+Report(web).pdf"
-      ]
+        "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -41,10 +42,11 @@
       "what_happens_here": "Pre-disinfection, coagulation, flocculation and sedimentation, dual-media filtration, then final chlorine disinfection with fluoride and a zinc compound for corrosion protection.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -53,10 +55,12 @@
       "what_happens_here": "High pressure pumps send finished water from storage into the distribution system.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
-      ]
+        "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
+        "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
+      ],
+      "coords_quality": null
     },
     {
       "step": 5,
@@ -65,16 +69,19 @@
       "what_happens_here": "KUB delivers the treated Tennessee River water to homes and businesses in Knoxville.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
-        "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
-      ]
+        "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
+        "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Pre-disinfection",
+      "Chlorine dioxide treatment",
       "Coagulation",
       "Flocculation",
       "Sedimentation",
@@ -84,38 +91,40 @@
       "Zinc corrosion compound"
     ],
     "filtered": "yes",
-    "notes": "Conventional treatment at the Mark B. Whitaker plant.",
+    "notes": "Conventional treatment at the Mark B. Whitaker plant per the KUB drinking water guide. The 2025 report also lists chlorine dioxide at 0.10 ppm average. Guide era counts of pipes, boosters and storage are not repeated as current.",
     "sources": [
-      "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf"
+      "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
+      "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "KUB's drinking water guide says the final step adds fluoride with a zinc compound to protect pipes. Recent reports list fluoride around 0.57 ppm average.",
+    "notes": "The KUB guide says the final step adds fluoride with a zinc compound, and its FAQ says KUB also adds fluoride. The 2025 report lists fluoride at 0.57 ppm average, range 0.47 to 0.68 ppm, with water additive source language.",
     "sources": [
       "https://www.kub.org/uploads/Drinking_Water_Guide_-_%28Web_Version%29.pdf",
-      "https://tennesseedentalauthority.com/knoxville-tn-fluoride"
+      "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names the Tennessee River as the source and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2025 report names the Tennessee River as the source supplying the Mark B. Whitaker plant and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://www.kub.org/uploads/WQR_2025_FINAL_EE_Version_2.pdf",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Tennessee River water through the Whitaker plant filters, then storage and Knoxville pipes.",
   "open_questions": [
-    "Confirm emergency interconnections with Knox County utility districts. Do not add reciprocal emergency sellers without checking for seller loops. Pin the plant and storage from GNIS or utility maps."
+    "Emergency interconnections with Knox County utility districts not confirmed in official sources opened 2026-12-30; no seller added. Check loop risk before adding any reciprocal emergency seller."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 water quality report, plus the KUB drinking water guide for process detail. Verified identity, EPA population, Tennessee River source, Whitaker plant chain order against the 2025 report diagram (intake, plant, finished water pumps, transmission, storage, distribution), filtered yes, fluoride added yes. Fixes dated 2026-12-30: replaced the 2015 report with the 2025 report, added the chlorine dioxide step the builder omitted, updated fluoride to the 2025 value, removed the Tennessee Dental Authority secondary source, did not repeat dated guide era system counts as current. Open question classified: emergency interconnections with Knox County districts are an honest unknown, no reciprocal emergency seller added, loop risk noted. Intake unpinned, other pins left null with no sourced public pin verified. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -14,51 +14,57 @@
       "step": 1,
       "kind": "river",
       "name": "East Fork of the Stones River",
-      "what_happens_here": "The primary water source for the Stones River Water Treatment Plant. Both Murfreesboro sources are rated moderately susceptible to potential contamination.",
+      "what_happens_here": "One of two alternative raw water sources for the Stones River Water Treatment Plant, the primary source. Both Murfreesboro sources are rated moderately susceptible to potential contamination.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
         "https://www.murfreesborotn.gov/DocumentCenter/View/33690"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
       "kind": "reservoir",
       "name": "J. Percy Priest Lake",
-      "what_happens_here": "The alternative source at J. Percy Priest Lake, also surface water. Raw water from the river and lake can blend before treatment.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "what_happens_here": "The alternative raw water source, also surface water. The river and lake are alternative sources that can blend before treatment, not sequential steps.",
+      "lat": 36.15694,
+      "lon": -86.6175,
+      "coords_from": "Published J. Percy Priest Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
       "sources": [
-        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-      ]
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
+        "https://en.wikipedia.org/wiki/Percy_Priest_Lake"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Stones River Water Treatment Plant",
-      "what_happens_here": "20 million gallon per day capacity, averaging about 12. Lime softening, sedimentation, membrane filtration, granular activated carbon, sodium hypochlorite disinfection, fluoride and orthophosphate corrosion control.",
+      "what_happens_here": "20 million gallon per day capacity, averaging about 12, peak about 16. Membrane filtration, granular activated carbon contactors, onsite sodium hypochlorite disinfection, fluoride and orthophosphate corrosion control with lime softening.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
-        "https://www.murfreesborotn.gov/1002/Water-Quality"
-      ]
+        "https://www.murfreesborotn.gov/1002/Water-Quality",
+        "https://www.murfreesborotn.gov/awqr"
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Murfreesboro storage and distribution",
-      "what_happens_here": "The distribution service area is 36 square miles with 435 miles of water lines and five storage facilities in the city summary.",
+      "what_happens_here": "The distribution service area is 36 square miles with 435 miles of water lines and five storage tanks totaling 12 million gallons.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 5,
@@ -67,20 +73,14 @@
       "what_happens_here": "City homes and businesses receive treated Stones River and Percy Priest Lake water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
-    {
-      "name": "J. Percy Priest Lake alternative intake",
-      "when_used": "Alternative raw water source to the East Fork Stones River, used as part of normal supply blending.",
-      "sources": [
-        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
-      ]
-    },
     {
       "name": "Consolidated Utility District interconnect",
       "when_used": "Emergency only. The city says the system is interconnected to CUD in case of an emergency. Kept in backup_sources, not buys_water_from, because reciprocal emergency listings would create a seller loop.",
@@ -92,7 +92,6 @@
   "treatment_local": {
     "steps": [
       "Lime softening",
-      "Sedimentation",
       "Membrane filtration",
       "Granular activated carbon",
       "Sodium hypochlorite disinfection",
@@ -100,39 +99,41 @@
       "Orthophosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Membrane filters remove particles greater than 0.1 microns. Corrosion program is lime softening, alkalinity and pH adjustment, and orthophosphate.",
+    "notes": "Membrane filters remove particles greater than 0.1 microns. Corrosion program is lime softening, alkalinity and pH adjustment, and orthophosphate. No sedimentation step is claimed: no official source opened 2026-12-30 lists one for this plant.",
     "sources": [
       "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
       "https://www.murfreesborotn.gov/1002/Water-Quality",
-      "https://www.murfreesborotn.gov/DocumentCenter/View/33690"
+      "https://www.murfreesborotn.gov/awqr"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "MWRD adds fluoride to reduce dental cavities, averaging about 0.70 mg/L following EPA and TDEC recommendations.",
+    "notes": "MWRD adds fluoride, averaging about 0.70 mg/L per its water quality page. The 2025 report lists fluoride at 0.685 ppm, range 0.591 to 0.742 ppm, with water additive source language.",
     "sources": [
-      "https://www.murfreesborotn.gov/1002/Water-Quality"
+      "https://www.murfreesborotn.gov/1002/Water-Quality",
+      "https://www.murfreesborotn.gov/awqr"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The city names East Fork Stones River and J. Percy Priest Lake as its two surface sources and lists no reclaimed drinking water source. Murfreesboro is named by TDEC for non-potable reuse only. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2025 report names East Fork Stones River and J. Percy Priest Lake as the two surface sources and lists no reclaimed drinking water source. TDEC names Murfreesboro for non-potable reuse only, which is irrigation type reuse, not potable. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://www.murfreesborotn.gov/awqr",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Stones River and Percy Priest Lake water, lime softened and membrane filtered, then to Murfreesboro taps.",
   "open_questions": [
-    "Checker: keep the CUD emergency interconnect out of buys_water_from on at least one side to avoid a seller loop."
+    "Keep the CUD emergency interconnect out of buys_water_from on both Murfreesboro and CUD packets to avoid a reciprocal seller loop."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 water quality report, plus the Stones River plant and water quality pages. Verified identity, EPA population, two alternative surface sources, 20 MGD plant, membrane filtration so filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, rewrote the two source steps as alternatives rather than sequential flow, removed the duplicate Percy Priest backup entry, removed the unverified sedimentation step, corrected storage to five tanks totaling 12 MG, updated fluoride to the 2025 value. Open question classified: the CUD interconnect is emergency only per the city plant page and stays in backup_sources on both packets, never in buys_water_from, to avoid a reciprocal seller loop. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
