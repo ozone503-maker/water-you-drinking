@@ -74,17 +74,6 @@
         "https://www.saws.org/your-water/management-sources/vista-ridge-pipeline/",
         "https://www.elmendorf-tx.com/214/2025-Consumer-Confidence-Report"
       ]
-    },
-    {
-      "pwsid": "",
-      "name": "Texas Water Supply Co.",
-      "share_type": "blend",
-      "share_percent": null,
-      "notes": "Trinity Aquifer purchase, largest Trinity project, up to 17,000 acre-feet per year. No PWSID found in SAWS purchase list or source inventory opened. Blank seller PWSID is a check blocker, needs Claude ruling.",
-      "sources": [
-        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
-        "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
-      ]
     }
   ],
   "chain": [
@@ -127,6 +116,19 @@
     },
     {
       "step": 4,
+      "kind": "well_field",
+      "name": "Trinity Aquifer wells under Texas Water Supply Co. contract",
+      "what_happens_here": "Trinity Aquifer wells in northern Bexar County deliver water to SAWS under the Texas Water Supply Co. contract, the largest Trinity Aquifer project, able to produce up to 17,000 acre-feet per year. Texas Water Supply Co. has no PWSID, so per Claude ruling it is recorded here as a source, not as a seller in buys_water_from. Combined, the three SAWS Trinity projects delivered about 3,100 acre-feet in 2025, less than 1.0 percent of SAWS distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+        "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "reservoir",
       "name": "Canyon Lake",
       "what_happens_here": "Surface water from Canyon Lake, delivered treated to northwest San Antonio since 2006 via the GBRA Western Canyon project. Surface water was less than 2 percent of SAWS total demand in 2025; SAWS is about 98 percent groundwater based.",
@@ -140,7 +142,7 @@
       "coords_quality": "gnis"
     },
     {
-      "step": 5,
+      "step": 6,
       "kind": "well_field",
       "name": "SAWS well fields and pump stations",
       "what_happens_here": "Edwards and other aquifer water is pumped from wells through pump stations, where fluoride is added as water enters distribution. Free chlorine residual averaged 1.46 ppm in distribution in 2025.",
@@ -153,7 +155,7 @@
       ]
     },
     {
-      "step": 6,
+      "step": 7,
       "kind": "desalination",
       "name": "H2Oaks Center brackish desalination",
       "what_happens_here": "Reverse osmosis treats brackish Wilcox Aquifer water from nearly 1,500 feet underground, up to 10 million gallons a day in current SAWS description, 5,700 acre-feet distributed in 2025; salts are injected deep underground. Older SAWS material lists 12 million gallons a day capacity. H2Oaks also hosts aquifer storage and recovery and Local Carrizo supply.",
@@ -165,7 +167,7 @@
       ]
     },
     {
-      "step": 7,
+      "step": 8,
       "kind": "pipeline",
       "name": "Vista Ridge Pipeline and integration pipelines",
       "what_happens_here": "142 mile pipeline from Burleson County wells, contract up to 50,000 acre-feet per year, online April 2020. Agua Vista station in northern Bexar County conditions and treats about 48 million gallons a day to match Edwards quality.",
@@ -177,7 +179,7 @@
       ]
     },
     {
-      "step": 8,
+      "step": 9,
       "kind": "storage",
       "name": "H2Oaks Aquifer Storage and Recovery",
       "what_happens_here": "Excess Edwards drinking water stored underground in wet times, 1,623 acre-feet stored in 2025, for recovery in drought and high demand.",
@@ -189,7 +191,7 @@
       ]
     },
     {
-      "step": 9,
+      "step": 10,
       "kind": "service_area",
       "name": "San Antonio taps",
       "what_happens_here": "Blended groundwater, Canyon Lake surface water and desalinated water reach San Antonio homes; recycled water goes separately to golf courses, parks, industry and the River Walk.",
@@ -221,14 +223,15 @@
     "steps": [
       "Chlorine disinfection at pump stations",
       "Fluoride addition at pump stations",
-      "Reverse osmosis for brackish Wilcox water at H2Oaks",
-      "Conventional treatment for Canyon Lake surface water by supplier"
+      "Reverse osmosis for brackish Wilcox water at H2Oaks"
     ],
-    "filtered": "yes",
-    "notes": "Filtered yes for the Canyon Lake surface portion and reverse osmosis brackish portion. Most SAWS water is groundwater, about 98 percent in 2025, and Edwards water receives disinfection and fluoride rather than surface filtration. Claude to rule on filtered semantics for blended groundwater systems.",
+    "filtered": "partly",
+    "notes": "Partly, per Claude ruling. Edwards Aquifer water, the largest source at about 47 percent in 2025, receives disinfection and fluoride at pump stations, not filtration. Brackish Wilcox water at the H2Oaks Center is filtered by reverse osmosis. Canyon Lake surface water conventional treatment is done by the seller, GBRA Western Canyon TX0460239, and belongs in that seller packet, not counted as local SAWS filtration. Most SAWS water is groundwater, about 98 percent in 2025.",
     "sources": [
       "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
-      "https://www.saws.org/your-water/fluoride/"
+      "https://www.saws.org/your-water/fluoride/",
+      "https://www.saws.org/your-water/management-sources/brackish-groundwater-desalination/",
+      "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
     ]
   },
   "fluoride_local": {
@@ -249,20 +252,18 @@
   },
   "local_knowledge": "Edwards is the largest single source at 47 percent in 2025, but the blend shifts with drought stage and neighborhood. SAWS is about 98 percent groundwater based in 2025 even though the EPA source type says surface water. In 1995 SAWS was 100 percent Edwards; today 13 projects from seven sources.",
   "open_questions": [
-    "Texas Water Supply Co. PWSID not found: blank seller PWSID blocks checked, needs Claude ruling on non-PWS wholesale suppliers.",
     "Vista Ridge LLC mapping to Central Texas Regional WSC TX0260051 needs Claude confirmation.",
     "Water Exploration Stein TX0150562 appears in SAWS source inventory but not the latest purchase list: add as seller or exclude, Claude decision.",
-    "Missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051 block final.",
-    "Filtered yes semantics for a 98 percent groundwater blend, Claude decision."
+    "Missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051 block final."
   ],
   "review": {
     "built_by": "Muse builder TX",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus SAWS project pages. Split CRWA into TX0940091 and TX0940096, filled GBRA TX0460239, Oliver Ranch TX0150539, Schertz Seguin TX0940094, Vista Ridge mapped to TX0260051 pending Claude confirmation, Canyon Lake GNIS pin added, Edwards 47 percent in 2025, fluoride yes, reuse none. LEFT BUILT BLOCKED: Texas Water Supply Co. has no PWSID found, blank seller PWSID is a check blocker. Needs Claude ruling before checked.",
+    "checked_by": "Muse checker TX 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus SAWS project pages. Split CRWA into TX0940091 and TX0940096, filled GBRA TX0460239, Oliver Ranch TX0150539, Schertz Seguin TX0940094, Vista Ridge mapped to TX0260051 pending Claude confirmation, Canyon Lake GNIS pin added, Edwards 47 percent in 2025, fluoride yes, reuse none. Follow-up 2026-12-29, Claude ruling applied: Texas Water Supply Co. has no PWSID, so it was removed from buys_water_from and added to the chain as a Trinity Aquifer source step, Trinity wells delivered under Texas Water Supply Co. contract up to 17,000 acre-feet per year, confirmed on the SAWS Trinity Aquifer page opened this run. Treatment_local.filtered set to partly: Edwards disinfection only, H2Oaks brackish reverse osmosis confirmed on the SAWS desalination page opened this run, Canyon Lake treatment left to the GBRA seller packet. SAWS water quality report opened this run lists Texas Water Supply Co. among purchase names with no PWSID, consistent with source treatment. Marked checked, not final. Remaining final blockers: missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051; Vista Ridge LLC mapping to TX0260051 still needs Claude confirmation; Water Exploration Stein TX0150562 seller-or-exclude decision still open; coordinates mostly null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
