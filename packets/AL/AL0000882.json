@@ -1,0 +1,163 @@
+{
+  "pwsid": "AL0000882",
+  "system_name": "Huntsville Utilities Water Dept.",
+  "state": "AL",
+  "city_or_area": "Huntsville and parts of Madison County",
+  "population_served": 310107,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.hsvutil.org/community_resources/educational_resources/water.php",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AL0000833",
+      "name": "Limestone County Water & Sewer Auth. (Binford Turner plant)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Huntsville also distributes water bought from Limestone County Turner plant and publishes it in a separate column in its water quality report. Share percent not published in sources read. Reciprocal sales back to Limestone and Madison County are recorded as interconnections in those packets to avoid a seller cycle.",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/",
+        "https://windowwashingguide.com/states/alabama/huntsville"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Tennessee River basin and limestone aquifer recharge area",
+      "what_happens_here": "Rainfall feeds the Tennessee River and recharges limestone aquifers under Madison County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Tennessee River",
+      "what_happens_here": "Surface water is pumped from the Tennessee River for the three surface water plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Limestone aquifers",
+      "what_happens_here": "Groundwater wells produce water from limestone aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "well_field",
+      "name": "Lincoln, Dallas and Williams wells",
+      "what_happens_here": "Groundwater is supplied from the Lincoln and Dallas well treatment plant and Williams Well. Well pins are not published here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "South Parkway, Southwest and Southeast treatment plants",
+      "what_happens_here": "Three surface water plants, 48, 48 and 12 million gallons a day, plus Lincoln-Dallas at 9 and Williams at 4.5 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Distribution storage tanks",
+      "what_happens_here": "Finished water is stored and pumped through the Huntsville distribution system; checker to name main storage from utility records.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Huntsville taps",
+      "what_happens_here": "About 100,000 customers receive a blend of treated Tennessee River water, limestone well water and bought Limestone County water depending on area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Limestone County Turner plant interconnection",
+      "when_used": "Bought water supplements Huntsville own plants; also recorded as a blend seller above.",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional five step treatment at the surface water plants; groundwater plants treat limestone well water.",
+    "sources": [
+      "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "A City of Huntsville ordinance requires fluoride addition, added per EPA and ADEM recommended guidelines.",
+    "sources": [
+      "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is named; supply is Tennessee River surface water, limestone groundwater and bought Limestone County water. Upstream wastewater returns to the Tennessee River were not counted as own reuse.",
+    "sources": [
+      "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+    ]
+  },
+  "local_knowledge": "Glass story: Tennessee River water plus limestone well water, with some neighborhoods getting bought Limestone County Turner plant water.",
+  "open_questions": [
+    "Checker: get published share percent for Limestone County bought water if any, and confirm reciprocal interconnections do not need a cycle-safe encoding change.",
+    "Checker: settle indirect reuse question for Tennessee River upstream discharges."
+  ],
+  "review": {
+    "built_by": "Muse builder AL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
