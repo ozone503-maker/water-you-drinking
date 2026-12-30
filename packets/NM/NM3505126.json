@@ -1,0 +1,148 @@
+{
+  "pwsid": "NM3505126",
+  "system_name": "Santa Fe Water System (City of)",
+  "state": "NM",
+  "city_or_area": "Santa Fe",
+  "population_served": 90810,
+  "population_note": "EPA population from master list.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://santafenm.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NM3502826",
+      "name": "Buckman Regional Water Treatment Plant",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Rio Grande water treated at the Buckman Regional Water Treatment Plant, a separate water system NM3502826, is one of the city's four sources of supply.",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Santa Fe Watershed",
+      "what_happens_here": "17,000 acre watershed in the Sangre de Cristo Mountains provides runoff to the Santa Fe River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "McClure and Nichols Reservoirs",
+      "what_happens_here": "Santa Fe River runoff is stored in McClure and Nichols reservoirs before treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Canyon Road Water Treatment Plant",
+      "what_happens_here": "Conventional treatment of Santa Fe River water, then chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "well_field",
+      "name": "City Well Field and Buckman Well Field",
+      "what_happens_here": "Six active city wells near the Santa Fe River and 13 Buckman wells near the Rio Grande about 15 miles northwest of Santa Fe; all sources chlorinated.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "City storage and distribution",
+      "what_happens_here": "Canyon Road, Buckman plant and well water blend in the city system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Santa Fe taps",
+      "what_happens_here": "Homes and restaurants in Santa Fe.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Buckman and City well fields",
+      "when_used": "Groundwater share rises when river flows are low; wells are the drought buffer behind the two river supplies.",
+      "sources": [
+        "https://santafenm.gov/Water_Quality_Report_2023.pdf",
+        "https://santafenm.gov/2021_CoSF_Water_Supply__Demand_Annual_Update.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional filtration at Canyon Road",
+      "Chlorine disinfection of all four sources"
+    ],
+    "filtered": "yes",
+    "notes": "Santa Fe River water is conventionally treated and filtered at Canyon Road; Buckman Rio Grande water is advanced treated in the seller system; well water is chlorinated.",
+    "sources": [
+      "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "City ordinance 2025-19, adopted October 2025, ended the requirement to add fluoride; the city now monitors naturally occurring fluoride, about 0.3 to 0.6 ppm.",
+    "sources": [
+      "https://santafenm.gov/2025-19_%28O%29_Amending_Fluoridation_Ordinance_25-1.8.pdf",
+      "https://gla.news/santa-fe-new-mexico-stops-adding-fluoride-to-water/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources are the Santa Fe River, Rio Grande via Buckman, and two well fields; no potable reuse in the supply. Checker to confirm any planned return flow or reuse project status.",
+    "sources": [
+      "https://santafenm.gov/Water_Quality_Report_2023.pdf"
+    ]
+  },
+  "local_knowledge": "Mountain watershed reservoirs plus Rio Grande water pumped up from Buckman, wells as the buffer.",
+  "open_questions": [
+    "Confirm Buckman share percent if the city publishes a current split.",
+    "Add GNIS pins for McClure and Nichols reservoirs."
+  ],
+  "review": {
+    "built_by": "Muse builder NM",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
