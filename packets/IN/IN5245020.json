@@ -4,7 +4,7 @@
   "state": "IN",
   "city_or_area": "Hammond, Indiana and wholesale customers",
   "population_served": 78384,
-  "population_note": "EPA and master-list number kept. Hammond also sells finished water wholesale; Highland, for example, reports purchasing finished water from Hammond Waterworks.",
+  "population_note": "EPA and master-list number kept (78,384). Hammond also sells finished water wholesale; Highland reports purchasing finished water from Hammond Waterworks, and a Hammond plant engineering page says nearly 500,000 people count on the plant including surrounding communities, a wholesale-inclusive count not used as population_served.",
   "epa_source_type": "Surface water",
   "utility_website": "https://hammondwaterworks.com/faq/",
   "special": "",
@@ -64,45 +64,44 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
+      "Conventional surface-water treatment",
       "Filtration, with granular activated carbon filter media reported by Hammond",
-      "Chlorination, reflected in disinfection byproduct reporting",
-      "Fluoride as a water additive in the contaminant table"
+      "Chlorine and ammonia feed, chloramine residual",
+      "Fluoride feed"
     ],
     "filtered": "yes",
-    "notes": "Hammond calls its plant a filtration plant, monitors turbidity for filtration effectiveness, and reported granular activated carbon filter media.",
+    "notes": "Checker 2026-12-30: 2025 CCR turbidity section confirms filtration effectiveness monitoring at Treatment Plant #1; older Hammond report confirms granular activated carbon media since 1995. Engineering project page for Hammond plant confirms conventional Lake Michigan treatment and chlorine, ammonia and fluoride feed systems, supporting chloramine residual wording.",
     "sources": [
       "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf",
-      "https://www.gohammond.com/wp-content/uploads/2024/11/hammond_water_quality_report_2013.pdf"
+      "https://www.gohammond.com/wp-content/uploads/2024/11/hammond_water_quality_report_2013.pdf",
+      "http://www.niesengineering.com/index.php/2-uncategorised/268-chemical-feed-modifications-hammond-water-dept-city-of-hammond-in-268"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "The 2025 report lists fluoride at 0.673 ppm and gives its typical source as erosion of natural deposits and water additive which promotes strong teeth. Checker should confirm an explicit current fluoridation statement from Hammond, since the CCR table wording is generic.",
+    "notes": "Checker 2026-12-30: yes. 2025 CCR lists fluoride 0.673 ppm on 2025-05-13 (generic table wording alone would not prove addition), and Hammond plant engineering page confirms a fluoride feed system at the filtration plant; level is near 0.7 ppm optimal, not natural Lake Michigan background. Highland 2025 report reseller table repeats Hammond fluoride 0.673 ppm.",
     "sources": [
-      "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf"
+      "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf",
+      "http://www.niesengineering.com/index.php/2-uncategorised/268-chemical-feed-modifications-hammond-water-dept-city-of-hammond-in-268"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name Lake Michigan and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. Lake Michigan is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose.  Builder unknown note superseded by that rule.",
     "sources": [
       "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf"
     ]
   },
   "local_knowledge": "Hammond runs its own Lake Michigan filtration plant and sells finished water onward, so neighboring towns' glasses start at Hammond's intake too.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm current treatment sequence and disinfectant residual, and an explicit fluoridation statement, from Hammond's filtration plant page or latest report."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA surface-water match master IN5245020. Opened all packet links plus Hammond plant engineering page; 2025 CCR verifies Lake Michigan intake, surface-water system, filtration turbidity, chlorine residual reporting and fluoride 0.673 ppm. Treatment sequence/disinfectant and fluoride explicitness resolved with fluoride/chlorine/ammonia feed source. No seller; Hammond is seller to Highland and other wholesale customers. No backup source named in sources opened. Reuse unknown changed to none. Coordinates null, intake unpinned. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

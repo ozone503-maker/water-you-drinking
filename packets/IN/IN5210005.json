@@ -65,10 +65,11 @@
   "treatment_local": {
     "steps": [
       "Chlorine disinfection for groundwater",
+      "Ortho and polyphosphate blend corrosion control",
       "Fluoride addition as required by local ordinance"
     ],
     "filtered": "unknown",
-    "notes": "Unknown in this build. The 2025 report names the treatment plant and chlorine disinfection but does not describe a filtration step for this groundwater system in the text used.",
+    "notes": "Checker 2026-12-30: filtered remains unknown, honest unknown and final blocker. 2025 CCR names chlorine disinfection, fluoride addition and ortho/polyphosphate corrosion control, but does not describe filtration, iron/manganese removal or softening for the Southern Indiana plant; targeted search found only CCRs and a separate Charlestown filtration project, which is not this PWSID and was not used. Groundwater disinfection is not counted as filtration.",
     "sources": [
       "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
     ]
@@ -82,25 +83,23 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report describes groundwater wells as the raw supply and does not describe a potable reuse source for this system.",
+    "notes": "Checker 2026-12-30: none. 2025 CCR describes 17 groundwater wells in two well fields as raw supply, no potable reuse source or planned project named.",
     "sources": [
       "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
     ]
   },
   "local_knowledge": "The Indiana side of the Louisville metro drinks well water, not Ohio River water: 17 wells in two Jeffersonville-area well fields feed one Southern Indiana plant.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm whether the Southern Indiana plant filters the groundwater, and what iron, manganese or softening steps it runs.",
-    "Backup or emergency source beyond the two well fields was not named in the 2025 report; checker to confirm."
+    "Final blocker: filtered unknown. Confirm whether Southern Indiana Operations plant filters groundwater (iron/manganese/softening) from utility or IDEM plant record; 2025 CCR and targeted search did not settle it."
   ],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA groundwater match master IN5210005 (104,445 kept). Opened all packet links; 2025 CCR (PWS ID in report) verifies 17 wells/two well fields, Southern Indiana plant, Jeffersonville/Clarksville/New Albany area, explicit adds-fluoride sentence, 0.69 ppm 2024. Added corrosion-control step from CCR. No seller in CCR; system sells onward to some buyers, not a buyer here. No separate backup source named beyond two well fields. Coordinates null, wells unpinned. Remaining final blocker: filtered unknown (see open_questions).",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

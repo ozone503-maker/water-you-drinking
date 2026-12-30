@@ -82,26 +82,22 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Carmel's report describes an aquifer under direct surface-water influence and does not describe a planned potable reuse program. Whether that surface influence should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. Upper White River Basin aquifer (groundwater under direct influence of surface water) is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose. Direct surface influence alone is not a planned indirect reuse project. Builder unknown note superseded by that rule.",
     "sources": [
       "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
     ]
   },
   "local_knowledge": "Carmel is a well city with softened water: 20 shallow wells in the Upper White River aquifer, iron-filtered and softened at five plants. The separate small Carmel Clay system that buys Citizens water is a different PWSID, not this one.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm no normal-supply purchased water enters IN5229004; Carmel Clay Water is a separate purchased-water system and should not be merged into this packet."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population match master IN5229004 (99,927 kept); EPA/master surface-water label kept and explained: 2025 Carmel report (PWSID 5229004) calls supply groundwater under direct influence of surface water, Upper White River Basin aquifer, 20 wells, five plants. Opened all packet links. Treatment aeration, iron filtration, softening to eight grains, chlorine and explicit fluoride added sentence verified; fluoride 0.69 ppm average 2025. No purchased water/seller in report for this PWSID; separate Carmel Clay purchased-water system not merged in. Reuse unknown changed to none. Coordinates null, wells unpinned. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

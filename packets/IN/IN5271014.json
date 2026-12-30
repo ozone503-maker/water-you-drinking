@@ -4,7 +4,7 @@
   "state": "IN",
   "city_or_area": "South Bend, Indiana",
   "population_served": 115000,
-  "population_note": "EPA and master-list number kept. The 2026 report says an average of 15.3 million gallons a day was treated and distributed to 115,000 customers in 2025.",
+  "population_note": "EPA and master-list number kept (115,000). 2026 report says 15.3 million gallons a day treated and distributed to 115,000 customers in 2025; city Water Works page says solely groundwater serving more than 112,000 customers.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://southbendin.gov/department/public-works/utilities-division/water-works/",
   "special": "",
@@ -60,7 +60,16 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Other wellfield production facilities",
+      "when_used": "High demand and redundancy: nine wellfields/eight production facilities, with production optimized from three filtration plants and other facilities used when demand is high.",
+      "sources": [
+        "https://southbendin.gov/department/public-works/utilities-division/water-works/",
+        "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Iron and manganese filtration at some wellfield plants",
@@ -68,8 +77,8 @@
       "Chlorine disinfection at all plants",
       "Fluoride addition at all plants"
     ],
-    "filtered": "yes",
-    "notes": "Some wellfield plants filter iron and manganese and two use granular activated carbon; the city also says it optimizes production from three filtration plants. Not every plant is described the same way, so checker should confirm the filtered answer for the whole system.",
+    "filtered": "partly",
+    "notes": "Checker 2026-12-30: changed yes to partly. 2026 report (2025 data) says some wellfield plants filter iron and manganese and two have granular activated carbon; city page says eight production facilities, production optimized from three filtration plants, other facilities used at high demand. So part of own water is filtered and part is not described as filtered; all plants add fluoride and chlorine.",
     "sources": [
       "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf",
       "https://southbendin.gov/department/public-works/utilities-division/water-works/"
@@ -84,25 +93,21 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report describes groundwater wells as the raw supply and does not describe a potable reuse source for this system.",
+    "notes": "Checker 2026-12-30: none. 2026 report and city page describe groundwater wells/aquifers as sole supply, no potable reuse source or planned project named.",
     "sources": [
       "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf"
     ]
   },
   "local_knowledge": "South Bend does not drink the St. Joseph River: it drinks the aquifers under it, from nine wellfields with a treatment plant at each one.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm whether filtered should stay yes for the whole system when only some plants filter iron and manganese and two use granular activated carbon.",
-    "Backup source beyond nine-wellfield redundancy was not separately named in the sources used; checker to confirm."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA groundwater match master IN5271014. Opened all packet links; 2026 report verifies St Joseph Tributary Valley and St Joseph/Hilltop aquifers, nine wellfields, treatment at each wellfield, explicit all plants add fluoride. Filtered yes changed to partly (some/three filtration plants, others high demand). Backup redundancy added from city page. No seller. Coordinates null, wells unpinned. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -106,40 +106,38 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "The plant is a filtration plant and the sources used describe rapid sand filtration.",
+    "notes": "Checker 2026-12-30: rapid sand filtration confirmed. City water-quality data lists chlorine and chlorine dioxide as disinfectant additives (2025 samples in that data), so builder chloramine wording was removed; Allen County summary still supports lime/carbon dioxide softening, powdered activated carbon, rapid sand filtration and fluoride addition. UV units added 2013 per city plant page.",
     "sources": [
       "https://utilities.cityoffortwayne.org/about/facilities/three-rivers-water-filtration-plant",
-      "https://acwater.org/node/240"
+      "https://acwater.org/node/240",
+      "https://utilities.cityoffortwayne.org/water-quality-data/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added at a rate of 1 mg/L to help prevent tooth decay, per the Allen County Partnership for Water Quality summary of the plant.",
+    "notes": "Fluoride is added to help prevent tooth decay, per Allen County Partnership summary of the plant (1 mg/L in that older summary). Checker 2026-12-30: city water-quality data lists fluoride 0.47 to 0.85 ppm, consistent with added fluoride; no latest CCR PDF was in the packet, city data page added as source.",
     "sources": [
-      "https://acwater.org/node/240"
+      "https://acwater.org/node/240",
+      "https://utilities.cityoffortwayne.org/water-quality-data/"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the St. Joseph River and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. St. Joseph River is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose.  Builder unknown note superseded by that rule.",
     "sources": [
       "https://utilities.cityoffortwayne.org/drinking-water/water-quality"
     ]
   },
   "local_knowledge": "Despite the Three Rivers name, the glass is St. Joseph River water: the St. Marys and Maumee meet at the plant, but the intake draws the St. Joe.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm current disinfectant wording from the latest City Utilities report; older summaries differ on chlorine, chlorine dioxide and chloramine residual."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA surface-water type match master row IN5202020 (269,994 kept; city 250,000 customers in population_note). Opened all packet links plus city water-quality data. Chain St Joseph River, Cedarville/St Joe impoundment, intake, Three Rivers plant, storage, taps verified; Hurshtown emergency drought reservoir verified, never used. No seller: sole source St Joseph River. Filtered yes (rapid sand), fluoride yes, reuse unknown changed to none under de facto rule. Coordinates left null, no estimate and no intake pin; null pins are not a final blocker. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

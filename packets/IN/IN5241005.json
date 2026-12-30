@@ -63,8 +63,8 @@
   ],
   "backup_sources": [
     {
-      "name": "London Road interconnect with Shelby County system",
-      "when_used": "Regional backup and supplement: Indiana American describes Johnson and Shelby counties as a connected system, with London Road supplementing supply from the other plants across both counties. Checker to confirm how this is used for Johnson County customers in an emergency.",
+      "name": "Johnson-Shelby interconnected system via London Road plant",
+      "when_used": "Redundancy, peak and emergency support, not a seller link: London Road is one of this system three plants and supplements four other plants across Johnson and Shelby counties in an interconnected system; its added storage helps during peak usage or emergency. No report opened shows Shelby County water flowing into Johnson County in normal operation, so no buys_water_from seller is listed under the Dec 30 seller rule.",
       "sources": [
         "https://amwater.com/inaw/resources/about-us/doing-business-with-us/solutions-for-communities/indiana-amwater-connecting-johnson-and-shelby-counties.pdf"
       ]
@@ -73,10 +73,11 @@
   "treatment_local": {
     "steps": [
       "Chlorine disinfection for groundwater",
+      "Phosphoric acid corrosion control at Marlin/Orme and London Road plants",
       "Fluoride addition as required by local ordinance"
     ],
     "filtered": "unknown",
-    "notes": "Unknown in this build. The 2025 report names three treatment plants and chlorine disinfection but does not describe filtration steps for Marlin/Orme, Sugar Creek or London Road in the text used.",
+    "notes": "Checker 2026-12-30: filtered remains unknown, honest unknown and final blocker. 2025 CCR names three plants, chlorine disinfection, fluoride addition, phosphoric-acid corrosion control at Marlin/Orme and London Road and corrosion monitoring at Sugar Creek, but does not describe filtration, iron/manganese removal or softening at any plant; targeted search found no official plant-process description. High hardness in CCR is not proof either way.",
     "sources": [
       "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
     ]
@@ -90,25 +91,23 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report describes groundwater wells as the raw supply and does not describe a potable reuse source for this system.",
+    "notes": "Checker 2026-12-30: none. 2025 CCR describes 22 groundwater wells in six well fields as raw supply, no potable reuse source or planned project named.",
     "sources": [
       "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
     ]
   },
   "local_knowledge": "South of Indianapolis, Greenwood and Franklin drink Johnson County well water from 22 wells and three plants, tied into Shelby County through the London Road plant.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm whether Marlin/Orme, Sugar Creek and London Road filter the groundwater, and what iron, manganese or softening steps each runs.",
-    "Confirm the London Road and Shelby County interconnect: backup, blend, or sale for resale only, and whether any seller packet link is needed without creating a loop."
+    "Final blocker: filtered unknown. Confirm whether Marlin/Orme, Sugar Creek and London Road filter groundwater (iron/manganese/softening) from utility or IDEM plant records; 2025 CCR and targeted search did not settle it."
   ],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA groundwater match master IN5241005 (86,813 kept). Opened all packet links; 2025 CCR verifies 22 wells/six well fields, Marlin/Orme, Sugar Creek and London Road plants, explicit adds-fluoride sentence, 2024 fluoride 0.54 to 0.60 ppm. Added corrosion step. London Road/Shelby interconnect reclassified from vague backup to redundancy/peak/emergency with no seller, because no normal inflow to Johnson was shown. Coordinates null, wells unpinned. Remaining final blocker: filtered unknown.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
