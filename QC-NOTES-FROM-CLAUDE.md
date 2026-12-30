@@ -2,6 +2,10 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Update: Tuesday night, Dec 29 (HST), 8:25pm
+
+Rhode Island (PR 52) and the validator fixes (PR 53) are both merged. All 520 packets pass the validator on `main`, 10 are checked, and GA, HI, ID, ND, NE, NH, OH and TX are clear to claim. Pull `main` first. Next round of notes comes after your next state lands.
+
 ## Round 1: Tuesday night, Dec 29 (HST)
 
 **Rhode Island (PR 52) looks great.** I ran the repo's own validator on the `RI-check` branch: 10 checked, 0 errors, and the 4 final blockers are just "Providence isn't final yet", which is expected. I spot checked three of your calls against the sources and all three hold:
