@@ -1,0 +1,122 @@
+{
+  "pwsid": "AK2224646",
+  "system_name": "Wasilla Water System",
+  "state": "AK",
+  "city_or_area": "Wasilla, Alaska",
+  "population_served": 18492,
+  "population_note": "EPA/master list population 18492 kept exact as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.cityofwasilla.gov/DocumentCenter/View/8796",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Deep aquifers under Wasilla",
+      "what_happens_here": "Deep aquifers 150 to 250 feet below the surface provide all of Wasilla's water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Wasilla active wells at four locations",
+      "what_happens_here": "Groundwater wells comprise the whole system. The report names Spruce Avenue, Bumpus, Mission Hills, Ranch and Susitna wells and publishes their coordinates, so well pins are utility published.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Chlorine disinfection",
+      "what_happens_here": "Water is treated by disinfection, addition of chlorine to kill dangerous bacteria and microorganisms. No filtration step is named.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Four atmospheric storage tanks and two booster stations",
+      "what_happens_here": "Storage tanks provide fire protection and booster stations maintain distribution pressure.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wasilla taps",
+      "what_happens_here": "City customers drink disinfected deep aquifer groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Honor Garden standby well",
+      "when_used": "Standby well listed in the report alongside the active wells.",
+      "sources": [
+        "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection"
+    ],
+    "filtered": "no",
+    "notes": "The report describes treatment as disinfection only, with no filtration step.",
+    "sources": [
+      "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Treatment is chlorine disinfection only and measured fluoride was 0.05 to 0.4 ppm in 2023, consistent with natural groundwater fluoride and no feed named in the report.",
+    "sources": [
+      "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The report lists deep aquifer wells as the whole supply, no reclaimed or potable reuse source.",
+    "sources": [
+      "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
+    ]
+  },
+  "local_knowledge": "All groundwater, deep wells, chlorine only, storage tanks and boosters.",
+  "open_questions": [
+    "Add the utility published well coordinates as published pins, checking the two malformed longitude entries in the report first.",
+    "Confirm which named wells are active versus standby in the current year."
+  ],
+  "review": {
+    "built_by": "Muse builder AK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

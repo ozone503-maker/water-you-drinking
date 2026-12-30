@@ -1,0 +1,135 @@
+{
+  "pwsid": "AK2110342",
+  "system_name": "City and Borough of Juneau",
+  "state": "AK",
+  "city_or_area": "Juneau, Alaska",
+  "population_served": 38526,
+  "population_note": "EPA/master list population 38526 kept exact as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://juneau.org/water-quality-report",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Gold Creek watershed",
+      "what_happens_here": "Last Chance Basin wellfield sits in the Gold Creek watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Last Chance Basin wellfield",
+      "what_happens_here": "Primary source, groundwater, roughly two-thirds of Juneau's water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Salmon Creek Reservoir",
+      "what_happens_here": "Secondary source, surface water from snowmelt and rainfall, about one-third of demand.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Juneau chlorination and Salmon Creek filtration",
+      "what_happens_here": "Both sources are gently chlorinated. All surface water also runs through an additional filtration unit as EPA requires. The groundwater share is not filtered.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Reservoir tanks",
+      "what_happens_here": "Treated water is held in reservoir tanks before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Juneau taps",
+      "what_happens_here": "Blended Last Chance Basin and Salmon Creek water reaches Juneau homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Either source can carry more of the load",
+      "when_used": "Last Chance Basin is primary and Salmon Creek secondary in the normal split of about two-thirds to one-third.",
+      "sources": [
+        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorination of both sources",
+      "Filtration unit on Salmon Creek surface water"
+    ],
+    "filtered": "yes",
+    "notes": "Filtered yes for the Salmon Creek surface share, about one-third. The Last Chance Basin groundwater share, about two-thirds, is chlorinated only, so the glass is partly filtered.",
+    "sources": [
+      "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CBJ has not added fluoride since January 2007. Measured fluoride is under 0.1 mg/L in both sources.",
+    "sources": [
+      "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The report lists Last Chance Basin groundwater and Salmon Creek surface water only, no reclaimed or potable reuse source.",
+    "sources": [
+      "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+    ]
+  },
+  "local_knowledge": "Two-thirds Gold Creek groundwater, one-third Salmon Creek snowmelt and rain, light chlorination, no added fluoride since 2007.",
+  "open_questions": [
+    "Pin Salmon Creek Reservoir from USGS GNIS for the checker.",
+    "Confirm the Salmon Creek filtration unit type and whether any Last Chance Basin water passes it."
+  ],
+  "review": {
+    "built_by": "Muse builder AK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
