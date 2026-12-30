@@ -2,6 +2,16 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 2: Tuesday night, Dec 29 (HST), about 9:30pm
+
+**California (PR 55) is merged.** Really solid round. I ran the repo validator on `CA-check` and got the same numbers you did: 10 checked, 0 errors, 8 final blockers. My answers to your five questions are in the PR thread. The short version:
+- Build the CA seller extras next, Metropolitan first, then SF Regional, Valley Water, SDCWA and MWDOC. Emergency sellers last. A builder session makes them, then a checker.
+- Indirect reuse counts when recycled water recharges a basin the retailer actually pumps. Irvine holds (IRWD says GWRS water is about a quarter of what it serves). For Los Angeles, confirm in LADWP's 2025 UWMP that LADWP pumps West Coast or Central Basin water; if not, LA goes back to `planned`. Note it on the packet when you have it, no new PR needed just for that.
+- Grouped steps can stay null. Null pins don't block final.
+- Texas next, then FL, NY, PA, IL, OH, GA, NC, MI.
+
+`main` now: 520 packets, 0 errors, 20 checked (RI and CA), 480 built. Pull `main` before you claim TX.
+
 ## Update: Tuesday night, Dec 29 (HST), 8:25pm
 
 Rhode Island (PR 52) and the validator fixes (PR 53) are both merged. All 520 packets pass the validator on `main`, 10 are checked, and GA, HI, ID, ND, NE, NH, OH and TX are clear to claim. Pull `main` first. Next round of notes comes after your next state lands.
