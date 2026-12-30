@@ -1,0 +1,138 @@
+{
+  "pwsid": "TN0000491",
+  "system_name": "Murfreesboro Water Resources Department",
+  "state": "TN",
+  "city_or_area": "Murfreesboro, Tennessee",
+  "population_served": 114331,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.murfreesborotn.gov/1489/Water-Quality-Report",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "East Fork of the Stones River",
+      "what_happens_here": "The primary water source for the Stones River Water Treatment Plant. Both Murfreesboro sources are rated moderately susceptible to potential contamination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
+        "https://www.murfreesborotn.gov/DocumentCenter/View/33690"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "J. Percy Priest Lake",
+      "what_happens_here": "The alternative source at J. Percy Priest Lake, also surface water. Raw water from the river and lake can blend before treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Stones River Water Treatment Plant",
+      "what_happens_here": "20 million gallon per day capacity, averaging about 12. Lime softening, sedimentation, membrane filtration, granular activated carbon, sodium hypochlorite disinfection, fluoride and orthophosphate corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
+        "https://www.murfreesborotn.gov/1002/Water-Quality"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Murfreesboro storage and distribution",
+      "what_happens_here": "The distribution service area is 36 square miles with 435 miles of water lines and five storage facilities in the city summary.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Murfreesboro taps",
+      "what_happens_here": "City homes and businesses receive treated Stones River and Percy Priest Lake water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "J. Percy Priest Lake alternative intake",
+      "when_used": "Alternative raw water source to the East Fork Stones River, used as part of normal supply blending.",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
+      ]
+    },
+    {
+      "name": "Consolidated Utility District interconnect",
+      "when_used": "Emergency only. The city says the system is interconnected to CUD in case of an emergency. Kept in backup_sources, not buys_water_from, because reciprocal emergency listings would create a seller loop.",
+      "sources": [
+        "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Lime softening",
+      "Sedimentation",
+      "Membrane filtration",
+      "Granular activated carbon",
+      "Sodium hypochlorite disinfection",
+      "Fluoride addition",
+      "Orthophosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Membrane filters remove particles greater than 0.1 microns. Corrosion program is lime softening, alkalinity and pH adjustment, and orthophosphate.",
+    "sources": [
+      "https://www.murfreesborotn.gov/979/Stones-River-Water-Treatment-Plant",
+      "https://www.murfreesborotn.gov/1002/Water-Quality",
+      "https://www.murfreesborotn.gov/DocumentCenter/View/33690"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "MWRD adds fluoride to reduce dental cavities, averaging about 0.70 mg/L following EPA and TDEC recommendations.",
+    "sources": [
+      "https://www.murfreesborotn.gov/1002/Water-Quality"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The city names East Fork Stones River and J. Percy Priest Lake as its two surface sources and lists no reclaimed drinking water source. Murfreesboro is named by TDEC for non-potable reuse only. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "sources": [
+      "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
+    ]
+  },
+  "local_knowledge": "Stones River and Percy Priest Lake water, lime softened and membrane filtered, then to Murfreesboro taps.",
+  "open_questions": [
+    "Checker: keep the CUD emergency interconnect out of buys_water_from on at least one side to avoid a seller loop."
+  ],
+  "review": {
+    "built_by": "Muse builder TN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
