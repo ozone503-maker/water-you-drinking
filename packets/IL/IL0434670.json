@@ -14,7 +14,7 @@
       "name": "DuPage Water Commission",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Naperville purchases all of its Lake Michigan drinking water through the DuPage Water Commission from the City of Chicago; the water comes through Chicago's Jardine Water Purification Plant. DuPage is the direct seller. Its packet is not in the IL core 10 and was not built in this packet set, so the seller chain is not traced yet.",
+      "notes": "Naperville purchases all of its Lake Michigan drinking water through the DuPage Water Commission from the City of Chicago; the water comes through Chicago's Jardine Water Purification Plant. DuPage is the direct seller. Its packet is not in the IL core 10 and was not built in this packet set, so the seller chain is not traced yet. Illinois EPA lists DuPage purchases from Chicago IL0316000 by master meter in normal operation, plus Schaumburg IL0314890 by emergency interconnection only, which is excluded as a normal seller.",
       "sources": [
         "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
         "https://www.naperville.il.us/515/Water-Supply",
@@ -28,24 +28,25 @@
       "kind": "lake",
       "name": "Lake Michigan via Chicago and DuPage Water Commission",
       "what_happens_here": "Naperville's supply is Lake Michigan water purchased through the DuPage Water Commission from the City of Chicago, treated at Chicago's Jardine plant. This packet does not retrace the seller chain.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 44.00741,
+      "lon": -86.75697,
+      "coords_from": "USGS place names database coordinate for Lake Michigan, GNIS feature 1623080, via TopoQuest. Map locator for the lake, not the Chicago intake.",
       "sources": [
         "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
-        "https://www.naperville.il.us/515/Water-Supply"
-      ]
+        "https://www.naperville.il.us/515/Water-Supply",
+        "https://topoquest.com/map.php?lat=44.01489&lon=-86.89040&datum=nad27&zoom=128&map=auto&coord=d&mode=zoomin&size=m"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 2,
       "kind": "pipeline",
       "name": "DuPage Water Commission transmission to Naperville",
-      "what_happens_here": "Treated water leaves Chicago's Jardine plant for DuPage County through the commission's pumping stations and transmission mains, then to member municipalities including Naperville.",
+      "what_happens_here": "Lake Michigan water treated at Chicago Jardine is purchased by DuPage Water Commission and redistributed through commission transmission mains to member communities including Naperville.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF",
         "https://www.naperville.il.us/515/Water-Supply"
       ]
     },
@@ -65,7 +66,7 @@
   "backup_sources": [
     {
       "name": "Naperville emergency wells",
-      "when_used": "Maintained for a catastrophic loss of the Lake Michigan supply. Tested monthly, not pumped into the drinking water system, and none were used as a drinking water source in 2025.",
+      "when_used": "Maintained for a catastrophic loss of the Lake Michigan supply. 8 backup wells, tested monthly, not pumped into the drinking water system, and none were used as a drinking water source in 2025.",
       "sources": [
         "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
         "https://www.naperville.il.us/515/Water-Supply"
@@ -75,18 +76,20 @@
   "treatment_local": {
     "steps": [
       "Distribution of purchased finished Lake Michigan water",
-      "Emergency wells on standby, not used in 2025"
+      "Emergency wells on standby, not used in 2025",
+      "Booster chlorination and chemical feed at Naperville pumping and storage facilities"
     ],
     "filtered": "n/a",
     "notes": "Naperville buys finished water treated at Chicago's Jardine plant; no local filtration plant is described. Filtered is n/a locally because the system passes bought water through.",
     "sources": [
       "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF",
-      "https://www.naperville.il.us/515/Water-Supply"
+      "https://www.naperville.il.us/515/Water-Supply",
+      "https://www.governmentjobs.com/jobs/5513553-0/senior-water-utility-technician-water-supply"
     ]
   },
   "fluoride_local": {
     "added": "unknown",
-    "notes": "Unknown locally in this build. Naperville says its supply is chlorinated and fluoridated and its report lists fluoride added to the water supply with Chicago's fluoride results, but the sources used do not say whether Naperville itself adds any fluoride beyond what Chicago adds upstream. Tried Naperville water supply page and 2025 report.",
+    "notes": "Supply is fluoridated. Naperville says its water supply is chlorinated and fluoridated, and its 2025 report says fluoride is added to the water supply, with Chicago results 0.65 to 0.75 ppm. Addition is upstream at Chicago Jardine. No local Naperville fluoride addition is documented, and Naperville does run local booster chlorination, so local addition stays unknown for Claude to rule on, not a flat no.",
     "sources": [
       "https://www.naperville.il.us/515/Water-Supply",
       "https://www.naperville.il.us/DocumentCenter/View/994/2025-Water-Quality-Report-PDF"
@@ -102,18 +105,17 @@
   },
   "local_knowledge": "Naperville used to pump its own wells. Now every normal glass is Lake Michigan water treated in Chicago and delivered wholesale by the DuPage Water Commission; the old wells sit on emergency standby.",
   "open_questions": [
-    "Seller packet missing: DuPage Water Commission IL0435400 is not in the IL core 10 and this build was limited to the 10 core packets. Build its packet as an extra so the at-the-tap answer can trace Chicago behind it.",
-    "Settle fluoride_local: does Naperville add fluoride or chlorine locally, or only pass through Chicago-treated water?",
-    "Pin DuPage transmission and Naperville storage from published sources if the checker wants map pins; none were published in the sources used."
+    "Seller packet missing: DuPage Water Commission IL0435400 extra packet not built, so the chain cannot trace to Chicago IL0316000 in repo. Schaumburg IL0314890 is emergency only for DuPage, not a normal seller.",
+    "Fluoride local reading for Claude: supply fluoridated upstream at Chicago, no local Naperville fluoride addition documented, local booster chlorination exists. Local added stays unknown until Claude rules."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked by Muse checker IL 1 on 2026-12-30 against Naperville water supply page, Naperville 2025 CCR distributed 2026-05-01, and Illinois EPA detail for DuPage Water Commission IL0435400. Opened all 4 unique packet links, 0 failed. Verified Naperville buys all normal supply through DuPage from Chicago Jardine, 8 emergency wells unused in 2025, filtered n/a locally, reuse none locally. Replaced the Lombard CCR source on the transmission step, added local booster chlorination, recorded 8 backup wells. Fluoride added upstream at Chicago, Naperville supply is fluoridated, no local fluoride addition documented, local value unknown for Claude. Added Lake Michigan GNIS pin. CCR year 2025. Final blockers: DuPage seller packet IL0435400 not built, fluoride local unknown.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

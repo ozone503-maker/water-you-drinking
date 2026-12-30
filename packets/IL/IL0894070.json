@@ -86,8 +86,9 @@
   "backup_sources": [
     {
       "name": "Emergency back-up wells",
-      "when_used": "Aurora maintains emergency back-up wells, reported in its 2021 water quality report under emergency back-up well monitoring.",
+      "when_used": "Aurora maintains emergency back-up wells, sampled and tested monthly, confirmed in the 2023 water quality report under emergency back-up well monitoring. Count not published in the reports used.",
       "sources": [
+        "https://www.aurora-il.org/files/sharedassets/mainsite/v/1/watersewer/documents/water-quality-reports/2023-water-quality-report-english-final-1.pdf",
         "https://www.aurora-il.org/files/sharedassets/mainsite/v/1/watersewer/documents/water-quality-reports/2021-water-quality-report-english-final-04-15-22.pdf"
       ]
     }
@@ -108,14 +109,14 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Aurora reports fluoride content of 0.7 mg/L as required by the Illinois Department of Public Health, and lists fluoridation in treatment.",
+    "notes": "Aurora adds fluoride: the 2023 report says the blended water is lime-softened, fluoridated, filtered and disinfected, and tap water has a fluoride content of 0.7 mg/liter as required by the Illinois Department of Public Health.",
     "sources": [
       "https://www.aurora-il.org/files/sharedassets/mainsite/v/1/watersewer/documents/water-quality-reports/2023-water-quality-report-english-final-1.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "indirect",
-    "notes": "De facto indirect reuse: the Illinois State Water Survey notes Aurora gets some drinking water from the Fox River, which contains treated wastewater from upstream communities such as Elgin, St. Charles and Batavia. No direct reuse program is described by the city.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse project. De facto only: the Fox River at Aurora contains treated wastewater discharged by upstream communities such as Elgin, St. Charles and Batavia, per the Illinois State Water Survey blog. That is upstream discharge into a river source, not a planned indirect reuse project, so potable_reuse is none.",
     "sources": [
       "https://blogs.illinois.edu/view/789/82200",
       "https://www.aurora-il.org/files/sharedassets/mainsite/v/1/watersewer/documents/water-quality-reports/2023-water-quality-report-english-final-1.pdf"
@@ -123,18 +124,18 @@
   },
   "local_knowledge": "A blend, not a single source: Fox River water mixed with shallow and deep well water, lime-softened at one big plant before it reaches Aurora taps.",
   "open_questions": [
-    "Pin the Fox River intake area and treatment plant from GNIS or published city coordinates; wells stay unpinned.",
-    "Current emergency back-up well count and status: the 2021 report was the source found; confirm in the latest report.",
-    "River versus well share percent was not published in the reports used; checker to look for a current split."
+    "Emergency back-up well count is not published in the 2023 report; status confirmed current.",
+    "River versus well share percent not published in official reports used.",
+    "Plant pin needs a verified published coordinate source: plant address 1111 Aurora Ave is published, coordinate page failed to open, so unpinned. Latest official CCR URL beyond reporting year 2023 not found on the city site."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 by Muse checker IL 1. Opened all 3 packet links, 0 failed: 2023 and 2021 city water quality reports and the Illinois blog. Verified Fox River water blended with shallow sand and gravel wells and deep Cambrian-Ordovician wells, lime softened, fluoridated, filtered and disinfected at the 36.5 million gallon a day plant, 6 million gallons reservoir storage, chloramine residual 2 to 3 mg/L, fluoride 0.7 mg/L. Fixed potable reuse indirect to none: upstream treated wastewater in the Fox River from Elgin, St. Charles and Batavia is de facto discharge, no planned Aurora reuse project found. Updated emergency back-up wells to the 2023 report, which confirms they are maintained and sampled monthly. Latest official CCR found is reporting year 2023. Final blockers: none on fluoride, filtered, or reuse. Open non-blocking: source share percent and back-up well count unpublished, verified plant coordinates, newer official CCR URL.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "aquifer",
       "name": "Rock River valley alluvial aquifer and Cambrian-Ordovician bedrock aquifer",
-      "what_happens_here": "Rockford area aquifers include the unconsolidated Rock River valley sand and gravel aquifer and bedrock aquifers, the deeper Cambrian-Ordovician sandstone and dolomite system and the shallower Galena-Platteville dolomite.",
+      "what_happens_here": "Rockford wells draw mainly from the Rock River valley sand and gravel alluvial aquifer and the deeper Cambrian-Ordovician sandstone and dolomite aquifer. The shallower Galena-Platteville dolomite is present in the highlands but is the less productive setting and not the dominant well setting.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
@@ -25,58 +25,78 @@
     {
       "step": 2,
       "kind": "well_field",
-      "name": "Rockford municipal wells across the city",
-      "what_happens_here": "The source of drinking water used by Rockford is ground water from wells throughout the city. No pins: individual well locations not published in the report used.",
+      "name": "Rockford municipal wells across the city, 25 wells in the 2025 CCR",
+      "what_happens_here": "The source of drinking water used by Rockford is ground water from wells throughout the city. No pins: individual well locations not published in the report used. A city filing dated Dec 30, 2025 states 26 groundwater wells, a one well difference from the CCR and chemical bid figures.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-"
+        "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-",
+        "https://pcb.illinois.gov/documents/dsweb/Get/Document-114967/123025%20Pollution%20Control%20Board%20signed.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "Rockford well treatment sites",
-      "what_happens_here": "City chemical deliveries go to 25 sites receiving chlorine gas and fluoride, with HMO solution at some sites, indicating treatment at well sites across the system.",
+      "name": "Rockford well treatment plants, 24 plants with filtration at 15",
+      "what_happens_here": "Treatment happens at well sites across the city, not at one central plant. Fifteen of 24 treatment plants include filtration for iron, manganese and radium, with HMO solution at radium sites. Twenty five sites receive chlorine gas and fluoride.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://www.rockfordil.gov/DocumentCenter/View/4919/ADDENDUM-1-WATER-TREATMENT-CHEMICALS-BID-NO-325-W-034?bidId=",
-        "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-"
+        "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-",
+        "https://pcb.illinois.gov/documents/dsweb/Get/Document-114967/123025%20Pollution%20Control%20Board%20signed.pdf"
       ]
     },
     {
       "step": 4,
+      "kind": "storage",
+      "name": "Rockford elevated towers and storage tanks",
+      "what_happens_here": "Two elevated water towers and five storage tanks over three million gallons each, per the city filing dated Dec 30, 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: individual tank and tower locations not used.",
+      "sources": [
+        "https://pcb.illinois.gov/documents/dsweb/Get/Document-114967/123025%20Pollution%20Control%20Board%20signed.pdf"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Rockford taps",
       "what_happens_here": "Groundwater treated at city well sites is distributed to Rockford taps. The 2025 report lists chlorine and fluoride in finished water.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 42.2689,
+      "lon": -89.0847,
+      "coords_from": "Published Rockford reference point, GNIS ID 2396405, service area reference only, not a well or plant location.",
       "sources": [
-        "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-"
-      ]
+        "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-",
+        "https://roadsidethoughts.com/il/rockford-xx-winnebago-summary.htm"
+      ],
+      "coords_quality": "published"
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
+      "Pressure filtration for iron, manganese and radium at 15 of 24 treatment plants",
       "Chlorine disinfection at well sites",
       "Fluoride addition at well sites",
       "HMO treatment at some sites"
     ],
-    "filtered": "unknown",
-    "notes": "Filtered is unknown in this build: the report and chemical bid addendum name chlorine, fluoride and HMO at well sites but do not state which sites filter. Checker to confirm site by site.",
+    "filtered": "partly",
+    "notes": "Filtered partly. City filing dated Dec 30, 2025 states 24 treatment plants, 15 of which include filtration, removing iron, manganese and radium, with HMO at radium sites. Remaining sites treat without filtration. Chlorine gas and fluoride are delivered to 25 sites per the March 26, 2025 chemical bid addendum.",
     "sources": [
       "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-",
-      "https://www.rockfordil.gov/DocumentCenter/View/4919/ADDENDUM-1-WATER-TREATMENT-CHEMICALS-BID-NO-325-W-034?bidId="
+      "https://www.rockfordil.gov/DocumentCenter/View/4919/ADDENDUM-1-WATER-TREATMENT-CHEMICALS-BID-NO-325-W-034?bidId=",
+      "https://pcb.illinois.gov/documents/dsweb/Get/Document-114967/123025%20Pollution%20Control%20Board%20signed.pdf",
+      "https://rockfordil.gov/DocumentCenter/View/485/Nomination-Submission-PDF?bidId="
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Rockford's water treatment chemical addendum says 25 sites receive chlorine gas and fluoride, and the 2025 report lists fluoride at 0.849 ppm.",
+    "notes": "Fluoride added yes. City chemical bid addendum dated March 26, 2025 states 25 sites receive chlorine gas and fluoride. The 2025 CCR lists finished fluoride at 0.849 ppm.",
     "sources": [
       "https://www.rockfordil.gov/DocumentCenter/View/4919/ADDENDUM-1-WATER-TREATMENT-CHEMICALS-BID-NO-325-W-034?bidId=",
       "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-"
@@ -84,25 +104,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Rockford's report describes ground water from city wells as the source, with no recycled water source.",
+    "notes": "Groundwater wells only per the 2025 CCR. No recycled water source, no de facto or indirect potable reuse, and no purchased water seller.",
     "sources": [
       "https://www.rockfordil.gov/DocumentCenter/View/6877/FINAL-COR-CCR-2026-"
     ]
   },
   "local_knowledge": "No river intake and no single big plant: Rockford pumps groundwater from wells spread across the city, in valley sand and gravel and deep bedrock, and treats it at the well sites.",
   "open_questions": [
-    "Confirm filtered yes or no, and which well sites have iron, manganese or radium filtration, from a current city source.",
-    "Current active well count and backup or emergency wells were not stated in the report used; checker to confirm.",
-    "Confirm how much pumping comes from the alluvial aquifer versus Cambrian-Ordovician bedrock in a current year."
+    "Well count differs by source: 25 wells in the 2025 CCR and March 2025 chemical bid, 26 wells in the city filing dated Dec 30, 2025. Confirm current active count at next CCR.",
+    "Pumping split between alluvial and Cambrian-Ordovician aquifers in a current year was not stated in sources opened."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked by Muse checker IL 1, 2026-12-30, against the 2025 CCR, March 26, 2025 chemical bid addendum and ISWS Rock River assessment, all 3 packet links opened 0 failed, plus city Dec 30, 2025 filing and city award document. Verified groundwater only, no seller, no reuse, fluoride added yes by city bid sentence, filtered partly with filtration at 15 of 24 treatment plants. Fixed filtered unknown to partly, corrected Galena-Platteville overstatement, added storage step and Rockford reference pin, no well or plant pins. CCR year 2025. Remaining non-blocking: 25 versus 26 well count conflict. No final blockers on fluoride, filtered, or reuse.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

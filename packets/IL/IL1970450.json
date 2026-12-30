@@ -38,12 +38,13 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Eleven Joliet water treatment plants",
-      "what_happens_here": "Hydrous Manganese Oxide treatment binds naturally occurring radium so treatment equipment can remove it, up to 90 percent, along with iron and manganese. Blended orthopolyphosphate is added for corrosion control and sodium hypochlorite for disinfection.",
+      "what_happens_here": "Hydrous Manganese Oxide treatment binds naturally occurring radium so treatment equipment can remove it, up to 90 percent, along with iron and manganese. Blended orthopolyphosphate is added for corrosion control and sodium hypochlorite for disinfection. Sodium hypochlorite is added post filtration.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
+        "https://www.rethinkwaterjoliet.org/_files/ugd/3961f7_0cfacb5191594f5ead93428b3d747b39.pdf"
       ]
     },
     {
@@ -63,13 +64,15 @@
       "kind": "service_area",
       "name": "Joliet taps",
       "what_happens_here": "Treated water is pumped to the distribution system and ultimately to Joliet taps, through 677 miles of water main per the city guide.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 41.52246,
+      "lon": -88.140614,
+      "coords_from": "GNIS point for Joliet, GNIS ID 2395477, service area reference point only.",
       "sources": [
         "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
-        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf"
-      ]
+        "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf",
+        "https://roadsidethoughts.com/il/joliet-xx-will-misc.htm"
+      ],
+      "coords_quality": "gnis"
     }
   ],
   "backup_sources": [],
@@ -79,41 +82,42 @@
       "Blended orthopolyphosphate corrosion control",
       "Sodium hypochlorite disinfection"
     ],
-    "filtered": "unknown",
-    "notes": "Filtered is unknown in this build: Joliet's report names HMO treatment equipment removing the bound radium but does not use the word filtration in the passages found. Checker to confirm whether HMO removal here is a filtration step.",
+    "filtered": "yes",
+    "notes": "Filtered yes. All 11 plants use HMO treatment for radium, iron and manganese removal, with sodium hypochlorite added post filtration. The 2025 CCR diagram labels this step Water Filtration.",
     "sources": [
-      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
+      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
+      "https://www.rethinkwaterjoliet.org/_files/ugd/3961f7_0cfacb5191594f5ead93428b3d747b39.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No local fluoride addition is listed in Joliet's treatment description. Fluoride is naturally present in the deep well source water.",
+    "notes": "No fluoride addition is named in Joliet complete treatment description in the 2025 CCR, which lists HMO, blended orthopolyphosphate and sodium hypochlorite only, and states the source water naturally contains fluoride. Finished fluoride was 1.08 ppm in 2025. No explicit does-not-add sentence was found, flagged for Claude final.",
     "sources": [
       "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Joliet's report describes groundwater wells as the supply, with no recycled water source. A future switch to purchased Lake Michigan water is planned, which is not reuse.",
+    "notes": "Current supply is groundwater wells only, with no recycled water source and no de facto or indirect potable reuse. Planned Lake Michigan water purchased from Chicago through the Grand Prairie Water Commission, estimated 2030, is a future purchase, not reuse and not a current seller.",
     "sources": [
       "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/water-quality-reports/2026-drinking-water-quality-report.pdf",
-      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf"
+      "https://www.joliet.gov/files/assets/city/v/1/public-utilities/documents/sejsd/sejsd-welcome-guide-85x11.pdf",
+      "https://www.gpwc-il.org/faqs"
     ]
   },
   "local_knowledge": "Today's glass is deep bedrock well water with natural radium removed at 11 small plants. Joliet is building toward Lake Michigan water through the Grand Prairie Water Commission by 2030 because the well supply is being depleted.",
   "open_questions": [
-    "Confirm filtered yes or no for the HMO process from a city or Illinois EPA source.",
-    "Backup or emergency interconnection source was not found in the report and guide used; checker to confirm.",
-    "Future Lake Michigan purchase is planned for 2030, not a current buys_water_from seller; recheck status and seller PWSID when it starts."
+    "Fluoride proof for Claude final: no explicit utility does-not-add sentence found; 2025 CCR complete treatment description plus natural fluoride sentence support no.",
+    "Future Lake Michigan purchase planned 2030 via Grand Prairie Water Commission from Chicago; recheck seller and answers when delivery starts. Backup interconnection not found in sources opened."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked by Muse checker IL 1, 2026-12-30, against the 2025 CCR (June 2026) and city public utilities guide, both packet links opened 0 failed, plus GPWC FAQ and city basis of design. Verified current groundwater supply, 21 deep plus 5 shallow wells, 11 HMO filtration plants, no current seller, planned Chicago Lake Michigan purchase via GPWC estimated 2030 noted as planned only. Fixed filtered unknown to yes, added Joliet GNIS service area pin, no well or plant pins. Fluoride no and reuse none supported. CCR year 2025. Final blocker: no utility own does-not-add fluoride sentence found, for Claude.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

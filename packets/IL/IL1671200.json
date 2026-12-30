@@ -2,9 +2,9 @@
   "pwsid": "IL1671200",
   "system_name": "Springfield City Water, Light and Power",
   "state": "IL",
-  "city_or_area": "Springfield, Illinois",
+  "city_or_area": "Springfield, Southern View and Leland Grove, plus wholesale Grandview, Jerome, Loami, Rochester, Sugar Creek Public Water District, Williamsville-Sherman Water Commission and Round Prairie Water Cooperative, Illinois",
   "population_served": 117444,
-  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "population_note": "EPA/master-list number kept as population_served. Conflict flagged: CWLP Dec 2025 filing says water service to nearly 150,000 people in and around Springfield including wholesale. Master number kept, not replaced.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.cwlp.com/wqr",
   "special": "",
@@ -27,18 +27,20 @@
       "kind": "lake",
       "name": "Lake Springfield",
       "what_happens_here": "The surface water source of Springfield drinking water, over 17 billion gallons covering about 3,965 acres.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 39.70685,
+      "lon": -89.60793,
+      "coords_from": "GNIS feature 419006 point for Lake Springfield, Sangamon County (39.70685, -89.60793). A separate published coordinate near the dam and plant at the north end is not the GNIS lake point.",
       "sources": [
-        "https://www.cwlp.com/wqr"
-      ]
+        "https://www.cwlp.com/wqr",
+        "https://www.fishmylake.com/lake/IL/gnis-419006"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "CWLP Water Purification Plant",
-      "what_happens_here": "Lake water is pumped through the purification plant: chemical treatment removes algae, suspended solids, hardness and many chemical constituents, clarification basins remove the bulk, and final filter beds remove very small particles. Fluoride is added, chlorine disinfects, and ammonia stabilizes chlorine in distribution.",
+      "what_happens_here": "Lake water is pumped through the purification plant: chemical treatment removes algae, suspended solids, hardness and many chemical constituents, clarification basins remove the bulk, and final filter beds remove very small particles. Fluoride is added, chlorine disinfects, and ammonia stabilizes chlorine in distribution. Plant address published as 3100 Stevenson Drive, Springfield; no published lat/lon sourced, so unpinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
@@ -50,12 +52,14 @@
       "step": 4,
       "kind": "service_area",
       "name": "Springfield taps",
-      "what_happens_here": "Purified Lake Springfield water is distributed to Springfield customers, monitored 24 hours a day.",
+      "what_happens_here": "Purified Lake Springfield water is distributed through three water storage tanks and about 760 miles of water mains to Springfield and surrounding retail and wholesale customers, monitored 24 hours a day.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.cwlp.com/wqr"
+        "https://www.cwlp.com/wqr",
+        "https://www.cwlp.com/Departments/WaterDeptHome/WaterInformation/WaterRates.aspx",
+        "https://pcb.illinois.gov/documents/dsweb/Get/Document-114920/CWLP%20comments4%20R25-1%20R25-9%20filed%2012-12-25.pdf"
       ]
     }
   ],
@@ -89,26 +93,25 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. CWLP describes Lake Springfield and its agricultural watershed, plus South Fork Sangamon River pumping in low precipitation, and does not describe a potable reuse program. Whether upstream treated wastewater in the watershed or river supplement counts as indirect reuse was not settled from a utility, state or EPA source. Tried CWLP water quality report page.",
+    "potable_reuse": "none",
+    "notes": "No direct or planned indirect potable reuse project described in the 2025 CCR. De facto only: watershed sources listed by CWLP are agricultural runoff, septic land disposal and shoreline erosion, and the South Fork Sangamon River supplement is raw river water subject to upstream municipal and agricultural influences. Springfield Sugar Creek wastewater discharge is below the Lake Springfield dam, not into the lake. Counted as none under the de facto rule.",
     "sources": [
-      "https://www.cwlp.com/wqr"
+      "https://www.cwlp.com/wqr",
+      "https://pcb.illinois.gov/documents/dsweb/GetRendition/Document-25862/html"
     ]
   },
   "local_knowledge": "A city-owned lake on the edge of town, fed by farm-country creeks, with a river pump for dry times and one purification plant between the lake and the tap.",
   "open_questions": [
-    "Settle recycled_water_local with a watershed source: any treated wastewater discharge into Lake Springfield tributaries or the South Fork supplement?",
-    "Pin Lake Springfield and the purification plant from GNIS or published CWLP coordinates.",
-    "Confirm storage tanks and pumping stations between the plant and taps for a storage step."
+    "Purification plant pin still needs a published lat/lon. Address 3100 Stevenson Drive, Springfield is published, but no coordinates were sourced."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 by Muse checker IL 1. Opened the 1 unique packet link, 0 failed. Latest CCR is 2025 at cwlp.com/wqr, system IL1671200. Verified Lake Springfield source, Sugar and Lick Creek watershed, South Fork Sangamon River at Horse Creek low precipitation supplement as backup, purification plant clarification and final filter beds, chlorine with ammonia, fluoride added per utility sentence in 2025 CCR. Fixed: expanded retail and wholesale service area, population conflict flagged (master kept vs CWLP nearly 150000 including wholesale), Lake Springfield GNIS 419006 pin added, plant address noted but unpinned, three storage tanks and about 760 miles of mains added to service area. Reuse changed unknown to none: no planned indirect project, de facto watershed and river influences only, Sugar Creek wastewater discharge is below the dam. Final blockers: none. Remaining non-blocking: plant published lat/lon.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
