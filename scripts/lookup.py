@@ -7,11 +7,13 @@
 1. An address is turned into lat/long with the US Census geocoder (free, no key).
 2. The point is checked against EPA's community water system service areas
    (Water_System_Boundaries feature service) to find the PWSID.
-3. The PWSID's packet is read from data/master chains.json and the chain is printed
-   from source to tap, with fluoride and recycled water answers.
+3. The PWSID's packet is read and the chain is printed from source to tap. If the city buys
+   water, the seller's chain and answers are followed automatically (see DECISIONS.md).
 Two systems can overlap at a boundary, so every match is shown, biggest first.
 """
 import argparse, json, os, sys, urllib.parse, urllib.request
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import wyd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EPA = ("https://services.arcgis.com/cJ9YHowT8TU7DUyn/ArcGIS/rest/services/"
@@ -39,20 +41,24 @@ def systems_at(lat, lon):
     rows = [f["attributes"] for f in d.get("features", [])]
     return sorted(rows, key=lambda a: -(a.get("Population_Served_Count") or 0))
 
-def show(pwsid, master):
-    p = master.get(pwsid)
-    if not p:
+def show(pwsid, packets):
+    entry = packets.get(pwsid)
+    if not entry or not entry[1]:
         print(f"  No packet yet for {pwsid}. It's on the list, the bots haven't traced it yet.")
         return
-    status = p.get("review", {}).get("status")
-    print(f"  {p['system_name']} ({pwsid}), packet status: {status}")
-    for s in p["chain"]:
-        print(f"   {s['step']:>2}. {s['name']} [{s['kind']}]")
+    p = entry[1]
+    e = wyd.effective(pwsid, packets)
+    print(f"  {p['system_name']} ({pwsid}), packet status: {p.get('review', {}).get('status')}")
+    for owner, s in e["chain"]:
+        tag = "" if owner == pwsid else f" (via {owner})"
+        print(f"   - {s['name']} [{s['kind']}]{tag}")
     for b in p.get("backup_sources", []):
         print(f"   backup: {b['name']}")
-    print(f"  Fluoride added: {p['fluoride']['added']}")
-    print(f"  Recycled (potable reuse): {p['recycled_water']['potable_reuse']}")
-    print(f"  Filtered: {p.get('treatment', {}).get('filtered', 'unknown')}")
+    print(f"  In your glass: fluoride {e['fluoride']}, recycled water {e['potable_reuse']}, filtered {e['filtered']}")
+    for n in e["notes"]:
+        print(f"   note: {n}")
+    if not wyd.all_final(e):
+        print("  Still being checked, not final yet.")
 
 def main():
     ap = argparse.ArgumentParser()
@@ -61,9 +67,9 @@ def main():
     g.add_argument("--address")
     g.add_argument("--pwsid", help="skip the map step and show one system's chain")
     a = ap.parse_args()
-    master = json.load(open(os.path.join(ROOT, "data", "master chains.json")))
+    packets, _ = wyd.load_packets()
     if a.pwsid:
-        show(a.pwsid, master); return
+        show(a.pwsid, packets); return
     if a.address:
         lat, lon, matched = geocode(a.address)
         print(f"Address matched: {matched} ({lat:.5f}, {lon:.5f})")
@@ -74,8 +80,9 @@ def main():
         print("No community water system mapped here (likely a private well area).")
         return
     for r in rows:
-        print(f"Water system here: {r['PWS_Name']} ({r['PWSID']}), serves {r.get('Population_Served_Count')}")
-        show(r["PWSID"], master)
+        how = r.get("Symbology_Field") or "unknown"
+        print(f"Water system here: {r['PWS_Name']} ({r['PWSID']}), serves {r.get('Population_Served_Count')}, boundary: {how}")
+        show(r["PWSID"], packets)
 
 if __name__ == "__main__":
     main()

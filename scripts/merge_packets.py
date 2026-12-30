@@ -1,59 +1,103 @@
 #!/usr/bin/env python3
-"""Merge every packet in packets/ into one master file and one map file.
+"""Build everything the app reads from the packets. Packets are the only hand-edited truth.
 
 Run from the repo root:  python3 scripts/merge_packets.py
-Writes:
-  data/master chains.json   every packet, keyed by PWSID
-  data/chain pins.geojson   one line per system (source to tap) plus one pin per stop that has coordinates
-  data/merge report.txt     counts, packets with problems, and status per state
-"""
-import json, glob, os, collections
+Only the integrator (Claude) commits what this writes, so bots never collide on these files.
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-REQUIRED = ["pwsid", "system_name", "state", "chain", "fluoride", "recycled_water", "review"]
+Writes:
+  data/master chains.json        every packet, plus derived sells_water_to and the at-the-tap answers
+  data/chain pins.geojson        one line per system (source to tap) plus a pin per stop with coordinates
+  data/status by state.csv       built / checked / final counts per state, and who holds the claim
+  data/merge report.txt          validator results for every packet
+  data/... master list.csv       its status column is rewritten from the packets (don't hand-edit it)
+"""
+import csv, collections, glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import wyd
 
 def main():
-    master, problems, features = {}, [], []
-    status = collections.Counter()
-    for path in sorted(glob.glob(os.path.join(ROOT, "packets", "*", "*.json"))):
-        name = os.path.relpath(path, ROOT)
-        try:
-            p = json.load(open(path))
-        except Exception as e:
-            problems.append(f"{name}: not valid JSON ({e})"); continue
-        missing = [k for k in REQUIRED if k not in p]
-        if missing:
-            problems.append(f"{name}: missing {', '.join(missing)}")
-        for s in p.get("chain", []):
-            if not [u for u in s.get("sources", []) if u]:
-                problems.append(f"{name}: step {s.get('step')} ({s.get('name')}) has no source URL")
-        pid = p.get("pwsid") or os.path.basename(path)[:-5]
-        master[pid] = p
-        st = p.get("review", {}).get("status", "todo")
-        status[(p.get("state", "?"), st)] += 1
-        coords = [(s["lon"], s["lat"]) for s in p.get("chain", [])
-                  if s.get("lat") is not None and s.get("lon") is not None]
-        for s in p.get("chain", []):
+    root = wyd.ROOT
+    packets, dupes = wyd.load_packets()
+    master = wyd.load_master_list()
+    report, out, features = [], {}, []
+    sells = collections.defaultdict(list)
+    for pid, (path, p, err) in packets.items():
+        for b in (p or {}).get("buys_water_from") or []:
+            if b.get("pwsid"):
+                sells[b["pwsid"]].append({"pwsid": pid, "name": (p or {}).get("system_name"),
+                                          "share_type": b.get("share_type")})
+    n_err = 0
+    for pid, path in dupes:
+        report.append(f"ERROR duplicate PWSID {pid} in {os.path.relpath(path, root)} (skipped)")
+        n_err += 1
+    for pid, (path, p, err) in sorted(packets.items()):
+        name = os.path.relpath(path, root)
+        found = wyd.validate_packet(path, p, packets, master)
+        errs = [x for x in found if x.level == "error"]
+        for x in found:
+            report.append(f"{x.level:13} {name}: {x.code}: {x.msg}")
+        if errs:
+            n_err += 1
+            continue  # a packet with errors stays out of the app files
+        q = dict(p)
+        q["sells_water_to"] = sells.get(pid, [])
+        e = wyd.effective(pid, packets)
+        q["at_the_tap"] = {k: e[k] for k in ("fluoride", "potable_reuse", "filtered", "notes", "treatment")}
+        q["at_the_tap"]["all_sources_final"] = wyd.all_final(e)
+        q["at_the_tap"]["from"] = e["from"]
+        out[pid] = q
+        st = p.get("review", {}).get("status")
+        coords = []
+        for s in p.get("chain") or []:
             if s.get("lat") is not None and s.get("lon") is not None:
-                features.append({"type": "Feature",
-                    "geometry": {"type": "Point", "coordinates": [s["lon"], s["lat"]]},
-                    "properties": {"pwsid": pid, "system": p.get("system_name"), "step": s.get("step"),
-                                   "kind": s.get("kind"), "name": s.get("name"), "status": st}})
+                coords.append([s["lon"], s["lat"]])
+                features.append({"type": "Feature", "geometry": {"type": "Point", "coordinates": [s["lon"], s["lat"]]},
+                                 "properties": {"pwsid": pid, "system": p.get("system_name"), "step": s.get("step"),
+                                                "kind": s.get("kind"), "name": s.get("name"), "status": st,
+                                                "coords_quality": s.get("coords_quality")}})
         if len(coords) >= 2:
-            features.append({"type": "Feature",
-                "geometry": {"type": "LineString", "coordinates": coords},
-                "properties": {"pwsid": pid, "system": p.get("system_name"), "kind": "chain", "status": st,
-                               "fluoride_added": p.get("fluoride", {}).get("added"),
-                               "potable_reuse": p.get("recycled_water", {}).get("potable_reuse")}})
-    os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
-    json.dump(master, open(os.path.join(ROOT, "data", "master chains.json"), "w"), indent=1)
-    json.dump({"type": "FeatureCollection", "features": features},
-              open(os.path.join(ROOT, "data", "chain pins.geojson"), "w"))
-    lines = [f"packets merged: {len(master)}", f"map features: {len(features)}", ""]
-    lines += ["status by state:"] + [f"  {k[0]} {k[1]}: {v}" for k, v in sorted(status.items())]
-    lines += ["", f"problems ({len(problems)}):"] + ["  " + x for x in problems]
-    open(os.path.join(ROOT, "data", "merge report.txt"), "w").write("\n".join(lines) + "\n")
-    print("\n".join(lines))
+            features.append({"type": "Feature", "geometry": {"type": "LineString", "coordinates": coords},
+                             "properties": {"pwsid": pid, "system": p.get("system_name"), "kind": "chain", "status": st,
+                                            "fluoride": e["fluoride"], "potable_reuse": e["potable_reuse"],
+                                            "filtered": e["filtered"]}})
+    d = os.path.join(root, "data")
+    json.dump(out, open(os.path.join(d, "master chains.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump({"type": "FeatureCollection", "features": features}, open(os.path.join(d, "chain pins.geojson"), "w"))
+
+    # master list status column, derived
+    files = sorted(glob.glob(os.path.join(d, "*master list*.csv")))
+    counts = collections.defaultdict(collections.Counter)
+    if files:
+        rows = list(csv.DictReader(open(files[-1], newline="")))
+        for r in rows:
+            p = (packets.get(r["pwsid"]) or (None, None, None))[1]
+            r["status"] = (p or {}).get("review", {}).get("status", "todo")
+            if r["tier"] == "core":
+                counts[r["state"]][r["status"]] += 1
+        with open(files[-1], "w", newline="") as fh:
+            w = csv.DictWriter(fh, fieldnames=list(rows[0].keys()))
+            w.writeheader(); w.writerows(rows)
+    claims = {}
+    for c in glob.glob(os.path.join(root, "claims", "*.json")):
+        try:
+            j = json.load(open(c)); claims[j.get("state")] = j
+        except Exception:
+            pass
+    with open(os.path.join(d, "status by state.csv"), "w", newline="") as fh:
+        w = csv.writer(fh)
+        w.writerow(["state", "todo", "built", "checked", "final", "claimed_by", "claim_stage", "claimed_at"])
+        for s in sorted(counts):
+            c, cl = counts[s], claims.get(s, {})
+            w.writerow([s, c["todo"], c["built"], c["checked"], c["final"],
+                        cl.get("bot", ""), cl.get("stage", ""), cl.get("claimed_at", "")])
+    tot = collections.Counter()
+    for c in counts.values():
+        tot.update(c)
+    head = [f"packets: {len(packets)} (in app files: {len(out)}, held back for errors: {n_err})",
+            f"core 500: final {tot['final']}, checked {tot['checked']}, built {tot['built']}, todo {tot['todo']}",
+            f"map features: {len(features)}", ""]
+    open(os.path.join(d, "merge report.txt"), "w").write("\n".join(head + report) + "\n")
+    print("\n".join(head + report))
 
 if __name__ == "__main__":
     main()
