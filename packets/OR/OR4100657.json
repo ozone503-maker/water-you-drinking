@@ -28,13 +28,14 @@
       "kind": "lake",
       "name": "Bull Run Lake",
       "what_happens_here": "Natural lake high in the watershed, part of Portland's Bull Run supply.",
-      "lat": 45.457,
-      "lon": -121.837,
-      "coords_from": "approximate, Claude estimate, check against USGS GNIS",
+      "lat": 45.455951,
+      "lon": -121.830356,
+      "coords_from": "GNIS Bull Run Lake coordinates 45.455951, -121.830356, via USGS GNIS reference on Bull Run Lake page",
       "sources": [
-        "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download"
+        "https://www.portland.gov/water/documents/water-supply-system-master-plan-report/download",
+        "https://en.wikipedia.org/wiki/Bull_Run_Lake"
       ],
-      "coords_quality": "estimate"
+      "coords_quality": "gnis"
     },
     {
       "step": 3,
@@ -106,19 +107,20 @@
       "kind": "storage",
       "name": "Powell Butte Reservoirs",
       "what_happens_here": "The hub of the system. Two buried reservoirs on an extinct cinder cone, each up to 50 million gallons. Bull Run water and well water can blend here.",
-      "lat": 45.49,
-      "lon": -122.5,
-      "coords_from": "approximate, Claude estimate, check against USGS GNIS (Powell Butte)",
+      "lat": 45.487349,
+      "lon": -122.501798,
+      "coords_from": "National Geodetic Survey Powell Butte point 45.487348619, -122.501797539; buried reservoirs are at Powell Butte Nature Park",
       "sources": [
-        "https://www.portland.gov/water/about-portlands-water-system"
+        "https://www.portland.gov/water/about-portlands-water-system",
+        "https://en.wikipedia.org/wiki/Powell_Butte"
       ],
-      "coords_quality": "estimate"
+      "coords_quality": "published"
     },
     {
       "step": 9,
       "kind": "storage",
       "name": "In-town reservoirs and tanks",
-      "what_happens_here": "From Powell Butte, water goes to buried reservoirs and tanks at Kelly Butte, Washington Park, Sam Jackson and Mayfair, and straight to customers.",
+      "what_happens_here": "From Powell Butte, water goes to in-town buried reservoirs and tanks, including Kelly Butte and Washington Park, and straight to customers.",
       "lat": null,
       "lon": null,
       "coords_from": "one pin per named site, needs GNIS or utility map",
@@ -131,22 +133,22 @@
       "step": 10,
       "kind": "service_area",
       "name": "Portland taps",
-      "what_happens_here": "More than 2,200 miles of pipe under the city's streets deliver to homes and restaurants.",
+      "what_happens_here": "More than 2,250 miles of pipe deliver water to Portland homes and businesses and to wholesale customers.",
       "lat": null,
       "lon": null,
       "coords_from": "EPA service area polygon for OR4100657",
       "sources": [
-        "https://www.portland.gov/water/drinking-water-quality/documents/2025-water-quality-report-print-version/download"
+        "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
+        "https://www.portland.gov/water/about-portlands-water-system"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Columbia South Shore Well Field",
-      "when_used": "Summer and fall to boost Bull Run, and in place of Bull Run during muddy water events, maintenance and emergencies. 25 wells, 100 to 600 feet deep, in three aquifers, running from around I-205 by the airport to Blue Lake Park. Chlorine, ammonia and sodium hydroxide are added at the groundwater pump station, then pumps push it about five miles uphill to Powell Butte.",
+      "when_used": "Summer and fall to supplement Bull Run, and in place of Bull Run during turbidity events, maintenance and emergencies. 25 active wells in three aquifers between Portland International Airport and Blue Lake Park. Chlorine, ammonia and sodium hydroxide are added for groundwater, then water is pumped about five miles uphill to Powell Butte and blended.",
       "sources": [
-        "http://www.portland.gov/water/drinking-water-quality/documents/supplemental-water-quality-data-august-2026/download",
-        "https://www.kgw.com/article/tech/science/environment/portland-groundwater-well-field-drinking-water/283-9cadce40-1351-4ecb-a600-9f0d903ad154",
+        "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
         "https://www.portland.gov/water/about-portlands-water-system"
       ]
     }
@@ -159,10 +161,10 @@
       "Well water: chlorine, ammonia, sodium hydroxide at the groundwater pump station"
     ],
     "filtered": "no",
-    "filtered_note": "Bull Run water is not filtered today. A filtration facility is under construction for Cryptosporidium, due online by September 30, 2029.",
     "sources": [
       "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report"
-    ]
+    ],
+    "notes": "Bull Run water is not filtered today. A filtration facility is under construction for Cryptosporidium, due online by September 2029."
   },
   "fluoride_local": {
     "added": "no",
@@ -174,26 +176,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Portland's sources are Bull Run and the well field only. The bureau says it doesn't expect to need water recycling or potable reuse, even with climate change.",
+    "notes": "Portland sources in the 2026 report are Bull Run and the Columbia South Shore Well Field only. The bureau conservation plan says current supply does not warrant municipal water reuse investment. No potable reuse project.",
     "sources": [
-      "http://www.portland.gov/water/documents/portland-water-bureau-climate-action-overview/download",
+      "https://www.portland.gov/water/drinking-water-quality/about-drinking-water-quality/2026-drinking-water-quality-report",
       "http://www.portland.gov/water/water-efficiency-programs/documents/water-management-and-conservation-plan/download"
     ]
   },
   "local_knowledge": "Local knowledge: rain and cloud moisture stripped by the forest, Bull Run reservoirs, conduits, Lusted Hill, then Powell Butte underground storage.",
   "open_questions": [
-    "Timothy Lake came up on the call. No Portland Water Bureau page found yet that names it as a drinking water source. Check before adding it to the chain.",
-    "Which cities buy Portland water (Tualatin Valley Water District, Gresham, Rockwood and others) will show up automatically once their packets list Portland in buys_water_from. Each buyer packet needs its own source for that.",
-    "Pin coordinates for both dams and the in-town reservoirs from USGS GNIS, and swap the two estimated pins for GNIS values."
+    "Future update: Bull Run filtration due online by September 2029; update treatment_local.filtered then. Grouped dam and in-town reservoir steps stay without pins, null pins do not block final."
   ],
   "review": {
     "built_by": "Claude",
     "built_on": "2026-12-27",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 666200 kept, chain, backup trigger, treatment, fluoride and reuse against Portland 2026 Drinking Water Quality Report (2025 data), Bull Run and about-system pages, master plan and conservation plan. Fixed: replaced both estimated pins with sourced Bull Run Lake GNIS and Powell Butte NGS coordinates, removed weak or superseded KGW, 2025 print report, supplemental and climate sources, normalized treatment note field, trimmed in-town reservoir names to sourced Kelly Butte and Washington Park. Timothy Lake is not named as a Portland drinking source in the report or system pages opened, so it stays out of the chain. Wholesale buyers are derived from buyer packets. Fluoride no and filtered no unchanged. Remaining final blockers: none for this packet.",
     "claude_check": "This is the template packet. Every fact above has a source URL. Still needs a second bot's check like every other packet.",
     "claude_checked_on": "2026-12-27",
-    "status": "built"
+    "status": "checked"
   }
 }

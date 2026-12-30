@@ -14,9 +14,10 @@
       "name": "Portland Water Bureau",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Rockwood purchased some water from Portland historically. Transition to 100% Cascade groundwater with goal June 2026; Portland Bull Run/Columbia South Shore retained in report as regional sources. Checker confirm emergency intertie terms.",
+      "notes": "Former normal wholesale supply. Oregon inventory lists Portland source as inactive emergency. Rockwood 2026 report says it will discontinue purchase of Portland water once the new groundwater system comes online in 2026 and tap water will be 100% groundwater by June 2026. Emergency intertie terms were not published in sources opened.",
       "sources": [
-        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+        "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
       ]
     }
   ],
@@ -52,21 +53,22 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Cascade Groundwater Alliance treatment plants",
-      "what_happens_here": "Filtration removes iron and manganese, small free chlorine dose oxidizes and disinfects, no ammonia. Main plant on Halsey Street plus smaller Glendoveer-area plant.",
+      "what_happens_here": "Greensand filtration removes iron and manganese, with pre hypochlorination for iron and manganese and residual hypochlorination. Free chlorine, no ammonia.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "",
       "sources": [
         "https://rwpud.org/cascade-groundwater-alliance-faq/",
-        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+        "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Cascade reservoirs and Rockwood storage",
-      "what_happens_here": "Cascade reservoirs and Bella Vista Reservoir, transmission pipelines to Rockwood distribution.",
+      "what_happens_here": "Cascade reservoirs and Rockwood storage, with transmission pipelines to Rockwood distribution.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -93,28 +95,32 @@
   "backup_sources": [
     {
       "name": "Portland Bull Run Watershed and Columbia South Shore Well Field",
-      "when_used": "Former wholesale supply and regional backup. Bull Run primary historically, Columbia South Shore supplements or replaces Bull Run in summer, turbidity, maintenance and emergencies.",
+      "when_used": "Former wholesale supply, now state record inactive emergency only. Normal Portland purchase discontinued with 100% Cascade groundwater in 2026; emergency use depends on intertie terms not published in sources opened, verify at final.",
       "sources": [
-        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+        "https://yourwater.oregon.gov/inventory.php?pwsno=00668"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Iron and manganese filtration",
-      "Free chlorine oxidation and disinfection"
+      "Greensand filtration for iron and manganese",
+      "Pre hypochlorination",
+      "Residual hypochlorination, free chlorine"
     ],
     "filtered": "yes",
-    "notes": "CGA groundwater filtration, free chlorine without ammonia.",
+    "notes": "Cascade groundwater filtration with free chlorine and no ammonia, per Oregon treatment list and district FAQ.",
     "sources": [
+      "https://yourwater.oregon.gov/inventory.php?pwsno=00668",
       "https://rwpud.org/cascade-groundwater-alliance-faq/"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoridation step in CGA treatment description. Reports list fluoride from natural deposits at low levels, max about 0.15 ppm in earlier report. No explicit does-not-add statement found.",
+    "notes": "No explicit does-not-add sentence was found in district pages opened. Answer no is based on reports listing fluoride from natural deposits and Oregon treatment list showing greensand filtration and hypochlorination with no fluoridation process.",
     "sources": [
       "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+      "https://yourwater.oregon.gov/inventory.php?pwsno=00668",
       "https://rwpud.org/cascade-groundwater-alliance-faq/"
     ]
   },
@@ -127,18 +133,18 @@
   },
   "local_knowledge": "Bought Portland Bull Run for decades, built its own deep wells with Gresham to own the supply and dodge Bull Run filtration costs.",
   "open_questions": [
-    "Confirm Portland purchase is now emergency-only intertie versus ended; 2026 report says purchases some water while transition completes.",
-    "EPA master list surface water type versus current groundwater primary.",
-    "Fluoride explicit no-add confirmation from district."
+    "Final check: confirm Portland emergency intertie is still available versus fully ended; state record is inactive emergency and normal purchase was discontinued in 2026.",
+    "EPA source type stays Surface water as the master list label; current primary supply is Cascade groundwater.",
+    "Final blocker: emergency seller OR4100657 must reach final before this packet can be final if the intertie remains listed. Fluoride no is evidence based as noted."
   ],
   "review": {
     "built_by": "Muse builder OR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 65443 matches Oregon inventory, Cascade chain, treatment and reuse none against Rockwood 2026 Drinking Water Quality Report (2025 data), Cascade FAQ and Oregon inventory. Fixed: Portland seller classified emergency from state inactive emergency record with normal purchase discontinued in 2026, treatment refined to greensand filtration and hypochlorination, removed unsourced Halsey, Glendoveer and Bella Vista details and old fluoride maximum. Fluoride no kept with natural-deposit and state treatment-list evidence. Remaining final blockers: verify Portland emergency intertie at final and seller OR4100657 not final if retained.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

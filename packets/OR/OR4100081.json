@@ -14,11 +14,12 @@
       "name": "Joint Water Commission",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Primary and effectively all supply via JWC plant south of Forest Grove. Beaverton owns 25% share, up to 18.75 MGD treated water. ASR wells store JWC water underground for summer, not a separate seller.",
+      "notes": "Primary and effectively all supply via JWC plant south of Forest Grove. Beaverton owns 25% share, up to 18.75 MGD treated water. ASR wells store JWC water underground for summer, not a separate seller. Missing seller packet OR4100379 is a final blocker.",
       "sources": [
         "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
         "https://www.beavertonoregon.gov/water-sources",
-        "https://YourWater.Oregon.gov/purch.php?pwsno=00379"
+        "https://YourWater.Oregon.gov/purch.php?pwsno=00379",
+        "https://jwcwater.org/about-us/"
       ]
     }
   ],
@@ -54,21 +55,22 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Joint Water Commission Water Treatment Plant",
-      "what_happens_here": "Filters upper Tualatin surface water, up to 75 MGD finished water. Sodium fluoride added after water leaves the plant, before city limits.",
+      "what_happens_here": "Filters upper Tualatin surface water. Plant capacity increased to 85 MGD in 2019. Sodium fluoride is added after water leaves the plant, before city limits.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "",
       "sources": [
         "https://www.beavertonoregon.gov/water-sources",
-        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+        "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+        "https://jwcwater.org/about-us/"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Fern Hill Reservoirs and Beaverton terminal reservoirs",
-      "what_happens_here": "Finished water pumped half a mile to two 20 MG Fern Hill reservoirs, then about 20 miles by gravity via JWC South Transmission Line to Beaverton storage (28.25 MG in five reservoirs).",
+      "what_happens_here": "Finished water pumped about half a mile to two 20 MG Fern Hill Reservoirs, then about 20 miles by gravity through transmission lines to Beaverton, where two terminal storage reservoirs hold a combined 20 MG.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -94,7 +96,7 @@
   "backup_sources": [
     {
       "name": "Aquifer storage and recovery wells",
-      "when_used": "Treated JWC water injected into basalt aquifers winter/spring, recovered summer for peak demand up to about 5 to 8 MGD depending on report year, conserving river flow. Up to 450 million gallons stored.",
+      "when_used": "Treated JWC water injected into basalt aquifers in winter and spring, recovered in summer for peak demand up to 17 MGD per city water sources page, conserving Tualatin River flow.",
       "sources": [
         "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
         "https://www.beavertonoregon.gov/water-sources"
@@ -103,21 +105,22 @@
   ],
   "treatment_local": {
     "steps": [
-      "Filtration at co-owned JWC plant",
       "Sodium fluoride addition after JWC plant before distribution"
     ],
-    "filtered": "yes",
-    "notes": "Beaverton co-owns JWC plant; its own local addition is fluoride.",
+    "filtered": "n/a",
+    "notes": "Beaverton does not filter bought JWC water locally. JWC filtration belongs in missing seller packet OR4100379.",
     "sources": [
       "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
-      "https://www.beavertonoregon.gov/water-sources"
+      "https://www.beavertonoregon.gov/water-fluoridation"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Sodium fluoride added after JWC plant, target 0.7 ppm, continuously monitored.",
+    "notes": "Sodium fluoride added after JWC plant, target 0.7 ppm, continuously monitored. Fluoridation began mid-May 2004 at 0.9 ppm target, reduced to 0.7 ppm after 2011 guidance. Temporary pause April 21 to May 29, 2025 for transmission shutdown and fluoride tank mixer replacement; current answer remains yes.",
     "sources": [
-      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9"
+      "https://www.beavertonoregon.gov/asset/7a62da46-3371-4f17-9644-cba241e42fa9",
+      "https://www.beavertonoregon.gov/water-fluoridation",
+      "https://yourwater.oregon.gov/cr-detail.php?crisn=21268"
     ]
   },
   "recycled_water_local": {
@@ -129,17 +132,17 @@
   },
   "local_knowledge": "Coast Range reservoir water released down the Tualatin, filtered at Forest Grove, fluoridated on the way into town, summer ASR wells as underground savings.",
   "open_questions": [
-    "Willamette Water Supply System share up to 5 MGD, delivery now expected 2027. Checker add when operational.",
-    "ASR recovery capacity figures vary by report (5, 8, 17 MGD in different pages); checker pick current permitted figure."
+    "Final blocker: missing seller packet OR4100379 Joint Water Commission; builder session needed, then seller must reach final before this packet can be final.",
+    "Future update only: Willamette Water Supply System delivery expected in 2027 and was not operational at check date; a 5 MGD share was not verified in sources opened, so no share is asserted. Add when operational."
   ],
   "review": {
     "built_by": "Muse builder OR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity and PWS ID OR4100081 in report, EPA population kept, JWC seller all with 25 percent ownership and up to 18.75 MGD rights, ASR seasonal trigger and reuse none against Beaverton Annual Water Quality Report reporting year 2025, water sources and fluoridation pages, JWC about page and Oregon purchaser record. Fixed: JWC capacity 75 corrected to 85 MGD, terminal storage corrected to two reservoirs combined 20 MG, ASR recovery set to city page figure up to 17 MGD, treatment_local filtered yes changed to n/a with seller inheritance removed, fluoride history and April 21 to May 29, 2025 pause dated. Remaining final blockers: missing seller packet OR4100379 and seller not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

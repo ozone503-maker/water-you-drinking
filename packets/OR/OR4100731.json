@@ -53,7 +53,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Geren Island Water Treatment Facility",
-      "what_happens_here": "Ozone treatment plus slow sand filtration, then sodium hypochlorite disinfection, fluorosilicic acid fluoridation and sodium carbonate corrosion control. Produced 11.4 billion gallons in 2025.",
+      "what_happens_here": "Roughing slow sand filtration, ozonation, finishing slow sand filtration, then sodium hypochlorite disinfection, fluorosilicic acid fluoridation and sodium carbonate corrosion control. Powdered activated carbon and related barriers are used as needed when source quality deteriorates. Produced 11.4 billion gallons in 2025.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -67,13 +67,14 @@
       "step": 5,
       "kind": "storage",
       "name": "Franzen Reservoir and city reservoirs",
-      "what_happens_here": "Finished water is piped to Franzen Reservoir and city storage, then through hundreds of miles of mains. ASR wells in south Salem store treated water underground for summer.",
+      "what_happens_here": "Finished water is piped to Franzen Reservoir, then on to Salem and neighboring districts, with city storage in the distribution system. ASR wells in south Salem store treated water underground for summer.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "",
       "sources": [
-        "https://www.cityofsalem.net/home/showpublisheddocument/30674/639197119577370000"
+        "https://www.cityofsalem.net/home/showpublisheddocument/30674/639197119577370000",
+        "http://www.seswd.org/files/ee3daedcc/Annual+Drinking+Water+Quality+Report+2025state.pdf"
       ]
     },
     {
@@ -109,8 +110,9 @@
   ],
   "treatment_local": {
     "steps": [
+      "Roughing slow sand filtration",
       "Ozonation",
-      "Slow sand filtration",
+      "Finishing slow sand filtration",
       "Powdered activated carbon as needed",
       "Sodium hypochlorite disinfection",
       "Fluorosilicic acid fluoridation",
@@ -125,10 +127,11 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Salem adds fluorosilicic acid (liquid fluoride) at Geren Island, an outlier among large Oregon cities.",
+    "notes": "Salem adds fluorosilicic acid at Geren Island. Suburban East Salem 2025 report, tested by Salem, lists fluoride average 0.65 ppm, range 0.20 to 0.81 ppm, source water additive.",
     "sources": [
       "https://www.cityofsalem.net/home/showpublisheddocument/30674/639197119577370000",
-      "https://www.cityofsalem.net/government/shaping-salem-s-future/plans-projects/salem-s-utility-master-plans/water-system-master-plan"
+      "https://www.cityofsalem.net/government/shaping-salem-s-future/plans-projects/salem-s-utility-master-plans/water-system-master-plan",
+      "http://www.seswd.org/files/ee3daedcc/Annual+Drinking+Water+Quality+Report+2025state.pdf"
     ]
   },
   "recycled_water_local": {
@@ -139,17 +142,15 @@
     ]
   },
   "local_knowledge": "Cascade snowmelt, Detroit Lake, slow sand beds on an island in the North Santiam, ozone added after algal toxin scares.",
-  "open_questions": [
-    "Confirm Franzen Reservoir role/capacity from a current Salem page; 2026 report search text confirms ASR and Geren Island but Franzen detail came from older district report."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population kept, North Santiam chain, ASR and Ranney collector backup triggers, treatment, fluoride yes, filtered yes and reuse none against Salem 2026 Annual Water Quality Report (2025 data) and water system master plan page. Fixed treatment order to roughing slow sand, ozone, finishing slow sand, disinfection, fluoridation and pH adjustment. Franzen Reservoir role resolved from Suburban East Salem Water District 2025 report: finished Geren Island water is piped to Franzen Reservoir then on to the district and other areas; no capacity was published in sources opened and none is asserted. Remaining final blockers: none for this packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
