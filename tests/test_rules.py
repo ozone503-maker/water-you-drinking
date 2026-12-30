@@ -138,5 +138,10 @@ check("own water partly fluoridated shows partly at the tap", wyd.effective("ZZ0
 p = packet("ZZ0000035", filt="unknown"); w = world(p)
 check("unknown filtered blocks final", "filtered_unknown" in codes(p, w), True)
 
+p = packet("ZZ0000036", status="checked"); p["population_served"] = None; p["special"] = "wholesaler_only"; w = world(p)
+check("wholesaler-only seller may leave population empty", "missing_field" in codes(p, w), False)
+p = packet("ZZ0000037", status="checked"); p["population_served"] = None; w = world(p)
+check("retail system still needs a population", "missing_field" in codes(p, w), True)
+
 print(f"\n{fails} failed")
 sys.exit(1 if fails else 0)

@@ -175,3 +175,6 @@ When a system draws from a lake or river that other places' treated wastewater a
 `fluoride_local.added` takes `partly` when a system adds fluoride to some of its own water but not all, like York, where only West Manheim is fluoridated. Name the parts in `notes`.
 
 Sellers are listed only where a report shows water flowing into the buyer in normal operation. If the reports show it flowing the other way, leave the entry out and note it.
+
+## Wholesaler-only population (Dec 30)
+- A packet marked `special: "wholesaler_only"` has no retail taps, so `population_served` may stay empty. Every other packet still needs EPA's number.

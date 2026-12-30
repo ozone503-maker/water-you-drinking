@@ -86,6 +86,8 @@ def validate_packet(path, p, packets, master=None):
     for k in ["pwsid", "system_name", "state", "city_or_area", "population_served",
               "epa_source_type", "utility_website"]:
         v = p.get(k)
+        if k == "population_served" and p.get("special") == "wholesaler_only":
+            continue  # no retail taps, so no retail population to record
         if v in (None, "", []):
             lvl = "error" if k in ("pwsid", "system_name", "state") else "check_blocker"
             f.append(Finding(lvl, "missing_field", f"{k} is empty"))
