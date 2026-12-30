@@ -44,8 +44,7 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://columbusne.us/234/About-Our-Water",
-        "https://www.tapwaterdata.com/ne/columbus"
+        "https://columbusne.us/234/About-Our-Water"
       ]
     },
     {
@@ -98,10 +97,11 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Columbus adds fluoride, listed among Nebraska fluoridating systems, with chemicals added to reduce cavities and tooth decay.",
+    "notes": "Builder claim kept but not checker-verified from an opened utility sentence: AWWA 2011 lists Columbus among fluoridating systems and the 2025 CCR reports fluoride 0.683 ppm on 2024-02-20, but the city About Our Water page carrying the chemicals to reduce cavities sentence could not be fetched in this check.",
     "sources": [
       "https://www.awwaneb.org/articles/2011%20news/fluoride.1.8.html",
-      "https://columbusne.us/234/About-Our-Water"
+      "https://columbusne.us/234/About-Our-Water",
+      "https://www.columbusne.us/DocumentCenter/View/8121/Columbus-NE-CCR-English-2025"
     ]
   },
   "recycled_water_local": {
@@ -113,16 +113,16 @@
   },
   "local_knowledge": "Columbus drinks confluence groundwater from 11 wells, chemically treated and air-stripped on the south side, with iron and manganese filtration still on the drawing board.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
-    "Confirm whether the South plant greensand filtration has entered service, which would flip filtered to yes, and the current status of the 10th Street groundwater extraction and treatment remedy."
+    "BLOCKER: City About Our Water page could not be fetched, the Nov 2 2026 council meeting page returned rate-limit failure, and the Superfund PDF was not opened, so north and south plants, towers and storage, air stripping, and the utility fluoride sentence were not verified from opened official sources. Reopen those links or find official replacements, then check.",
+    "Confirm whether South plant greensand filtration has entered service. Search-indexed council transcripts say design in 2026 and construction next year, which would make filtered partly if only the south plant filters, not simply yes. Verify from an opened official source.",
+    "Confirm current status of the 10th Street groundwater extraction and treatment remedy."
   ],
   "review": {
     "built_by": "Muse builder NE",
     "built_on": "2026-12-29",
     "checked_by": "",
     "checked_on": "",
-    "checker_notes": "",
+    "checker_notes": "Left built by Muse checker NE 2 on 2026-12-30. Verified from opened 2025 CCR: NE3114110, ground water, fluoride 0.683 ppm sampled 2024-02-20, disinfection byproducts, no violations in 2025. Blocked because three packet links were not successfully opened (city About Our Water fetch failure, Nov 2 2026 meeting rate-limit failure, Superfund PDF not opened) and the plant, storage, air-stripping, greensand-status, and utility fluoride-sentence facts depend on them. Removed commercial tapwaterdata source. CCR year 2025.",
     "claude_check": "",
     "claude_checked_on": "",
     "status": "built"
