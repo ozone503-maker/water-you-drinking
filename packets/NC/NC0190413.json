@@ -1,0 +1,146 @@
+{
+  "pwsid": "NC0190413",
+  "system_name": "Union County Water System",
+  "state": "NC",
+  "city_or_area": "Union County, including Indian Trail, Waxhaw, Weddington and Monroe area",
+  "population_served": 169685,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.unioncountywater.org/about-ucw/water-operations",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NC0160010",
+      "name": "Charlotte Water",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA connection records list Charlotte Water among systems Union County buys treated water from, while the county's own pages describe normal supply as its co-owned Catawba plant and its own Yadkin plant. Recorded as emergency backup only, not the usual glass, so no loop is created. Checker should confirm the interconnect's actual use. No share percent published in sources checked, so share_percent is null.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations",
+        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Catawba River",
+      "what_happens_here": "Most Union County customers receive water sourced from the Catawba River west of the county.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations",
+        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Catawba River Water Treatment Plant, Van Wyck, South Carolina",
+      "what_happens_here": "Co-owned by Union County and Lancaster County, South Carolina. This plant fluoridates and disinfects with chloramines. Co-ownership is recorded here in the chain, not as a normal seller purchase.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations",
+        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Tillery on the Yadkin River",
+      "what_happens_here": "Lake Tillery east of Union County is the second source, with an intake at Norwood and about 30 miles of raw water pipeline to the county plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations",
+        "https://www.unioncountync.gov/Home/Components/News/News/1099/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Yadkin River Water Treatment Plant",
+      "what_happens_here": "Wholly owned and operated by Union County Water, first providing water in 2024, serving about one-third of customers. It does not add fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations",
+        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Union County taps",
+      "what_happens_here": "Customers may receive water from either plant, and the service boundary shifts with season and operational needs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Two plants in two river basins",
+      "when_used": "Catawba River water from the west and Lake Tillery/Yadkin water from the east back each other up across the county, with boundaries shifting by season and demand.",
+      "sources": [
+        "https://www.unioncountywater.org/about-ucw/water-operations",
+        "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional and membrane filtration at the Catawba plant",
+      "Conventional filtration at the Yadkin plant",
+      "Chloramine disinfection",
+      "Fluoride at the Catawba plant only",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Union County treats Catawba River water at the co-owned Van Wyck plant and Lake Tillery water at its own Yadkin River plant, with chloramine disinfection and a March preventive maintenance switch to chlorine.",
+    "sources": [
+      "https://www.unioncountywater.org/about-ucw/water-operations",
+      "https://www.unioncountywater.org/about-ucw/water-operations/annual-preventive-maintenance"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Split system: most customers get fluoridated Catawba plant water, while the county voted in February 2024 to prohibit fluoride addition at plants it owns and operates, so Yadkin plant water, about one-third of customers, is not fluoridated. Recorded as yes because the system does add fluoride for most of the glass, with this split in the notes for the checker.",
+    "sources": [
+      "https://www.unioncountywater.org/about-ucw/water-operations/fluoride"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "sources": [
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
+      "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
+    ]
+  },
+  "local_knowledge": "Union County drinks from two rivers: the Catawba in the west, fluoridated, and Lake Tillery on the Yadkin in the east, not fluoridated.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
+    "Checker: confirm Charlotte, Monroe and Anson County interconnect use and whether any is normal supply rather than emergency, without creating a seller loop.",
+    "Checker: confirm fluoride_local coding for a split-fluoride system."
+  ],
+  "review": {
+    "built_by": "Muse builder NC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

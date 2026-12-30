@@ -1,0 +1,138 @@
+{
+  "pwsid": "NC0332010",
+  "system_name": "Durham, City of",
+  "state": "NC",
+  "city_or_area": "Durham",
+  "population_served": 333490,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.durhamnc.gov/1141/Reclaimed-Water",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NC0392020",
+      "name": "Cary, Town of",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Durham's state Local Water Supply Plan lists Cary as an emergency purchase, and its annual report says it purchased water from Cary during the year. The water is Durham's Jordan Lake allocation treated and sold through Cary, used as needed, not the usual glass. No share percent is published in the sources checked, so share_percent is null.",
+      "sources": [
+        "https://www.ncwater.org/WUDC/app/LWSP/report.php?pwsid=03-32-010&year=2024",
+        "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Lake Michie and Little River watersheds",
+      "what_happens_here": "Rainfall in the watersheds north of Durham feeds its two surface water reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Michie and Little River Reservoir",
+      "what_happens_here": "These are Durham's two main raw water sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Williams and Brown water treatment plants",
+      "what_happens_here": "Raw water from the two reservoirs is treated at the Williams and Brown plants by coagulation, flocculation, sedimentation, filtration and chloramine disinfection, with fluoride and phosphate added.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent",
+        "https://www.ncwater.org/WUDC/app/LWSP/report.php?pwsid=03-32-010&year=2024"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Durham taps",
+      "what_happens_here": "Treated water moves through city distribution to Durham homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Jordan Lake allocation through Cary, plus Raleigh and OWASA interconnections",
+      "when_used": "Emergency and as-needed supply. Durham holds a Jordan Lake allocation it accesses through Cary, and its state plan lists emergency interconnections with Cary, Raleigh and OWASA.",
+      "sources": [
+        "https://www.ncwater.org/WUDC/app/LWSP/report.php?pwsid=03-32-010&year=2024",
+        "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+      ]
+    },
+    {
+      "name": "Teer Quarry",
+      "when_used": "A former quarry Durham bought for emergency raw water storage, in planning for permanent facilities in the reports checked.",
+      "sources": [
+        "https://www.durhamnc.gov/ArchiveCenter/ViewFile/Item/5562"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Chloramine disinfection",
+      "Fluoride addition",
+      "Orthophosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Durham treats Lake Michie and Little River water at Williams and Brown, disinfects with chloramines, and adds fluoride and phosphate before distribution.",
+    "sources": [
+      "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Durham has added fluoride since the 1950s and targets about 0.7 mg/L, reported at 0.69 to 0.70 ppm in recent annual reports.",
+    "sources": [
+      "https://www.durhamnc.gov/Archive.aspx?AMID=77&Type=Recent"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found. Durham's reclaimed water is for irrigation, manufacturing, cooling, street washing and other non-potable uses.",
+    "sources": [
+      "https://www.durhamnc.gov/1141/Reclaimed-Water",
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation"
+    ]
+  },
+  "local_knowledge": "Durham drinks water from Lake Michie and Little River Reservoir, with a Jordan Lake allocation through Cary as the backup.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
+    "Checker: confirm how often Durham actually took Cary/Jordan Lake water in the latest year, to keep the emergency share type honest."
+  ],
+  "review": {
+    "built_by": "Muse builder NC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

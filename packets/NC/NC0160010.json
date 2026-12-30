@@ -1,0 +1,117 @@
+{
+  "pwsid": "NC0160010",
+  "system_name": "Charlotte Water",
+  "state": "NC",
+  "city_or_area": "Charlotte and greater Mecklenburg County",
+  "population_served": 1206285,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.charlottenc.gov/water/Water-Quality",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Catawba River basin",
+      "what_happens_here": "Rainfall and runoff in the Catawba River basin feed the reservoirs Charlotte Water draws from.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Norman and Mountain Island Lake",
+      "what_happens_here": "These two Catawba reservoirs supply Charlotte Water's treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Franklin, Dukes and Vest water treatment plants",
+      "what_happens_here": "The three plants together treat an average of about 125 million gallons a day, with powdered activated carbon, alum coagulation, settling, filtration, chlorine and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Charlotte area taps",
+      "what_happens_here": "Treated water moves through distribution to Charlotte and greater Mecklenburg County homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Second Catawba reservoir and three treatment plants",
+      "when_used": "Lake Norman and Mountain Island Lake, and the Franklin, Dukes and Vest plants, give the system more than one source and plant to draw on when one is limited.",
+      "sources": [
+        "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Powdered activated carbon",
+      "Alum coagulation",
+      "Settling",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Lime pH adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "Charlotte Water pumps lake water to Franklin, Dukes or Vest, adds powdered activated carbon and alum, settles and filters it, then adds chlorine, fluoride and lime.",
+    "sources": [
+      "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Charlotte Water adds fluoride to promote dental health at its treatment plants.",
+    "sources": [
+      "https://www.charlottenc.gov/files/sharedassets/cltwater/v/2/documents/water-quality/ccr/current-consumer-confidence-report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. Charlotte Water's reclaimed water is distributed for irrigation and cooling, and North Carolina reclaimed water rules cover non-potable uses.",
+    "sources": [
+      "https://cltwaterblog.org/charlotte-water-is-back-in-the-reclaimed-water-business/",
+      "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation"
+    ]
+  },
+  "local_knowledge": "Charlotte drinks Catawba River water stored in Lake Norman and Mountain Island Lake, filtered at three city plants.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null.",
+    "Checker: confirm the status of Charlotte Water's QC Water potable reuse demonstration and whether it should change potable_reuse from none to planned."
+  ],
+  "review": {
+    "built_by": "Muse builder NC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
