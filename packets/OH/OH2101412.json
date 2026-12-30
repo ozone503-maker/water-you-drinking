@@ -1,0 +1,147 @@
+{
+  "pwsid": "OH2101412",
+  "system_name": "Del-Co Water Company, Inc.",
+  "state": "OH",
+  "city_or_area": "Delaware County and central Ohio service area",
+  "population_served": 150000,
+  "population_note": "EPA/master-list number kept, matching Del-Co reported service population in sources used.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://delcowater.org/del-cos-water-sources/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Olentangy River",
+      "what_happens_here": "Primary surface supply in the Upper Scioto watershed, feeding the Olentangy plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://delcowater.org/del-cos-water-sources/",
+        "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "O’Shaughnessy Reservoir and Alum Creek Reservoir",
+      "what_happens_here": "Scioto River and Alum Creek reservoirs supply the McNamara (Old State) and Ralph E. Scott (Alum Creek) plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://delcowater.org/del-cos-water-sources/",
+        "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Knox County well field",
+      "what_happens_here": "Four wells rated about 1,300 gallons per minute each supply groundwater to the Thomas E. Steward plant. No pin: well locations not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Olentangy, Scott, McNamara and Steward plants",
+      "what_happens_here": "Four plants treat surface water and Knox County groundwater for one distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://delcowater.org/del-cos-water-sources/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Elevated storage tanks",
+      "what_happens_here": "Treated water stored in elevated tanks across the service area; checker to itemize count from current Del-Co sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://crackedbuckeye.com/water/OH2101412/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Del-Co member taps",
+      "what_happens_here": "Delivery to member homes and businesses across its central Ohio counties.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://delcowater.org/del-cos-water-sources/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Upground raw-water reservoirs",
+      "when_used": "Banked during high stream flows for use when rivers run low, per secondary summary of Del-Co storage; checker to confirm count and volume from Del-Co primary source.",
+      "sources": [
+        "https://crackedbuckeye.com/water/OH2101412/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Potassium permanganate for zebra mussel control",
+      "Ferric chloride and lime flash mixing",
+      "Settling",
+      "Carbon dioxide stabilization",
+      "Filtration through fine coal and silicate sand",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Phosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Treatment sequence from secondary summary of Del-Co process; checker to confirm against Del-Co primary treatment page or CCR.",
+    "sources": [
+      "https://crackedbuckeye.com/water/OH2101412/",
+      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "2025 CCR lists fluoride about 1.08 ppm as a water additive which promotes strong teeth.",
+    "sources": [
+      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Sources used describe Olentangy, O’Shaughnessy, Alum Creek and Knox County wells and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://delcowater.org/del-cos-water-sources/",
+      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+    ]
+  },
+  "local_knowledge": "A member-owned cooperative, not a city: four plants on three Upper Scioto surface sources plus Knox County wells, serving the fast-growing suburbs north of Columbus.",
+  "open_questions": [
+    "Confirm treatment sequence and upground reservoir details from Del-Co primary sources.",
+    "Confirm no purchased-water seller belongs in buys_water_from; sources used say Del-Co treats its own water.",
+    "Pin reservoirs and plants from GNIS or published coordinates; wells stay unpinned.",
+    "Settle recycled_water_local classification for Upper Scioto sources."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

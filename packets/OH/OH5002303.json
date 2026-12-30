@@ -1,0 +1,101 @@
+{
+  "pwsid": "OH5002303",
+  "system_name": "Youngstown City PWS",
+  "state": "OH",
+  "city_or_area": "Youngstown and surrounding Mahoning County communities",
+  "population_served": 130530,
+  "population_note": "EPA/master-list number kept. Youngstown distributes beyond city limits and sells bulk to neighboring systems, wider than the EPA count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OH7801811",
+      "name": "Mahoning Valley Sanitary District",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "City purchases a finished product from MVSD and operates a distribution system only. Seller packet is outside the OH core 10 and outside this push scope, so seller_missing final blocker is expected at built; checker or integrator to build MVSD extra packet. One normal direction only.",
+      "sources": [
+        "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf",
+        "https://crackedbuckeye.com/water/OH5002303/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "MVSD finished-water connection",
+      "what_happens_here": "Purchased treated water from Meander Creek Reservoir supply enters Youngstown distribution; Youngstown treats none of its own water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Youngstown storage tanks and pump facilities",
+      "what_happens_here": "City storage and pumping move purchased water through about 750 miles of pipelines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Youngstown area taps",
+      "what_happens_here": "Delivery to Youngstown, Austintown, Boardman, Canfield Township, Liberty and bulk customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Distribution only; filtration is MVSD local at Meander plant, to be picked up from seller packet once built.",
+    "sources": [
+      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Youngstown adds no fluoride locally; fluoridation is MVSD treatment, per city CCR treatment description.",
+    "sources": [
+      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No own source and no local reuse; recycled-water answer inherited from MVSD seller packet once built.",
+    "sources": [
+      "https://youngstownohio.gov/sites/default/files/forms/WebCCR'18.pdf"
+    ]
+  },
+  "local_knowledge": "Youngstown owns pipes, not a plant: every glass is Meander Creek Reservoir water treated by the Mahoning Valley Sanitary District and bought finished.",
+  "open_questions": [
+    "Build MVSD OH7801811 extra seller packet (wholesaler) so at-the-tap answers resolve; outside this 10-packet push scope.",
+    "Replace 2017-testing CCR source with latest Youngstown CCR and confirm distribution details.",
+    "Confirm no emergency-only second seller belongs in buys_water_from."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

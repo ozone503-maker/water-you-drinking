@@ -1,0 +1,101 @@
+{
+  "pwsid": "OH5701315",
+  "system_name": "Montgomery County Water Services 1 PWS",
+  "state": "OH",
+  "city_or_area": "Montgomery County communities outside Dayton",
+  "population_served": 150207,
+  "population_note": "EPA/master-list number kept. County reports about 80,000 customer accounts distributed through its mains; accounts are not people, so EPA count stands.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.mcohio.org/357/Our-Water-Source",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OH5703512",
+      "name": "Dayton Public Water System",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "County states it does not treat drinking water; it purchases treated drinking water from the City of Dayton and distributes it. One normal direction only: Dayton does not buy from Montgomery County in this build.",
+      "sources": [
+        "https://www.mcohio.org/357/Our-Water-Source",
+        "https://www.mcohio.org/DocumentCenter/View/9017/2025-testing-year-Drinking-Water-Quality-Report-"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Dayton treated-water connection",
+      "what_happens_here": "Purchased finished water enters county distribution from Dayton; county runs more than 1,400 miles of mains, 12 pump stations and 14 storage facilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mcohio.org/357/Our-Water-Source"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "County pump stations and storage facilities",
+      "what_happens_here": "County storage and pumping move Dayton water through its service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mcohio.org/357/Our-Water-Source"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Montgomery County taps",
+      "what_happens_here": "Delivery to county customer accounts outside the Dayton retail system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mcohio.org/357/Our-Water-Source"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "County states plainly: we do not treat drinking water. Filtration is Dayton local, picked up from the seller packet.",
+    "sources": [
+      "https://www.mcohio.org/357/Our-Water-Source"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "County does not treat or add fluoride locally; fluoride in the glass is Dayton added, from the seller packet. County CCR reports Dayton plant fluoride about 0.95 ppm in 2025.",
+    "sources": [
+      "https://www.mcohio.org/357/Our-Water-Source",
+      "https://www.mcohio.org/DocumentCenter/View/9017/2025-testing-year-Drinking-Water-Quality-Report-"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No own source and no local reuse; recycled-water answer is inherited from Dayton seller packet.",
+    "sources": [
+      "https://www.mcohio.org/357/Our-Water-Source"
+    ]
+  },
+  "local_knowledge": "A pure distribution county: every glass is Dayton aquifer water, bought finished and pushed through county mains, towers and pump stations.",
+  "open_questions": [
+    "Confirm no emergency-only second seller or interconnection belongs in buys_water_from as emergency share.",
+    "Pin county storage only if published coordinates are found; connection point stays unpinned."
+  ],
+  "review": {
+    "built_by": "Muse builder OH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
