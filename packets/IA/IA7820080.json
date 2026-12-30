@@ -1,0 +1,130 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [
+    {
+      "name": "Missouri River alluvium wells",
+      "when_used": "Alternate source used as river conditions dictate, alongside the primary Missouri River intake.",
+      "sources": [
+        "https://www.cbwaterworks.com/water-quality/"
+      ]
+    }
+  ],
+  "population_note": "",
+  "pwsid": "IA7820080",
+  "system_name": "Council Bluffs Water Works",
+  "state": "IA",
+  "city_or_area": "Council Bluffs, Crescent and Regional Water customers, Iowa",
+  "population_served": 64447,
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cbwaterworks.com/water-quality/",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "The primary source is the Missouri River, with the Missouri River alluvium as an alternate source used as conditions dictate.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cbwaterworks.com/water-quality/",
+        "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Missouri River intake and alluvial wells",
+      "what_happens_here": "Water enters through bar screens and traveling screens at the intake structure. Alluvial well water supplements the river supply. No pin: intake location not published in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cbwaterworks.com/water-quality/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Council Bluffs lime softening treatment plants",
+      "what_happens_here": "Conventional lime softening treatment train: quick lime and ferric sulfate rapid mixing, flocculation and clarification, eight rapid media filters with granular activated carbon, chlorine disinfection and sodium silicofluoride addition.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cbwaterworks.com/water-quality/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Council Bluffs storage and distribution",
+      "what_happens_here": "Purified finished water is distributed to Council Bluffs customers and wholesale buyers including Crescent and Regional Water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cbwaterworks.com/water-quality/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Council Bluffs taps",
+      "what_happens_here": "Across the river from Omaha, but its own Missouri River plant and its own glass.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Quick lime softening",
+      "Ferric sulfate coagulation",
+      "Flocculation and clarification",
+      "Rapid media filtration with granular activated carbon",
+      "Chlorine disinfection, with ammonia forming chloramines in distribution",
+      "Sodium silicofluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Multiple barrier lime softening plant with two treatment trains reported as TP01 and TP02.",
+    "sources": [
+      "https://www.cbwaterworks.com/water-quality/",
+      "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Sodium silicofluoride is added to maintain an optimal concentration the utility states as 1.0 to 1.2 mg/L. The 2025 report lists 0.99 ppm at TP01 and 1.09 ppm at TP02.",
+    "sources": [
+      "https://www.cbwaterworks.com/water-quality/",
+      "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Missouri River and its alluvium and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.cbwaterworks.com/wp-content/uploads/2026/04/Water-Quality-Report-2026.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Do not confuse with Omaha across the Missouri. Council Bluffs runs its own lime softening plant and sells to smaller neighbors.",
+  "open_questions": [
+    "Checker: confirm plant names behind TP01 and TP02, Narrows and Council Point, and current chloramine practice from the latest report."
+  ],
+  "review": {
+    "built_by": "Muse builder IA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
