@@ -1,0 +1,109 @@
+{
+  "pwsid": "CT0570011",
+  "system_name": "Aquarion Water Company, Greenwich System",
+  "state": "CT",
+  "city_or_area": "Greenwich",
+  "population_served": 53297,
+  "population_note": "EPA master list count retained exactly as listed; Aquarion's 2025 report says the system serves about 55,000 people.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.aquarionwater.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Putnam, Rockwood, Bargh and Brush reservoirs and the Mianus River, Greenwich",
+      "what_happens_here": "Greenwich supply is drawn from its own reservoirs and the Mianus River system in Greenwich.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Laurel and North Stamford reservoirs, Stamford",
+      "what_happens_here": "The supply also draws on the Laurel and North Stamford reservoirs in Stamford, traced here directly as named sources in the Greenwich report rather than as a purchase, so the seller chain does not loop with the Stamford system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Putnam and Mianus treatment plants",
+      "what_happens_here": "Reservoir water is collected, treated and delivered through an extensive underground piping system; the state schedule lists Putnam and Mianus treatment plant entry points.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4",
+        "https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/drinking_water/pdf_schedules/schedules_greenwich_c.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Greenwich taps",
+      "what_happens_here": "The system serves about 55,000 people in Greenwich.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Filtration of reservoir water",
+      "Disinfection",
+      "Fluoridation",
+      "Corrosion protection treatment"
+    ],
+    "filtered": "yes",
+    "notes": "Reservoir water is treated at the Putnam and Mianus plants before delivery through underground piping.",
+    "sources": [
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4",
+      "https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/drinking_water/pdf_schedules/schedules_greenwich_c.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The 2025 report lists fluoride averaging 0.70 ppm as a water additive that promotes strong teeth, and Connecticut law requires fluoridation at this system size.",
+    "sources": [
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4",
+      "https://portal.ct.gov/dph/knowledge-base/articles/oral-health/fluoridation"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse program is described for this system in the utility report checked; Connecticut prohibits wastewater discharges in public water supply watersheds, so treated wastewater is not returned to these drinking water sources.",
+    "sources": [
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4",
+      "https://portal.ct.gov/-/media/departments-and-agencies/dph/dph/drinking_water/pdf/swapworkplanpdf.pdf"
+    ]
+  },
+  "local_knowledge": "Greenwich drinks from its own Putnam and Mianus reservoirs, sharing the Laurel and North Stamford reservoirs with Stamford.",
+  "open_questions": [
+    "Checker to confirm how Laurel and North Stamford reservoir water reaches Greenwich and whether any part is a purchase from the Stamford system; it is traced as a named source here to avoid a seller loop.",
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
