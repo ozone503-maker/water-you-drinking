@@ -6,7 +6,7 @@
   "population_served": 49000,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://bcwari.com/ccr2017.pdf",
+  "utility_website": "https://bcwari.com/about-us/",
   "special": "",
   "buys_water_from": [
     {
@@ -14,9 +14,11 @@
       "name": "Providence Water (City of Providence)",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Since 2011 wholesale water purchased from Providence Water through the East Bay Pipeline has been the sole source of supply.",
+      "notes": "Since 2011 wholesale water purchased from Providence Water through the East Bay Pipeline has been the sole normal source, confirmed by the 2025 CCR. Pawtucket Pipeline Phase I is complete and Phase II was in design and permitting in the 2025 CCR, still design and permit work in August 2026 board minutes, so Pawtucket is not a current normal seller.",
       "sources": [
-        "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
+        "https://bcwari.com/ccr2025.pdf",
+        "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
+        "https://bcwari.com/wp-content/uploads/securepdfs/2026/09/09.24.26-BCWA-Board-Packet.pdf"
       ]
     }
   ],
@@ -25,13 +27,14 @@
       "step": 1,
       "kind": "pipeline",
       "name": "East Bay Pipeline",
-      "what_happens_here": "The pipeline built in 1998 connects Bristol County to Providence Water; all water arrives through it.",
+      "what_happens_here": "The East Bay Pipeline, put in service in December 1998, connects Bristol County to Providence Water; all normal water arrives through it.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
-        "https://bcwari.com/ccr2017.pdf"
+        "https://bcwari.com/ccr2025.pdf",
+        "https://bcwari.com/about-us/"
       ]
     },
     {
@@ -43,7 +46,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://bcwari.com/ccr2017.pdf"
+        "https://bcwari.com/ccr2025.pdf"
       ]
     },
     {
@@ -55,61 +58,64 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://bcwari.com/ccr2017.pdf"
+        "https://bcwari.com/ccr2025.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Kickemuit, Swansea, Shad Factory and Anawan reservoirs and Child Street Water Treatment Plant",
-      "when_used": "Maintained and available in an emergency, but not actively used; the Child Street plant was removed from service in June 2011.",
+      "name": "East Providence emergency interconnections",
+      "when_used": "Emergency interconnections with East Providence, about 5 million gallons per day total per the 2022 plan. A separate Pawtucket Avenue emergency pump station can supply East Providence from the East Bay Pipeline. East Providence water is also Providence sourced, so this is redundancy, not a separate normal seller.",
       "sources": [
-        "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
-        "https://bcwari.com/ccr2017.pdf"
+        "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
       ]
     },
     {
-      "name": "East Providence interconnection",
-      "when_used": "Reciprocal wholesale relationship with East Providence exists in EPA records; normal supply is solely Providence Water, so it is recorded here rather than as a seller to avoid a Bristol-East Providence loop. Checker to confirm emergency terms.",
+      "name": "Swansea emergency interconnection",
+      "when_used": "Emergency connection with Swansea, 1 million gallons per day per the 2022 plan.",
       "sources": [
         "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
       ]
     }
   ],
   "treatment_local": {
-    "steps": [],
+    "steps": [
+      "Chlorine monitoring and injection at East Bay Pipeline connection"
+    ],
     "filtered": "n/a",
-    "notes": "The Authority own treatment plant is out of service and reservoirs are emergency-only; normal water arrives finished from Providence.",
+    "notes": "Normal water arrives finished from Providence and the Child Street plant is out of service, so filtered is n/a locally. Bristol County does monitor and inject chlorine at the East Bay Pipeline connection to maintain disinfection residual; the 2025 CCR lists chlorine source as BCWA and fluoride source as Providence Water Supply Board. Former reservoirs Kickemuit, Swansea, Shad Factory and Anawan and the Child Street plant, removed from service in June 2011 per CCRs, are former sources slated for demolition or transfer, not available emergency backup. Checker correction 2026-12-29 replaces the builder emergency-only wording.",
     "sources": [
-      "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
+      "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf",
+      "https://bcwari.com/ccr2025.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Bristol County adds no fluoride locally; fluoride in the glass comes from Providence Water.",
+    "notes": "Bristol County adds no fluoride locally; the 2025 CCR lists fluoride source as Providence Water Supply Board and chlorine source as BCWA.",
     "sources": [
-      "https://wrb.ri.gov/work_programs_wssmp/7_b%20bcwa%20executive%20summary.pdf"
+      "https://bcwari.com/ccr2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: sole normal source is Providence Scituate Reservoir water through the East Bay Pipeline, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://bcwari.com/ccr2025.pdf",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
-  "local_knowledge": "Bristol, Barrington and Warren drink Providence Scituate water across the East Bay Pipeline; the old Kickemuit reservoirs are emergency backup only.",
+  "local_knowledge": "Bristol, Barrington and Warren drink Providence Scituate water across the East Bay Pipeline; the old Kickemuit reservoirs and Child Street plant are former sources, not current backup.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus 2025 CCR, August 2026 board packet, and authority about page (6 links). CCR year used: 2025, replacing 2017 CCR for current facts. Verified EPA population, seller Providence share all, service towns, fluoride local no. Fixed: 2017 CCR replaced, former reservoirs and Child Street plant removed as claimed emergency backup, East Providence backup rewritten with direction and capacity, Swansea emergency connection added, local chlorine injection step added with filtered n/a kept, fluoride sourced to 2025 CCR, utility website changed from old CCR PDF to authority page, Pawtucket Pipeline status noted, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

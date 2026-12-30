@@ -4,9 +4,9 @@
   "state": "RI",
   "city_or_area": "East Providence",
   "population_served": 47961,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The September 2025 CWIRP estimates 47,618 served, close to the EPA count, and does not replace it.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://eastprovidenceri.gov/node/6131",
+  "utility_website": "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
   "special": "",
   "buys_water_from": [
     {
@@ -49,7 +49,7 @@
       "step": 3,
       "kind": "service_area",
       "name": "East Providence taps",
-      "what_happens_here": "The system supplies the entirety of East Providence, plus three residences in Barrington.",
+      "what_happens_here": "The system supplies all of East Providence with minor exceptions, plus three residences in Barrington; fifteen northwest East Providence properties are served by Bristol County and a very small number use private wells.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -60,11 +60,11 @@
   ],
   "backup_sources": [
     {
-      "name": "Pawtucket and Bristol County interconnections",
-      "when_used": "EPA wholesale records list Pawtucket and Bristol County relationships and a Pawtucket Pipeline project was in design with Bristol County; the 2025 plan states all water is purchased from Providence, so these are recorded as interconnection/backup rather than normal sellers, avoiding reciprocal loops. Checker to confirm current status.",
+      "name": "Pawtucket and Bristol County emergency interconnections",
+      "when_used": "Three Pawtucket emergency interconnections, last used in 1995 during a Providence transmission break. Bristol County interconnections include a Pawtucket Avenue pump station that can pump into East Providence, unused since built, and a 2022 two-way 24-inch connection usable if a Providence transmission line is compromised. Pawtucket Pipeline was at 90 percent design in the 2025 CCR, not a normal seller.",
       "sources": [
         "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf",
-        "https://eastprovidenceri.gov/node/6131"
+        "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
       ]
     }
   ],
@@ -80,30 +80,32 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "East Providence adds no fluoride locally; the 2025 report fluoride 0.58 to 0.77 ppm is Providence Water additive carried through.",
+    "notes": "East Providence purchases all water and operates only Kent Heights chlorination locally, so it adds no fluoride; 2025 CCR fluoride 0.58 to 0.77 ppm is Providence Water additive carried through.",
     "sources": [
+      "https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-04/2025-East-Providence-CWIRP.pdf",
       "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: drinking water comes entirely from Scituate surface water reservoirs purchased from Providence, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://eastprovidenceri.gov/sites/default/files/field/files-docs/final_2025_east_providence_water_quality_report_-_web_version.pdf",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "East Providence is a pure Providence Water pass-through city, with local storage and chlorination only.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 4 packet links. CCR year used: 2025, plus September 2025 CWIRP. Verified identity, EPA population, seller Providence share all, filtered n/a with local chlorination only, fluoride local no. Fixed: utility website changed from stale 2023 report page with a mistyped PWSID to the 2025 CCR, fluoride citation added CWIRP, backup rewritten from CWIRP specifics and unsupported EPA records sentence removed, Pawtucket Pipeline updated to 90 percent design in 2025, service exceptions added, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

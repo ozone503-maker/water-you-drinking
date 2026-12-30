@@ -2,9 +2,9 @@
   "pwsid": "RI1592010",
   "system_name": "Newport Water Division (City of Newport)",
   "state": "RI",
-  "city_or_area": "Newport, Middletown and Naval Station Newport, plus wholesale to Portsmouth",
+  "city_or_area": "Newport, Middletown and part of Portsmouth, plus U.S. Navy facilities at Naval Station Newport and Naval Undersea Warfare Center, and wholesale supply to Portsmouth Water and Fire District",
   "population_served": 42155,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The utility describes seasonal service from 40,000 to over 100,000 people, which does not replace the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://utilities.newportri.gov/drinking-water-system/",
   "special": "",
@@ -13,7 +13,7 @@
     {
       "step": 1,
       "kind": "reservoir",
-      "name": "North and South Easton Pond, Paradise Pond, Gardiner Pond, St. Marys Pond, Sisson Pond, Lawton Valley Reservoir, Nonquit Pond and Watson Reservoir",
+      "name": "North and South Easton Pond, Paradise Pond, Gardiner Pond, St. Mary's Pond, Sisson Pond, Lawton Valley Reservoir, Nonquit Pond and Watson Reservoir",
       "what_happens_here": "Nine surface reservoirs in Newport, Middletown, Portsmouth, Tiverton and Little Compton supply raw water through interconnected pipelines and pumping stations.",
       "lat": null,
       "lon": null,
@@ -55,18 +55,20 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/"
+        "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
+        "https://utilities.newportri.gov/drinking-water-system/"
       ]
     },
     {
       "step": 5,
       "kind": "service_area",
-      "name": "Newport and Middletown taps",
-      "what_happens_here": "Service covers Newport, Middletown and Navy facilities, with wholesale supply to Portsmouth Water and Fire District; seasonal population can exceed 100,000.",
+      "name": "Newport, Middletown, part of Portsmouth, Navy facilities and Portsmouth wholesale taps",
+      "what_happens_here": "Distribution covers Newport, Middletown and part of Portsmouth, plus Naval Station Newport and Naval Undersea Warfare Center, with wholesale supply to Portsmouth Water and Fire District. Seasonal population can exceed 100,000.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
         "https://utilities.newportri.gov/drinking-water-system/"
       ]
     }
@@ -89,33 +91,33 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Newport historically added fluoride and the 2025 report still carries that footnote, but the city currently states mechanical fluoride adjustment is suspended, so local addition is recorded as no at build date. Checker to recheck suspension status.",
+    "notes": "Mechanical fluoride feed at Station 1 and Lawton Valley was taken offline on August 3, 2026. As of the utility status update on November 17, 2026, adjustment remained suspended, resumption was not scheduled, and no restart date had been confirmed, so current added value is no. The 2025 CCR footnote stating Newport adds fluoride predates the suspension.",
     "sources": [
+      "https://utilities.newportri.gov/fluoride-suspension/",
       "https://utilities.newportri.gov/drinking-water-system/",
-      "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
-      "https://health.ri.gov/oral-health/water-fluoridation"
+      "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: the 2025 CCR names nine surface reservoirs as the raw water supply, with no potable reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://utilities.newportri.gov/water-treatment-and-quality/2025-consumer-confidence-reports-ccr/",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "Newport and Middletown drink nine small coastal reservoirs treated at Station 1 and Lawton Valley; fluoridation is currently suspended.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded.",
-    "Fluoride suspension: checker to confirm start date and whether adjustment has resumed."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 4 packet links plus fluoride suspension notice and treatment and quality page (6 links). CCR year used: 2025. Verified identity, EPA population, nine reservoirs, two plants, treatment, filtered yes, no seller, wholesale Portsmouth. Fixed: service area expanded to part of Portsmouth and Naval Undersea Warfare Center, fluoride suspension dated August 3, 2026 with not resumed status November 17, 2026 and suspension notice cited as controlling source, storage step sourced to utility pages, St. Marys spelling corrected, reuse sources, fluoride open question resolved and removed. Backup list stays empty: no distinct backup source named in opened sources, redundancy is nine reservoirs and two plants. Remaining final blockers: coordinates null (honest unknown).",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

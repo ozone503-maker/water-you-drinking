@@ -26,7 +26,7 @@
       "step": 2,
       "kind": "reservoir",
       "name": "Crookfall Brook supply and Harris Pond",
-      "what_happens_here": "Surface water is drawn from the Crookfall Brook and Harris Pond watersheds; Harris Pond, 33.3 square miles, is supplemental as needed.",
+      "what_happens_here": "Surface water is drawn from the Crookfall Brook and Harris Pond watersheds. The Harris Pond watershed is approximately 33.3 square miles and is supplemental as needed.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -86,30 +86,31 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Treatment includes fluoride addition to prevent tooth decay.",
+    "notes": "Treatment includes fluoride addition to prevent tooth decay. The 2025 CCR reports fluoride at 0.99 ppm, range 0.59 to 0.99 ppm.",
     "sources": [
       "https://www.woonsocketri.gov/550/Current-Water-Consumer-Confidence-Report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: the 2025 CCR names Crookfall Brook and Harris Pond watersheds as the surface water sources, with no potable reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://www.woonsocketri.gov/550/Current-Water-Consumer-Confidence-Report",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "Woonsocket treats its own Crookfall Brook water, with Harris Pond held as the supplemental watershed.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links; latest CCR is the cited 2025 report (2 links). CCR year used: 2025. Verified identity, PWSID in CCR, EPA population retained, chain, no seller, treatment sequence, filtered yes by carbon filtration, fluoride yes, Harris Pond supplemental backup. Fixed: Harris Pond area clarified as watershed area, fluoride result added, reuse sourced to CCR plus DEM context. Remaining final blockers: coordinates null (honest unknown); CCR does not enumerate possible wholesale service, so service area is not broadened beyond opened evidence.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

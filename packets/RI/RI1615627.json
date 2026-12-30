@@ -2,11 +2,11 @@
   "pwsid": "RI1615627",
   "system_name": "City of Warwick Water Division",
   "state": "RI",
-  "city_or_area": "Warwick",
+  "city_or_area": "Warwick main system outside Potowomut and outside Kent County served sections west and south of Apponaug",
   "population_served": 73289,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The 2023 plan says about 73,190 customers, about 90 percent of city population, which does not replace the EPA count.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+  "utility_website": "https://www.warwickri.gov/",
   "special": "",
   "buys_water_from": [
     {
@@ -14,8 +14,9 @@
       "name": "Providence Water (City of Providence)",
       "share_type": "all",
       "share_percent": null,
-      "notes": "The vast majority, and for this main Warwick system the normal supply, is finished water from two interconnections to the Providence Water transmission main under agreements for Scituate Reservoir system water. The Kent County supply serves the separate Potowomut section and is recorded as a backup/interconnection note, not a normal seller for this packet.",
+      "notes": "Outside Potowomut, 100 percent of Warwick main-system water is purchased directly from Providence Water Supply Board and treated at the Philip J. Holton plant in Scituate, per the 2025 CCR, through two interconnections to the Providence transmission main. Potowomut is separate PWSID RI1900051 and buys from Kent County, so it is not double-counted here. Warwick also sells wholesale water to Kent County through Quaker Lane, supporting master wholesaler Y; it is a retail wholesaler, not wholesaler-only, so special stays empty.",
       "sources": [
+        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
         "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
       ]
     }
@@ -25,19 +26,20 @@
       "step": 1,
       "kind": "pipeline",
       "name": "Providence Water transmission main interconnections",
-      "what_happens_here": "Warwick obtains finished water from outside its boundaries and owns no treatment facilities; two interconnections to the Providence transmission main supply the city.",
+      "what_happens_here": "Warwick obtains finished water from outside its boundaries and owns no treatment facilities; two Providence transmission main interconnections, Natick Avenue and Pettaconsett Avenue, supply the main system outside Potowomut.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
       ]
     },
     {
       "step": 2,
       "kind": "storage",
       "name": "Bald Hill Tanks",
-      "what_happens_here": "The Bald Hill Tanks provide water to the Low Service area, the majority of the city.",
+      "what_happens_here": "The Bald Hill Tanks provide water to the Low Service area, the majority of the city. Warwick Neck Tank and the High Service Area are part of the system and are not detailed in this chain step.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -48,20 +50,28 @@
     {
       "step": 3,
       "kind": "service_area",
-      "name": "Warwick taps",
-      "what_happens_here": "The division provides water to approximately 73,190 customers, about 90 percent of Warwick population in the 2023 plan.",
+      "name": "Warwick main-system taps outside Potowomut",
+      "what_happens_here": "The division serves the Warwick main system outside Potowomut and outside Kent County served sections including Cowesett, Apponaug, Natick and part of Greenwood. Potowomut RI1900051 is Kent County supplied and tracked separately.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+        "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Kent County Water Authority interconnection, Forge Road / Potowomut",
-      "when_used": "Kent County supplies the Potowomut section through Forge Road Meter Station, a separate service arrangement; Warwick also sells wholesale water back to Kent County at Quaker Lane. Recorded as backup/interconnection rather than a normal seller to avoid a Kent-Warwick seller loop.",
+      "name": "Providence Northampton Street emergency interconnection",
+      "when_used": "Emergency interconnection for the Warwick main system, per the 2023 plan.",
+      "sources": [
+        "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      ]
+    },
+    {
+      "name": "Kent County Quaker Lane emergency delivery",
+      "when_used": "Emergency delivery from Kent County to Warwick at Quaker Lane Pump Station, per the 2023 plan. Kent County supply to Potowomut through Forge Road is normal supply to separate RI1900051, not backup to this packet.",
       "sources": [
         "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
       ]
@@ -70,38 +80,39 @@
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
-    "notes": "Warwick does not own, operate or maintain water treatment facilities; it distributes finished purchased water.",
+    "notes": "Warwick does not own, operate or maintain water treatment facilities; it distributes finished purchased water through storage, pumping and mains. No local chlorination or fluoridation step was found in opened official sources.",
     "sources": [
-      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+      "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Warwick adds no fluoride locally; fluoride in the glass comes from Providence Water treatment.",
+    "notes": "Warwick adds no fluoride locally; 2025 CCR fluoride 0.58 to 0.77 ppm is Providence Water additive in purchased treated water outside Potowomut.",
     "sources": [
-      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+      "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: main-system water is 100 percent purchased Providence surface reservoir water outside Potowomut, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "Warwick main-system taps are Providence Scituate water passed through city tanks and mains; Potowomut is the Kent County exception.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded.",
-    "Checker to confirm Potowomut is tracked under its separate PWSID and not double-counted here."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links plus Warwick 2025 CCR and city website (4 links). CCR year used: 2025. Verified EPA population, seller Providence share all for RI1615627 scope, wholesaler status, no local treatment, filtered n/a, fluoride local no. Fixed: packet scoped outside Potowomut RI1900051, service area qualified against Kent County sections, backup corrected from Potowomut normal supply to Northampton Street and Quaker Lane emergency interconnections, fluoride sourced to 2025 CCR, utility website changed from plan PDF to city site, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -4,7 +4,7 @@
   "state": "RI",
   "city_or_area": "North Kingstown",
   "population_served": 27732,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. The town page gives approximately 24,000 people by town count, which does not replace the EPA number.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.northkingstownri.gov/476/Water",
   "special": "",
@@ -19,32 +19,35 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF"
+        "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId="
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "North Kingstown municipal wells",
-      "what_happens_here": "Eleven gravel-packed wells are in the system; six municipal wells operated in 2024. Exact well locations are not pinned.",
+      "what_happens_here": "Town page describes 11 gravel-packed groundwater wells in the aquifer; the 2025 CCR says six municipal wells were operated in 2025, so inventory count is not active count. Well 6 is permanently out of service per the 2024 CCR and Well 10 status is unconfirmed in opened sources. Exact well locations are not pinned.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.northkingstownri.gov/476/Water",
-        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF"
+        "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId=",
+        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF",
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Well-station chemical treatment",
-      "what_happens_here": "The department operates no central treatment facility; caustic pH adjustment, corrosion inhibitor and sodium hypochlorite disinfection are applied at well stations.",
+      "what_happens_here": "The department operates no central treatment facility and no filtration. Caustic pH adjustment and corrosion inhibitor are applied at well stations, with sodium hypochlorite disinfection; opened plan describes low service area pilot origin and the 2025 CCR shows chlorine residual, so current well-by-well disinfection scope is unconfirmed.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf",
+        "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId="
       ]
     },
     {
@@ -56,7 +59,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.northkingstownri.gov/476/Water"
+        "https://www.northkingstownri.gov/476/Water",
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
       ]
     },
     {
@@ -74,10 +78,30 @@
   ],
   "backup_sources": [
     {
-      "name": "Kent County Water Authority interconnection",
-      "when_used": "EPA wholesale records list a Kent County purchase relationship, and North Kingstown also sells to Kent County and others; the town report states all drinking water is groundwater from its own wells, so Kent County is recorded as interconnection/backup rather than a normal seller, avoiding a Kent-North Kingstown loop. Checker to confirm emergency terms.",
+      "name": "Kent County and Warwick emergency interconnections",
+      "when_used": "Emergency connections with approved written agreements to supply water during emergencies, per the 2021 plan.",
       "sources": [
-        "https://www.northkingstownri.gov/DocumentCenter/View/10552/2024-Consumer-Confidence-Report-PDF",
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      ]
+    },
+    {
+      "name": "Quonset Development Corporation emergency connection",
+      "when_used": "Emergency connection per the 2021 plan; department was unaware of any former Quonset agreement in that plan.",
+      "sources": [
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      ]
+    },
+    {
+      "name": "Jamestown emergency-only interconnection",
+      "when_used": "Emergency only, requiring a temporary line on the Jamestown Verrazano Bridge, with periodic written emergency agreements per the 2021 plan.",
+      "sources": [
+        "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      ]
+    },
+    {
+      "name": "Narragansett wholesale connection",
+      "when_used": "Wholesale connection where North Kingstown sells water toward Narragansett; not backup supply to North Kingstown. A new agreement attempt had failed to gain Town Council support in the 2021 plan.",
+      "sources": [
         "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
       ]
     }
@@ -89,39 +113,42 @@
       "Sodium hypochlorite disinfection"
     ],
     "filtered": "no",
-    "notes": "No central treatment facility and no filtration; chemical treatment takes place at each well station.",
+    "notes": "No central treatment facility and no filtration; caustic pH adjustment, corrosion inhibitor and sodium hypochlorite disinfection at well stations, with current well-by-well disinfection scope unconfirmed in opened sources.",
     "sources": [
-      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf",
+      "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId="
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "North Kingstown is listed among non-fluoridated Rhode Island communities and its well treatment adds no fluoride; any fluoride present is natural.",
+    "notes": "No fluoride chemical appears in the plan treatment list of caustic, corrosion inhibitor and sodium hypochlorite. The 2025 CCR fluoride results are ND at listed wells except one 0.2 ppm result dated March 29, 2023, consistent with natural fluoride and not 0.7 ppm added fluoridation. Checker correction 2026-12-29 replaces advocacy sourcing with official sources.",
     "sources": [
-      "https://fluoridealert.org/researchers/states/rhode-island/",
-      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf"
+      "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId=",
+      "http://www.water.ri.gov/documents/North_Kingstown_Executive_Summary.pdf",
+      "https://health.ri.gov/oral-health/water-fluoridation"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse is described for this system's own sources in the utility/state sources checked; Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply.",
+    "notes": "No potable reuse in the described source mix: all drinking water is supplied by groundwater from the Hunt-Annaquatucket-Pettaquamscutt aquifer, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
     "sources": [
+      "https://www.northkingstownri.gov/DocumentCenter/View/14232/NK-CCR-2025?bidId=",
       "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
     ]
   },
   "local_knowledge": "North Kingstown drinks its own Hunt-Annaquatucket-Pettaquamscutt aquifer wells, unfluoridated, with Kent County only as an interconnection.",
   "open_questions": [
-    "Coordinates left null; no sourced pins recorded.",
-    "Checker to confirm how many of the eleven wells are currently active."
+    "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+    "Which six wells operated in 2025, Well 10 status, current interconnection agreement status, and sodium hypochlorite scope by well are not confirmed in opened sources; honest unknowns."
   ],
   "review": {
     "built_by": "Muse builder RI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker RI 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus 2025 CCR and RI Health fluoridation page (7 links). CCR year used: 2025. Verified identity, EPA population retained against town count, aquifer chain, no normal seller, filtered no, fluoride no on official sources, storage and service area. Fixed: well inventory versus operated count separated and updated to six operated in 2025, treatment scope qualified, fluoride advocacy source removed, backup replaced with five interconnections and agreement status from the plan, unsupported EPA wholesale and sells-to-Kent wording removed, reuse sources. Remaining final blockers: coordinates null (honest unknown); which six wells operated, Well 10 status, interconnection agreement currency, and disinfection scope by well are honest unknowns.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
