@@ -1,0 +1,148 @@
+{
+  "pwsid": "UTAH18028",
+  "system_name": "Sandy City Water System",
+  "state": "UT",
+  "city_or_area": "Sandy",
+  "population_served": 99750,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://ut-sandycity.civicplus.com/water-quality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "UTAH18016",
+      "name": "Metropolitan Water District of Salt Lake and Sandy",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Sandy purchases treated surface water from Metro Water, taken from Little Cottonwood Creek and Deer Creek Reservoir; all city supplies are delivered by Metro except groundwater.",
+      "sources": [
+        "https://ut-sandycity.civicplus.com/water-quality",
+        "https://content.civicplus.com/api/assets/ut-sandycity/dbd2643f-10dd-4ad4-8c3f-e041b7d267cb/water-quality-report-2023.pdf?sq=39552989-b075-3bab-d0ef-baa7e277da4a&scope=all"
+      ]
+    },
+    {
+      "pwsid": "UTAH18027",
+      "name": "Jordan Valley Water Conservancy District",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "EPA wholesale relationships list Sandy as also purchasing treated water from Jordan Valley; city CCR emphasizes Metro plus wells, so checker should confirm current Jordan Valley share and whether it is normal or emergency.",
+      "sources": [
+        "https://content.civicplus.com/api/assets/ut-sandycity/dbd2643f-10dd-4ad4-8c3f-e041b7d267cb/water-quality-report-2023.pdf?sq=39552989-b075-3bab-d0ef-baa7e277da4a&scope=all"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Little Cottonwood Creek, Bell Canyon Creek and Ontario Drain Tunnel",
+      "what_happens_here": "Sandy receives surface water from Little Cottonwood Creek, Bell Canyon Creek and the Ontario Drain Tunnel, plus stored Deer Creek and Jordanelle water through Metro.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://content.civicplus.com/api/assets/ut-sandycity/dbd2643f-10dd-4ad4-8c3f-e041b7d267cb/water-quality-report-2023.pdf?sq=39552989-b075-3bab-d0ef-baa7e277da4a&scope=all",
+        "https://ut-sandycity.civicplus.com/water-quality"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "East bench recharge aquifer",
+      "what_happens_here": "Snowmelt in the recharge zone along the east side of Sandy helps recharge aquifers pumped by city wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ut-sandycity.civicplus.com/water-quality"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Sandy 16 groundwater wells",
+      "what_happens_here": "City pumps groundwater from 16 wells, used in hot summer months when demand is high.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ut-sandycity.civicplus.com/water-quality",
+        "https://content.civicplus.com/api/assets/ut-sandycity/dbd2643f-10dd-4ad4-8c3f-e041b7d267cb/water-quality-report-2023.pdf?sq=39552989-b075-3bab-d0ef-baa7e277da4a&scope=all"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "City storage and distribution blending",
+      "what_happens_here": "Bought treated surface water blends with city well water in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ut-sandycity.civicplus.com/water-quality"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Sandy taps",
+      "what_happens_here": "City distribution serves Sandy customers with blended bought surface water and well water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ut-sandycity.civicplus.com/water-quality"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "16 city wells",
+      "when_used": "Used in hot summer months when demand is high.",
+      "sources": [
+        "https://ut-sandycity.civicplus.com/water-quality"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Blending bought treated surface water with city well water",
+      "Groundwater quality testing"
+    ],
+    "filtered": "no",
+    "notes": "City well water is not filtered locally in sources found; bought Metro surface water is treated before delivery.",
+    "sources": [
+      "https://ut-sandycity.civicplus.com/water-quality",
+      "https://content.civicplus.com/api/assets/ut-sandycity/dbd2643f-10dd-4ad4-8c3f-e041b7d267cb/water-quality-report-2023.pdf?sq=39552989-b075-3bab-d0ef-baa7e277da4a&scope=all"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "sources": [
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Listed sources are bought treated surface water and city groundwater wells. No potable wastewater reuse is listed.",
+    "sources": [
+      "https://ut-sandycity.civicplus.com/water-quality",
+      "https://content.civicplus.com/api/assets/ut-sandycity/dbd2643f-10dd-4ad4-8c3f-e041b7d267cb/water-quality-report-2023.pdf?sq=39552989-b075-3bab-d0ef-baa7e277da4a&scope=all"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Sandy sits between Little Cottonwood canyon water, Deer Creek storage and its own east bench wells.",
+  "open_questions": [
+    "Checker: confirm Jordan Valley purchase status and share for Sandy, since city pages name Metro and wells while EPA wholesale data also lists Jordan Valley."
+  ],
+  "review": {
+    "built_by": "Muse builder UT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

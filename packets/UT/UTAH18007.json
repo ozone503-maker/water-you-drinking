@@ -1,0 +1,131 @@
+{
+  "pwsid": "UTAH18007",
+  "system_name": "Granger-Hunter Improvement District",
+  "state": "UT",
+  "city_or_area": "West Valley City area, Granger and Hunter",
+  "population_served": 121083,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.ghid.gov/water-quality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "UTAH18027",
+      "name": "Jordan Valley Water Conservancy District",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "District receives treated surface water from Jordan Valley, supplementing six local wells that supply about 25 percent of total water, particularly in higher demand.",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Salt Lake Valley groundwater aquifer",
+      "what_happens_here": "Six district groundwater wells provide a reliable base supply, about 25 percent of total water, with a seventh well under construction in the 2026 report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Granger-Hunter deep wells",
+      "what_happens_here": "Local wells pump groundwater; district priority is removing naturally occurring manganese, iron and ammonia from groundwater sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf",
+        "https://www.ghid.gov/water-quality"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "District storage and distribution blending",
+      "what_happens_here": "Well water blends with bought Jordan Valley treated surface water in district distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Granger-Hunter taps in the West Valley area",
+      "what_happens_here": "District delivers blended well and Jordan Valley water to its customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Seventh well under construction",
+      "when_used": "Added groundwater capacity for reliability and demand.",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+      ]
+    },
+    {
+      "name": "Jordan Valley treated surface water",
+      "when_used": "Supplements local wells particularly during higher demand.",
+      "sources": [
+        "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Groundwater treatment to remove manganese, iron and ammonia",
+      "Blending with bought treated surface water",
+      "Distribution disinfection residual monitoring"
+    ],
+    "filtered": "unknown",
+    "notes": "District treats its own groundwater for iron, manganese and ammonia; builder did not find whether that local step is filtration in the CCR pages tried. Bought Jordan Valley water arrives treated.",
+    "sources": [
+      "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf",
+      "https://www.ghid.gov/water-quality"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. District says it ceased supplementing fluoride after H.B. 81.",
+    "sources": [
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Listed sources are local groundwater wells and bought Jordan Valley surface and groundwater. No potable wastewater reuse is listed.",
+    "sources": [
+      "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Granger-Hunter is a blend system, roughly a quarter local wells and the rest Jordan Valley treated water in the report year.",
+  "open_questions": [
+    "Checker: confirm local groundwater treatment process and filtered yes or no, and current well count, since district web page and 2026 report differ on well count."
+  ],
+  "review": {
+    "built_by": "Muse builder UT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

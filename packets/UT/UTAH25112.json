@@ -1,0 +1,127 @@
+{
+  "pwsid": "UTAH25112",
+  "system_name": "Central Utah WCD - Utah Valley",
+  "state": "UT",
+  "city_or_area": "Utah Valley wholesale, Orem area",
+  "population_served": 0,
+  "population_note": "Wholesaler only; retail population sits with buying cities. EPA master list has no core row for this extra seller.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cuwcd.gov/posts/20211103-tap-water.html",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Provo River watershed",
+      "what_happens_here": "Drinking water is sourced from the Provo River watershed at the Olmstead Diversion, about 7 miles downriver from Deer Creek Dam.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Deer Creek and Jordanelle reservoirs",
+      "what_happens_here": "Buyer reports name Provo River, Deer Creek Reservoir and Jordanelle Reservoir as the surface sources treated for Utah Valley customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://orem.gov/wp-content/uploads/2026/04/CCR-2026-brochure-version-final.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Central Water Project wells",
+      "what_happens_here": "Central Utah also runs deep Central Water Project wells in the Vineyard and Lindon area that can supplement treated surface deliveries to north Utah County and Jordan Valley.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Don A. Christiansen Regional Water Treatment Plant",
+      "what_happens_here": "Wholesale plant treats Provo River water with ozone, coagulation, flocculation, sedimentation and filtration, then chlorine disinfection and pH correction.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wholesale delivery to Orem, Provo, Lehi and other municipalities",
+      "what_happens_here": "Plant customers listed by Central Utah include Orem City, Provo City, Vineyard, Eagle Mountain, Lehi City and Jordan Valley Water Conservancy District. Utah Division of Drinking Water lists this system as 25112.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/",
+        "https://lf-public.deq.utah.gov/WebLink/DocView.aspx?dbid=0&id=437953&repo=Public"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Central Water Project deep wells and storage",
+      "when_used": "Used to supplement surface deliveries and meet growth in north Utah County and southwest Salt Lake County.",
+      "sources": [
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ozone",
+      "Coagulation, flocculation and sedimentation",
+      "Filtration",
+      "Chlorine disinfection",
+      "pH correction"
+    ],
+    "filtered": "yes",
+    "notes": "This wholesaler filters surface water at the Don A. Christiansen plant.",
+    "sources": [
+      "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "sources": [
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Listed sources are Provo River surface water, reservoir storage and deep wells. No potable wastewater reuse is listed for this wholesale system.",
+    "sources": [
+      "https://eaglemountain.gov/water-quality-report-2019-christensen/",
+      "https://www.cuwcd.gov/posts/20211103-tap-water.html"
+    ]
+  },
+  "local_knowledge": "Local knowledge: the Don A. Christiansen plant at the mouth of Provo Canyon is the regional surface water plant behind much of Utah Valley tap water.",
+  "open_questions": [
+    "Checker: confirm from the latest Central Utah CCR which deliveries to Lehi and Jordan Valley are finished water under UTAH25112 versus raw project water treated by the buyer."
+  ],
+  "review": {
+    "built_by": "Muse builder UT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

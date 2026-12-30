@@ -1,0 +1,123 @@
+{
+  "pwsid": "UTAH25015",
+  "system_name": "Lehi City",
+  "state": "UT",
+  "city_or_area": "Lehi",
+  "population_served": 93446,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "UTAH25112",
+      "name": "Central Utah WCD - Utah Valley",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Central Utah Water Conservancy District provides Lehi with surface water and lists Lehi City as a Don A. Christiansen plant customer; share percent not published in sources tried.",
+      "sources": [
+        "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf",
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "Seven Lehi groundwater wells",
+      "what_happens_here": "City sources include seven wells providing groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "spring",
+      "name": "Three Lehi springs",
+      "what_happens_here": "City sources include three springs providing groundwater.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "City storage and distribution blending",
+      "what_happens_here": "Groundwater from wells and springs blends with bought Central Utah surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Lehi taps",
+      "what_happens_here": "City distribution serves Lehi consumers with ground and surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Wells and springs",
+      "when_used": "Local groundwater diversifies bought surface supply.",
+      "sources": [
+        "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection residual in distribution",
+      "Blending with bought treated surface water"
+    ],
+    "filtered": "no",
+    "notes": "City wells and springs are groundwater and no local filtration is listed; bought Central Utah surface water is treated before delivery.",
+    "sources": [
+      "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf",
+      "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "sources": [
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Listed sources are seven wells, three springs and Central Utah surface water. No potable wastewater reuse is listed.",
+    "sources": [
+      "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
+    ]
+  },
+  "local_knowledge": "Local knowledge: Lehi growth is served by local wells and springs topped up with Central Utah regional surface water.",
+  "open_questions": [
+    "Checker: confirm bought share percent and whether any Central Water Project well water is delivered under a different Central Utah system number."
+  ],
+  "review": {
+    "built_by": "Muse builder UT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
