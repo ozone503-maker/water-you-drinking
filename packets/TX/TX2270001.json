@@ -1,0 +1,153 @@
+{
+  "pwsid": "TX2270001",
+  "system_name": "CITY OF AUSTIN WATER & WASTEWATER",
+  "state": "TX",
+  "city_or_area": "Austin, Texas",
+  "population_served": 1115323,
+  "population_note": "1,115,323 is EPA's count, kept as is. Austin Water serves more than 1 million people across more than 548 square miles. Source: https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.austintexas.gov/water",
+  "special": "All drinking water is Lower Colorado River water through Lake Travis and Lake Austin, lime-softened at three plants. Reclaimed water is a separate non-potable purple-pipe system.",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Lower Colorado River watershed",
+      "what_happens_here": "Rain across the Hill Country and upstream Colorado basin flows through the Highland Lakes toward Austin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Lower Colorado River",
+      "what_happens_here": "Austin draws surface water from the Lower Colorado River as it flows through Lake Travis and Lake Austin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://tappedoutwater.com/tap-water/austin-tx/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Travis",
+      "what_happens_here": "Upstream Highland Lakes reservoir storing Colorado River water; Handcox plant draws from Lake Travis.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://tappedoutwater.com/tap-water/austin-tx/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "lake",
+      "name": "Lake Austin",
+      "what_happens_here": "River-like reservoir through west Austin; Davis and Ullrich plants draw from Lake Austin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://tappedoutwater.com/tap-water/austin-tx/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Handcox, Davis and Ullrich Water Treatment Plants",
+      "what_happens_here": "Three plants, combined capacity 335 million gallons a day, treat and filter lake water with lime softening and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf",
+        "https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Distribution storage and mains",
+      "what_happens_here": "Treated water is stored and pumped across Austin's pressure zones and wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Austin taps",
+      "what_happens_here": "Every Austin Water tap starts as Colorado River water held in Lake Travis or Lake Austin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://tappedoutwater.com/tap-water/austin-tx/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Highland Lakes storage, especially Lake Travis",
+      "when_used": "Carryover storage through drought; lake levels decide how tight supply gets.",
+      "sources": [
+        "https://tappedoutwater.com/tap-water/austin-tx/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Lime softening to remove calcium and magnesium",
+      "Filtration",
+      "Chloramine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Austin treats and filters surface water at all three plants; lime softening lowers hardness.",
+    "sources": [
+      "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf",
+      "https://services.austintexas.gov/edims/document.cfm?id=462419"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoridation began February 2, 1973 after a referendum and council voted to continue in 2011; 2025 treated water ranged 0.59 to 0.71 ppm, average 0.66.",
+    "sources": [
+      "https://tappedoutwater.com/tap-water/austin-tx/",
+      "http://austintexas.gov/sites/default/files/files/Water/WaterQualityReports/AW_WaterQuality_Report_Austin_2018_FINAL.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Reclaimed water is treated wastewater for non-potable irrigation, cooling and toilet flushing through more than 72 miles of purple pipe, or returned to the Colorado for environmental flows; it is not drinking supply.",
+    "sources": [
+      "https://www.austintexas.gov/sites/default/files/files/Water/Initiatives/AW_2023Plan_Update.pdf"
+    ]
+  },
+  "local_knowledge": "Lake Travis is the drought bank account: when Highland Lakes levels fall, Austin's whole supply conversation changes, even though the taps draw from Lake Austin too.",
+  "open_questions": [
+    "Which plant serves which part of Austin today, and current plant shares.",
+    "Aquifer storage and recovery status under Water Forward.",
+    "Coordinates for plants and lake intakes."
+  ],
+  "review": {
+    "built_by": "Muse builder TX",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

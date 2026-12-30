@@ -1,0 +1,167 @@
+{
+  "pwsid": "TX2200001",
+  "system_name": "CITY OF ARLINGTON",
+  "state": "TX",
+  "city_or_area": "Arlington, Texas",
+  "population_served": 413955,
+  "population_note": "413,955 is EPA's count. Arlington serves nearly 400,000 residents plus wholesale customers in Tarrant County. Source: https://www.mswmag.com/editorial/2026/12/protecting-water-quality",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.arlingtontx.gov/City-Services/Water-Utilities",
+  "special": "Buys all raw water from Tarrant Regional Water District, treats it at two city plants with ozone and granular activated carbon. No city wells in the drinking blend.",
+  "buys_water_from": [
+    {
+      "pwsid": "",
+      "name": "Tarrant Regional Water District",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Untreated surface water purchase, more than $20 million a year; Arlington treats it locally. No TRWD drinking-water PWSID verified in this build.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-arlington-tx/",
+        "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Trinity River basin watersheds",
+      "what_happens_here": "Rain across north Texas fills TRWD reservoirs southeast and west of Arlington.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-arlington-tx/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Cedar Creek and Richland-Chambers reservoirs",
+      "what_happens_here": "Southeast TRWD reservoirs supplying the John F. Kubala plant through TRWD pipelines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Arlington and Lake Benbrook",
+      "what_happens_here": "Lake Arlington water is pumped to Pierce-Burch; Benbrook is the fourth reservoir in Arlington's TRWD supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-arlington-tx/",
+        "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "TRWD raw water pipelines and Lake Arlington pump station",
+      "what_happens_here": "Raw water is delivered to Pierce-Burch in west Arlington and Kubala in southwest Arlington.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Pierce-Burch and John F. Kubala Water Treatment Plants",
+      "what_happens_here": "Ozone primary disinfection, aluminum sulfate and cationic polymer coagulation and settling, granular activated carbon filtration, then chloramine as water enters storage. About 18.5 billion gallons produced in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-arlington-tx/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Elevated storage tanks",
+      "what_happens_here": "Treated water enters storage, including 10 elevated tanks, maintaining pressure across the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-arlington-tx/"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Arlington taps",
+      "what_happens_here": "TRWD lake water treated at Pierce-Burch or Kubala reaches Arlington homes and wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mswmag.com/editorial/2026/12/protecting-water-quality"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Four-reservoir TRWD portfolio",
+      "when_used": "Cedar Creek, Richland-Chambers, Lake Arlington and Benbrook balance each other in drought; no separate emergency source verified.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-arlington-tx/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ozone disinfection",
+      "Coagulation with aluminum sulfate and cationic polymer",
+      "Sedimentation",
+      "Granular activated carbon filtration",
+      "Chloramine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Both plants use ozone, settling and GAC filtration.",
+    "sources": [
+      "https://hardwaterbycity.com/hard-water-arlington-tx/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "CDC 2025 fluoridation status lists TX2200001 as fluoridated with fluorosilicic acid; 2025 report fluoride averaged 0.52 ppm, range 0.17 to 0.77. City procurement also lists hydrofluorosilicic acid purchase for treatment.",
+    "sources": [
+      "https://www.detoxwater.com/water-quality/is-there-fluoride-in-arlington-water/",
+      "https://hardwaterbycity.com/hard-water-arlington-tx/",
+      "http://arlingtontx.gov/files/assets/city/v/4/finance/documents/purchasing/bidding-amp-procurement/upcoming-city-wide-projects.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "No potable reuse source named in Arlington sources read; supply is TRWD surface water. Wastewater return-flow contribution upstream was not verified.",
+    "sources": [
+      "https://hardwaterbycity.com/hard-water-arlington-tx/"
+    ]
+  },
+  "local_knowledge": "Pierce-Burch leans on Lake Arlington, Kubala on southeast reservoirs, so east and west Arlington can drink different lakes on the same day.",
+  "open_questions": [
+    "TRWD PWSID if any, and current reservoir shares.",
+    "Any indirect reuse credit in TRWD supply.",
+    "Coordinates for Lake Arlington intake and both plants."
+  ],
+  "review": {
+    "built_by": "Muse builder TX",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

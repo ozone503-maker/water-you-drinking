@@ -1,0 +1,163 @@
+{
+  "pwsid": "TX0430007",
+  "system_name": "CITY OF PLANO",
+  "state": "TX",
+  "city_or_area": "Plano, Texas",
+  "population_served": 292059,
+  "population_note": "292,059 is EPA's count, kept as is. Seller North Texas Municipal Water District serves more than 2.3 million people in 70-plus communities. Source: https://www.ntmwd.com/DocumentCenter/View/3234",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.plano.gov",
+  "special": "Plano buys all treated water from North Texas Municipal Water District and only distributes it. Seller chain in brief: Lavon, Bois d'Arc, Texoma, Jim Chapman and Tawakoni lakes plus East Fork wetland reuse, treated at Wylie and Leonard plants. Local treatment, fluoride and reuse fields below are Plano-only, so seller facts are noted, not counted as local.",
+  "buys_water_from": [
+    {
+      "pwsid": "TX0430044",
+      "name": "North Texas Municipal Water District (Wylie Water Treatment Plant; Leonard plant TX0740055 also supplies Plano)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Treated surface water purchase, every glass. Plano is an NTMWD member city. Wylie PWS #0430044 and Leonard North WTP PWS #0740055 per Texas Water Development Board filing; report does not say which plant serves a given Plano address.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-plano-tx/",
+        "http://www.twdb.texas.gov/financial/programs/SWIFT/doc/abridged-applications/2022/2022_SWIFT_Abridged_Application_North_Texas_MWD_Redacted.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "North Texas reservoir watersheds and East Fork Trinity River",
+      "what_happens_here": "Rain fills NTMWD lakes; treated wastewater flows in the East Fork are polished by a constructed wetland for reuse.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.ntmwd.com/DocumentCenter/View/3234",
+        "https://comptroller.texas.gov/economy/economic-data/water/2022/reclaim.php"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lavon Lake, Bois d'Arc Lake, Lake Texoma, Jim Chapman Lake and Lake Tawakoni",
+      "what_happens_here": "NTMWD 2025 sources: Lavon, Bois d'Arc, Jim Chapman (Cooper), Texoma and Tawakoni through a Sabine River Authority contract.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-plano-tx/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reclaimed_water",
+      "name": "East Fork Water Reuse Project wetland",
+      "what_happens_here": "1,840-acre engineered wetland filters East Fork Trinity River effluent flows, then water is pumped 42 miles back to Lavon Lake, blended and treated at Wylie as drinking water. This is the seller's indirect reuse, not Plano local.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://comptroller.texas.gov/economy/economic-data/water/2022/reclaim.php"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "NTMWD Wylie and Leonard Water Treatment Plants (seller)",
+      "what_happens_here": "Seller treats lake water, ozone primary disinfection and chloramine residual; every member city except Bonham was served by Wylie in 2025 and Plano also receives Leonard water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-plano-tx/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "NTMWD treated water transmission to Plano",
+      "what_happens_here": "Finished water is delivered wholesale to Plano's distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-plano-tx/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Plano storage and distribution",
+      "what_happens_here": "Plano stores and distributes purchased treated water through city mains; lead, copper and byproducts are sampled in Plano pipes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-plano-tx/"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Plano taps",
+      "what_happens_here": "Every glass is NTMWD treated lake and reuse-blend water delivered by the City of Plano.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://hardwaterbycity.com/hard-water-plano-tx/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "NTMWD multi-lake portfolio and Leonard plant",
+      "when_used": "Bois d'Arc and Leonard diversify Plano away from Lavon-only supply in drought and growth.",
+      "sources": [
+        "https://www.ntmwd.com/DocumentCenter/View/3234",
+        "https://hardwaterbycity.com/hard-water-plano-tx/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local drinking-water treatment; Plano distributes purchased treated water"
+    ],
+    "filtered": "n/a",
+    "notes": "Plano only passes bought treated water through. Filtration and ozone happen at seller NTMWD Wylie and Leonard plants.",
+    "sources": [
+      "https://hardwaterbycity.com/hard-water-plano-tx/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Plano itself does not add fluoride. Seller NTMWD adjusts naturally occurring fluoride in treated water toward 0.7 ppm per district statements summarized in sources; 2025 plant fluoride Wylie 0.352 to 0.492 ppm and Leonard 0.225 ppm. Seller fluoride should be picked up from seller packet when built.",
+    "sources": [
+      "https://vitalitydentaldfw.com/blog/plano-tx-fluoride-in-water/",
+      "https://nowisensors.com/pages/water-hardness-plano-tx"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Plano local potable reuse is none. Seller NTMWD East Fork wetland project is indirect reuse into Lavon Lake, noted in chain and buys_water_from, not counted as Plano local.",
+    "sources": [
+      "https://comptroller.texas.gov/economy/economic-data/water/2022/reclaim.php",
+      "https://hardwaterbycity.com/hard-water-plano-tx/"
+    ]
+  },
+  "local_knowledge": "Plano helped found NTMWD in 1951 and still drinks district water; the city crew's job is pipes, storage and sampling, not treatment.",
+  "open_questions": [
+    "Build seller packet for NTMWD Wylie TX0430044 and Leonard TX0740055 as extra TX packets in a follow-up, since this push is only the 10 core.",
+    "Which NTMWD plant serves which Plano neighborhoods.",
+    "Coordinates for Lavon and Bois d'Arc intakes and Wylie and Leonard plants."
+  ],
+  "review": {
+    "built_by": "Muse builder TX",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
