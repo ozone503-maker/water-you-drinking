@@ -13815,12 +13815,12 @@
     "step": 1,
     "kind": "aquifer",
     "name": "Floridan Aquifer",
-    "what_happens_here": "All JEA drinking water is drawn from the Floridan Aquifer, about 1,000 feet below land surface in the Major Grid report.",
+    "what_happens_here": "All JEA drinking water is drawn from the Floridan Aquifer, about 1,000 feet below land surface for the Major Grid. At St. Johns Forest plant, two pairs of Floridan and shallow wells are blended to reduce sulfates, with reduced shallow use.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+     "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf",
      "https://www.jea.com/About/Water_Supply/Constituents/"
     ]
    },
@@ -13828,26 +13828,24 @@
     "step": 2,
     "kind": "well_field",
     "name": "JEA wellfields",
-    "what_happens_here": "Over 130 wells in earlier reports pump groundwater to treatment plants. Individual wells are not pinned here.",
+    "what_happens_here": "Over 130 wells pump groundwater to treatment plants. Individual wells are not pinned.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-     "https://www.jea.com/About/Water_Supply/Constituents/"
+     "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "JEA water treatment plants",
-    "what_happens_here": "Water flows through an aerator to remove sulfur odor, is stored in reservoirs, then disinfected with chlorine. Ozone is used at two plants for sulfide removal and taste and odor.",
+    "what_happens_here": "Aeration for odor and sulfur control, ozone at two plants, then chloramination for disinfection. No filtration step is described.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-     "https://www.jea.com/About/Water_Supply/Constituents/"
+     "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
     ]
    },
    {
@@ -13857,9 +13855,8 @@
     "what_happens_here": "Treated water is held in reservoirs at the plants before distribution.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
      "https://www.jea.com/About/Water_Supply/Constituents/"
     ]
    },
@@ -13867,12 +13864,11 @@
     "step": 5,
     "kind": "pipeline",
     "name": "Major Grid distribution pipelines",
-    "what_happens_here": "Chlorinated water enters thousands of miles of water lines for distribution.",
+    "what_happens_here": "Disinfected water enters thousands of miles of water lines for distribution.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
      "https://www.jea.com/About/Water_Supply/Constituents/"
     ]
    },
@@ -13880,13 +13876,12 @@
     "step": 6,
     "kind": "service_area",
     "name": "Jacksonville Major Grid taps",
-    "what_happens_here": "The Major Grid supplies most of Duval County and the northwest part of St. Johns County. Smaller JEA grids have separate report tables.",
+    "what_happens_here": "The Major Grid supplies most of Duval County and the northwest part of St. Johns County. Smaller JEA grids have separate report tables. St. Johns County Northeast Utilities buys Major Grid water, which confirms JEA is a seller there, not a buyer.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-     "https://www.jea.com/About/Water_Supply/Constituents/"
+     "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
     ]
    }
   ],
@@ -13894,46 +13889,46 @@
   "treatment_local": {
    "steps": [
     "Aeration to remove sulfur odor",
-    "Ozone at two plants for sulfide removal",
-    "Chlorine disinfection after reservoir storage"
+    "Ozone at two plants for sulfide removal and taste and odor",
+    "Chloramination disinfection"
    ],
    "filtered": "no",
-   "notes": "The CCR process described is aeration, storage and chlorine, with ozone at two plants. No filtration step is described for the Major Grid.",
+   "notes": "Corrected chlorine to chloramination per St. Johns County 2025 report on purchased JEA Major Grid water, which states the only treatment is aeration and chloramination, with ozone at two plants. No filtration step is described.",
    "sources": [
-    "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+    "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf",
     "https://www.jea.com/About/Water_Supply/Constituents/"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "JEA states it does not and has never added fluoride. Fluoride occurs naturally in the Floridan Aquifer at low levels.",
+   "notes": "JEA states it does not and has never added fluoride. Fluoride occurs naturally in the Floridan Aquifer. Major Grid fluoride in May 2023 sampling was not detected to 1.06 ppm, natural, not added.",
    "sources": [
-    "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
-    "https://www.jea.com/About/Water_Supply/Constituents/"
+    "https://www.jea.com/About/Water_Supply/Constituents/",
+    "https://www.sjcfl.us/wp-content/uploads/2026/06/northeast-water-report.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "JEA H2.0 Purification Program is planned indirect potable reuse: further purify reclaimed water to drinking quality to replenish the aquifer. A 1 MGD demonstration center was under construction; this is not yet the usual glass.",
+   "notes": "JEA H2.0 Purification Program is planned indirect potable reuse, further purifying reclaimed water to replenish the aquifer. The 1 million gallon a day demonstration center was described in future tense on the JEA One Water page at check, and completion reports conflict. Checker searched JEA pages and found no confirmation that purified water routinely reaches the aquifer feeding drinking wells, so planned, not indirect.",
    "sources": [
-    "https://www.jea.com/purifiedwater",
-    "https://www.jea.com/about/building_for_the_community"
+    "https://www.jeaonewater.com/purification-center/",
+    "https://www.jea.com/purifiedwater"
    ]
   },
-  "local_knowledge": "Glass story: deep Floridan limestone water, aerated for sulfur, chlorinated, no added fluoride ever. Future H2.0 purified reclaimed water would recharge the same aquifer.",
+  "local_knowledge": "Glass story: deep Floridan limestone water, aerated for sulfur, chloraminated, no added fluoride ever. Future H2.0 purified reclaimed water would recharge the same aquifer.",
   "open_questions": [
-   "Confirm H2.0 demonstration center operating status and whether any purified water had reached the aquifer by the build date; utility pages described construction and expected completion, not routine supply.",
-   "No backup source was listed because no distinct emergency source was found in the CCR process description; checker to confirm interconnects."
+   "Confirm before final whether H2.0 purified water routinely reaches the aquifer. Checker found future-tense JEA One Water text and conflicting completion reports, no routine return confirmation, so planned stands.",
+   "No backup source listed. No distinct emergency source or normal seller was found in the 2025 purchased-water report or JEA constituents page searched. JEA Major Grid is itself the seller to St. Johns County Northeast Utilities."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Attempted all 4 unique packet links. Three jea.com links returned a human-check page and one failed with a rate limit, so facts were verified in the St. Johns County Northeast Utilities 2025 report on purchased JEA Major Grid water, JEA constituents search text, and the JEA One Water purification page, all opened or read in search results. Major fix, disinfection is chloramination, not chlorine alone. Added St. Johns Forest shallow well blending note. Fluoride no, never added, natural to 1.06 ppm in May 2023. Filtered no. Reuse planned. Grouped steps, no pins. Checked, not final.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Fluoride no holds: JEA says it has never added fluoride, and Florida SB 700 (ch. 2025-22) bars non-water-quality additives in public water systems from July 1, 2025, which ends added fluoride statewide. Reuse planned holds (H2.0 purification not yet returning water to the aquifer).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -13943,14 +13938,14 @@
    "notes": [],
    "treatment": [
     "JEA Major Grid: Aeration to remove sulfur odor",
-    "JEA Major Grid: Ozone at two plants for sulfide removal",
-    "JEA Major Grid: Chlorine disinfection after reservoir storage"
+    "JEA Major Grid: Ozone at two plants for sulfide removal and taste and odor",
+    "JEA Major Grid: Chloramination disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "FL2161328",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -13959,7 +13954,7 @@
   "pwsid": "FL3050223",
   "system_name": "City of Cocoa Utilities Department",
   "state": "FL",
-  "city_or_area": "Cocoa, Rockledge, Port St. John, Merritt Island, Cape Canaveral, Cocoa Beach, Suntree/Viera, Patrick Space Force Base and Kennedy Space Center area",
+  "city_or_area": "Cocoa, Rockledge, Port St. John, Merritt Island, Canaveral Groves, Cape Canaveral, Cocoa Beach, Suntree and Viera, Patrick Space Force Base and Kennedy Space Center area",
   "population_served": 294039,
   "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
   "epa_source_type": "Surface water",
@@ -13974,116 +13969,134 @@
     "what_happens_here": "Primary source is groundwater from the Intermediate and Floridan Aquifers, hundreds of feet underground. In 2025 Dyal treated 6.1 billion gallons of groundwater.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
      "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
     ]
    },
    {
     "step": 2,
     "kind": "well_field",
     "name": "Cocoa wellfield, east Orange County",
-    "what_happens_here": "Raw water from 48 wells in system overview: 34 wells 400 to 600 feet into the Floridan and 14 into the Intermediate Aquifer.",
+    "what_happens_here": "48 wells, 34 wells 400 to 600 feet into the Floridan Aquifer and 14 into the Intermediate Aquifer.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf",
-     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+     "https://www.cocoafl.gov/252/Drinking-Water"
     ]
    },
    {
     "step": 3,
-    "kind": "reservoir",
-    "name": "Taylor Creek Reservoir",
-    "what_happens_here": "Supplemental surface water three miles from Dyal plant; Taylor Creek is a St. Johns River tributary. In 2025 surface water treated was 1.3 billion gallons.",
+    "kind": "treatment_plant",
+    "name": "Wewahootee Water Treatment Plant, groundwater pretreatment",
+    "what_happens_here": "Groundwater is pumped to Wewahootee for pretreatment including aeration to remove sulfur, then to Dyal. This plant was missing from the build chain and is listed by the city as part of the drinking water system.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
      "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
     ]
    },
    {
     "step": 4,
-    "kind": "treatment_plant",
-    "name": "Claude H. Dyal Water Treatment Plant",
-    "what_happens_here": "Unusual dual plant treating ground and surface water. Groundwater: chlorine, lime, soda ash and coagulant, carbon dioxide stabilization, sand and anthracite filtration, chloramination. Surface water: ferric sulfate, hydrated lime and polymer, ozone, then lime, carbon dioxide, chlorine and ammonia before sand and anthracite filters.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "kind": "reservoir",
+    "name": "Taylor Creek Reservoir",
+    "what_happens_here": "Supplemental surface water three miles from the Dyal plant. Taylor Creek is a St. Johns River tributary. In 2025 surface water treated was 1.3 billion gallons.",
+    "lat": 28.321472,
+    "lon": -80.964694,
+    "coords_from": "Published coordinates for Taylor Creek Reservoir, 28 degrees 19 minutes 17.3 seconds north, 80 degrees 57 minutes 52.9 seconds west.",
     "sources": [
      "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
-    ]
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+     "https://fishbrain.com/fishing-waters/G97CH2uN/taylor-creek-reservoir"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 5,
-    "kind": "storage",
-    "name": "Storage tanks and Aquifer Storage and Recovery wells",
-    "what_happens_here": "Blended treated water goes to storage tanks. Ten ASR wells store finished treated water underground for high demand; in 2025 Cocoa injected 319.0 million gallons and recovered 281.1 million gallons.",
+    "kind": "treatment_plant",
+    "name": "Claude H. Dyal Water Treatment Plant",
+    "what_happens_here": "Dual plant treating ground and surface water. Groundwater, chlorine, lime, soda ash and coagulant, carbon dioxide stabilization, sand and anthracite filtration, chloramination. Surface water, ferric sulfate, hydrated lime and polymer, ozone, then lime, carbon dioxide, chlorine and ammonia before sand and anthracite filters. Streams are blended into storage.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+     "https://www.cocoafl.gov/252/Drinking-Water"
     ]
    },
    {
     "step": 6,
-    "kind": "pipeline",
-    "name": "Transmission to central Brevard County",
-    "what_happens_here": "Facilities are in east Orange County; transmission and distribution, storage and pumping are in central Brevard County.",
+    "kind": "storage",
+    "name": "Storage tanks and Aquifer Storage and Recovery wells",
+    "what_happens_here": "Blended treated water goes to storage tanks. Ten ASR wells at Dyal store finished treated water underground for high demand. In 2025 Cocoa injected 319.0 million gallons and recovered 281.1 million gallons.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
      "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
     ]
    },
    {
     "step": 7,
-    "kind": "service_area",
-    "name": "Cocoa regional taps",
-    "what_happens_here": "About 90,000 customers and roughly 300,000 population in report summaries across Cocoa and neighboring Brevard communities and space installations.",
+    "kind": "pipeline",
+    "name": "Transmission to central Brevard County",
+    "what_happens_here": "Wellfield, reservoir, ASR and plants are in east Orange County. Transmission, distribution, storage and pumping are in central Brevard County.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf",
-     "https://livingonmerrittisland.com/blog/posts/2026-11-28-merritt-island-tap-water/"
+     "https://www.cocoafl.gov/252/Drinking-Water"
+    ]
+   },
+   {
+    "step": 8,
+    "kind": "service_area",
+    "name": "Cocoa regional taps",
+    "what_happens_here": "About 90,000 customers and roughly 300,000 population across Cocoa and neighboring Brevard communities and space installations. Cocoa sells water to Titusville and The Great Outdoors, so Cocoa is a seller there, not a buyer.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
+    "sources": [
+     "https://www.cocoafl.gov/252/Drinking-Water"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Aquifer Storage and Recovery wells",
-    "when_used": "Finished treated water stored underground and recovered during high demand.",
+    "when_used": "Finished treated water stored underground and recovered during high demand, pumped to the head of the plant or ground storage tanks.",
     "sources": [
      "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+     "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
     ]
    },
    {
     "name": "Taylor Creek Reservoir surface water",
-    "when_used": "Supplement to groundwater, larger share in 2025 than in some earlier years.",
+    "when_used": "Normal supplemental source blended with groundwater, 1.3 billion gallons treated in 2025 against 6.1 billion gallons of groundwater. Not emergency only.",
     "sources": [
-     "https://www.cocoafl.gov/252/Drinking-Water",
-     "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+     "https://www.cocoafl.gov/252/Drinking-Water"
+    ]
+   },
+   {
+    "name": "Emergency interconnects with Melbourne and Titusville",
+    "when_used": "Metered emergency interconnects described in the city water supply work plan, Melbourne through Wickham Road and Titusville through US Highway 1. Emergency only, not normal supply, so no buys_water_from seller is listed.",
+    "sources": [
+     "https://www.cocoafl.gov/DocumentCenter/View/1219"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
+    "Wewahootee groundwater pretreatment including aeration",
     "Groundwater lime and soda ash softening with coagulant",
     "Carbon dioxide pH stabilization",
-    "Sand and anthracite filtration",
+    "Sand and anthracite filtration, both streams",
     "Surface ferric sulfate, lime and polymer clarification",
     "Ozone disinfection and taste and odor control for surface water",
     "Chloramination disinfection"
@@ -14091,42 +14104,40 @@
    "filtered": "yes",
    "notes": "Both groundwater and surface streams pass sand and anthracite filters at Dyal.",
    "sources": [
-    "https://www.cocoafl.gov/252/Drinking-Water",
-    "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+    "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19",
+    "https://www.cocoafl.gov/252/Drinking-Water"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Older Cocoa reports described adding fluoride, but Florida law barred fluoride additives from July 1, 2025 and 2025 fluoride was reported at 0.12 ppm, well below the dental-benefit level mentioned in summaries. Added is no under current state law.",
+   "notes": "Older Cocoa reports described adding fluoride. Florida Senate Bill 700 barred fluoride additives in public water systems from July 1, 2025, and Cocoa 2025 fluoride averaged 0.12 ppm, range 0.10 to 0.14, natural level well below the 0.7 ppm dental level. Added is no. Checker searched the city drinking water and reports pages and 2025 report summaries. No city stop date was found, state law date is used.",
    "sources": [
     "https://www.cocoafl.gov/252/Drinking-Water",
-    "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water",
-    "https://livingonmerrittisland.com/blog/posts/2026-11-28-merritt-island-tap-water/"
+    "https://www.livingonfloridasspacecoast.com/blog/posts/2026-12-12-fluoride-brevard-county-tap-water/"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Sources are Intermediate and Floridan groundwater plus Taylor Creek surface water. ASR wells store finished treated drinking water, not wastewater, so that is storage, not potable reuse.",
+   "notes": "Sources are Intermediate and Floridan groundwater plus Taylor Creek surface water. ASR wells store finished treated drinking water, not wastewater, so that is storage, not potable reuse. No reclaimed recharge feeding the wellfield was found in sources searched.",
    "sources": [
     "https://www.cocoafl.gov/252/Drinking-Water",
-    "https://indd.adobe.com/view/publication/88dc98a0-6cfa-460f-a982-3f12813c16f8/1/publication-web-resources/pdf/Water_Quality_Report_2024.pdf"
+    "https://www.cocoafl.gov/DocumentCenter/View/11089/Water-System-Overview-5-1-19"
    ]
   },
   "local_knowledge": "Glass story: mostly east Orange County aquifer wells plus Taylor Creek reservoir water, both filtered at Dyal, with finished water banked underground in ASR wells for peak days, then piped east to Brevard taps.",
   "open_questions": [
-   "Confirm Cocoa fluoride stop date in a current city source; packet relies on state law and low 2025 reported level, while older reports described addition.",
-   "EPA source type is surface water in the master list even though groundwater was the larger 2025 volume; keep EPA type exact and note the blend for checker."
+   "EPA source type is surface water in the master list even though groundwater was the larger 2025 volume, 6.1 billion gallons against 1.3 billion surface. Keep EPA type exact.",
+   "City fluoride stop date was not found in a current city source. Packet uses the July 1, 2025 state law bar and the 0.12 ppm 2025 average. Confirm city date before final if Claude wants it."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Attempted all 5 unique packet links. Cocoa drinking water page and pureharbor opened. Adobe 2024 report, city overview PDF and Merritt Island blog failed with a rate limit and were not repeated. Facts were verified in the city drinking water page, city reports page, search-read city overview and work plan text, and 2025 report summaries. Major fix, added missing Wewahootee pretreatment plant, emergency interconnects, and Cocoa as seller to Titusville. Fluoride no under July 1, 2025 state bar, 2025 average 0.12 ppm. Filtered yes. Reuse none, ASR is finished water storage. Pin added, Taylor Creek Reservoir published coordinates. Checked, not final.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Fluoride no holds: Florida SB 700 (ch. 2025-22) bars non-water-quality additives in public water systems from July 1, 2025, which ends added fluoride statewide. Reuse none holds.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -14135,18 +14146,19 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
+    "City of Cocoa Utilities Department: Wewahootee groundwater pretreatment including aeration",
     "City of Cocoa Utilities Department: Groundwater lime and soda ash softening with coagulant",
     "City of Cocoa Utilities Department: Carbon dioxide pH stabilization",
-    "City of Cocoa Utilities Department: Sand and anthracite filtration",
+    "City of Cocoa Utilities Department: Sand and anthracite filtration, both streams",
     "City of Cocoa Utilities Department: Surface ferric sulfate, lime and polymer clarification",
     "City of Cocoa Utilities Department: Ozone disinfection and taste and odor control for surface water",
     "City of Cocoa Utilities Department: Chloramination disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "FL3050223",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -14170,10 +14182,9 @@
     "what_happens_here": "OUC water comes from the Lower Floridan Aquifer, in many places a quarter-mile below the surface, fed by rainwater filtering through sand and rock.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    },
    {
@@ -14183,10 +14194,9 @@
     "what_happens_here": "Well pumps at OUC plants draw from the Lower Floridan Aquifer.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    },
    {
@@ -14196,10 +14206,9 @@
     "what_happens_here": "Ozone treatment oxidizes hydrogen sulfide for taste and odor and reduces chlorine needed; sodium hypochlorite chlorine disinfection follows.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    },
    {
@@ -14209,10 +14218,9 @@
     "what_happens_here": "Treated water is held before distribution to customers.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    },
    {
@@ -14222,11 +14230,9 @@
     "what_happens_here": "About a 200 square mile service area in report summaries.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando",
-     "https://completewaterguide.com/is-orlando-tap-water-safe/"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    },
    {
@@ -14236,68 +14242,60 @@
     "what_happens_here": "City of Orlando and parts of unincorporated Orange County. Other Orlando addresses may be on Orange County Utilities.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Future Lake Nona reverse osmosis plant",
-    "when_used": "Planned deeper Lower-Lower Floridan brackish supply to expand options for growth; wells were being drilled in the 2025 report, not yet the usual glass.",
+    "when_used": "Planned deeper Lower-Lower Floridan brackish supply for growth. The 2025 report says wells were being drilled at the future plant near Lake Nona. Not yet in service at check, so not the usual glass and not a current backup.",
     "sources": [
-     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-     "https://floridatapreport.com/water-report/orlando"
+     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Ozone oxidation of hydrogen sulfide",
-    "Sodium hypochlorite chlorine disinfection",
-    "pH adjustment reported in earlier OUC reports"
+    "Ozone oxidation of hydrogen sulfide at seven water service plants",
+    "Sodium hypochlorite chlorine disinfection"
    ],
    "filtered": "no",
-   "notes": "Current OUC process described is ozone plus chlorine. No plant filtration step is described; the aquifer itself is described as naturally filtering recharge.",
+   "notes": "2025 process is ozone then sodium hypochlorite. No plant filtration step is described. The aquifer filters recharge naturally, which is not plant filtration. Sodium hydroxide pH adjustment was in the 2024 report and is not in the 2025 process description, which says finished water pH stays in range from natural chemistry, so it was removed.",
    "sources": [
-    "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-    "https://floridatapreport.com/water-report/orlando"
+    "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "As of July 2025 OUC stopped adding fluoride in accordance with direction from the state of Florida. Natural fluoride remains at low levels.",
+   "notes": "As of July 2025 OUC stopped adding fluoride in accordance with direction from the state of Florida, per 2025 report. Natural fluoride remains at low levels. The table value 0.89 ppm is February 2023 sampling from before the stop.",
    "sources": [
-    "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-    "https://floridatapreport.com/water-report/orlando",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Drinking source is Lower Floridan groundwater only in the OUC report. City of Orlando reclaimed water is for outdoor irrigation, is not for human consumption, and must not connect to potable lines; that is not potable reuse in this glass.",
+   "notes": "Drinking source is Lower Floridan groundwater only in the 2025 OUC report. City of Orlando reclaimed water is for outdoor irrigation, is not for human consumption, and must not connect to potable lines. That is not potable reuse in this glass. No aquifer recharge with reclaimed water feeding OUC wells was found in the sources searched.",
    "sources": [
     "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
-    "https://floridatapreport.com/water-report/orlando",
     "https://www.orlando.gov/Parks-the-Environment/Get-Reclaimed-Water"
    ]
   },
   "local_knowledge": "Glass story: a quarter-mile down in the Lower Floridan, ozone for sulfur, chlorine for the pipes, no surface water and no added fluoride since July 2025.",
   "open_questions": [
-   "Confirm Lake Nona RO plant completion date and whether it had entered service by check date; 2025 report described drilling wells for the future plant.",
-   "Confirm sodium hydroxide pH adjustment is still current in the latest plant process before final; it was explicit in older OUC reports."
+   "Lake Nona reverse osmosis plant was still future with wells being drilled in the 2025 report. Recheck in-service date before final. Until then it is planned supply, not backup in service."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Opened all 6 unique packet links. Kept official 2025 OUC report, removed floridatapreport, completewaterguide and pureharbor as sources. Fluoride no, stopped July 2025, 0.89 ppm table value is Feb 2023 pre-stop. Filtered no, ozone plus sodium hypochlorite only, removed sodium hydroxide step not in 2025 process. Reuse none, Orlando reclaimed is irrigation only. Lake Nona RO still future. Grouped steps, no pins. Checked, not final.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Fluoride no holds: OUC's 2025 report says it stopped adding fluoride in July 2025. Florida SB 700 (ch. 2025-22) bars non-water-quality additives in public water systems from July 1, 2025, which ends added fluoride statewide.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -14306,15 +14304,14 @@
    "filtered": "no",
    "notes": [],
    "treatment": [
-    "Orlando Utilities Commission: Ozone oxidation of hydrogen sulfide",
-    "Orlando Utilities Commission: Sodium hypochlorite chlorine disinfection",
-    "Orlando Utilities Commission: pH adjustment reported in earlier OUC reports"
+    "Orlando Utilities Commission: Ozone oxidation of hydrogen sulfide at seven water service plants",
+    "Orlando Utilities Commission: Sodium hypochlorite chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "FL3480962",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -14329,156 +14326,171 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.miamidade.gov/water",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+   {
+    "pwsid": "FL4131618",
+    "name": "City of North Miami Beach",
+    "share_type": "blend",
+    "share_percent": null,
+    "notes": "Normal supply for the bounded North Miami Beach pocket inside WASD lines, NE 181 Street to NE 163 Street between NE 6 Avenue and NE 15 Avenue, per 2025 CCR. Share percent not published. Missing seller packet FL4131618 is a final blocker.",
+    "sources": [
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
+    ]
+   },
+   {
+    "pwsid": "FL4130645",
+    "name": "City of Homestead",
+    "share_type": "blend",
+    "share_percent": null,
+    "notes": "Normal supply for the Redavo pocket inside WASD lines, SW 288 Street to SW 296 Street between SW 184 Court and SW 189 Avenue, per 2025 CCR. Share percent not published. Missing seller packet FL4130645 is a final blocker.",
+    "sources": [
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
+    ]
+   }
+  ],
   "chain": [
    {
     "step": 1,
     "kind": "aquifer",
-    "name": "Biscayne Aquifer",
-    "what_happens_here": "Main source. Most wells draw from the shallow Biscayne Aquifer; a limited number draw from the deeper Floridan Aquifer.",
+    "name": "Biscayne Aquifer, with limited Floridan wells",
+    "what_happens_here": "Main source. Most wells draw from the shallow Biscayne Aquifer just below the surface. A limited number draw from the deeper Floridan Aquifer.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 2,
     "kind": "well_field",
     "name": "Miami-Dade wellfields",
-    "what_happens_here": "Groundwater wells feed the three regional plants. Well locations are not pinned here.",
+    "what_happens_here": "On-site and remote wells pump groundwater to the regional plants. Individual wells are not pinned.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "treatment_plant",
     "name": "Alexander Orr Jr., Hialeah and John E. Preston plants",
-    "what_happens_here": "Three regional plants feed a common main distribution system. Orr generally serves south of SW 8 Street to about SW 264 Street; Hialeah and Preston generally serve north of SW 8 Street to the Broward line. Lime or enhanced softening, disinfection and filtration; Hialeah and Preston also air-strip volatile organics.",
+    "what_happens_here": "Three regional plants feed a common main distribution system through most of the county. Orr generally serves south of SW 8 Street to about SW 264 Street. Hialeah and Preston generally serve north of SW 8 Street to the Broward line. Lime or enhanced softening, disinfection and sand and anthracite filtration. Hialeah and Preston also air-strip volatile organics.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 4,
     "kind": "desalination",
-    "name": "Hialeah Reverse Osmosis Plant (shared)",
-    "what_happens_here": "Brackish Upper Floridan Aquifer water from about 1,400 feet down is reverse-osmosis treated and a portion enters the county distribution system. This is brackish groundwater desalination, not seawater.",
+    "name": "Hialeah Reverse Osmosis Plant, shared with City of Hialeah",
+    "what_happens_here": "Brackish Upper Floridan Aquifer water from about 1,400 feet down is reverse-osmosis treated. Initial phase capacity is 7.5 million gallons a day, with 3.75 million gallons a day to the county system and 3.75 to the City of Hialeah system. This is brackish groundwater desalination, not seawater.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 5,
     "kind": "pipeline",
     "name": "Main distribution system",
-    "what_happens_here": "Treated water from the regional plants moves through the common main system to retail and wholesale customers.",
+    "what_happens_here": "Treated water from the regional plants and the county share of Hialeah RO moves through the common main system to retail and wholesale customers. Chlorine then ammonia forms chloramine. A phosphorus compound is used for corrosion control.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 6,
     "kind": "service_area",
-    "name": "Miami-Dade main-system taps",
-    "what_happens_here": "Retail taps in most of Miami-Dade County plus wholesale municipal customers. The five-plant South Dade system south of about SW 264 Street is separate and is not this packet.",
+    "name": "Miami-Dade main-system taps, plus two bought-water pockets",
+    "what_happens_here": "Retail taps in most of Miami-Dade County plus wholesale municipal customers. The five-plant South Dade system south of about SW 264 Street is separate. Two pockets inside WASD lines get normal supply from North Miami Beach and Homestead, see buys_water_from.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    }
   ],
   "backup_sources": [
    {
     "name": "Upper Floridan brackish reverse osmosis supply",
-    "when_used": "Supplemental alternative supply through the shared Hialeah RO plant, reducing reliance on the Biscayne Aquifer.",
+    "when_used": "Normal supplemental alternative supply through the shared Hialeah RO plant, reducing reliance on the Biscayne Aquifer. County share capacity 3.75 million gallons a day, share percent of total supply not published.",
     "sources": [
-     "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-     "https://tappedoutwater.com/tap-water/miami-fl/"
+     "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Lime softening at Alexander Orr Jr. and Hialeah; enhanced softening at John E. Preston",
+    "Lime softening at Alexander Orr Jr. and Hialeah, enhanced softening at John E. Preston",
     "Air stripping at Hialeah and Preston",
-    "Filtration",
+    "Sand and anthracite filtration",
     "Chlorine then ammonia to form chloramine on the main system",
     "Corrosion control with a phosphorus compound",
     "Reverse osmosis for the Hialeah brackish Floridan portion"
    ],
    "filtered": "yes",
-   "notes": "This system filters at its regional plants and membrane-treats the RO portion.",
+   "notes": "Regional plants filter with sand and anthracite. The RO portion is membrane treated. Bought pocket water is treated in the seller packets.",
    "sources": [
-    "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-    "https://tappedoutwater.com/tap-water/miami-fl/"
+    "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "The three regional plants stopped adding fluoride on June 6, 2025 under county resolution and Florida Senate Bill 700. Natural fluoride after the stop was reported at 0.1 to 0.3 ppm.",
+   "notes": "Alexander Orr Jr., John E. Preston and Hialeah stopped adding fluoride on June 6, 2025, under County Resolution R-370-25 approved May 6, 2025 and Florida Senate Bill 700 effective July 1, 2025. Main system fluoride after the stop ranged 0.1 to 0.3 ppm from natural levels, per 2025 CCR.",
    "sources": [
-    "https://www.miamidade.gov/resources/water/documents/reports/water-quality-2024.pdf",
-    "https://tappedoutwater.com/tap-water/miami-fl/",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "No current direct or indirect potable reuse in the main drinking supply was found. County reuse planning has covered irrigation, power-plant cooling and Floridan aquifer replenishment; current potable-reuse status needs checker confirmation, so this is planned, not indirect.",
+   "notes": "No operating direct or indirect potable reuse in the main drinking supply was found. County planning has covered irrigation, power plant cooling and future Floridan aquifer replenishment with reclaimed water. Checker searched the 2025 CCR drinking source description, the 2013 reuse progress report and the water use permit brochure. No operating aquifer replenishment feeding the drinking wells was confirmed, so planned, not indirect.",
    "sources": [
     "https://www.miamidade.gov/water/library/reports/water-supply-reuse-plan-report-2013.pdf",
-    "https://www.miamidade.gov/water/library/brochures/water-use-permit.pdf"
+    "https://www.miamidade.gov/water/library/brochures/water-use-permit.pdf",
+    "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
    ]
   },
   "local_knowledge": "Glass story: rain into the shallow Biscayne limestone, lime-softened and filtered at Orr, Hialeah or Preston, with a small brackish Floridan RO stream in the northwest. Fluoride addition ended in June 2025.",
   "open_questions": [
-   "Verify current status and scale of any aquifer-replenishment potable reuse; searched county reuse plan and 2024/2025 report summaries, found irrigation, cooling and planned replenishment, no operating potable reuse.",
-   "Confirm the exact current share from Hialeah RO in the main system; no published share percent was used.",
-   "Add sourced pins for the three regional plants at check stage; coordinates left null here."
+   "Final blocker, missing normal-supply seller packets FL4131618 North Miami Beach and FL4130645 Homestead for the two bought-water pockets. Build and check both before final.",
+   "Confirm before final whether any reclaimed aquifer replenishment has entered routine operation feeding drinking wells. Checker found planned replenishment only.",
+   "Hialeah RO county capacity is 3.75 million gallons a day. No published share percent of total main-system supply was found, so no percent is claimed."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Opened all 6 unique packet links, plus official 2025 CCR and reports page. Replaced 2024 CCR, tappedoutwater and pureharbor with 2025 CCR for chain, treatment and fluoride. Fluoride no, stopped June 6, 2025 under R-370-25 and SB 700, natural 0.1 to 0.3 ppm. Filtered yes. Reuse planned, no operating potable reuse confirmed. Added bought-water pockets FL4131618 and FL4130645 as final blockers. Grouped steps, no pins. Checked, not final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "no",
-   "potable_reuse": "planned",
-   "filtered": "yes",
-   "notes": [],
+   "fluoride": "unknown",
+   "potable_reuse": "unknown",
+   "filtered": "partly",
+   "notes": [
+    "FL4131618 hasn't been traced yet",
+    "FL4130645 hasn't been traced yet"
+   ],
    "treatment": [
-    "Miami-Dade Water and Sewer Department - Main System: Lime softening at Alexander Orr Jr. and Hialeah; enhanced softening at John E. Preston",
+    "Miami-Dade Water and Sewer Department - Main System: Lime softening at Alexander Orr Jr. and Hialeah, enhanced softening at John E. Preston",
     "Miami-Dade Water and Sewer Department - Main System: Air stripping at Hialeah and Preston",
-    "Miami-Dade Water and Sewer Department - Main System: Filtration",
+    "Miami-Dade Water and Sewer Department - Main System: Sand and anthracite filtration",
     "Miami-Dade Water and Sewer Department - Main System: Chlorine then ammonia to form chloramine on the main system",
     "Miami-Dade Water and Sewer Department - Main System: Corrosion control with a phosphorus compound",
     "Miami-Dade Water and Sewer Department - Main System: Reverse osmosis for the Hialeah brackish Floridan portion"
@@ -14487,7 +14499,15 @@
    "from": [
     {
      "pwsid": "FL4130871",
-     "status": "built"
+     "status": "checked"
+    },
+    {
+     "pwsid": "FL4131618",
+     "status": "missing"
+    },
+    {
+     "pwsid": "FL4130645",
+     "status": "missing"
     }
    ]
   }
@@ -14496,7 +14516,7 @@
   "pwsid": "FL4504393",
   "system_name": "Palm Beach County Water Utilities",
   "state": "FL",
-  "city_or_area": "Eastern Palm Beach County service area, unincorporated county plus Royal Palm Beach, Greenacres and Haverhill",
+  "city_or_area": "Palm Beach County, eastern region plus western Glades region of Belle Glade, Pahokee and South Bay, one PWSID with two regions",
   "population_served": 671114,
   "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
   "epa_source_type": "Groundwater",
@@ -14507,130 +14527,158 @@
    {
     "step": 1,
     "kind": "aquifer",
-    "name": "Biscayne Aquifer (eastern system)",
-    "what_happens_here": "Eastern source water is the surficial Biscayne Aquifer, collected about 150 feet underground. The county CCR also describes a western Floridan system for Belle Glade, Pahokee and South Bay; see open question on system split.",
+    "name": "Biscayne Aquifer, eastern region",
+    "what_happens_here": "Eastern source water is the surficial Biscayne Aquifer, collected about 150 feet underground.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-     "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
+     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx"
     ]
    },
    {
     "step": 2,
-    "kind": "well_field",
-    "name": "Eastern wellfields",
-    "what_happens_here": "Pumps draw from the most permeable layer of the Biscayne Aquifer to four eastern drinking water plants.",
+    "kind": "aquifer",
+    "name": "Floridan Aquifer, western region",
+    "what_happens_here": "Western source water is the deeper Floridan Aquifer, collected between 1,000 and 1,200 feet underground. It is brackish at the western plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-     "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
+     "http://www.pbcgov.com/pubInf/Agenda/20210608/3K5.pdf"
     ]
    },
    {
     "step": 3,
-    "kind": "treatment_plant",
-    "name": "Four eastern water treatment plants",
-    "what_happens_here": "Five county plants in total use lime softening with ion exchange, nanofiltration, or reverse osmosis matched to source water.",
+    "kind": "well_field",
+    "name": "Eastern and western wellfields",
+    "what_happens_here": "Eastern pumps draw from the most permeable layer of the Biscayne Aquifer to four eastern plants. Western wells pump Floridan water to the western plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-     "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
     ]
    },
    {
     "step": 4,
-    "kind": "storage",
-    "name": "Plant reservoirs",
-    "what_happens_here": "Treated water leaves plant reservoirs after disinfection.",
+    "kind": "treatment_plant",
+    "name": "Four eastern water treatment plants",
+    "what_happens_here": "Eastern plants use lime softening with ion exchange, nanofiltration, or reverse osmosis matched to source water, with granular filtration after lime softening and ion exchange. Chloramine is added in the east.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-     "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
+     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx"
     ]
    },
    {
     "step": 5,
-    "kind": "pipeline",
-    "name": "County distribution grid",
-    "what_happens_here": "More than 2,500 miles of water lines.",
+    "kind": "desalination",
+    "name": "Water Treatment Plant No. 11, Lake Region, Belle Glade",
+    "what_happens_here": "Sole drinking water source for Belle Glade, Pahokee and South Bay. Reverse osmosis membranes treat brackish Floridan Aquifer raw water. Chlorine is added in the west.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-     "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+     "http://www.pbcgov.com/pubInf/Agenda/20210608/3K5.pdf",
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
     ]
    },
    {
     "step": 6,
-    "kind": "service_area",
-    "name": "Eastern Palm Beach County taps",
-    "what_happens_here": "Unincorporated Palm Beach County plus Royal Palm Beach, Greenacres and Haverhill in the eastern service area described in the report summaries.",
+    "kind": "storage",
+    "name": "Plant reservoirs and storage",
+    "what_happens_here": "Treated water leaves plant reservoirs after disinfection. The 2025 CCR lists 60 million gallons of storage capacity.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
     "sources": [
-     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-     "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf",
-     "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter"
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
+    ]
+   },
+   {
+    "step": 7,
+    "kind": "pipeline",
+    "name": "County distribution grid",
+    "what_happens_here": "More than 2,500 miles of water lines, with pump stations and ground and elevated storage tanks.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
+    "sources": [
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
+    ]
+   },
+   {
+    "step": 8,
+    "kind": "service_area",
+    "name": "Eastern and western Palm Beach County taps",
+    "what_happens_here": "East, unincorporated Palm Beach County plus Royal Palm Beach, Greenacres and Haverhill. West, Belle Glade, Pahokee and South Bay. Other county cities have their own utilities.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "Grouped or regional step, no single sourced pin used.",
+    "sources": [
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
     ]
    }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+   {
+    "name": "Stored treated water",
+    "when_used": "60 million gallons of storage capacity in case of emergency, per 2025 CCR. No normal bought-water seller was found. Checker searched the 2025 CCR and county water quality and reclaimed pages for interconnect supply and found no normal seller to list.",
+    "sources": [
+     "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
+    ]
+   }
+  ],
   "treatment_local": {
    "steps": [
-    "Lime softening and ion exchange at some plants",
-    "Nanofiltration or reverse osmosis membrane treatment at others",
-    "Granular filtration after lime softening and ion exchange",
-    "Chloramine disinfection in the eastern area; chlorine in the western area"
+    "Lime softening and ion exchange at some eastern plants, then granular filtration",
+    "Nanofiltration or reverse osmosis membrane treatment at other plants",
+    "Reverse osmosis of brackish Floridan water at western WTP 11",
+    "Chloramine disinfection in the eastern area, chlorine in the western area"
    ],
    "filtered": "yes",
-   "notes": "Eastern plants filter or membrane-treat groundwater before chloramine disinfection.",
+   "notes": "All five plants filter or membrane-treat groundwater before disinfection.",
    "sources": [
+    "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
     "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-    "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf",
-    "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter"
+    "http://www.pbcgov.com/pubInf/Agenda/20210608/3K5.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "County discontinued fluoride as an additive before July 1, 2025, ahead of the statewide requirement. Older triennial fluoride results predate the stop.",
+   "notes": "PBCWUD discontinued fluoride as an additive before July 1, 2025, ahead of the statewide requirement, per footnote in the 2025 CCR. Fluoride results in that report are triennial 2023 sampling from when fluoride was still added, eastern 0.898 ppm and western 0.716 ppm, and do not show current natural levels.",
    "sources": [
-    "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "Reclaimed water is used for irrigation, wetlands and cooling. The Green Cay Phase 2 project is described as a 2 MGD indirect potable reuse project to purify reclaimed water, convey it to park lakes and recharge the aquifer; operating potable supply was not confirmed, so planned.",
+   "notes": "Current reclaimed water is used for irrigation and constructed wetlands, separate from drinking distribution. Green Cay Phase II is a planned 2 million gallon a day indirect potable reuse project. The county page says it is slated to open in early 2027, will purify reclaimed water, flow to lakes and recharge groundwater. It was under construction at check, so planned, not indirect yet.",
    "sources": [
+    "https://discover.pbc.gov/waterutilities/Pages/Green-Cay-Phase-II.aspx",
     "https://discover.pbc.gov/waterutilities/Pages/Reclaimed-Water.aspx",
     "http://www.pbcgov.com/pubInf/Agenda/20230822/3K5.pdf"
    ]
   },
-  "local_knowledge": "Glass story: shallow Biscayne wells in the east, softened or membrane-treated, chloramine in the pipes. Green Cay purified reclaimed water is the planned indirect reuse chapter.",
+  "local_knowledge": "Glass story: two regions under one system. East, shallow Biscayne wells, softened or membrane-treated, chloramine in the pipes. West, deep brackish Floridan wells at Belle Glade, reverse osmosis, chlorine. Green Cay purified reclaimed water is the planned indirect reuse chapter, opening early 2027.",
   "open_questions": [
-   "Verify whether FL4504393 is eastern system only and the western Glades system is a separate PWSID; CCR covers eastern and western regions, and a secondary source listed the western plant under a different PWSID. Packet chain is eastern to match the large population.",
-   "Confirm Green Cay indirect potable reuse operating status and whether purified water reaches drinking wells; found project funding and objectives, not routine supply confirmation.",
-   "No backup source listed; checker to confirm emergency interconnects with neighboring utilities."
+   "Green Cay Phase II indirect potable reuse is slated to open early 2027. Recheck operating status before final, and change planned to indirect only when purified water routinely reaches lakes and recharges the pumped aquifer.",
+   "No normal bought-water seller found. Emergency interconnects with neighboring utilities were not confirmed in the 2025 CCR or county pages searched."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Opened all 6 unique packet links, plus official 2025 CCR, WTP 11 agenda and Green Cay Phase II page. Major fix, packet was eastern only. FL4504393 is one system with eastern Biscayne and western Floridan regions, so added western aquifer, WTP 11 reverse osmosis in Belle Glade, chlorine in west and Glades service area. Replaced flowwater and pureharbor with 2025 CCR. Fluoride no, discontinued before July 1, 2025, 2023 triennial results noted as pre-stop. Filtered yes. Reuse planned, Green Cay opens early 2027. Grouped steps, no pins. Checked, not final.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Fluoride no holds: the 2025 CCR footnote says fluoride stopped before July 1, 2025. Florida SB 700 (ch. 2025-22) bars non-water-quality additives in public water systems from July 1, 2025, which ends added fluoride statewide. Reuse planned holds.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -14639,16 +14687,16 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "Palm Beach County Water Utilities: Lime softening and ion exchange at some plants",
-    "Palm Beach County Water Utilities: Nanofiltration or reverse osmosis membrane treatment at others",
-    "Palm Beach County Water Utilities: Granular filtration after lime softening and ion exchange",
-    "Palm Beach County Water Utilities: Chloramine disinfection in the eastern area; chlorine in the western area"
+    "Palm Beach County Water Utilities: Lime softening and ion exchange at some eastern plants, then granular filtration",
+    "Palm Beach County Water Utilities: Nanofiltration or reverse osmosis membrane treatment at other plants",
+    "Palm Beach County Water Utilities: Reverse osmosis of brackish Floridan water at western WTP 11",
+    "Palm Beach County Water Utilities: Chloramine disinfection in the eastern area, chlorine in the western area"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "FL4504393",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -14668,14 +14716,13 @@
     "pwsid": "FL6296139",
     "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
     "share_type": "seasonal",
-    "share_percent": null,
-    "notes": "Tampa buys treated regional groundwater, surface water and desalinated seawater from Tampa Bay Water when the Hillsborough River cannot meet demand during extended or extreme dry periods. No share percent is claimed here. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+    "share_percent": 2.7,
+    "notes": "Seasonal and dry period purchase only. Tampa primary supply is its own Hillsborough River Reservoir plus aquifer storage and recovery. City 2025 Water Quality Report figure: 2.7 percent of 2025 water purchased from Tampa Bay Water, treated regional groundwater, surface water and desalinated seawater, bought when the river cannot meet demand in extended or extreme dry periods. Percent varies by year. Seller packet FL6296139 missing, final blocker.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report",
-     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
      "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
     ]
    }
   ],
@@ -14687,7 +14734,7 @@
     "what_happens_here": "Rainfall in the Hillsborough River basin is Tampa primary source.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report"
@@ -14700,7 +14747,7 @@
     "what_happens_here": "Primary raw water source for the city.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report"
@@ -14710,24 +14757,25 @@
     "step": 3,
     "kind": "reservoir",
     "name": "Hillsborough River Reservoir",
-    "what_happens_here": "River water is held behind the dam for withdrawal to treatment; Tampa Bypass Canal and aquifer storage supplement in dry periods.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "what_happens_here": "Hillsborough River Reservoir behind the Tampa dam is the primary raw water source. In drought, Tampa Bypass Canal water can be pumped to augment the reservoir, and Sulphur Springs and Blue Sink flows support lower river minimum flows.",
+    "lat": 28.023611,
+    "lon": -82.427778,
+    "coords_from": "NOAA HADS published point for Hillsborough River at Tampa Dam, 28 degrees 01 minutes 25 seconds N, 82 degrees 25 minutes 40 seconds W, converted to decimal. Dam point, not reservoir centroid.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report",
-     "https://townwatercheck.com/fl/tampa"
-    ]
+     "https://hads.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displayMetaData.pl?table=dcp&nwsli=TMTF1"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 4,
-    "kind": "intake",
-    "name": "David L. Tippin intake",
-    "what_happens_here": "Raw river water enters the Tippin facility. Intake coordinates are not pinned here.",
+    "kind": "storage",
+    "name": "Tampa Aquifer Storage and Recovery System",
+    "what_happens_here": "Excess treated drinking water, up to 1.2 billion gallons, is stored underground in wet periods and recovered in dry periods. Stored water is treated river water, not reclaimed wastewater.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report"
@@ -14735,26 +14783,25 @@
    },
    {
     "step": 5,
-    "kind": "treatment_plant",
-    "name": "David L. Tippin Water Treatment Facility",
-    "what_happens_here": "Surface-water treatment plant with peak capacity about 120 MGD. Treatment summarized from the city report includes coagulation and clarification, ozone, biologically activated carbon filtration, pH and corrosion adjustment, and chloramine disinfection.",
+    "kind": "intake",
+    "name": "David L. Tippin intake",
+    "what_happens_here": "Raw reservoir water enters the Tippin facility through intake screens. Intake point not pinned.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
-     "https://www.tampa.gov/water/water-quality-report",
-     "https://townwatercheck.com/fl/tampa"
+     "https://www.tampa.gov/water/water-quality-report"
     ]
    },
    {
     "step": 6,
-    "kind": "pipeline",
-    "name": "Tampa distribution mains",
-    "what_happens_here": "More than 2,200 miles of water mains in a 220 square mile service area.",
+    "kind": "treatment_plant",
+    "name": "David L. Tippin Water Treatment Facility",
+    "what_happens_here": "Peak capacity about 120 MGD, average about 82 MGD. Coagulation and clarification, ozone primary disinfection, biologically activated carbon filtration, lime and caustic pH and corrosion adjustment, chloramine secondary disinfection.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report"
@@ -14762,12 +14809,25 @@
    },
    {
     "step": 7,
+    "kind": "pipeline",
+    "name": "Tampa distribution mains",
+    "what_happens_here": "More than 2,200 miles of water mains in a 220 square mile service area.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "Grouped or areal step, no single public point pinned.",
+    "sources": [
+     "https://www.tampa.gov/water/about-us",
+     "https://www.tampa.gov/water/water-quality-report"
+    ]
+   },
+   {
+    "step": 8,
     "kind": "service_area",
     "name": "Tampa taps",
     "what_happens_here": "Homes and businesses in Tampa and parts of unincorporated Hillsborough County, more than 733,000 people by the city count.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampa.gov/water/about-us",
      "https://www.tampa.gov/water/water-quality-report"
@@ -14794,7 +14854,8 @@
   ],
   "treatment_local": {
    "steps": [
-    "Screening and coagulation/flocculation",
+    "Intake screening",
+    "Coagulation and flocculation",
     "Clarification and sedimentation",
     "Ozone primary disinfection",
     "Biologically activated carbon filtration",
@@ -14805,42 +14866,38 @@
    "notes": "Tippin is a filtered surface-water plant.",
    "sources": [
     "https://www.tampa.gov/water/about-us",
-    "https://www.tampa.gov/water/water-quality-report",
-    "https://townwatercheck.com/fl/tampa"
+    "https://www.tampa.gov/water/water-quality-report"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "City states that in accordance with a 2025 state law it no longer adds fluoride. Only naturally occurring fluoride remains.",
+   "notes": "No longer added. City states in accordance with 2025 state law, Senate Bill 700 effective July 1, 2025, it no longer adds fluoride. 2025 report fluoride result was a pre-stop May 2025 sample. Only naturally occurring fluoride remains.",
    "sources": [
-    "https://www.tampa.gov/water/about-us",
-    "https://www.tampa.gov/water/water-quality-report",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    "https://www.tampa.gov/water/water-quality-report"
    ]
   },
   "recycled_water_local": {
-   "potable_reuse": "planned",
-   "notes": "PURE would redirect up to 50 MGD of highly treated reclaimed water to aquifer recharge and recovery, Hillsborough River Reservoir delivery, sale, injection or direct potable reuse options. It is a proposal under study and design, not the current glass.",
+   "potable_reuse": "none",
+   "notes": "No current potable reuse. PURE, the up to 50 MGD reclaimed water aquifer recharge and recovery and reservoir proposal, was killed by Tampa City Council after public opposition. The replacement Howard F. Curren aquifer recharge project conveys highly treated reclaimed water to a saltwater intrusion zone with no recovery component and no delivery to the Hillsborough River Reservoir or drinking supply, so it is not potable reuse. Tampa ASR stores treated drinking water, not wastewater.",
    "sources": [
     "https://www.tampabaywater.org/blog/tampa-bay-water-monitors-tampas-pure-project/",
-    "https://www.tampa.gov/sites/default/files/rfq/docs/21-C-00044%20RFQ%20jU.pdf"
+    "https://tampamonitor.com/news/just-dont-call-it-pure/",
+    "https://www.tampa.gov/water/about-us"
    ]
   },
-  "local_knowledge": "Glass story: Hillsborough River water treated at Tippin, backed by underground stored water and Tampa Bay Water in drought. PURE reclaimed water is the planned future twist.",
+  "local_knowledge": "Glass story: Hillsborough River Reservoir water treated at Tippin, backed by underground stored treated water and a small dry period Tampa Bay Water purchase, 2.7 percent in 2025. PURE toilet to tap plan was killed, current reclaimed recharge has no recovery.",
   "open_questions": [
-   "Confirm current PURE alternative selected and construction status; sources found options and design, not operating potable reuse.",
-   "Confirm a utility-published Tampa Bay Water share percent for a normal year before adding share_percent; a secondary 2025 figure was not used as the packet percent.",
-   "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+   "Final blocker: seller packet FL6296139 Tampa Bay Water missing. Tampa share is seasonal, 2.7 percent in 2025, varies by year."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checked 2026-12-29. Opened city About Us and Water Quality Report pages, Tampa Bay Water 2025 CCR and sources and PURE pages, Tampa Monitor PURE update, NOAA dam point. Report years: Tampa 2025 report, Tampa Bay Water 2025 CCR (2025 blend 63.1 percent groundwater, 30.5 river, 6.4 seawater). Fixes: added ASR step, Bypass Canal augmentation, 2.7 percent 2025 share, fluoride stop July 2025, reuse changed planned to none because PURE killed and Curren recharge has no recovery, removed weak commercial and Federal Register sources, pinned reservoir dam. One builder URL, Tampa PURE RFQ PDF, was not opened and was removed as superseded. Final blocker: missing seller FL6296139. Filtered yes, fluoride no, reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -14852,7 +14909,8 @@
     "Part of the year, water comes from Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)."
    ],
    "treatment": [
-    "City of Tampa Water Department: Screening and coagulation/flocculation",
+    "City of Tampa Water Department: Intake screening",
+    "City of Tampa Water Department: Coagulation and flocculation",
     "City of Tampa Water Department: Clarification and sedimentation",
     "City of Tampa Water Department: Ozone primary disinfection",
     "City of Tampa Water Department: Biologically activated carbon filtration",
@@ -14863,7 +14921,7 @@
    "from": [
     {
      "pwsid": "FL6290327",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "FL6296139",
@@ -14888,13 +14946,12 @@
     "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "South-Central receives treated groundwater and surface water from Tampa Bay Water in addition to groundwater drawn from the Floridan Aquifer, so bought water is blended with county supply. No share percent claimed. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+    "notes": "Blend. Lithia plant receives raw county groundwater plus treated Tampa Bay Water regional supply. Central Hillsborough plant receives only treated Tampa Bay Water supply, no raw groundwater. No utility published share percent found, none claimed. Seller packet FL6296139 missing, final blocker.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-     "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
-     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
+     "https://planhillsborough.org/wp-content/uploads/2023/05/One-Water-Background-Data-and-Analysis.pdf",
      "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
     ]
    }
   ],
@@ -14903,16 +14960,15 @@
     "step": 1,
     "kind": "aquifer",
     "name": "Floridan Aquifer",
-    "what_happens_here": "Groundwater source for county wells and for Tampa Bay Water regional wellfields.",
+    "what_happens_here": "Floridan Aquifer is source of county raw groundwater at Lithia and of Tampa Bay Water regional wellfields.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
      "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-     "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
    },
    {
@@ -14922,9 +14978,9 @@
     "what_happens_here": "Regional surface sources; Hillsborough River and Bypass Canal water can be stored in the C.W. Bill Young Reservoir.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
      "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public"
     ]
    },
@@ -14933,16 +14989,17 @@
     "kind": "reservoir",
     "name": "C.W. Bill Young Regional Reservoir",
     "what_happens_here": "Stores surplus river and canal water for dry times in the regional system.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "lat": 27.80278,
+    "lon": -82.17778,
+    "coords_from": "Published map coordinates for C.W. Bill Young Regional Reservoir, 27 degrees 48 minutes 10 seconds N, 82 degrees 10 minutes 40 seconds W.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
      "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
      "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
-    ]
+     "https://en.wikipedia.org/wiki/C._W._Bill_Young_Regional_Reservoir"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 4,
@@ -14951,9 +15008,9 @@
     "what_happens_here": "Desalinated seawater near Apollo Beach is part of the Tampa Bay Water regional blend delivered to members.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
      "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public"
     ]
    },
@@ -14961,14 +15018,13 @@
     "step": 5,
     "kind": "treatment_plant",
     "name": "Lithia and Central Hillsborough plants, with Tampa Bay Water treatment",
-    "what_happens_here": "County planning summaries name Lithia Water Treatment Plant and Central Hillsborough Water Treatment Facility for South-Central. Depending on source, treatment includes coagulation, settling, filtration, pH adjustment, reverse osmosis, stabilization, ozonation and chloramination.",
+    "what_happens_here": "Lithia Water Treatment Plant treats raw groundwater blended with treated regional supply. Central Hillsborough Water Treatment Facility receives only treated regional supply. Source dependent treatment in county CCR: coagulation, settling, filtration, pH adjustment, reverse osmosis for some groundwater, stabilization, ozonation in regional surface treatment, chloramination.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-     "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
-     "https://www.clearquestwater.com/post/brandon-water-quality-guide-hardness-source-helps"
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
+     "https://planhillsborough.org/wp-content/uploads/2023/05/One-Water-Background-Data-and-Analysis.pdf"
     ]
    },
    {
@@ -14978,24 +15034,22 @@
     "what_happens_here": "Chloramines are added as disinfectant and a corrosion inhibitor is used in South-Central.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-     "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public"
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf"
     ]
    },
    {
     "step": 7,
     "kind": "service_area",
     "name": "South-Central Hillsborough taps",
-    "what_happens_here": "Unincorporated south-central county communities including Brandon and Riverview; address-level report lookup is needed because the county runs 11 systems.",
+    "what_happens_here": "About 193 square mile South-Central service area in unincorporated Hillsborough County including Apollo Beach, Brandon, Gibsonton, Riverview, Ruskin, Seffner, Sun City, Valrico and Wimauma. County runs 11 systems, address lookup decides report.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-     "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
-     "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public"
+     "https://planhillsborough.org/wp-content/uploads/2023/05/One-Water-Background-Data-and-Analysis.pdf",
+     "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf"
     ]
    }
   ],
@@ -15005,62 +15059,57 @@
     "when_used": "Regional blend shifts among groundwater, river and reservoir water, and desalinated seawater with rainfall and demand.",
     "sources": [
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-     "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
    }
   ],
   "treatment_local": {
    "steps": [
-    "Source-dependent coagulation, settling and filtration",
+    "Source dependent coagulation, settling and filtration",
     "Reverse osmosis for some groundwater streams",
-    "Ozonation in regional surface treatment",
+    "Ozonation in regional surface water treatment",
     "Chloramine disinfection",
     "Corrosion inhibitor and pH stabilization"
    ],
    "filtered": "yes",
-   "notes": "County CCR lists filtration among source-dependent treatment for South-Central; exact plant-by-plant split needs checker confirmation.",
+   "notes": "Local own raw groundwater stream is filtered and in part reverse osmosis treated at Lithia per source dependent CCR list. Bought Tampa Bay Water groundwater portion is disinfected upstream without filtration, surface and desal portions are filtered upstream in seller system.",
    "sources": [
-    "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-    "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public"
+    "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
+    "https://planhillsborough.org/wp-content/uploads/2023/05/One-Water-Background-Data-and-Analysis.pdf",
+    "https://www.tampabaywater.org/water-quality-report-2025/"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Older CCR said fluoride was added, but Florida law barred fluoride additives in public systems from July 1, 2025. No current county statement of continued addition was found, so added is no under state law.",
+   "notes": "No longer added. 2023 CCR listed fluoridation, county commission tie vote in February 2025 kept fluoridation then, but Florida Senate Bill 700 barred fluoride additives from July 1, 2025 and the 2025 South-Central CCR treatment list no longer includes fluoridation. Naturally occurring fluoride remains.",
    "sources": [
-    "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-    "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water",
-    "https://mytapwater.us/water-system/FL6290787"
+    "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
+    "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Current drinking blend described is groundwater, river and reservoir surface water, and desalinated seawater. No reclaimed water is listed in the Tampa Bay Water three-source blend or the South-Central source description.",
+   "notes": "No potable reuse in current blend of county groundwater plus Tampa Bay Water groundwater, river and reservoir surface water and desalinated seawater. SHARP pumps reclaimed water into a salty deep coastal aquifer zone as a saltwater intrusion barrier, several miles seaward of freshwater withdrawals, and Tampa Bay Water states the related wellfield does not propose using reclaimed water for drinking water. Reclaimed irrigation is not potable reuse.",
    "sources": [
-    "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/66844b2562008aa92910c276/WTR_WQR_SOUTH_CENTRAL_2023.pdf",
-    "https://hcfl.gov/newsroom/2026/06/22/hillsborough-county-2025-water-quality-reports-available-to-the-public",
-    "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-    "https://www.tampabaywater.org/water-quality-report-2025/",
-    "https://public-inspection.federalregister.gov/2021-22830.pdf"
+    "https://assets.contentstack.io/v3/assets/blteea73b27b731f985/blt57f9322bed97a650/6a1ed019c697b7f6ff8316a3/WR_2025_Water_Quality_Report_SOUTH-CENTRAL.pdf",
+    "https://www.tampabaywater.org/wp-content/uploads/SHW_FAQs_REV_11.21.25.pdf",
+    "https://www.tampabaywater.org/water-quality-report-2025/"
    ]
   },
-  "local_knowledge": "Glass story: a regional blend, Floridan wells plus Alafia and Hillsborough river water stored in Young Reservoir plus a slice of desalinated seawater, finished by the county with chloramine.",
+  "local_knowledge": "Glass story: county Floridan groundwater at Lithia blended with Tampa Bay Water regional groundwater, Alafia and Hillsborough river and Bypass Canal water stored in Young Reservoir, and desalinated seawater, finished at Lithia and Central Hillsborough with chloramine. SHARP reclaimed recharge is a coastal salt barrier, not in the glass.",
   "open_questions": [
-   "Confirm utility-published Tampa Bay Water share percent and Lithia versus Central Hillsborough plant roles from the current South-Central CCR; searched county CCR and planning summaries, no percent used.",
-   "Confirm county fluoride stop date in a current county source; packet relies on state law and pre-ban CCR wording.",
-   "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker. EPA also lists a Tampa Bay wellfields wholesale seller; checker to decide if a second seller entry is needed."
+   "Final blocker: seller packet FL6296139 Tampa Bay Water missing. No published Tampa Bay Water share percent for South-Central found.",
+   "For Claude: EPA seller list also names a Tampa Bay Water wellfields wholesale entry. Checker treated FL6296139 as the single normal supply seller per county CCR and planning documents, wellfields are part of that regional system. Confirm no second seller packet needed."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checked 2026-12-29. Opened Hillsborough 2023 and 2025 South-Central CCR PDFs, county 2025 reports release, Hillsborough One Water planning PDF, Tampa Bay Water 2025 CCR, sources page and South Hillsborough Wellfield SHARP FAQ. Report years 2023 and 2025. Fixes: replaced 2023 CCR with 2025 CCR as primary, Lithia raw groundwater plus regional supply and Central Hillsborough regional only, service area towns, fluoride no after July 1 2025, SHARP barrier explained and reuse kept none, removed weak commercial sources, pinned Young Reservoir. Final blocker: missing seller FL6296139. Filtered yes for own stream, fluoride no, reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -15071,9 +15120,9 @@
     "FL6296139 hasn't been traced yet"
    ],
    "treatment": [
-    "Hillsborough County Water Resources - South-Central: Source-dependent coagulation, settling and filtration",
+    "Hillsborough County Water Resources - South-Central: Source dependent coagulation, settling and filtration",
     "Hillsborough County Water Resources - South-Central: Reverse osmosis for some groundwater streams",
-    "Hillsborough County Water Resources - South-Central: Ozonation in regional surface treatment",
+    "Hillsborough County Water Resources - South-Central: Ozonation in regional surface water treatment",
     "Hillsborough County Water Resources - South-Central: Chloramine disinfection",
     "Hillsborough County Water Resources - South-Central: Corrosion inhibitor and pH stabilization"
    ],
@@ -15081,7 +15130,7 @@
    "from": [
     {
      "pwsid": "FL6290787",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "FL6296139",
@@ -15106,12 +15155,12 @@
     "step": 1,
     "kind": "watershed",
     "name": "Manatee River watershed",
-    "what_happens_here": "Runoff and groundwater inflow feed Lake Manatee; drainage basin about 128.5 square miles in county planning material.",
+    "what_happens_here": "Manatee River watershed drains to Lake Manatee. County and state own about 35,000 acres of the 82,000 acre watershed and reservoir and wellfield area for source protection.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://pantherridgetrails.org/wp-content/uploads/2023/04/Water_Work_Plan_Update_FINAL_January_2022.pdf"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    },
    {
@@ -15121,35 +15170,35 @@
     "what_happens_here": "River impounded by Lake Manatee Dam east of Bradenton.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://pantherridgetrails.org/wp-content/uploads/2023/04/Water_Work_Plan_Update_FINAL_January_2022.pdf"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 3,
     "kind": "reservoir",
     "name": "Lake Manatee Reservoir",
-    "what_happens_here": "Primary surface source in central Manatee County. In 2025 surface water averaged 34.13 MGD.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "what_happens_here": "Primary surface source in central Manatee County. In 2025 surface water averaged 34.13 MGD, about 65 percent of the 52.26 MGD combined source total computed from county published averages.",
+    "lat": 27.48561,
+    "lon": -82.33256,
+    "coords_from": "USGS GNIS reservoir point for Lake Manatee via TopoQuest map viewer, NAD27 map center, reservoir listed at same coordinates.",
     "sources": [
      "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-     "https://hardwaterquotes.com/pages/manatee-county-water"
-    ]
+     "https://topoquest.com/map.php?lat=27.48561&lon=-82.33256&datum=nad27&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
+    ],
+    "coords_quality": "gnis"
    },
    {
     "step": 4,
     "kind": "aquifer",
     "name": "Floridan Aquifer",
-    "what_happens_here": "Deep groundwater averaged 18.13 MGD in 2025 from seven 1,200-foot wells in eastern Manatee County, piped about 13 miles to the plant.",
+    "what_happens_here": "Deep groundwater averaged 18.13 MGD in 2025, about 35 percent of combined source total, from seven 1,200 foot wells in eastern Manatee County piped about 13 miles to the plant.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-     "https://hardwaterquotes.com/pages/manatee-county-water"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    },
    {
@@ -15159,24 +15208,21 @@
     "what_happens_here": "Plant on the shore of Lake Manatee purifies both sources. Groundwater: aeration, lime softening and filtration. Surface water: carbon adsorption, biological filtration, coagulation, sedimentation and filtration. Filtered streams combine, then disinfection and corrosion control.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-     "https://hardwaterquotes.com/pages/manatee-county-water",
-     "https://www.mymanatee.org/docs/default-source/advisory-boards/2022-water-quality-report.pdf?sfvrsn=6b310140_1"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    },
    {
     "step": 6,
     "kind": "pipeline",
     "name": "County distribution and wholesale delivery",
-    "what_happens_here": "Water serves county customers, Sarasota County residents and cities served, with wholesale sales noted in summaries.",
+    "what_happens_here": "County distribution to Manatee County customers, Sarasota County residents and cities served. No normal supply purchase from Peace River Manasota authority in 2025 CCR, future regional interconnect to Manatee is planned, not current supply.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-     "https://hardwaterquotes.com/pages/manatee-county-water"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    },
    {
@@ -15186,10 +15232,9 @@
     "what_happens_here": "Unincorporated Manatee County and served cities and areas; City of Bradenton is a separate system.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
-     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-     "https://hardwaterquotes.com/pages/manatee-county-water"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    }
   ],
@@ -15198,8 +15243,7 @@
     "name": "Floridan Aquifer wells",
     "when_used": "Blended year-round with Lake Manatee surface water, about one-third of 2025 volume, providing source diversity when lake levels or quality vary.",
     "sources": [
-     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-     "https://hardwaterquotes.com/pages/manatee-county-water"
+     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
     ]
    }
   ],
@@ -15214,41 +15258,39 @@
    "filtered": "yes",
    "notes": "Both groundwater and surface streams are filtered before combining.",
    "sources": [
-    "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-    "https://hardwaterquotes.com/pages/manatee-county-water"
+    "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "County moved to cease adding fluoride by ordinance in 2025, and Florida law barred fluoride additives from July 1, 2025. Reported fluoride in 2025 was low, up to 0.32 ppm in summaries.",
+   "notes": "Not added. County fluoridation equipment had been out of service since 2021. Ordinance 25-025 ceasing fluoride addition and repealing Ordinance 91-38 was adopted April 15, 2025, vote 5 to 1, filed April 16, 2025, before Florida Senate Bill 700 barred fluoride additives from July 1, 2025. 2025 CCR fluoride ND to 0.32 ppm, natural sources listed.",
    "sources": [
-    "https://www.mymanatee.org/docs/default-source/public-notices/bie-25-025-4-1-202591635024-cf41-4416-a98e-a2305dde0bd9.pdf?sfvrsn=7939ab04_3",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    "https://records.manateeclerk.com/BoardRecords/Browse/Agendas/Board-of-County-Commissioners/2025/04/BC20250415DOC059.pdf",
+    "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Drinking water is Lake Manatee surface water blended with Floridan groundwater. County reclaimed water is distributed for irrigation and other nonpotable uses, and reclaimed irrigation is prohibited in the Lake Manatee watershed, so no potable reuse in this glass was found.",
+   "notes": "Drinking water is Lake Manatee surface water blended with Floridan groundwater only in 2025 CCR. County reclaimed water through MARS is for irrigation, lawns, golf courses and farms, county states it is not suitable for human consumption, and reclaimed irrigation is prohibited in Lake Manatee watershed. No reclaimed water in drinking blend found.",
    "sources": [
     "https://www.mymanatee.org/media/docs/default-source/utilities-documents/water-division-documents/2025-water-quality-report.pdf",
-    "https://hardwaterquotes.com/pages/manatee-county-water",
-    "https://pantherridgetrails.org/wp-content/uploads/2023/04/Water_Work_Plan_Update_FINAL_January_2022.pdf"
+    "https://www.mymanatee.org/connect/news-and-information/news-and-information/article-detail/utilities-wastewater-management-posts/2025/01/04/reclaimed-water"
    ]
   },
   "local_knowledge": "Glass story: two-thirds Lake Manatee river reservoir, one-third deep Floridan wells, treated side by side at one lakeside plant and blended.",
   "open_questions": [
-   "Confirm final adoption and effective date of the county fluoride cessation ordinance; packet also relies on the statewide July 1, 2025 ban.",
-   "Confirm any emergency interconnect or backup beyond the lake and well blend; none separate was listed."
+   "For Claude: confirm Southwest water reclamation facility ASR and aquifer recharge wells are irrigation storage and disposal only and do not feed the eastern drinking wellfield. Checker found no drinking supply recovery, reuse kept none.",
+   "Future Peace River Manasota interconnect to Manatee County is planned. No normal supply seller in current packet, recheck at final."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checked 2026-12-29. Opened Manatee 2025 CCR PDF, Ordinance 25-025 clerk record PDF and business impact estimate, county reclaimed water page, GNIS TopoQuest point. Report year 2025. Fixes: fluoride history equipment out since 2021 and ordinance adopted April 15 2025, source split 34.13 MGD surface and 18.13 MGD groundwater, Peace River is future interconnect not current seller, reuse none with MARS irrigation only, removed weak commercial and old planning sources, pinned Lake Manatee GNIS. Two builder URLs, Panther Ridge planning PDF and 2022 CCR, returned browser 429 and were removed, facts replaced from 2025 CCR. No missing seller blocker. Filtered yes, fluoride no, reuse none.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Fluoride no holds: equipment out of service since 2021, Ordinance 25-025, and Florida SB 700 (ch. 2025-22) bars non-water-quality additives in public water systems from July 1, 2025, which ends added fluoride statewide. Reuse none holds.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -15263,11 +15305,11 @@
     "Manatee County Utilities Department: Combined chloramine disinfection",
     "Manatee County Utilities Department: Corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "FL6411132",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -15288,13 +15330,12 @@
     "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Pinellas customers receive Tampa Bay Water regional blend, and county Eldridge-Wilde Wellfield groundwater is treated then blended with the Tampa Bay Water blend. No share percent claimed. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+    "notes": "Blend, not all. Pinellas buys Tampa Bay Water regional blend and also has county Eldridge-Wilde Wellfield groundwater, treated for hydrogen sulfide and disinfected, then blended with Tampa Bay Water water at the Regional Treatment Facility. No county published share percent found, none claimed. Seller packet FL6296139 missing, final blocker.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
      "https://pinellas.gov/current-water-sources",
-     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
      "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
     ]
    }
   ],
@@ -15306,7 +15347,7 @@
     "what_happens_here": "Eleven regional wellfields pumping the Floridan Aquifer are the primary regional groundwater source, and Eldridge-Wilde is the county wellfield.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
      "https://pinellas.gov/current-water-sources"
@@ -15319,7 +15360,7 @@
     "what_happens_here": "Primary regional treated surface water sources.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
      "https://pinellas.gov/current-water-sources"
@@ -15330,13 +15371,15 @@
     "kind": "reservoir",
     "name": "C.W. Bill Young Regional Reservoir",
     "what_happens_here": "Stores surplus surface water for the regional supply.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "lat": 27.80278,
+    "lon": -82.17778,
+    "coords_from": "Published map coordinates for C.W. Bill Young Regional Reservoir, 27 degrees 48 minutes 10 seconds N, 82 degrees 10 minutes 40 seconds W.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
-     "https://pinellas.gov/current-water-sources"
-    ]
+     "https://pinellas.gov/current-water-sources",
+     "https://en.wikipedia.org/wiki/C._W._Bill_Young_Regional_Reservoir"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 4,
@@ -15345,7 +15388,7 @@
     "what_happens_here": "Hillsborough Bay is the primary seawater source for the regional desalinated supply.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
      "https://pinellas.gov/current-water-sources"
@@ -15355,10 +15398,10 @@
     "step": 5,
     "kind": "well_field",
     "name": "Eldridge-Wilde Wellfield",
-    "what_happens_here": "County groundwater undergoes hydrogen sulfide removal, free chlorine primary disinfection, then chloramine formation before blending with Tampa Bay Water at the Regional Treatment Facility.",
+    "what_happens_here": "County own Eldridge-Wilde groundwater undergoes hydrogen sulfide removal, free chlorine primary disinfection, then chloramine formation, before blending with Tampa Bay Water blend. No filtration step for this own groundwater.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
      "https://pinellas.gov/current-water-sources"
@@ -15368,10 +15411,10 @@
     "step": 6,
     "kind": "treatment_plant",
     "name": "S.K. Keller Water Treatment Plant and Regional Treatment Facility blending",
-    "what_happens_here": "Pinellas further treats blended water: chloramine residual adjustment, sodium hydroxide pH stabilization and polyphosphate corrosion inhibitor, then booster stations.",
+    "what_happens_here": "S.K. Keller plant treats and distributes about 50 to 60 MGD. Blended water gets chloramine residual adjustment, sodium hydroxide pH stabilization and polyphosphate corrosion inhibitor, then booster stations.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
      "https://pinellas.gov/current-water-sources"
@@ -15381,14 +15424,13 @@
     "step": 7,
     "kind": "service_area",
     "name": "Pinellas County Utilities taps",
-    "what_happens_here": "County utility customers; St. Petersburg and Clearwater run separate systems even though water also reaches some neighboring cities wholesale.",
+    "what_happens_here": "Pinellas County Utilities service area from east of Tarpon Springs to Fort De Soto Park, about 700,000 residents, visitors and businesses by county count, wholesale to Clearwater, Pinellas Park and Safety Harbor. St. Petersburg and Clearwater also run separate retail systems.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
-     "https://pinellas.gov/current-water-sources",
-     "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-pinellas-county"
+     "https://pinellas.gov/current-water-sources"
     ]
    }
   ],
@@ -15398,8 +15440,7 @@
     "when_used": "Regional blend shifts among groundwater, surface water and desalinated seawater with weather and demand.",
     "sources": [
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-     "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
    }
   ],
@@ -15412,47 +15453,44 @@
     "Polyphosphate corrosion inhibitor"
    ],
    "filtered": "no",
-   "notes": "Local Pinellas treatment described has no filtration step. Filtration happens upstream in Tampa Bay Water surface and desalination treatment, which belongs to the seller packet.",
+   "notes": "No local filtration. Eldridge-Wilde own groundwater gets aeration and hydrogen sulfide removal and disinfection only. Filtration of regional surface and desalinated portions happens upstream in Tampa Bay Water seller system, regional groundwater portion is disinfected only.",
+   "sources": [
+    "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+    "https://pinellas.gov/current-water-sources",
+    "https://www.tampabaywater.org/water-quality-report-2025/"
+   ]
+  },
+  "fluoride_local": {
+   "added": "no",
+   "notes": "No longer added. History: Pinellas County commission voted 4 to 3 in October 2011 to stop adding fluoride, voted 6 to 1 in late 2012 to restore it, fluoridation resumed March 1, 2013. 2025 CCR states per recent Florida legislation, Senate Bill 700 effective July 1, 2025, county has discontinued addition, natural level 0.15 to 0.50 ppm remains. March 2025 sample 0.60 ppm was pre-stop.",
    "sources": [
     "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
     "https://pinellas.gov/current-water-sources"
    ]
   },
-  "fluoride_local": {
-   "added": "no",
-   "notes": "Pinellas discontinued addition of fluoride per recent legislation; naturally occurring level reported at 0.15 to 0.50 ppm.",
-   "sources": [
-    "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
-    "https://pinellas.gov/current-water-sources",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
-   ]
-  },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Current supply described is Tampa Bay Water groundwater, surface water and desalinated seawater plus Eldridge-Wilde groundwater. No reclaimed water is listed in the drinking blend.",
+   "notes": "Current supply is Tampa Bay Water groundwater, surface water and desalinated seawater plus county Eldridge-Wilde groundwater. No reclaimed water listed in drinking blend in 2025 CCR. County reclaimed water is nonpotable irrigation supply.",
    "sources": [
     "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
     "https://pinellas.gov/current-water-sources",
-    "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-    "https://www.tampabaywater.org/water-quality-report-2025/",
-    "https://public-inspection.federalregister.gov/2021-22830.pdf"
+    "https://www.tampabaywater.org/water-quality-report-2025/"
    ]
   },
   "local_knowledge": "Glass story: Tampa Bay Water three-source blend cut with Pinellas own Eldridge-Wilde groundwater at Keller, chloramine and corrosion inhibitor before the booster stations.",
   "open_questions": [
-   "Confirm Eldridge-Wilde share percent if the county publishes one; none was used.",
-   "EPA records also list St. Petersburg and Tampa Bay Water Cypress Creek as sellers to Pinellas; checker to decide whether those are emergency or interconnect entries beyond the CCR-described Tampa Bay Water blend.",
-   "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+   "Final blocker: seller packet FL6296139 Tampa Bay Water missing. No published Eldridge-Wilde versus Tampa Bay Water share percent found.",
+   "For Claude: EPA records also list St. Petersburg and Tampa Bay Water Cypress Creek as sellers to Pinellas. Checker found normal supply in 2025 CCR is Tampa Bay Water blend plus county Eldridge-Wilde only, Cypress Creek is a Tampa Bay Water facility and St. Petersburg entry appears interconnect or emergency. Confirm no extra normal supply seller packet needed."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checked 2026-12-29. Opened Pinellas 2025 CCR PDF, county current sources page, Tampa Bay Water 2025 CCR and sources page. Report year 2025. Fixes: blend not all, Eldridge-Wilde is county own source, Keller 50 to 60 MGD and service area, fluoride history 2011 stop, March 1 2013 restart, 2025 discontinuation, removed weak commercial source, pinned Young Reservoir. One builder URL, Culligan Pinellas page, returned browser 429 and was removed. Final blocker: missing seller FL6296139. Filtered no locally, fluoride no, reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -15473,7 +15511,7 @@
    "from": [
     {
      "pwsid": "FL6521405",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "FL6296139",
@@ -15497,15 +15535,12 @@
     "pwsid": "FL6296139",
     "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
     "share_type": "all",
-    "share_percent": null,
-    "notes": "St. Petersburg buys every drop from Tampa Bay Water and treats it at its own Cosme plant. Share is all bought raw regional supply, locally treated. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+    "share_percent": 100,
+    "notes": "All. City 2024 CCR states Tampa Bay Water supplies all our drinking water, dynamic blend of groundwater, surface water and desalinated water. City has no own drinking water source, Cosme wellfield is Tampa Bay Water controlled. City treats bought supply at Cosme. Seller packet FL6296139 missing, final blocker.",
     "sources": [
      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-     "https://www.stpete.org/news_detail_T30_R1426.php",
-     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
      "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf",
-     "https://www.clearquestwater.com/post/st-petersburg-water-quality-guide-hardness-source"
+     "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
     ]
    }
   ],
@@ -15514,15 +15549,13 @@
     "step": 1,
     "kind": "aquifer",
     "name": "Floridan Aquifer regional wellfields",
-    "what_happens_here": "Groundwater portion of the Tampa Bay Water blend comes from regional wellfields pumping the Floridan Aquifer.",
+    "what_happens_here": "Groundwater portion supplied by Tampa Bay Water wellfields pumping Floridan Aquifer. City owns no wellfield supply for drinking water.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-     "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf",
-     "https://www.clearquestwater.com/post/st-petersburg-water-quality-guide-hardness-source"
+     "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
    },
    {
@@ -15532,11 +15565,10 @@
     "what_happens_here": "Surface portion of the regional blend.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-     "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
    },
    {
@@ -15544,14 +15576,15 @@
     "kind": "reservoir",
     "name": "C.W. Bill Young Regional Reservoir",
     "what_happens_here": "Stored surplus river and canal water supplies the regional plant in dry times.",
-    "lat": null,
-    "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "lat": 27.80278,
+    "lon": -82.17778,
+    "coords_from": "Published map coordinates for C.W. Bill Young Regional Reservoir, 27 degrees 48 minutes 10 seconds N, 82 degrees 10 minutes 40 seconds W.",
     "sources": [
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
      "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
-    ]
+     "https://en.wikipedia.org/wiki/C._W._Bill_Young_Regional_Reservoir"
+    ],
+    "coords_quality": "published"
    },
    {
     "step": 4,
@@ -15560,38 +15593,36 @@
     "what_happens_here": "Desalinated seawater is the third source in the regional blend.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-     "https://www.tampabaywater.org/water-quality-report-2025/",
-     "https://public-inspection.federalregister.gov/2021-22830.pdf"
+     "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
    },
    {
     "step": 5,
     "kind": "pipeline",
     "name": "Tampa Bay Water delivery to Cosme",
-    "what_happens_here": "Regional blend is delivered to the city Cosme plant in northwest Hillsborough County, about 26 to 30 miles from St. Petersburg in report summaries.",
+    "what_happens_here": "Regional blend delivered to city Cosme plant in northwest Hillsborough County. About 10.3 billion gallons treated at Cosme in 2024.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-     "https://www.stpete.org/news_detail_T30_R1426.php",
-     "https://aquapro.services/st-petersburg-water-treatment/"
+     "https://www.stpete.org/news_detail_T30_R1426.php"
     ]
    },
    {
     "step": 6,
     "kind": "treatment_plant",
     "name": "Cosme Water Treatment Plant",
-    "what_happens_here": "City treatment includes aeration, lime softening to help corrosion control, disinfection with chloramines, and filtration. Sodium hydroxide maintains stable pH.",
+    "what_happens_here": "Normal Cosme treatment: aeration, lime softening for corrosion control, filtration, chloramine disinfection, sodium hydroxide pH stabilization. Temporary change from September 8, 2026: softening equipment offline for rehabilitation during drought, city adds orthophosphate and polyphosphate blend. Packet describes normal process with temporary note.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-     "https://www.stpete.org/news_detail_T30_R1426.php"
+     "https://www.stpete.org/news_detail_T30_R1718.php"
     ]
    },
    {
@@ -15601,7 +15632,7 @@
     "what_happens_here": "City of St. Petersburg Water Resources customers, separate from Pinellas County Utilities.",
     "lat": null,
     "lon": null,
-    "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+    "coords_from": "Grouped or areal step, no single public point pinned.",
     "sources": [
      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
      "https://www.stpete.org/news_detail_T30_R1426.php"
@@ -15626,46 +15657,42 @@
     "Sodium hydroxide pH stabilization"
    ],
    "filtered": "yes",
-   "notes": "Cosme filters the bought regional blend locally, so filtered is yes even though share_type is all.",
+   "notes": "Cosme filters bought regional blend locally, filtered yes even though share is all bought. Lime softening temporarily offline from September 2026 rehabilitation, filtration remains in normal process description.",
    "sources": [
     "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-    "https://www.stpete.org/news_detail_T30_R1426.php"
+    "https://www.stpete.org/news_detail_T30_R1718.php"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "City ceased adding fluoride the week of June 16, 2025 to comply with Senate Bill 700 by July 1, 2025. Naturally occurring fluoride remains and is monitored.",
+   "notes": "No longer added. City ceased adding fluoride week of June 16, 2025 as supplies depleted, to comply with Senate Bill 700 by July 1, 2025. History: St. Petersburg continued fluoridating during Pinellas County 2011 to 2013 county pause, city adjusted fluoride for decades. Naturally occurring fluoride remains and is monitored. 2024 CCR said fluoride is added, superseded by June 2025 city notice.",
    "sources": [
-    "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
     "https://www.stpete.org/news_detail_T30_R1426.php",
-    "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
-   "notes": "Supply is Tampa Bay Water groundwater, surface water and desalinated seawater treated at Cosme. No reclaimed water is listed in the drinking blend.",
+   "notes": "Supply is Tampa Bay Water groundwater, surface water and desalinated seawater treated at Cosme. No reclaimed water listed in drinking blend. City reclaimed water is nonpotable irrigation supply.",
    "sources": [
     "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-    "https://www.stpete.org/news_detail_T30_R1426.php",
-    "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-    "https://www.tampabaywater.org/water-quality-report-2025/",
-    "https://public-inspection.federalregister.gov/2021-22830.pdf"
+    "https://www.tampabaywater.org/water-quality-report-2025/"
    ]
   },
   "local_knowledge": "Glass story: no city-owned source; Tampa Bay Water blend piped to Cosme in Hillsborough County, lime-softened and filtered, then south to St. Pete taps.",
   "open_questions": [
-   "Confirm whether Cosme softening rehabilitation noted in 2026 city updates affects the normal treatment description at final check; packet describes the normal CCR process.",
-   "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+   "Final blocker: seller packet FL6296139 Tampa Bay Water missing, share all, 100 percent.",
+   "Recheck Cosme softening rehabilitation end date at final. September 2026 city update says softening temporarily offline and orthophosphate and polyphosphate added, packet keeps normal CCR process plus temporary note."
   ],
   "review": {
    "built_by": "Muse builder FL",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker FL 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checked 2026-12-29. Opened St. Petersburg 2024 CCR PDF, June 10 2025 fluoride notice, September 4 2026 treatment change notice, Tampa Bay Water 2025 CCR and sources page. Report years 2024 city, 2025 Tampa Bay Water. Fixes: share all set 100 percent from CCR supplies all wording, no city own wells, fluoride continued through county 2011 to 2013 pause then ceased week of June 16 2025, Cosme temporary softening offline noted, removed weak commercial sources, pinned Young Reservoir. Two builder URLs, AquaPro and ClearQuest St. Petersburg pages, returned browser 429 and were removed. Final blocker: missing seller FL6296139. Filtered yes, fluoride no, reuse none.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -15686,7 +15713,7 @@
    "from": [
     {
      "pwsid": "FL6521715",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "FL6296139",
@@ -62041,10 +62068,11 @@
     "name": "Providence Water (City of Providence)",
     "share_type": "blend",
     "share_percent": null,
-    "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter, stated in the 2023 Kent CCR and repeated in the Warwick 2025 CCR, so no single share_percent is recorded. The About page approximately 80 percent purchased figure is not used as a share because it conflicts with the seasonal CCR figures.",
+    "notes": "Purchased treated Scituate-system water is blended with Kent County well water: about 75 percent purchased in summer and about 40 percent in winter, stated in Kent County own 2025 CCR opened 2026-12-29 and repeated in the Warwick 2025 CCR, so no single share_percent is recorded. The About page approximately 80 percent purchased figure is not used as a share because it conflicts with the seasonal CCR figures.",
     "sources": [
      "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
-     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
+     "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
     ]
    }
   ],
@@ -62077,13 +62105,15 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Mishnock treatment plant and East Greenwich well treatment",
-    "what_happens_here": "Mishnock water gets aeration, iron and manganese removal by ultrafiltration, disinfection and pH adjustment. East Greenwich well treatment is separate and in redesign for manganese, disinfection, radon and PFAS accommodation, so identical treatment is not implied. Purchased Providence water needs no additional treatment.",
+    "what_happens_here": "Mishnock water gets aeration, iron and manganese removal by ultrafiltration, disinfection and pH adjustment. The East Greenwich well is separate and is not filtered yet: the existing facility is designed for pH, disinfection and sequestering of manganese, per the KCWA annual report to customers. Kent 2025 CCR describes a future new East Greenwich treatment plant with pressurized filtration for iron and manganese followed by granular activated carbon for PFAS, design completed December 2025, so that filtration is not current treatment. Purchased Providence water needs no additional treatment.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://www.kentcountywater.org/about-kcwa.aspx",
-     "https://kentcountywater.org/water-quality-reports.aspx"
+     "https://kentcountywater.org/water-quality-reports.aspx",
+     "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf",
+     "https://kentcountywater.org/config/rpts-reg/Chairmans%20Report%202024-Annual%20Report%20to%20Customers_FINAL.pdf"
     ]
    },
    {
@@ -62108,7 +62138,8 @@
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://www.kentcountywater.org/about-kcwa.aspx",
-     "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf"
+     "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
+     "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
     ]
    }
   ],
@@ -62140,20 +62171,24 @@
     "Aeration at Mishnock",
     "Iron and manganese removal by ultrafiltration at Mishnock",
     "Disinfection",
-    "pH adjustment"
+    "pH adjustment",
+    "pH adjustment, disinfection and manganese sequestering at East Greenwich well, no filtration there yet"
    ],
-   "filtered": "yes",
-   "notes": "Local well water is treated at Mishnock, including membrane ultrafiltration, and at East Greenwich; wholesale Providence purchases arrive treated and require no additional treatment. Filtered yes applies to the Mishnock leg.",
+   "filtered": "partly",
+   "notes": "Partly. Mishnock well water is filtered by membrane ultrafiltration. The East Greenwich well leg is not filtered yet: existing treatment is pH, disinfection and manganese sequestering, and Kent 2025 CCR puts pressurized filtration and granular activated carbon in the future replacement plant, design completed December 2025. Wholesale Providence purchases arrive treated and require no additional treatment.",
    "sources": [
     "https://www.kentcountywater.org/about-kcwa.aspx",
-    "https://kentcountywater.org/water-quality-reports.aspx"
+    "https://kentcountywater.org/water-quality-reports.aspx",
+    "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf",
+    "https://kentcountywater.org/config/rpts-reg/Chairmans%20Report%202024-Annual%20Report%20to%20Customers_FINAL.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Kent County does not add fluoride to its own well water; fluoride in the blended glass comes from purchased Providence water, which is treated with fluoride.",
+   "notes": "Kent County does not add fluoride to its own well water; well water may contain natural fluoride, and fluoride in the blended glass comes in part from purchased Providence water, which is treated with fluoride. Kent 2025 CCR groundwater table, sampling at groundwater sources before blending, lists fluoride 0.46 ppm, range 0.26 to 0.46 ppm, 2023 period; the Providence Water table in the same CCR lists fluoride 0.77 ppm, range 0.58 to 0.77 ppm, 2025. The CCR table generic major-sources wording calls fluoride a water additive, which does not override the KCWA FAQ statement that its own wells are not treated with fluoride.",
    "sources": [
-    "https://www.kentcountywater.org/faqs.aspx"
+    "https://www.kentcountywater.org/faqs.aspx",
+    "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
    ]
   },
   "recycled_water_local": {
@@ -62161,35 +62196,36 @@
    "notes": "No potable reuse in the described source mix: sources are Providence purchases blended with Mishnock and Hunt River aquifer wells, with no reuse source described. Rhode Island DEM reuse guidance covers non-potable uses such as irrigation and cooling, not drinking-water supply, and is kept as statewide context only.",
    "sources": [
     "https://kentcountywater.org/config/rpts-qual/65576%20Kent%20County%20Water%20Authority%20CCR%202023%20for%20web.pdf",
-    "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf"
+    "https://dem.ecms.ri.gov/sites/g/files/xkgbur861/files/programs/benviron/water/permits/wtf/pdfs/reusegyd.pdf",
+    "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
    ]
   },
   "local_knowledge": "Kent County is a blend: Providence reservoir water in summer-heavy proportion, mixed with its own Mishnock and Hunt River aquifer wells.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
-   "Direct Kent County 2025 CCR PDF not opened because the reports index did not expose its link in fetched text; seasonal share corroborated by Warwick 2025 CCR. Honest unknown until the Kent 2025 text is read."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
-   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus Kent water quality reports index and Warwick 2025 CCR (7 links). CCR years used: Kent 2023 CCR in packet, seasonal share corroborated in Warwick 2025 CCR; Kent reports index lists a 2025 CCR as latest but its direct PDF link was not exposed in fetched text, so Kent 2025 CCR itself was not opened and is not cited. Verified identity, EPA population, blend seller with null share_percent, fluoride local no, filtered yes at Mishnock. Fixed: well locations and active count wording, ultrafiltration step and citation, full service area, wholesaler-only special decision (empty, retail wholesaler), Warwick backup reclassified as reciprocal wholesale and emergency interconnection, North Kingstown emergency interconnection sourced to North Kingstown plan, About 80 percent conflict flagged. Remaining final blockers: coordinates null (honest unknown); seller Providence not final; direct Kent 2025 CCR text not opened (honest unknown, share corroborated by Warwick 2025 CCR).",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus Kent water quality reports index and Warwick 2025 CCR (7 links). Verified identity, EPA population, blend seller with null share_percent, fluoride local no, wholesaler-only special decision (empty, retail wholesaler), Warwick backup reclassified as reciprocal wholesale and emergency interconnection, North Kingstown emergency interconnection sourced to North Kingstown plan, About 80 percent conflict flagged. Follow-up 2026-12-29: opened Kent County own 2025 CCR direct PDF, the KCWA annual report to customers, the About page and the FAQ. The 2025 CCR confirms sources: about 75 percent Providence purchase in summer and about 40 percent in winter from Scituate, Regulating, Moswansicut, Ponaganset, Barden and Westconnaug reservoirs, remainder from Mishnock well field in Coventry and East Greenwich well off Post Road at the Warwick and East Greenwich line, and wholesale to Warwick for Potowomut and to Quonset. East Greenwich well treatment confirmed not filtered yet: existing facility pH, disinfection and manganese sequestering, future plant pressurized filtration plus granular activated carbon with design completed December 2025. Treatment_local.filtered changed from yes to partly, Mishnock ultrafiltration only. Fluoride: KCWA wells not treated with fluoride per FAQ, natural fluoride may be present, 2025 CCR groundwater fluoride 0.46 ppm before blending and Providence table 0.77 ppm; no conflict with fluoride_local no once natural fluoride is noted. Status stays checked, not final, Claude does final. Remaining final blockers: coordinates null (honest unknown); seller Providence RI1592024 not final.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Kent's own 2025 CCR now read: wells get no fluoride, Mishnock is ultrafiltered and the East Greenwich well isn't filtered yet, so filtered partly holds. At the tap: fluoride partly (Providence water is fluoridated), reuse none.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "partly",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "Kent County Water Authority: Aeration at Mishnock",
     "Kent County Water Authority: Iron and manganese removal by ultrafiltration at Mishnock",
     "Kent County Water Authority: Disinfection",
     "Kent County Water Authority: pH adjustment",
+    "Kent County Water Authority: pH adjustment, disinfection and manganese sequestering at East Greenwich well, no filtration there yet",
     "Providence Water (City of Providence): Aeration",
     "Providence Water (City of Providence): Coagulation-flocculation",
     "Providence Water (City of Providence): Lime addition for corrosion control and pH adjustment",
@@ -62199,11 +62235,11 @@
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1559511",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "RI1592024",
@@ -63335,10 +63371,11 @@
     "name": "Providence Water (City of Providence)",
     "share_type": "all",
     "share_percent": null,
-    "notes": "Outside Potowomut, 100 percent of Warwick main-system water is purchased directly from Providence Water Supply Board and treated at the Philip J. Holton plant in Scituate, per the 2025 CCR, through two interconnections to the Providence transmission main. Potowomut is separate PWSID RI1900051 and buys from Kent County, so it is not double-counted here. Warwick also sells wholesale water to Kent County through Quaker Lane, supporting master wholesaler Y; it is a retail wholesaler, not wholesaler-only, so special stays empty.",
+    "notes": "Outside Potowomut, 100 percent of Warwick main-system water is purchased directly from Providence Water Supply Board and treated at the Philip J. Holton plant in Scituate, per the Warwick 2025 CCR, through two interconnections to the Providence transmission main. Potowomut is a separate system, RI1900051, and its water is purchased from Kent County Water Authority RI1559511, so Kent County is the seller for RI1900051, not a seller to this RI1615627 packet, and Potowomut is not double-counted here. Warwick also sells wholesale water to Kent County through Quaker Lane, supporting master wholesaler Y; it is a retail wholesaler, not wholesaler-only, so special stays empty.",
     "sources": [
      "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
-     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf"
+     "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
+     "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
     ]
    }
   ],
@@ -63372,13 +63409,14 @@
     "step": 3,
     "kind": "service_area",
     "name": "Warwick main-system taps outside Potowomut",
-    "what_happens_here": "The division serves the Warwick main system outside Potowomut and outside Kent County served sections including Cowesett, Apponaug, Natick and part of Greenwood. Potowomut RI1900051 is Kent County supplied and tracked separately.",
+    "what_happens_here": "The division serves the Warwick main system outside Potowomut and outside Kent County served sections including Cowesett, Apponaug, Natick and part of Greenwood. Potowomut RI1900051 is a separate system supplied by Kent County Water Authority RI1559511 wholesale, confirmed in the Warwick 2025 CCR, the Kent County 2025 CCR wholesale statement, and the Warwick water supply plan, which says the Potowomut section receives water from the Kent County East Greenwich well through Forge Road. That supply belongs to the RI1900051 packet scope, not this packet.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://wrb.ri.gov/work_programs_wssmp/2023-03-10%20warwick%20wssmp%20-%20executive%20summary.pdf",
-     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report"
+     "https://warwickRI.Gov/DocumentCenter/View/8755/2025-CCR-Report",
+     "https://kentcountywater.org/config/rpts-qual/68175%20Kent%20County%20Water%20Authority%20CCR%202025%20web.pdf"
     ]
    }
   ],
@@ -63424,17 +63462,18 @@
   },
   "local_knowledge": "Warwick main-system taps are Providence Scituate water passed through city tanks and mains; Potowomut is the Kent County exception.",
   "open_questions": [
-   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown."
+   "Coordinates left null; no sourced pins recorded. Checker 2026-12-29: honest unknown.",
+   "Potowomut RI1900051 is a separate system outside this packet scope: its seller is Kent County Water Authority RI1559511, share all for Potowomut per Warwick 2025 CCR and Kent 2025 CCR wholesale statement, with the Warwick plan naming the Kent County East Greenwich well and Forge Road route. A separate RI1900051 packet, or Claude scope ruling, is needed before final so Potowomut taps are not left uncovered."
   ],
   "review": {
    "built_by": "Muse builder RI",
    "built_on": "2026-12-29",
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
-   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links plus Warwick 2025 CCR and city website (4 links). CCR year used: 2025. Verified EPA population, seller Providence share all for RI1615627 scope, wholesaler status, no local treatment, filtered n/a, fluoride local no. Fixed: packet scoped outside Potowomut RI1900051, service area qualified against Kent County sections, backup corrected from Potowomut normal supply to Northampton Street and Quaker Lane emergency interconnections, fluoride sourced to 2025 CCR, utility website changed from plan PDF to city site, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links plus Warwick 2025 CCR and city website (4 links). CCR year used: 2025. Verified EPA population, seller Providence share all for RI1615627 scope, wholesaler status, no local treatment, filtered n/a, fluoride local no. Fixed: packet scoped outside Potowomut RI1900051, service area qualified against Kent County sections, backup corrected from Potowomut normal supply to Northampton Street and Quaker Lane emergency interconnections, fluoride sourced to 2025 CCR, utility website changed from plan PDF to city site, reuse sources. Follow-up 2026-12-29: Potowomut source verified in official sources opened this run. Warwick 2025 CCR says, with the exception of Potowomut, 100 percent of Warwick water is purchased from Providence, and the water supplying Potowomut is purchased from Kent County Water Authority, whose remainder supply is Mishnock and East Greenwich wells. Kent County 2025 CCR confirms KCWA wholesales water to the City of Warwick to supply the Potowomut section. The Warwick water supply plan in packet sources says Potowomut receives water from the Kent County East Greenwich well, and packet backup notes the Forge Road route. Finding: Potowomut RI1900051 is a separate system, seller Kent County RI1559511 share all for Potowomut, not a seller to RI1615627, so no seller was added to this packet and the finding is documented in buys notes, chain service area and open_questions instead. Status stays checked, not final. Remaining final blockers: coordinates null (honest unknown); seller Providence RI1592024 not final; separate RI1900051 packet or Claude scope ruling needed so Potowomut is covered.",
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean. Main system buys all its water from Providence (now final), no local treatment. Potowomut is a separate system (RI1900051) fed by Kent County and is noted in the packet.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -63452,11 +63491,11 @@
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1615627",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "RI1592024",
@@ -68688,17 +68727,6 @@
      "https://www.saws.org/your-water/management-sources/vista-ridge-pipeline/",
      "https://www.elmendorf-tx.com/214/2025-Consumer-Confidence-Report"
     ]
-   },
-   {
-    "pwsid": "",
-    "name": "Texas Water Supply Co.",
-    "share_type": "blend",
-    "share_percent": null,
-    "notes": "Trinity Aquifer purchase, largest Trinity project, up to 17,000 acre-feet per year. No PWSID found in SAWS purchase list or source inventory opened. Blank seller PWSID is a check blocker, needs Claude ruling.",
-    "sources": [
-     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
-     "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
-    ]
    }
   ],
   "chain": [
@@ -68741,6 +68769,19 @@
    },
    {
     "step": 4,
+    "kind": "well_field",
+    "name": "Trinity Aquifer wells under Texas Water Supply Co. contract",
+    "what_happens_here": "Trinity Aquifer wells in northern Bexar County deliver water to SAWS under the Texas Water Supply Co. contract, the largest Trinity Aquifer project, able to produce up to 17,000 acre-feet per year. Texas Water Supply Co. has no PWSID, so per Claude ruling it is recorded here as a source, not as a seller in buys_water_from. Combined, the three SAWS Trinity projects delivered about 3,100 acre-feet in 2025, less than 1.0 percent of SAWS distribution.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+    "sources": [
+     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+     "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
+    ]
+   },
+   {
+    "step": 5,
     "kind": "reservoir",
     "name": "Canyon Lake",
     "what_happens_here": "Surface water from Canyon Lake, delivered treated to northwest San Antonio since 2006 via the GBRA Western Canyon project. Surface water was less than 2 percent of SAWS total demand in 2025; SAWS is about 98 percent groundwater based.",
@@ -68754,7 +68795,7 @@
     "coords_quality": "gnis"
    },
    {
-    "step": 5,
+    "step": 6,
     "kind": "well_field",
     "name": "SAWS well fields and pump stations",
     "what_happens_here": "Edwards and other aquifer water is pumped from wells through pump stations, where fluoride is added as water enters distribution. Free chlorine residual averaged 1.46 ppm in distribution in 2025.",
@@ -68767,7 +68808,7 @@
     ]
    },
    {
-    "step": 6,
+    "step": 7,
     "kind": "desalination",
     "name": "H2Oaks Center brackish desalination",
     "what_happens_here": "Reverse osmosis treats brackish Wilcox Aquifer water from nearly 1,500 feet underground, up to 10 million gallons a day in current SAWS description, 5,700 acre-feet distributed in 2025; salts are injected deep underground. Older SAWS material lists 12 million gallons a day capacity. H2Oaks also hosts aquifer storage and recovery and Local Carrizo supply.",
@@ -68779,7 +68820,7 @@
     ]
    },
    {
-    "step": 7,
+    "step": 8,
     "kind": "pipeline",
     "name": "Vista Ridge Pipeline and integration pipelines",
     "what_happens_here": "142 mile pipeline from Burleson County wells, contract up to 50,000 acre-feet per year, online April 2020. Agua Vista station in northern Bexar County conditions and treats about 48 million gallons a day to match Edwards quality.",
@@ -68791,7 +68832,7 @@
     ]
    },
    {
-    "step": 8,
+    "step": 9,
     "kind": "storage",
     "name": "H2Oaks Aquifer Storage and Recovery",
     "what_happens_here": "Excess Edwards drinking water stored underground in wet times, 1,623 acre-feet stored in 2025, for recovery in drought and high demand.",
@@ -68803,7 +68844,7 @@
     ]
    },
    {
-    "step": 9,
+    "step": 10,
     "kind": "service_area",
     "name": "San Antonio taps",
     "what_happens_here": "Blended groundwater, Canyon Lake surface water and desalinated water reach San Antonio homes; recycled water goes separately to golf courses, parks, industry and the River Walk.",
@@ -68835,14 +68876,15 @@
    "steps": [
     "Chlorine disinfection at pump stations",
     "Fluoride addition at pump stations",
-    "Reverse osmosis for brackish Wilcox water at H2Oaks",
-    "Conventional treatment for Canyon Lake surface water by supplier"
+    "Reverse osmosis for brackish Wilcox water at H2Oaks"
    ],
-   "filtered": "yes",
-   "notes": "Filtered yes for the Canyon Lake surface portion and reverse osmosis brackish portion. Most SAWS water is groundwater, about 98 percent in 2025, and Edwards water receives disinfection and fluoride rather than surface filtration. Claude to rule on filtered semantics for blended groundwater systems.",
+   "filtered": "partly",
+   "notes": "Partly, per Claude ruling. Edwards Aquifer water, the largest source at about 47 percent in 2025, receives disinfection and fluoride at pump stations, not filtration. Brackish Wilcox water at the H2Oaks Center is filtered by reverse osmosis. Canyon Lake surface water conventional treatment is done by the seller, GBRA Western Canyon TX0460239, and belongs in that seller packet, not counted as local SAWS filtration. Most SAWS water is groundwater, about 98 percent in 2025.",
    "sources": [
     "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
-    "https://www.saws.org/your-water/fluoride/"
+    "https://www.saws.org/your-water/fluoride/",
+    "https://www.saws.org/your-water/management-sources/brackish-groundwater-desalination/",
+    "https://www.saws.org/your-water/management-sources/trinity-aquifer/"
    ]
   },
   "fluoride_local": {
@@ -68863,21 +68905,19 @@
   },
   "local_knowledge": "Edwards is the largest single source at 47 percent in 2025, but the blend shifts with drought stage and neighborhood. SAWS is about 98 percent groundwater based in 2025 even though the EPA source type says surface water. In 1995 SAWS was 100 percent Edwards; today 13 projects from seven sources.",
   "open_questions": [
-   "Texas Water Supply Co. PWSID not found: blank seller PWSID blocks checked, needs Claude ruling on non-PWS wholesale suppliers.",
    "Vista Ridge LLC mapping to Central Texas Regional WSC TX0260051 needs Claude confirmation.",
    "Water Exploration Stein TX0150562 appears in SAWS source inventory but not the latest purchase list: add as seller or exclude, Claude decision.",
-   "Missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051 block final.",
-   "Filtered yes semantics for a 98 percent groundwater blend, Claude decision."
+   "Missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051 block final."
   ],
   "review": {
    "built_by": "Muse builder TX",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus SAWS project pages. Split CRWA into TX0940091 and TX0940096, filled GBRA TX0460239, Oliver Ranch TX0150539, Schertz Seguin TX0940094, Vista Ridge mapped to TX0260051 pending Claude confirmation, Canyon Lake GNIS pin added, Edwards 47 percent in 2025, fluoride yes, reuse none. LEFT BUILT BLOCKED: Texas Water Supply Co. has no PWSID found, blank seller PWSID is a check blocker. Needs Claude ruling before checked.",
+   "checked_by": "Muse checker TX 1",
+   "checked_on": "2026-12-29",
+   "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 4 unique packet links plus SAWS project pages. Split CRWA into TX0940091 and TX0940096, filled GBRA TX0460239, Oliver Ranch TX0150539, Schertz Seguin TX0940094, Vista Ridge mapped to TX0260051 pending Claude confirmation, Canyon Lake GNIS pin added, Edwards 47 percent in 2025, fluoride yes, reuse none. Follow-up 2026-12-29, Claude ruling applied: Texas Water Supply Co. has no PWSID, so it was removed from buys_water_from and added to the chain as a Trinity Aquifer source step, Trinity wells delivered under Texas Water Supply Co. contract up to 17,000 acre-feet per year, confirmed on the SAWS Trinity Aquifer page opened this run. Treatment_local.filtered set to partly: Edwards disinfection only, H2Oaks brackish reverse osmosis confirmed on the SAWS desalination page opened this run, Canyon Lake treatment left to the GBRA seller packet. SAWS water quality report opened this run lists Texas Water Supply Co. among purchase names with no PWSID, consistent with source treatment. Marked checked, not final. Remaining final blockers: missing seller packets TX0940091, TX0940096, TX0460239, TX0150539, TX0940094, TX0260051; Vista Ridge LLC mapping to TX0260051 still needs Claude confirmation; Water Exploration Stein TX0150562 seller-or-exclude decision still open; coordinates mostly null.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -68890,20 +68930,18 @@
     "TX0460239 hasn't been traced yet",
     "TX0150539 hasn't been traced yet",
     "TX0940094 hasn't been traced yet",
-    "TX0260051 hasn't been traced yet",
-    " hasn't been traced yet"
+    "TX0260051 hasn't been traced yet"
    ],
    "treatment": [
     "SAN ANTONIO WATER SYSTEM: Chlorine disinfection at pump stations",
     "SAN ANTONIO WATER SYSTEM: Fluoride addition at pump stations",
-    "SAN ANTONIO WATER SYSTEM: Reverse osmosis for brackish Wilcox water at H2Oaks",
-    "SAN ANTONIO WATER SYSTEM: Conventional treatment for Canyon Lake surface water by supplier"
+    "SAN ANTONIO WATER SYSTEM: Reverse osmosis for brackish Wilcox water at H2Oaks"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "TX0150018",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "TX0940091",
@@ -68927,10 +68965,6 @@
     },
     {
      "pwsid": "TX0260051",
-     "status": "missing"
-    },
-    {
-     "pwsid": "",
      "status": "missing"
     }
    ]
