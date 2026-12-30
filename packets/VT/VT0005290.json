@@ -1,0 +1,136 @@
+{
+  "pwsid": "VT0005290",
+  "system_name": "Brattleboro Water Dept",
+  "state": "VT",
+  "city_or_area": "Brattleboro",
+  "population_served": 12200,
+  "population_note": "EPA population from the master list.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://brattleboro.gov/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Pleasant Valley watershed, Brattleboro",
+      "what_happens_here": "Pleasant Valley Reservoir and all waters in its watershed, including Langlie, Kelly and Stickney Brooks, are the protected public supply.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://dec.vermont.gov/sites/dec/files/documents/Existing%20Uses.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Pleasant Valley Reservoir",
+      "what_happens_here": "Surface reservoir supplying Brattleboro since 1920, about 1 to 1.5 million gallons a day depending on season.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://brattleboro.gov/blog/water-treatment-facility-opens",
+        "https://www.dufresnegroup.com/post/pleasant-valley-water-treatment-facility-upgrade"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Pleasant Valley Water Treatment Facility",
+      "what_happens_here": "New facility completed August 2024 beside the 1989 plant: four mixed media filter units, coagulation, filtration and chlorination, with corrosion inhibitor. Regulatory capacity back to 3 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://brattleboro.gov/blog/water-treatment-facility-opens",
+        "https://anrweb.vt.gov/PubDocs/DEC/WSMD/Wastewater/permits/3-1293/3-1293_factsheet.pdf",
+        "https://www.dufresnegroup.com/post/pleasant-valley-water-treatment-facility-upgrade"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "3 million gallon finished water storage tank",
+      "what_happens_here": "Treated water is pumped to the 3-million-gallon storage tank for distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://brattleboro.gov/blog/water-treatment-facility-opens"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Brattleboro taps",
+      "what_happens_here": "Town distribution; state list shows small consecutive parks buying from Brattleboro.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://brattleboro.gov/blog/water-treatment-facility-opens",
+        "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Route 30 backup wells north of the Retreat",
+      "when_used": "Backup supply; wells are run a few hours two days a week to keep them in running order, not the usual glass.",
+      "sources": [
+        "https://video.rvusd.net/water-supply"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "coagulation",
+      "mixed media filtration",
+      "chlorination",
+      "corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Brattleboro filters Pleasant Valley Reservoir water at its own plant.",
+    "sources": [
+      "https://anrweb.vt.gov/PubDocs/DEC/WSMD/Wastewater/permits/3-1293/3-1293_factsheet.pdf",
+      "https://www.dufresnegroup.com/post/pleasant-valley-water-treatment-facility-upgrade"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Brattleboro is not on Vermont's fluoridating list; the state guide lists it at 0.1 mg/L below detection, non-adjusted.",
+    "sources": [
+      "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed; the listed source is Pleasant Valley Reservoir surface water with backup wells.",
+    "sources": [
+      "https://brattleboro.gov/blog/water-treatment-facility-opens",
+      "https://anrweb.vt.gov/PubDocs/DEC/WSMD/Wastewater/permits/3-1293/3-1293_factsheet.pdf"
+    ]
+  },
+  "local_knowledge": "",
+  "open_questions": [
+    "Checker: the backup wells source page is a town water supply page mirrored on a school district domain; replace with the brattleboro.gov original if found.",
+    "Sunset Lake is named as a source in one trade article; confirm whether it feeds Pleasant Valley Reservoir or is a separate intake."
+  ],
+  "review": {
+    "built_by": "Muse builder VT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

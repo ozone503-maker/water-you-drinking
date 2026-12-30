@@ -1,0 +1,108 @@
+{
+  "pwsid": "VT0005333",
+  "system_name": "Springfield Water Dept",
+  "state": "VT",
+  "city_or_area": "Springfield",
+  "population_served": 9800,
+  "population_note": "EPA population from the master list.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://springfieldvt.gov/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Sand and gravel aquifer, Springfield",
+      "what_happens_here": "Groundwater in a sand and gravel aquifer; the well system sits more than three miles north of the former manufactured gas plant site.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://anrweb.vt.gov/PubDocs/DEC/Hazsites/982399.Groundwater.reclass.order.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Chapman and Gilchrist wells",
+      "what_happens_here": "Six listed groundwater sources in the 2025 CCR: Chapman 1 well point field, Chapman 2 well, and Gilchrist wells 1 through 4. No pins: well locations are not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://anrweb.vt.gov/PubDocs/DEC/DWGWP/CCR/VT0005333_CCR_2025.docx"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Eastside (Hartness) and Westside (High School) storage tanks",
+      "what_happens_here": "Finished water storage in east and west side tanks, inspected on a five year cycle in the town capital plan.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://springfieldvt.gov/vertical/sites/%7B234B28A5-DB73-489E-ABFA-F2FB1EF67C08%7D/uploads/06.03.2021_Water_System_Capital_Plan_5-17-21(1).pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Springfield taps",
+      "what_happens_here": "Town distribution to about 2,500 service connections.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://anrweb.vt.gov/PubDocs/DEC/DWGWP/CCR/VT0005333_CCR_2025.docx"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection",
+      "fluoridation"
+    ],
+    "filtered": "unknown",
+    "notes": "2025 CCR shows chlorine residual and fluoride as a water additive, but no filtration step was found in the CCR, capital plan or state documents searched. Filtered stays unknown until the checker finds the treatment train.",
+    "sources": [
+      "https://anrweb.vt.gov/PubDocs/DEC/DWGWP/CCR/VT0005333_CCR_2025.docx",
+      "https://springfieldvt.gov/vertical/sites/%7B234B28A5-DB73-489E-ABFA-F2FB1EF67C08%7D/uploads/06.03.2021_Water_System_Capital_Plan_5-17-21(1).pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoridating since 1976; 2025 CCR fluoride range 0.5 to 1.4 ppm as a water additive.",
+    "sources": [
+      "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
+      "https://anrweb.vt.gov/PubDocs/DEC/DWGWP/CCR/VT0005333_CCR_2025.docx"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed; listed sources are the Chapman and Gilchrist groundwater wells.",
+    "sources": [
+      "https://anrweb.vt.gov/PubDocs/DEC/DWGWP/CCR/VT0005333_CCR_2025.docx"
+    ]
+  },
+  "local_knowledge": "",
+  "open_questions": [
+    "Checker: find Springfield's treatment steps beyond chlorine and fluoride, especially whether any filtration or iron and manganese treatment exists, to resolve filtered unknown."
+  ],
+  "review": {
+    "built_by": "Muse builder VT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

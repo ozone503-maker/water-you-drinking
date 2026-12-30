@@ -1,0 +1,114 @@
+{
+  "pwsid": "VT0005053",
+  "system_name": "Burlington Dept Public Works Water Div",
+  "state": "VT",
+  "city_or_area": "Burlington",
+  "population_served": 42000,
+  "population_note": "EPA population from the master list.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.burlingtonvt.gov/Water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Champlain",
+      "what_happens_here": "Raw water source off Burlington's waterfront. The lake surface is 435 square miles with an 8,234 square mile watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Lake Champlain intake pipe",
+      "what_happens_here": "Raw lake water is pumped from an intake 4,200 feet offshore and 45 feet below the surface. No pin: offshore intake described by distance and depth only.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Burlington water treatment plant",
+      "what_happens_here": "Filter aids are added, large particles settle in clarifiers, then water is filtered through anthracite coal and again through sand. Chlorine disinfects, fluoride is added, and a corrosion inhibitor is dosed.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Burlington taps",
+      "what_happens_here": "Treated water goes to Burlington homes and businesses; the state buyer and seller list also shows Burlington selling to small consecutive systems such as Colchester Fire District 2 and North Ave Co-op.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF",
+        "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "filter aids",
+      "clarification and settling",
+      "anthracite coal filtration",
+      "sand filtration",
+      "chlorine disinfection",
+      "fluoridation",
+      "corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Burlington filters its own Lake Champlain water twice before distribution.",
+    "sources": [
+      "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Burlington adds fluoride to prevent tooth decay; fluoridating since 1953.",
+    "sources": [
+      "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF",
+      "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed; the listed source is Lake Champlain. Burlington wastewater plants discharge treated effluent to the lake and Winooski River, but that is not a listed drinking water supply source.",
+    "sources": [
+      "https://www.burlingtonvt.gov/DocumentCenter/View/12198/2025-Consumer-Confidence-Report-PDF"
+    ]
+  },
+  "local_knowledge": "Burlington treats its own water and does not buy its normal supply from Champlain Water District, even though CWD serves the towns around it.",
+  "open_questions": [
+    "EPA facility data has shown an inactive emergency consecutive connection from CWD; not listed as a seller here because no current normal or emergency purchase was sourced. Checker to confirm whether an emergency intertie is active.",
+    "Checker: add a GNIS pin for Lake Champlain at Burlington if the map wants one."
+  ],
+  "review": {
+    "built_by": "Muse builder VT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
