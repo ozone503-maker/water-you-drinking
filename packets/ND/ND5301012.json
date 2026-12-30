@@ -1,0 +1,125 @@
+{
+  "pwsid": "ND5301012",
+  "system_name": "City of Williston",
+  "state": "ND",
+  "city_or_area": "Williston, North Dakota",
+  "population_served": 26426,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofwilliston.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "Source water, below the Yellowstone River confluence influence, turbidity high in spring runoff.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270",
+        "https://www.northwestruralwater.com/usrfiles/cp/2025-Northwest-Rural-Water.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Williston raw water intake",
+      "what_happens_here": "Intake near the Lewis and Clark Bridge south of Williston on US Highway 85; exact intake location not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Williston Regional Water Treatment Plant",
+      "what_happens_here": "Treatment train: coagulation, flocculation, Actiflo sedimentation, lime softening, sand and media filtration, chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Williston storage and distribution",
+      "what_happens_here": "Treated water stored and distributed to Williston and Western Area Water Supply rural customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270",
+        "https://www.northwestruralwater.com/usrfiles/cp/2025-Northwest-Rural-Water.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Williston taps",
+      "what_happens_here": "Homes and restaurants in Williston.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation",
+      "Actiflo sedimentation",
+      "Lime softening",
+      "Media filtration",
+      "Chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional surface water train with lime softening, described step by step in the city report.",
+    "sources": [
+      "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report footnote: water is treated with fluoride addition as part of treatment; fluoride 0.537 ppm in 2025.",
+    "sources": [
+      "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the current glass: supply is Missouri River surface water treated at the regional plant.",
+    "sources": [
+      "https://www.cityofwilliston.com/2025 CCR.pdf?t=202606221456270"
+    ]
+  },
+  "local_knowledge": "Williston's regional plant treats muddy Missouri River water for the city and the Western Area Water Supply rural system across the oil patch.",
+  "open_questions": [
+    "Confirm ownership and operator split between City of Williston and Western Area Water Supply Authority; no seller link added because the city report presents the plant and source as its own, avoiding a reciprocal loop with WAWSA.",
+    "Confirm any emergency interconnect backup; none found in sources used."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

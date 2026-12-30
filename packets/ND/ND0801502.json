@@ -1,0 +1,155 @@
+{
+  "pwsid": "ND0801502",
+  "system_name": "South Central Regional Water District, North Burleigh",
+  "state": "ND",
+  "city_or_area": "North Burleigh County and rural Bismarck area, North Dakota",
+  "population_served": 10400,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://southcentralwaternd.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "ND0800080",
+      "name": "City of Bismarck",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "District sources are purchased water from the City of Bismarck plus its own North Burleigh and Emmons County treatment facilities, all treating Missouri River water. Share percent not published in sources used.",
+      "sources": [
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "River feeding the angled and horizontal wells under the riverbed northwest of Bismarck.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
+        "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "North Burleigh angled wells",
+      "what_happens_here": "Horizontal wells bored below the Missouri River bed, screened about 15 to 35 feet deep, groundwater under direct influence of the river.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "North Burleigh Water Treatment Plant",
+      "what_happens_here": "Pretreatment for iron and manganese, ozone, microfiltration and reverse osmosis membrane treatment, design about 3.6 MGD.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
+        "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "South Central transmission and storage",
+      "what_happens_here": "Treated North Burleigh water blended in district transmission with purchased Bismarck water for rural Burleigh County users.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "South Central North Burleigh taps",
+      "what_happens_here": "Rural homes and bulk customers north of Bismarck.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "City of Bismarck bulk supply",
+      "when_used": "Purchased Bismarck water is both a normal blend source and the fallback when the North Burleigh plant is limited by iron and manganese fouling.",
+      "sources": [
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf",
+        "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
+      ]
+    },
+    {
+      "name": "Emmons County treatment facility",
+      "when_used": "Sister district plant treating Missouri River water near Linton, part of district supply in the report; checker to confirm whether it feeds this PWSID or a separate one.",
+      "sources": [
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Pretreatment for iron and manganese",
+      "Ozone",
+      "Microfiltration",
+      "Reverse osmosis (partial blend)",
+      "Disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Full membrane microfiltration blended with reverse osmosis on riverbed well water.",
+    "sources": [
+      "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf",
+      "https://www.swc.nd.gov/info_edu/reports_and_publications/archived_meeting_minutes/pdfs/2019_06_19.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "District report lists fluoride about 0.65 to 0.81 ppm with water additive language, and Bismarck blend water is fluoridated, but sources used do not state whether the North Burleigh plant itself adds fluoride. Left unknown rather than guessed; effective answer needs seller plus local resolution.",
+    "sources": [
+      "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the current glass: supply is Missouri River water through riverbed wells and purchased Bismarck water.",
+    "sources": [
+      "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf",
+      "https://deq.nd.gov/PublicComment/NDPDES-SouthCentralRegional-20201221.pdf"
+    ]
+  },
+  "local_knowledge": "South Central is a blend system: its own membrane plant on Missouri Riverbed wells plus bulk water bought from Bismarck.",
+  "open_questions": [
+    "Confirm Bismarck blend share percent and whether Emmons County plant water reaches this PWSID.",
+    "Confirm whether North Burleigh plant adds fluoride locally.",
+    "Confirm expansion plant status; sources describe a planned larger plant and possible direct river intake."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

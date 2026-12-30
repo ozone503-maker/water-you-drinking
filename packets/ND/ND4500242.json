@@ -1,0 +1,105 @@
+{
+  "pwsid": "ND4500242",
+  "system_name": "City of Dickinson",
+  "state": "ND",
+  "city_or_area": "Dickinson, North Dakota",
+  "population_served": 25679,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.dickinsongov.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "ND4501434",
+      "name": "Southwest Water Authority",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "City purchases water from Southwest Water Authority and distributes it to the public, about 2.2 million gallons a day to about 25,000 people.",
+      "sources": [
+        "https://www.dickinsongov.com/public-works/page/water-distribution"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Southwest Water Authority delivery into Dickinson",
+      "what_happens_here": "Finished SWA water, treated at the Dickinson water treatment plant SWA operates, enters city distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.dickinsongov.com/public-works/page/water-distribution",
+        "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Dickinson storage and distribution",
+      "what_happens_here": "City distribution system, class III facility, routine sampling by city operators.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.dickinsongov.com/public-works/page/water-distribution"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Dickinson taps",
+      "what_happens_here": "Homes and restaurants in Dickinson, inheriting SWA source, treatment, fluoride and reuse answers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.dickinsongov.com/public-works/page/water-distribution"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Distribution only: ozone, clarification, softening, filtration, fluoridation and chloramine disinfection happen at the SWA Dickinson plant and are inherited from the seller packet.",
+    "sources": [
+      "https://www.dickinsongov.com/public-works/page/water-distribution",
+      "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Dickinson adds no fluoride locally; fluoride is added by Southwest Water Authority at its Dickinson plant and inherited from the seller packet.",
+    "sources": [
+      "https://www.dickinsongov.com/public-works/page/water-distribution",
+      "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; supply is bought Southwest Water Authority Lake Sakakawea water.",
+    "sources": [
+      "https://www.dickinsongov.com/public-works/page/water-distribution",
+      "https://www.swwater.com/wp-content/uploads/SWA_CCR_SWA-2023.pdf"
+    ]
+  },
+  "local_knowledge": "Dickinson buys every gallon from Southwest Water Authority, whose plant sits in Dickinson itself, and runs only the distribution pipes.",
+  "open_questions": [
+    "Confirm any Patterson Lake or well emergency backup still held by the city; none documented in sources used, so no backup or seller loop added."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
