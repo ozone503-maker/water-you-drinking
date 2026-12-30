@@ -1,0 +1,121 @@
+{
+  "pwsid": "ND4700498",
+  "system_name": "City of Jamestown",
+  "state": "ND",
+  "city_or_area": "Jamestown, North Dakota",
+  "population_served": 15427,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://jamestownnd.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Jamestown Aquifer",
+      "what_happens_here": "Groundwater underlying the James River Valley, valley outwash aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Jamestown city wells",
+      "what_happens_here": "Wells drawing groundwater from the Jamestown Aquifer, wellhead protection plan in place.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Jamestown Water Treatment Plant",
+      "what_happens_here": "Treatment with fluoride addition; hardness reduction reported by the city. Checker to confirm full step list from plant records.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Jamestown storage and distribution",
+      "what_happens_here": "Treated water to city storage and mains.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Jamestown taps",
+      "what_happens_here": "Homes and restaurants in Jamestown.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Groundwater treatment",
+      "Fluoridation",
+      "Disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Report confirms treatment and fluoride addition but the sources used do not list filtration or softening steps; filtered left unknown rather than guessed.",
+    "sources": [
+      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report states water is treated with fluoride addition as part of treatment.",
+    "sources": [
+      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the current glass: supply is Jamestown Aquifer groundwater.",
+    "sources": [
+      "https://jamestownnd.gov/DocumentCenter/View/1880/2025-Report-PDF?bidId="
+    ]
+  },
+  "local_knowledge": "Jamestown drinks James River Valley aquifer water from city wells, one of only two groundwater systems in the ND core ten.",
+  "open_questions": [
+    "Confirm treatment steps and whether the plant filters or softens; filtered is unknown in this build.",
+    "Confirm well count and any James River or Pipestem Reservoir emergency source; none documented in sources used."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

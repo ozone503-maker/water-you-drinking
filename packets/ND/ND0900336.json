@@ -1,0 +1,144 @@
+{
+  "pwsid": "ND0900336",
+  "system_name": "City of Fargo",
+  "state": "ND",
+  "city_or_area": "Fargo, North Dakota",
+  "population_served": 120762,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://fargond.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Red River of the North",
+      "what_happens_here": "Primary source. Intake and pump station east of the treatment plant near the Midtown Dam.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Sheyenne River",
+      "what_happens_here": "Alternate and blending source, intake between West Fargo and Horace, historically used about 30 percent of the time.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+        "https://fargond.gov/city-government/departments/water-treatment/about"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Fargo Regional Water Treatment Plant",
+      "what_happens_here": "Parallel 30 MGD lime softening plant and 15 MGD membrane plant: presedimentation, lime and soda ash softening, ozone, dual media filtration, ultrafiltration and reverse osmosis on the membrane train, chloramine residual.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fargond.gov/city-government/departments/water-treatment/about/treatment-process",
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Fargo storage and distribution",
+      "what_happens_here": "Treated water to Fargo storage, water towers and distribution, and wholesale to West Fargo and parts of Cass Rural Water District.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fargo taps",
+      "what_happens_here": "Homes and restaurants in Fargo; West Fargo inherits this packet through its seller link.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Lake Ashtabula stored water",
+      "when_used": "Drought reserve: Fargo owns 52 percent of stored water rights behind Baldhill Dam, released into the Sheyenne River with Corps approval in drought.",
+      "sources": [
+        "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+        "https://fargond.gov/city-government/departments/water-treatment/about"
+      ]
+    },
+    {
+      "name": "Red River Valley Water Supply Project",
+      "when_used": "Planned Missouri River import to supplement Red River Basin supply in severe drought; not in the current glass.",
+      "sources": [
+        "https://fargond.gov/city-government/departments/water-treatment/about"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Presedimentation",
+      "Lime and soda ash softening",
+      "Ozone disinfection",
+      "Dual media filtration",
+      "Ultrafiltration and reverse osmosis (membrane train)",
+      "Chloramine residual"
+    ],
+    "filtered": "yes",
+    "notes": "Two parallel trains, conventional lime softening and membrane, blended to target hardness about 120 mg/L.",
+    "sources": [
+      "https://www.fargond.gov/city-government/departments/water-treatment/about/treatment-process",
+      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report states the water is treated with fluoride addition as part of treatment.",
+    "sources": [
+      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the current glass: supply is Red and Sheyenne river water plus Lake Ashtabula drought storage. The planned Missouri River import is river water, not recycled water.",
+    "sources": [
+      "https://download.fargond.gov/0/2025-05-23_water_quality_report_3.pdf",
+      "https://fargond.gov/city-government/departments/water-treatment/about"
+    ]
+  },
+  "local_knowledge": "Fargo softens hard prairie river water two ways at once, lime and membranes, and sells finished water to West Fargo.",
+  "open_questions": [
+    "Confirm current Red versus Sheyenne share and membrane train share at check time.",
+    "Confirm Red River Valley Water Supply Project status; planned only until Missouri River water actually flows."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

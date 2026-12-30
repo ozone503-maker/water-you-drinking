@@ -1,0 +1,102 @@
+{
+  "pwsid": "ND0900999",
+  "system_name": "City of West Fargo",
+  "state": "ND",
+  "city_or_area": "West Fargo, North Dakota",
+  "population_served": 34858,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.westfargond.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "ND0900336",
+      "name": "City of Fargo",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "West Fargo purchases drinking water from the City of Fargo; every glass is bought Fargo water treated at the Fargo plant from the Red River, with Sheyenne River and Lake Ashtabula alternates.",
+      "sources": [
+        "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Fargo wholesale delivery into West Fargo",
+      "what_happens_here": "Finished Fargo water enters West Fargo distribution; Fargo quality data is included in West Fargo's report because the water is purchased from Fargo.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "West Fargo storage and distribution",
+      "what_happens_here": "City storage and mains distribute the bought water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "West Fargo taps",
+      "what_happens_here": "Homes and restaurants in West Fargo, inheriting Fargo source, treatment, fluoride and reuse answers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Distribution only: lime softening, ozone, filtration, membrane softening and disinfection happen at the Fargo plant and are inherited from the seller packet.",
+    "sources": [
+      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "West Fargo adds no fluoride locally in the sources used; the fluoride addition its report describes is Fargo's, inherited from the seller packet. Checker to confirm no local booster fluoridation.",
+    "sources": [
+      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; supply is bought Fargo river water.",
+    "sources": [
+      "https://www.westfargond.gov/ArchiveCenter/ViewFile/Item/712"
+    ]
+  },
+  "local_knowledge": "West Fargo does not treat its own water. It buys finished, softened Fargo water wholesale and runs the local pipes.",
+  "open_questions": [
+    "Confirm no local fluoride or chlorine booster addition beyond distribution sampling.",
+    "Confirm any emergency well or Sheyenne permit backup still held; none documented in the report used."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "pwsid": "ND0800080",
+  "system_name": "City of Bismarck",
+  "state": "ND",
+  "city_or_area": "Bismarck, North Dakota",
+  "population_served": 72417,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.bismarcknd.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River",
+      "what_happens_here": "River recharges the alluvial aquifer the collector well draws from, south of the Memorial Bridge.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Horizontal collector well",
+      "what_happens_here": "Collector well draws from 80 feet deep in an aquifer directly recharged by the Missouri River.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Bismarck Water Treatment Facility",
+      "what_happens_here": "Powdered activated carbon, coagulation, flocculation, lime and soda ash softening, rapid sand filtration, chloramine residual and fluoridation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://windowwashingguide.com/states/north-dakota/bismarck",
+        "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Bismarck storage and distribution",
+      "what_happens_here": "Treated water through city storage and mains, plus bulk water to part of South Central Regional Water District.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf",
+        "https://southcentralwaternd.com/documents/823/Final_South_Central_2022_CCR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Bismarck taps",
+      "what_happens_here": "Homes and restaurants in Bismarck.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Direct Missouri River intake",
+      "when_used": "Direct river intake upstream of the Memorial Bridge serves as backup to the collector well intake.",
+      "sources": [
+        "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Powdered activated carbon",
+      "Coagulation and flocculation",
+      "Lime and soda ash softening",
+      "Rapid sand filtration",
+      "Chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Surface water treatment of river-recharged collector well water, softened at the plant.",
+    "sources": [
+      "https://windowwashingguide.com/states/north-dakota/bismarck",
+      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report states fluoride addition as part of treatment; average fluoride 0.71 mg/L in the 2025 report.",
+    "sources": [
+      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse in the current glass: supply is Missouri River water through the collector well and backup river intake.",
+    "sources": [
+      "https://www.bismarcknd.gov/DocumentCenter/View/55327/2025-Water-Quality-Reportpdf"
+    ]
+  },
+  "local_knowledge": "Bismarck drinks Missouri River water filtered first by the riverbed aquifer itself, then softened and filtered at the plant.",
+  "open_questions": [
+    "Confirm treatment step list against the current plant page; step detail beyond fluoride and source came from the SDWIS treatment record summary.",
+    "Confirm bulk share sold to South Central Regional Water District."
+  ],
+  "review": {
+    "built_by": "Muse builder ND",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
