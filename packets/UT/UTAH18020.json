@@ -28,7 +28,8 @@
       "what_happens_here": "City owned groundwater wells supply 7 percent in the 2026 report.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
       ]
@@ -40,7 +41,8 @@
       "what_happens_here": "City wells supplement bought Jordan Valley water; earlier reports say wells are used in summer to help meet high demand.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
       ]
@@ -52,7 +54,8 @@
       "what_happens_here": "City samples wells, storage reservoirs and transmission and distribution lines; bought and well water blend before taps.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
       ]
@@ -64,7 +67,8 @@
       "what_happens_here": "City distribution delivers mostly Jordan Valley treated water with a small city well blend.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
       ]
@@ -92,9 +96,10 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. 2026 report, 2025 data, fluoride 0.14 mg/L; its table comment saying fluoride added at source is stale boilerplate after H.B. 81.",
     "sources": [
-      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf",
+      "https://www.westjordan.utah.gov/water-quality-consumer-confidence-report-2026"
     ]
   },
   "recycled_water_local": {
@@ -106,16 +111,16 @@
   },
   "local_knowledge": "Local knowledge: West Jordan is almost all Jordan Valley water, with city wells as the small summer leg.",
   "open_questions": [
-    "Checker: confirm city well disinfection and whether any local filtration exists; builder found source split only in the 2026 report."
+    "Local well disinfection step not explicitly verified in city report; no step invented."
   ],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 117025, 93 percent Jordan Valley blend and 7 percent city wells verified in 2026 CCR page, 2025 data. Local filtered no stands, bought share treated by Jordan Valley, no local filtration found. Fluoride no added under H.B. 81, 0.14 mg/L natural in 2025 data, stale added at source comment noted and not followed. Reuse none. Open question classified: no explicit local well disinfection step verified, none invented, does not block checked. Final blockers: seller UTAH18027 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

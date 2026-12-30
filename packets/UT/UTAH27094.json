@@ -17,7 +17,8 @@
       "what_happens_here": "More than 80 percent of district delivered drinking water is surface water diverted from the Virgin River.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.wcwcd.gov/quality/"
       ]
@@ -25,47 +26,67 @@
     {
       "step": 2,
       "kind": "reservoir",
-      "name": "Sand Hollow and Quail Creek reservoirs",
-      "what_happens_here": "Virgin River water is stored in Sand Hollow and Quail Creek reservoirs before treatment.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "name": "Quail Creek Reservoir",
+      "what_happens_here": "Virgin River water diverted and stored in Quail Creek Reservoir, main 2025 source at 22,809.92 acre-feet per state listing.",
+      "lat": 37.1925,
+      "lon": -113.38528,
+      "coords_quality": "published",
+      "coords_from": "Published Quail Creek State Park and reservoir coordinate 37.1925, -113.38528",
       "sources": [
-        "https://www.wcwcd.gov/quality/"
+        "https://www.wcwcd.gov/quality/",
+        "https://waterrights.utah.gov/asp_apps/viewEditPWS/pwsView.asp?SYSTEM_ID=11301",
+        "https://en.wikipedia.org/wiki/Quail_Creek_State_Park"
       ]
     },
     {
       "step": 3,
+      "kind": "reservoir",
+      "name": "Sand Hollow Reservoir",
+      "what_happens_here": "Virgin River water stored in Sand Hollow Reservoir as drought reserve and wholesale storage.",
+      "lat": 37.1149,
+      "lon": -113.376,
+      "coords_quality": "published",
+      "coords_from": "Published Sand Hollow Reservoir coordinate 37.1149, -113.3760",
+      "sources": [
+        "https://www.wcwcd.gov/quality/",
+        "https://wildswimatlas.com/usa/utah/sand-hollow-reservoir/"
+      ]
+    },
+    {
+      "step": 4,
       "kind": "well_field",
       "name": "Navajo aquifer wells near Sand Hollow",
       "what_happens_here": "Remaining district water comes from groundwater in the Navajo aquifer, with wells located primarily near Sand Hollow Reservoir.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.wcwcd.gov/quality/"
-      ]
-    },
-    {
-      "step": 4,
-      "kind": "treatment_plant",
-      "name": "Quail Creek Water Treatment Plant and Sand Hollow wells treatment",
-      "what_happens_here": "District wholesale report covers Quail Creek Water Treatment Plant and Sand Hollow Wells serving St. George, Washington, Hurricane, Ivins and Santa Clara.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.wcwcd.gov/quality/"
       ]
     },
     {
       "step": 5,
+      "kind": "treatment_plant",
+      "name": "Quail Creek Water Treatment Plant and Sand Hollow wells treatment",
+      "what_happens_here": "District wholesale report covers Quail Creek Water Treatment Plant and Sand Hollow Wells serving St. George, Washington, Hurricane, Ivins and Santa Clara.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
+      "sources": [
+        "https://www.wcwcd.gov/quality/"
+      ]
+    },
+    {
+      "step": 6,
       "kind": "service_area",
       "name": "Wholesale delivery to St. George and other Washington County cities",
       "what_happens_here": "Wholesaler in this packet; retail taps are served by buying cities. State water rights listing names Washington County WCD Quail Lake, public water system 27094.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.wcwcd.gov/quality/",
         "https://waterrights.utah.gov/asp_apps/viewEditPWS/pwsView.asp?SYSTEM_ID=11301"
@@ -91,13 +112,14 @@
   "treatment_local": {
     "steps": [
       "Filtration and purification at Quail Creek Water Treatment Plant",
-      "Groundwater treatment for Sand Hollow wells",
+      "Chlorine pre-oxidation, ferric chloride coagulation, pressure filtration with sand and anthracite, and post-chlorination at Sand Hollow Groundwater Treatment Plant",
       "Disinfection before wholesale delivery"
     ],
     "filtered": "yes",
-    "notes": "This wholesaler treats Virgin River surface water at Quail Creek and blends treated Sand Hollow well water.",
+    "notes": "District filters Virgin River surface water at Quail Creek and pressure filters Sand Hollow well water for arsenic and manganese before blending and wholesale delivery.",
     "sources": [
-      "https://www.wcwcd.gov/quality/"
+      "https://www.wcwcd.gov/quality/",
+      "https://www.utah.gov/pmn/files/1444759.pdf"
     ]
   },
   "fluoride_local": {
@@ -116,17 +138,15 @@
     ]
   },
   "local_knowledge": "Local knowledge: Washington County tap water is mostly Virgin River water stored off stream at Sand Hollow and Quail Creek, with Navajo sandstone wells as the other leg.",
-  "open_questions": [
-    "Checker: confirm whether St. George also has a separate consecutive connection to Washington County WCD Sand Hollow Wells UTAH27073, or whether that water is inside the Quail Lake wholesale system as built here."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Extra seller identity 27094 and population 0 for 2025 verified in Utah water rights listing, wholesale 23,607.06 acre-feet in 2025. Virgin River, Sand Hollow and Quail Creek storage, Navajo aquifer wells and Quail Creek plant verified on district quality page; report year used district quality and One Water pages current, state listing 2025 data. Corrections dated 2026-12-30: reservoir step split with published Quail Creek and Sand Hollow pins; Sand Hollow groundwater pressure filtration added from Utah DEQ notice. Filtered yes stands. Fluoride no added under H.B. 81. Reuse planned, Regional Reuse Purification System projected 24,200 acre-feet per year by 2042, current glass is Virgin River plus Navajo aquifer. Open question resolved: Sand Hollow Wells UTAH27073 water reaches St. George inside this wholesale delivery, state listing shows district purchased 809.53 acre-feet from Sand Hollow in 2025 and sold to St. George as WTP and Sand Hollow Wells; small Santa Clara purchase 26.26 acre-feet noted, not a normal seller link. Final blockers: none for this packet except Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
