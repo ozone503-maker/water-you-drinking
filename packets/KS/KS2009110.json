@@ -95,9 +95,10 @@
   "backup_sources": [
     {
       "name": "Reciprocal interconnections with Olathe, Kansas City BPU, Kansas City Missouri, Bonner Springs and Spring Hill",
-      "when_used": "EPA wholesale data lists WaterOne both buying from and selling to several neighbors. Recorded as backup interconnects only, not normal sellers, to avoid seller loops; BPU documents actually using its WaterOne emergency connection in 2025, so that direction is the emergency seller link in the BPU packet. Checker to confirm each tie's direction and emergency or normal use from utility sources.",
+      "when_used": "EPA wholesale data lists WaterOne both buying from and selling to several neighbors. Recorded as backup interconnects only, not normal sellers, to avoid seller loops. BPU 2026 report confirms its WaterOne connection was used emergency only to Argentine several times in 2025, so that direction is the emergency seller link in the BPU packet. Other ties direction and normal versus emergency use not confirmed in utility sources opened.",
       "sources": [
-        "https://taprecordatlas.com/kansas/water-district-1-of-johnson-co-ks2009110/"
+        "https://taprecordatlas.com/kansas/water-district-1-of-johnson-co-ks2009110/",
+        "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
       ]
     }
   ],
@@ -139,11 +140,11 @@
   "review": {
     "built_by": "Muse builder KS",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KS 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 490,000 and surface water type match master row. Table answers from 2026 Water Quality Report covering 2025: Missouri River 13.1, Wolcott Collector Well 7, Kansas River 5, wells south of Kansas River 0.4 billion gallons, total 25.5. Treatment, granular or membrane filtration, fluoride naturally occurring and supplemented, chloramine all verified in report and WaterOne transcript. No normal sellers asserted. Fixes: BPU emergency tie now sourced to BPU 2026 report, backup note rewritten. Open questions classified: Olathe, Kansas City Missouri, Bonner Springs and Spring Hill interconnect direction and use honest unknown from utility sources, EPA-derived list only, kept backup not seller, final blocker for Claude if any proves normal supply; pins optional, coordinates null, intakes and wells unpinned. Reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
