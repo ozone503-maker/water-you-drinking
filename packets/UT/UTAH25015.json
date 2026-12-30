@@ -14,10 +14,11 @@
       "name": "Central Utah WCD - Utah Valley",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Central Utah Water Conservancy District provides Lehi with surface water and lists Lehi City as a Don A. Christiansen plant customer; share percent not published in sources tried.",
+      "notes": "Central Utah provides Lehi surface water from the Don A. Christiansen plant and Central Water Project finished well water under the same wholesale system UTAH25112; no separate CWP system number found. Share percent not published.",
       "sources": [
         "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf",
-        "https://eaglemountain.gov/water-quality-report-2019-christensen/"
+        "https://eaglemountain.gov/water-quality-report-2019-christensen/",
+        "https://lf-public.deq.utah.gov/WebLink/DocView.aspx?dbid=0&id=437953&repo=Public"
       ]
     }
   ],
@@ -29,7 +30,8 @@
       "what_happens_here": "City sources include seven wells providing groundwater.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
       ]
@@ -41,7 +43,8 @@
       "what_happens_here": "City sources include three springs providing groundwater.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
       ]
@@ -53,7 +56,8 @@
       "what_happens_here": "Groundwater from wells and springs blends with bought Central Utah surface water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
       ]
@@ -65,7 +69,8 @@
       "what_happens_here": "City distribution serves Lehi consumers with ground and surface water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
       ]
@@ -94,9 +99,10 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present.",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. 2025 report, fluoride 12 to 282 ppb natural.",
     "sources": [
-      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf",
+      "https://www.lehi-ut.gov/media/yvyjg0mv/2025-lehi-water-quality-report.pdf"
     ]
   },
   "recycled_water_local": {
@@ -108,16 +114,16 @@
   },
   "local_knowledge": "Local knowledge: Lehi growth is served by local wells and springs topped up with Central Utah regional surface water.",
   "open_questions": [
-    "Checker: confirm bought share percent and whether any Central Water Project well water is delivered under a different Central Utah system number."
+    "Bought share percent from Central Utah not published; honest unknown."
   ],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 93446, seven wells, three springs and Central Utah surface water verified in 2025 Annual Water Quality Report, 2025 monitoring. Local filtered no, chlorine residual and blending only. Fluoride no added under H.B. 81, 12 to 282 ppb natural. Reuse none. Open question resolved: no separate Central Water Project PWSID found, DAC and CWP deliveries both sit under UTAH25112 for this packet; share percent unpublished. Final blockers: seller UTAH25112 not final, share percent unpublished.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

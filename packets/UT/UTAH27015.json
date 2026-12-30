@@ -14,7 +14,7 @@
       "name": "Washington County WCD - Quail Lake",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "City purchases surface water from Washington County Water Conservancy District, drawn from the Virgin River, stored at Quail Lake and Sand Hollow reservoirs and treated at Quail Creek Water Treatment Plant.",
+      "notes": "City purchases treated water from Washington County WCD Quail Creek WTP and Sand Hollow Wells wholesale delivery, Virgin River water stored at Quail Creek and Sand Hollow reservoirs. Sand Hollow well water is inside this UTAH27094 delivery, no separate seller link. Share percent not published.",
       "sources": [
         "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
       ]
@@ -28,7 +28,8 @@
       "what_happens_here": "City spring and groundwater sources draw from consolidated rock aquifers of the Navajo Sandstone and Kayenta Formation in the Virgin River basin.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
       ]
@@ -40,7 +41,8 @@
       "what_happens_here": "City groundwater and springs serve customers, including Highway 18 toward the Ledges from Tolman-Ledges wells and spring pipeline.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
       ]
@@ -52,9 +54,11 @@
       "what_happens_here": "City arsenic removal plant reduces arsenic in Gunlock well water before distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
-        "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
+        "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220",
+        "https://www.utah.gov/pmn/files/1340125.pdf"
       ]
     },
     {
@@ -64,7 +68,8 @@
       "what_happens_here": "Most customers receive a mixture of city groundwater and purchased district treated surface water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
       ]
@@ -76,7 +81,8 @@
       "what_happens_here": "City distribution delivers blended groundwater, spring and bought Virgin River water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
       ]
@@ -100,20 +106,23 @@
   ],
   "treatment_local": {
     "steps": [
-      "Arsenic removal for Gunlock wells",
-      "Blending city groundwater with bought treated surface water"
+      "Chlorine pre-oxidation, ferric chloride coagulation and pressure filtration with sand and anthracite at Gunlock Water Treatment Facility",
+      "Post-chlorination",
+      "Blending city groundwater and springs with bought treated district water"
     ],
-    "filtered": "unknown",
-    "notes": "City treats Gunlock well water for arsenic; builder did not confirm local filtration type. Bought district surface water is treated at Quail Creek before delivery.",
+    "filtered": "partly",
+    "notes": "Partly filtered locally: Gunlock well leg is pressure filtered for arsenic, other city wells and springs are not shown as filtered. Bought Washington County water is treated before delivery.",
     "sources": [
-      "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
+      "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220",
+      "https://www.utah.gov/pmn/files/1340125.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. City report says fluoride present is from natural deposits and St. George does not add fluoride.",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. City report says fluoride present is from natural deposits and St. George does not add fluoride. 2025 report fluoride ND to 2.12 ppm in city groundwater, erosion of natural deposits.",
     "sources": [
-      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf",
+      "https://sgcityutah.gov/Documents/2025CCR.pdf?t=202604231029220"
     ]
   },
   "recycled_water_local": {
@@ -126,16 +135,16 @@
   },
   "local_knowledge": "Local knowledge: St. George mixes red rock aquifer wells and springs with Virgin River water stored at Quail Creek and Sand Hollow.",
   "open_questions": [
-    "Checker: confirm bought share percent and whether Sand Hollow Wells is a separate seller connection for St. George."
+    "Bought share percent from Washington County WCD not published; honest unknown."
   ],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 105240, Navajo and Kayenta aquifer springs and wells, Tolman-Ledges supply and Washington County purchase verified in 2025 Drinking Water Quality Report, monitoring through Dec 31, 2025. Correction dated 2026-12-30: filtered unknown to partly, Gunlock pressure filtration verified in Utah DEQ fact sheet, other wells and springs not shown filtered. Fluoride no added, natural deposits up to 2.12 ppm in city groundwater. Reuse planned through Washington County Regional Reuse System, current glass is groundwater, springs and bought Virgin River water, irrigation reuse is not current potable reuse. Open question resolved: Sand Hollow Wells water is inside UTAH27094 wholesale delivery, no separate seller; bought share percent unpublished. Final blockers: seller UTAH27094 not final, share percent unpublished.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

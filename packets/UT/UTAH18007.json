@@ -28,7 +28,8 @@
       "what_happens_here": "Six district groundwater wells provide a reliable base supply, about 25 percent of total water, with a seventh well under construction in the 2026 report.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
       ]
@@ -40,7 +41,8 @@
       "what_happens_here": "Local wells pump groundwater; district priority is removing naturally occurring manganese, iron and ammonia from groundwater sources.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf",
         "https://www.ghid.gov/water-quality"
@@ -53,7 +55,8 @@
       "what_happens_here": "Well water blends with bought Jordan Valley treated surface water in district distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
       ]
@@ -65,7 +68,8 @@
       "what_happens_here": "District delivers blended well and Jordan Valley water to its customers.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
       ]
@@ -89,22 +93,24 @@
   ],
   "treatment_local": {
     "steps": [
-      "Groundwater treatment to remove manganese, iron and ammonia",
-      "Blending with bought treated surface water",
-      "Distribution disinfection residual monitoring"
+      "Chlorine added at well sites",
+      "Rushton and Anderson groundwater treatment: oxidation and pressure filtration removing iron, manganese and ammonia from five wells",
+      "Blending with bought treated Jordan Valley water"
     ],
-    "filtered": "unknown",
-    "notes": "District treats its own groundwater for iron, manganese and ammonia; builder did not find whether that local step is filtration in the CCR pages tried. Bought Jordan Valley water arrives treated.",
+    "filtered": "partly",
+    "notes": "Partly filtered locally: Rushton plant, completed 2023, pressure filters three wells and Anderson plant, completed 2026 per district page, treats two more; the remaining well leg is not shown as filtered. Bought Jordan Valley water arrives treated and does not change the local answer.",
     "sources": [
       "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf",
-      "https://www.ghid.gov/water-quality"
+      "https://www.ghid.gov/water-quality",
+      "https://www.ghid.gov/future-water-quality-improvements"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. District says it ceased supplementing fluoride after H.B. 81.",
+    "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. District says it ceased supplementing fluoride after H.B. 81. 2026 report, 2025 monitoring, shows naturally occurring fluoride about 0.40 mg/L.",
     "sources": [
-      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf",
+      "https://www.ghid.gov/files/6e7056ce2/2026+Annual+Water+Quality+Report.pdf"
     ]
   },
   "recycled_water_local": {
@@ -116,16 +122,16 @@
   },
   "local_knowledge": "Local knowledge: Granger-Hunter is a blend system, roughly a quarter local wells and the rest Jordan Valley treated water in the report year.",
   "open_questions": [
-    "Checker: confirm local groundwater treatment process and filtered yes or no, and current well count, since district web page and 2026 report differ on well count."
+    "Well count conflict remains for final pass: 2026 report six wells plus seventh under construction versus district web page eight wells."
   ],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 121083, Jordan Valley blend seller and about 25 percent local wells verified in 2026 Annual Water Quality Report, 2025 monitoring. Correction dated 2026-12-30: filtered unknown to partly, Rushton pressure filtration for three wells since 2023 and Anderson for two more wells completed 2026 per district improvements page, remaining well leg not shown filtered. Fluoride no added under H.B. 81, natural about 0.40 mg/L in 2026 report. Reuse none. Open question resolved except well count conflict: CCR says six wells plus seventh under construction, district web page has said eight and improvements page says six; CCR count kept, honest discrepancy. Final blockers: seller UTAH18027 not final, share percent unpublished, well count conflict for Claude.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

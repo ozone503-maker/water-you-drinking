@@ -4,9 +4,9 @@
   "state": "UT",
   "city_or_area": "Salt Lake Valley wholesale and retail areas",
   "population_served": 99335,
-  "population_note": "EPA master list number kept exactly.",
+  "population_note": "EPA master list retail number 99335 kept exactly. District provides water to about 775,000 residents wholesale plus retail per FY2025 Summary of Operations; that utility count is not the EPA population.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://JVWCD.ORG/file/fcebd054-de98-4c86-90dc-1a14b407cdcd/2024-Consumer-Confidence-Report.pdf",
+  "utility_website": "https://jvwcd.gov/about/facilities",
   "special": "",
   "buys_water_from": [
     {
@@ -18,6 +18,17 @@
       "sources": [
         "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
       ]
+    },
+    {
+      "pwsid": "UTAH25112",
+      "name": "Central Utah WCD - Utah Valley",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Central Water Project finished well water delivered by Central Utah, 11,678 acre-feet in FY2025, listed under finished water in FY2026 operations. No share percent published in packet terms.",
+      "sources": [
+        "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf",
+        "https://lf-public.deq.utah.gov/WebLink/DocView.aspx?dbid=0&id=437953&repo=Public"
+      ]
     }
   ],
   "chain": [
@@ -28,7 +39,8 @@
       "what_happens_here": "About 90 percent of delivered water is surface water from the Provo River system, high Uinta lakes, Deer Creek and Jordanelle reservoirs and Wasatch snowmelt streams.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
       ]
@@ -36,59 +48,92 @@
     {
       "step": 2,
       "kind": "reservoir",
-      "name": "Jordanelle, Deer Creek, Echo and upper Provo River reservoirs",
-      "what_happens_here": "Fiscal 2025 sources include Jordanelle, Deer Creek, upper Provo River reservoirs, Echo Reservoir and unstored Provo River flows.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "name": "Jordanelle Reservoir",
+      "what_happens_here": "Largest FY2025 raw source, 54,751 acre-feet from Jordanelle storage.",
+      "lat": 40.61667,
+      "lon": -111.40833,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS named place coordinate published as 40.61667, -111.40833",
       "sources": [
-        "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
+        "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf",
+        "http://en.wikipedia.org/wiki/Jordanelle_Reservoir"
       ]
     },
     {
       "step": 3,
+      "kind": "reservoir",
+      "name": "Deer Creek Reservoir",
+      "what_happens_here": "FY2025 raw source, 11,976 acre-feet from Deer Creek storage, plus upper Provo reservoirs, Echo Reservoir and unstored Provo River flows.",
+      "lat": 40.4055,
+      "lon": -111.5285,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1440376, published coordinate 40.4055, -111.5285",
+      "sources": [
+        "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf",
+        "https://www.fathomrestoration.org/deer-creek"
+      ]
+    },
+    {
+      "step": 4,
       "kind": "well_field",
       "name": "Salt Lake County and Southwest Groundwater Project wells",
       "what_happens_here": "Groundwater wells, including Southwest Groundwater Project wells, supplement surface supply from a deep aquifer.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
       ]
     },
     {
-      "step": 4,
+      "step": 5,
       "kind": "treatment_plant",
       "name": "Jordan Valley, Southeast Regional and Southwest Groundwater treatment plants",
       "what_happens_here": "District treats surface and groundwater at Jordan Valley Water Treatment Plant, Southeast Regional Water Treatment Plant and Southwest Groundwater Treatment Plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
-        "https://JVWCD.ORG/file/fcebd054-de98-4c86-90dc-1a14b407cdcd/2024-Consumer-Confidence-Report.pdf"
+        "https://jvwcd.gov/about/facilities"
       ]
     },
     {
-      "step": 5,
+      "step": 6,
       "kind": "pipeline",
       "name": "Jordan Aqueduct, Salt Lake Aqueduct and Point of the Mountain Aqueduct",
       "what_happens_here": "Aqueducts move raw and treated water across the Salt Lake Valley to wholesale and retail customers.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
-        "https://JVWCD.ORG/file/fcebd054-de98-4c86-90dc-1a14b407cdcd/2024-Consumer-Confidence-Report.pdf"
+        "https://jvwcd.gov/about/facilities"
       ]
     },
     {
-      "step": 6,
+      "step": 7,
+      "kind": "treatment_plant",
+      "name": "Bingham Canyon Water Treatment Plant finished water",
+      "what_happens_here": "Reverse osmosis treatment of mining impacted groundwater, product water delivered through Jordan Valley, 3,177 acre-feet in FY2025. Supplier has no PWSID found, so recorded as a source step, not a seller.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
+      "sources": [
+        "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
+      ]
+    },
+    {
+      "step": 8,
       "kind": "service_area",
       "name": "Jordan Valley wholesale and retail taps",
       "what_happens_here": "District delivers treated water wholesale to cities and districts and retail in its own service areas.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
       ]
@@ -112,15 +157,16 @@
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation and flocculation",
-      "Sedimentation",
-      "Filtration",
+      "Conventional treatment and filtration at Jordan Valley Water Treatment Plant",
+      "High rate clarification at Southeast Regional Water Treatment Plant",
+      "Reverse osmosis at Southwest Groundwater Treatment Plant",
+      "Wellhead disinfection for ordinary county wells",
       "Chlorine disinfection"
     ],
-    "filtered": "yes",
-    "notes": "District filters surface water at its treatment plants and treats groundwater at Southwest Groundwater plant.",
+    "filtered": "partly",
+    "notes": "Partly filtered locally: surface plants filter and Southwest Groundwater plant uses reverse osmosis, but ordinary county wells are disinfected at the well head without filtration. Bought Metro and Central Utah finished water arrives treated.",
     "sources": [
-      "https://JVWCD.ORG/file/fcebd054-de98-4c86-90dc-1a14b407cdcd/2024-Consumer-Confidence-Report.pdf",
+      "https://jvwcd.gov/about/facilities",
       "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
     ]
   },
@@ -128,7 +174,8 @@
     "added": "no",
     "notes": "Utah H.B. 81 prohibits adding fluoride to a public water system effective May 7, 2025, so this system does not add fluoride. Naturally occurring fluoride may still be present. District says it stopped adding fluoride May 7, 2025 under H.B. 81.",
     "sources": [
-      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf"
+      "https://le.utah.gov/~2025/bills/hbillenr/HB0081.pdf",
+      "https://jvwcd.gov/file/d56b0d25-4a63-4210-b190-580bdbf05d3f/Summary-of-Operations-FY25---Digital.pdf"
     ]
   },
   "recycled_water_local": {
@@ -140,16 +187,17 @@
   },
   "local_knowledge": "Local knowledge: Jordan Valley is the west and south Salt Lake Valley wholesaler, turning Provo River storage and valley wells into city tap water.",
   "open_questions": [
-    "Checker: confirm whether Central Water Project finished water should also be a seller link to Central Utah UTAH25112, and confirm Metro finished share percent; builder listed Metro only to avoid a seller loop."
+    "Bingham Canyon finished water supplier has no PWSID found; recorded as chain source, confirm at final pass.",
+    "Bought share percents from Metro and Central Utah not published in packet terms."
   ],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 99335 kept, about 775,000 wholesale plus retail in population note, sources and volumes verified in FY2025 Summary of Operations; report year used FY2025 operations, builder 2024 CCR link replaced with district facilities page after fetch failure. Corrections dated 2026-12-30: Central Utah UTAH25112 added as blend seller for Central Water Project finished water, resolving builder question, no loop; Bingham Canyon reverse osmosis finished water added as chain source step because no PWSID found; filtered yes to partly, ordinary wells wellhead disinfected only; reservoir step split with Jordanelle and Deer Creek GNIS pins. Fluoride no added, stopped May 7, 2025 under H.B. 81. Reuse none, ASR is treated drinking water storage. Final blockers: sellers UTAH18016 and UTAH25112 not final, share percents unpublished, Bingham Canyon has no seller packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

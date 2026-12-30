@@ -4,7 +4,7 @@
   "state": "UT",
   "city_or_area": "Salt Lake City and Sandy wholesale",
   "population_served": 0,
-  "population_note": "Wholesaler with no retail population in the state and EPA listings found; retail population sits with Salt Lake City and Sandy. EPA master list has no core row for this extra seller.",
+  "population_note": "Wholesaler only, no retail population. Metro and member cities collectively provide retail service to approximately 500,000 people; retail population sits with Salt Lake City and Sandy. Extra seller, no EPA master list core row.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.mwdsls.gov/water-conservation",
   "special": "wholesaler_only",
@@ -17,7 +17,8 @@
       "what_happens_here": "Metro Water receives supply from Little Cottonwood Canyon, Bell Canyon, the Provo River Project, Ontario Drain Tunnel, Little Dell Reservoir and the Central Utah Project.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.mwdsls.gov/water-conservation"
       ]
@@ -25,50 +26,83 @@
     {
       "step": 2,
       "kind": "reservoir",
-      "name": "Deer Creek and Jordanelle reservoirs and Little Dell Reservoir",
-      "what_happens_here": "Most water treated at the Little Cottonwood and Point of the Mountain plants comes from Deer Creek Reservoir; Central Utah Project supply includes Jordanelle Reservoir.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "name": "Deer Creek Reservoir",
+      "what_happens_here": "Most water treated at Little Cottonwood and Point of the Mountain plants comes from Deer Creek Reservoir, part of the Provo River Project.",
+      "lat": 40.4055,
+      "lon": -111.5285,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS feature 1440376, published coordinate 40.4055, -111.5285",
       "sources": [
-        "https://www.mwdsls.gov/water-conservation"
+        "https://www.mwdsls.gov/water-conservation",
+        "https://www.fathomrestoration.org/deer-creek"
       ]
     },
     {
       "step": 3,
-      "kind": "pipeline",
-      "name": "Salt Lake Aqueduct, Jordan Aqueduct and Point of the Mountain Aqueduct",
-      "what_happens_here": "Provo River Project and Central Utah Project aqueducts move stored mountain water to Metro treatment and delivery points.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "kind": "reservoir",
+      "name": "Jordanelle Reservoir",
+      "what_happens_here": "Central Utah Project supply stored in Jordanelle Reservoir feeds Metro through the Jordan Aqueduct and Jordan Valley treatment route.",
+      "lat": 40.61667,
+      "lon": -111.40833,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS named place coordinate published as 40.61667, -111.40833",
       "sources": [
-        "https://www.mwdsls.gov/water-conservation"
+        "https://www.mwdsls.gov/water-conservation",
+        "http://en.wikipedia.org/wiki/Jordanelle_Reservoir"
       ]
     },
     {
       "step": 4,
-      "kind": "treatment_plant",
-      "name": "Little Cottonwood and Point of the Mountain water treatment plants",
-      "what_happens_here": "Metro treats surface water at its two plants before wholesale delivery to Salt Lake City, Sandy and other buyers.",
+      "kind": "reservoir",
+      "name": "Little Dell Reservoir",
+      "what_happens_here": "Little Dell Reservoir is one of the listed Metro supply sources.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.mwdsls.gov/water-conservation"
       ]
     },
     {
       "step": 5,
+      "kind": "pipeline",
+      "name": "Salt Lake Aqueduct, Jordan Aqueduct and Point of the Mountain Aqueduct",
+      "what_happens_here": "Provo River Project and Central Utah Project aqueducts move stored mountain water to Metro treatment and delivery points.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
+      "sources": [
+        "https://www.mwdsls.gov/water-conservation"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "Little Cottonwood and Point of the Mountain water treatment plants",
+      "what_happens_here": "Metro treats surface water at its two plants before wholesale delivery to Salt Lake City, Sandy and other buyers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
+      "sources": [
+        "https://www.mwdsls.gov/water-conservation"
+      ]
+    },
+    {
+      "step": 7,
       "kind": "service_area",
       "name": "Wholesale delivery to Salt Lake City, Sandy and other systems",
       "what_happens_here": "Wholesaler only in this packet; retail taps are served by the buying city systems. Utah Division of Drinking Water lists this system as UTAH18016.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "coords_quality": "",
+      "coords_from": "no sourced coordinates used; left null, wells and intakes not pinned",
       "sources": [
         "https://www.mwdsls.gov/water-conservation",
-        "https://lf-public.deq.utah.gov/WebLink/DocView.aspx?id=648744&dbid=0&repo=Public"
+        "https://lf-public.deq.utah.gov/WebLink/DocView.aspx?id=648744&dbid=0&repo=Public",
+        "https://www.mwdsls.gov/about-us"
       ]
     }
   ],
@@ -83,13 +117,16 @@
   ],
   "treatment_local": {
     "steps": [
-      "Surface water treatment at Little Cottonwood and Point of the Mountain plants",
-      "Disinfection before wholesale delivery"
+      "Conventional surface water treatment at Little Cottonwood and Point of the Mountain plants",
+      "Ozone disinfection at Little Cottonwood",
+      "Filtration",
+      "Chlorine disinfection before wholesale delivery"
     ],
     "filtered": "yes",
-    "notes": "This wholesaler filters and disinfects surface water at its own plants.",
+    "notes": "Metro filters and disinfects its own surface water at two plants before wholesale delivery to Salt Lake City and Sandy.",
     "sources": [
-      "https://www.mwdsls.gov/water-conservation"
+      "https://www.mwdsls.gov/water-conservation",
+      "https://www.mwdsls.gov/about-us"
     ]
   },
   "fluoride_local": {
@@ -107,17 +144,15 @@
     ]
   },
   "local_knowledge": "Local knowledge: Metro Water is the wholesale bridge between Wasatch canyon water, Deer Creek and Jordanelle storage, and the Salt Lake City and Sandy taps.",
-  "open_questions": [
-    "Checker: confirm current plant treatment steps from the latest Metro CCR and whether any finished water purchase should be listed, to keep seller links loop free."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder UT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker UT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Extra seller identity UTAH18016 verified in Utah Division of Drinking Water sanitary survey record. Sources, aqueducts, two plants and wholesale delivery to Salt Lake City and Sandy verified on Metro conservation and about pages; no latest CCR found online, report year used: Metro about page current to 2025 plus 2023 DDW survey. Correction dated 2026-12-30: grouped reservoir step split, Deer Creek and Jordanelle pinned from published GNIS coordinates, population note updated to about 500,000 retail through member cities. Filtered yes. Fluoride no added under H.B. 81, natural may remain. Reuse none, managed aquifer recharge is treated drinking water, not wastewater reuse. Open question resolved: no finished water purchase seller found, Metro receives raw canyon and project supplies and treats them, no loop. Final blockers: none for this packet except Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
