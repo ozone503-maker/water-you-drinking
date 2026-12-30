@@ -1,0 +1,129 @@
+{
+  "pwsid": "NH0501010",
+  "system_name": "Concord Water Dept",
+  "state": "NH",
+  "city_or_area": "Concord and Penacook",
+  "population_served": 44215,
+  "population_note": "EPA master list count retained exactly; NHDES lists Concord Water Department serving Concord and Penacook with an approximate service population of 44,200. Source: https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.concordnh.gov/water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Penacook Lake",
+      "what_happens_here": "Penacook Lake in West Concord is the city primary water supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Contoocook River pumping station",
+      "what_happens_here": "The city can supplement the lake supply when necessary by using its pumping station on the Contoocook River, moving river water toward Penacook Lake.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588",
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/5982"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Hutchins Street Water Treatment Plant",
+      "what_happens_here": "Water drawn from Penacook Lake and the Contoocook River passes through the Concord Water Treatment Plant, where it is cleaned, filtered and disinfected.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Concord distribution system",
+      "what_happens_here": "After treatment, fluoride is added, pH and alkalinity are adjusted, and chlorine is converted to monochloramine before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Concord taps",
+      "what_happens_here": "The system serves Concord, including Penacook.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
+      "sources": [
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588",
+        "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Sanders wellfield, Soucook River",
+      "when_used": "Well water supply along the Soucook River managed as an emergency supply.",
+      "sources": [
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional treatment: cleaning, filtration and disinfection",
+      "Fluoride addition",
+      "pH and alkalinity adjustment",
+      "Monochloramine residual disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Penacook Lake and Contoocook River water is cleaned, filtered and disinfected at the Hutchins Street plant; fluoride is then added and chlorine converted to monochloramine.",
+    "sources": [
+      "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588",
+      "https://www.concordnh.gov/WaterQuality2015"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "NHDES lists Concord Water Department, PWS 0501010, as fluoridated with fluorosilicic acid, 1978 to present, and the city CCR says fluoride is added after filtration.",
+    "sources": [
+      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+      "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is described in the city CCR sources used; the sources described are Penacook Lake, the Contoocook River supplement and the emergency Soucook River wells. Checker to confirm whether upstream treated wastewater discharges should count as indirect reuse for the river supplement.",
+    "sources": [
+      "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+    ]
+  },
+  "local_knowledge": "Concord is a lake town with a river behind it: Penacook Lake first, Contoocook River water pumped in when the lake needs help, and emergency wells on the Soucook.",
+  "open_questions": [
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
+    "Checker to confirm current Contoocook River pumping frequency and the recycled-water classification for that supplement."
+  ],
+  "review": {
+    "built_by": "Muse builder NH",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
