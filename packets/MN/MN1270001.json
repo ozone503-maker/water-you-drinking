@@ -6,7 +6,7 @@
   "population_served": 91300,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf",
+  "utility_website": "https://www.bloomingtonmn.gov/util/water-and-wastewater-rates",
   "special": "",
   "buys_water_from": [
     {
@@ -14,7 +14,7 @@
       "name": "Minneapolis",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Bloomington purchases finished water from Minneapolis to supplement its own plant; treated Bloomington well water is blended with treated Minneapolis Mississippi River water. Current share percent not published in the report used, so null; older reports put it near a fifth to a third.",
+      "notes": "Bloomington purchases finished water from Minneapolis to supplement its own plant; treated Bloomington well water is blended with treated Minneapolis Mississippi River water. No current share percent is published in the June 2026 report covering 2025, so share_percent stays null. Older city planning material put purchased water near a quarter on yearly average; that is not a current published share.",
       "sources": [
         "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
       ]
@@ -28,7 +28,7 @@
       "what_happens_here": "Bloomington's plant draws from deep groundwater wells extending into these aquifers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
       ]
@@ -40,7 +40,7 @@
       "what_happens_here": "Deep wells supply the city water treatment plant. No well pins: locations not published in sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
       ]
@@ -52,7 +52,7 @@
       "what_happens_here": "Lime softening in solids contact basins, recarbonation, carbon and chlorine steps, filtration, then fluoride in the clearwell; finished water blends with purchased Minneapolis water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
       ]
@@ -64,7 +64,7 @@
       "what_happens_here": "Blend of Bloomington-treated well water and Minneapolis-treated Mississippi River water sent through Bloomington distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
       ]
@@ -87,7 +87,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. Fluoride added locally in the clearwell; seller Minneapolis also fluoridates.",
+    "notes": "Fluoride added locally in the clearwell, per June 2026 water quality report covering 2025. Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7. Seller Minneapolis also fluoridates; local answer is Bloomington's own addition.",
     "sources": [
       "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf",
       "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
@@ -95,25 +95,25 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local potable reuse in this build: local sources are deep wells plus purchased Minneapolis river water, with no reuse program described. Seller reuse answer follows the Minneapolis packet.",
+    "notes": "No local potable reuse: local sources are deep wells plus purchased Minneapolis river water, with no reuse program described in the June 2026 report. Seller reuse answer follows the Minneapolis packet (none, de facto upstream only).",
     "sources": [
       "https://www.bloomingtonmn.gov/sites/default/files/2026-06/06_26wqr_web.pdf"
     ]
   },
   "local_knowledge": "Bloomington is a true blend city: deep aquifer wells softened at home, topped up with Minneapolis river water.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
-    "Find a current published Minneapolis share percent for Bloomington, or confirm none is published."
+    "Coordinates intentionally null: no unpublished intake or well pins, no estimates. Optional public named place pins only from a published or GNIS source. Null pins do not block final.",
+    "Emergency interconnects classified: no normal-supply purchase found in the latest CCR or utility sources checked, so no seller is listed for emergency ties. Claude to decide at final if EPA-listed emergency interconnects should be entered as emergency sellers; they are not the usual glass.",
+    "Share percent classified: no current Minneapolis share percent published in June 2026 report, so null. Recheck at final if city publishes a current split."
   ],
   "review": {
     "built_by": "Muse builder MN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Buyer checked after seller Minneapolis MN1270024. Verified identity, EPA population 91300 kept (EPA source type surface water because purchased surface water blends with own groundwater, explained in chain), deep well aquifers, lime softening plant, filtered yes local, fluoride yes local in clearwell, reuse none local. CCR year used: June 2026 report covering 2025. Seller blend confirmed, share_percent null because no current share published in that report. Local fields not copied from seller. Coordinates null, no well pins. Remaining final blockers: seller Minneapolis must reach final first.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
