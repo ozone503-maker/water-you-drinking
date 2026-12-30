@@ -4,7 +4,7 @@
   "state": "TN",
   "city_or_area": "West Knoxville and Farragut area, Tennessee",
   "population_served": 115531,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 115,531 kept exact. The 2025 CCR says FUD serves over 105,000 customers; customer wording is not a population count, so the EPA number stands.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.fudknox.org",
   "special": "",
@@ -15,12 +15,14 @@
       "kind": "reservoir",
       "name": "Fort Loudoun Lake, Tennessee River",
       "what_happens_here": "FUD's water source is Fort Loudoun Lake of the Tennessee River, rated moderately susceptible to potential contamination.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "lat": 35.79194,
+      "lon": -84.24333,
+      "coords_from": "USGS GNIS Fort Loudoun Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
       "sources": [
-        "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-      ]
+        "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf",
+        "https://en.wikipedia.org/wiki/Fort_Loudoun_Lake"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 2,
@@ -29,11 +31,12 @@
       "what_happens_here": "A 34 million gallon per day conventional plant: coagulation, flocculation, sedimentation, filtration and disinfection.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.farragutpress.com/articles/2026/06/15773",
         "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
@@ -42,10 +45,11 @@
       "what_happens_here": "FUD has provided water to West Knoxville and surrounding communities for over 70 years.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -54,16 +58,17 @@
       "what_happens_here": "Homes and businesses in the district receive treated Fort Loudoun Lake water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
     {
       "name": "Lenoir City Utility Board and Watts Bar East connections",
-      "when_used": "Interconnections shown in EPA-derived records. FUD mainly sells surplus water to Lenoir City under contract, so these are kept as backup connections, not normal sellers, to avoid a reciprocal seller loop. Checker to confirm direction and availability.",
+      "when_used": "Reciprocal interconnects in EPA SDWIS derived records: FUD is listed buying from Lenoir City Utility Board and Watts Bar East UD and selling to both. The Lenoir City Utility Board water page confirms the opposite direction under contract, LCUB purchases water from First Utility District, guaranteed 550,000 gallons a day. No utility source opened confirms normal supply into FUD, so these stay backup connections, not normal or seasonal sellers, to avoid a reciprocal seller loop.",
       "sources": [
         "https://taprecordatlas.com/tennessee/first-u-d-of-knox-county-tn0000369/",
         "https://www.lcub.com/water/"
@@ -87,31 +92,31 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Adjusted fluoridation: the 2025 report lists fluoride at 0.546 ppm average with water additive source language, and CDC fluoridation census classification is reported as adjusted.",
+    "notes": "Adjusted fluoridation: the 2025 CCR lists fluoride at 0.546 ppm average, range 0.338 to 0.700 ppm, with water additive source language, an adjusted level rather than natural lake fluoride.",
     "sources": [
-      "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf",
-      "https://tennesseedentalauthority.com/farragut-tn-fluoride"
+      "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The district names Fort Loudoun Lake surface water and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2025 CCR names Fort Loudoun Lake surface water and lists no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://www.fudknox.org/wp-content/uploads/2025-CCR-Full-Size-1.pdf",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Fort Loudoun Lake water through FUD's conventional plant to West Knoxville and Farragut taps.",
   "open_questions": [
-    "Confirm with FUD or EPA facility records whether Lenoir City or Watts Bar East ever supply FUD in normal operation. If they do, add as emergency or seasonal with care for loops, since FUD sells to both."
+    "Confirm whether Lenoir City or Watts Bar East ever supply FUD in normal operation. If they do, add as emergency or seasonal only with a loop check, since FUD sells to both."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population, Fort Loudoun Lake source, 34 MGD conventional plant and five treatment steps, filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, added the CCR customer count to population_note, removed the Tennessee Dental Authority secondary source, rewrote the Lenoir City and Watts Bar East backup entry with the exact reciprocal classification and the LCUB contract direction. Open question classified: normal supply into FUD from Lenoir City or Watts Bar East is unconfirmed in utility sources opened; kept out of buys_water_from to avoid a loop since FUD sells to both. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

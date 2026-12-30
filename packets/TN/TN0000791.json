@@ -15,13 +15,15 @@
       "kind": "river",
       "name": "East Fork of the Stones River at J. Percy Priest Lake",
       "what_happens_here": "The primary surface water source for Rutherford County is at the East Fork of the Stones River at J. Percy Priest Lake, rated reasonably susceptible to potential contamination.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "lat": 36.15694,
+      "lon": -86.6175,
+      "coords_from": "Published J. Percy Priest Lake feature point via Wikipedia infobox, opened 2026-12-30. Lake feature point, not the intake.",
       "sources": [
         "https://www.cudrc.com/water-quality/water-quality-reports/",
-        "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf"
-      ]
+        "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf",
+        "https://en.wikipedia.org/wiki/Percy_Priest_Lake"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 2,
@@ -30,23 +32,25 @@
       "what_happens_here": "Water is cleansed with chlorine, chlorine dioxide, carbon and coagulant, settled, then filtered through anthracite and sand filters. Chlorine and phosphate are added after filtration.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.cudrc.com/water-quality/water-quality-reports/",
         "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=2491&ARC=4846"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
       "kind": "storage",
       "name": "Finished water storage",
-      "what_happens_here": "Finished water is stored in an underground tank before distribution, per the district report summary.",
+      "what_happens_here": "Finished water is stored in an underground tank, reported at 2.1 million gallons in a 2018 district report summary, before distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.murfreesborotn.gov/CivicAlerts.aspx?AID=2491&ARC=4846"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -55,10 +59,11 @@
       "what_happens_here": "CUD delivers treated Stones River and Percy Priest Lake water across Rutherford County.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin: named public source or plant, coordinates to be pinned from GNIS or utility map by checker",
+      "coords_from": "no pin: no sourced GNIS or published coordinate verified in checker pass 2026-12-30",
       "sources": [
         "https://www.cudrc.com/water-quality/water-quality-reports/"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
@@ -78,40 +83,45 @@
       "Settling",
       "Anthracite and sand filtration",
       "Chlorine after filtration",
-      "Phosphate after filtration"
+      "Phosphate after filtration",
+      "Fluoride addition"
     ],
     "filtered": "yes",
     "notes": "Conventional treatment at the K. Thomas Hutchinson plant.",
     "sources": [
-      "https://www.cudrc.com/water-quality/water-quality-reports/"
+      "https://www.cudrc.com/water-quality/water-quality-reports/",
+      "https://www.cudrc.com/frequently-asked-questions/water-quality-faq/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "CUD says it began adding fluoride at about 0.7 parts per million to reduce tooth decay in children.",
+    "notes": "CUD says it began adding fluoride at about 0.7 parts per million to reduce tooth decay in children. The 2024 CCR lists fluoride at 0.34 ppm average, range 0.03 to 0.80 ppm, below that target in the report year.",
     "sources": [
-      "https://www.cudrc.com/frequently-asked-questions/water-quality-faq/"
+      "https://www.cudrc.com/frequently-asked-questions/water-quality-faq/",
+      "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The district names East Fork Stones River and J. Percy Priest Lake surface water and lists no reclaimed source. Tennessee reuse rules cited by TDEC cover non-potable reuse and exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The 2024 CCR and reports page name East Fork Stones River at J. Percy Priest Lake surface water and list no reclaimed source. Tennessee non-potable reuse rules exclude potable reuse, with potable pilots named only in Spring Hill and Franklin, neither of which is this system. No utility, state or EPA source opened 2026-12-30 classifies upstream treated wastewater discharges into the source river, lake or aquifer as indirect potable reuse for this system, so potable_reuse stays none.",
     "sources": [
+      "https://www.cudrc.com/wp-content/uploads/2025/04/2024-CCR.pdf",
       "https://www.tn.gov/environment/program-areas/wr-water-resources/tn-water-reuse.html"
     ]
   },
   "local_knowledge": "Stones River water at Percy Priest Lake, treated at the Hutchinson plant, then out across Rutherford County.",
   "open_questions": [
-    "Checker: keep the Murfreesboro emergency interconnect out of buys_water_from on at least one side to avoid a seller loop. Confirm current plant capacity and storage pins."
+    "Keep the Murfreesboro emergency interconnect out of buys_water_from on both CUD and Murfreesboro packets to avoid a reciprocal seller loop.",
+    "Current Hutchinson plant capacity unconfirmed in official sources opened 2026-12-30; do not repeat the 2018 raw water pump figure as current capacity."
   ],
   "review": {
     "built_by": "Muse builder TN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker TN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2024 CCR plus the CUD water quality FAQ; a 2025 CCR was announced by the district but its official PDF link was not extracted in the checker pass, so no 2025 value is claimed. Verified identity, EPA population, East Fork Stones River at J. Percy Priest Lake source, Hutchinson plant conventional treatment with anthracite and sand filtration so filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, added the missing fluoride addition treatment step, dated the 2.1 MG underground storage figure to its 2018 report, recorded the 2024 fluoride average against the FAQ target. Open questions classified: the Murfreesboro interconnect is emergency only and stays in backup_sources on both packets to avoid a reciprocal seller loop; current plant capacity is unconfirmed, a 2018 raw water pump figure of 16 MGD is not repeated as current capacity. No final blockers known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
