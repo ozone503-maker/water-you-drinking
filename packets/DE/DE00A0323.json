@@ -8,28 +8,7 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.artesianwater.com/water-services/quality/reports/",
   "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "DE00A0799",
-      "name": "Dagsboro Water Department",
-      "share_type": "emergency",
-      "share_percent": null,
-      "notes": "Normal flow runs the other way: Dagsboro has received Artesian Southern Sussex Regional water since January 10, 2022. Reciprocal tie treated as emergency only. Checker to verify.",
-      "sources": [
-        "https://dagsboro.delaware.gov/files/2023/08/2022-Water-Quality-Report-Dagsboro.pdf"
-      ]
-    },
-    {
-      "pwsid": "DE0000654",
-      "name": "Selbyville Water Department",
-      "share_type": "emergency",
-      "share_percent": null,
-      "notes": "EPA records list a reciprocal interconnection with Selbyville. Normal flow is Artesian selling onward, no normal purchase volume found, so treated as emergency only. Checker to verify.",
-      "sources": [
-        "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf"
-      ]
-    }
-  ],
+  "buys_water_from": [],
   "chain": [
     {
       "step": 1,
@@ -39,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf"
       ]
@@ -52,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf",
         "https://dagsboro.delaware.gov/files/2023/08/2022-Water-Quality-Report-Dagsboro.pdf"
@@ -66,7 +45,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf"
       ]
@@ -79,7 +58,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf",
         "https://dagsboro.delaware.gov/files/2023/08/2022-Water-Quality-Report-Dagsboro.pdf"
@@ -93,7 +72,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf"
       ]
@@ -102,7 +81,7 @@
   "backup_sources": [
     {
       "name": "Eight wells across three formations plus town interconnections",
-      "when_used": "Well and formation spread, plus Dagsboro and Selbyville ties, carry supply when one source is constrained.",
+      "when_used": "Well and formation spread carries supply. Normal documented flow is onward from Artesian to Dagsboro since January 10, 2022, and EPA summaries report reciprocal Selbyville ties with normal flow onward to Selbyville. No official report was found showing normal flow from Dagsboro or Selbyville into this system, so no seller entries are listed under the seller direction rule.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf",
         "https://dagsboro.delaware.gov/files/2023/08/2022-Water-Quality-Report-Dagsboro.pdf"
@@ -123,10 +102,12 @@
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "2025 fluoride range 0.56 to 0.96 ppm, likely source includes water additive. Checker to confirm Artesian adds fluoride at its own stations.",
+    "added": "unknown",
+    "notes": "Artesian 2025 Southern Sussex fluoride range 0.56 to 0.96 ppm with water additive in likely source boilerplate, and South Bethany is listed fluoridated in the 2021 Delaware review. No Artesian sentence was found saying this regional system adds fluoride at its own stations, and downstream Dagsboro report lists natural sources only for similar fluoride levels, so added versus natural is honestly unknown and blocks final.",
     "sources": [
-      "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf"
+      "https://www.artesianwater.com/wp-content/uploads/2026/10/wqassr2025.pdf",
+      "https://fluoridealert.org/researchers/states/delaware/",
+      "https://dagsboro.delaware.gov/files/2023/08/2022-Water-Quality-Report-Dagsboro.pdf"
     ]
   },
   "recycled_water_local": {
@@ -137,20 +118,18 @@
       "https://www.epa.gov/waterreuse/summary-delawares-water-reuse-guideline-or-regulation-landscaping"
     ]
   },
-  "local_knowledge": "Separate Artesian regional system from the big New Castle County system. Dagsboro switched to this water in January 2022.",
+  "local_knowledge": "Separate Artesian regional system from the big New Castle County system, serving the Bethany Beach and South Bethany area of southern Sussex. Dagsboro switched to this water in January 2022; normal flow at the town interconnections is onward from Artesian, not into it.",
   "open_questions": [
-    "Verify Dagsboro and Selbyville tie direction and use: emergency only or normal transfers.",
-    "Confirm local fluoride addition and service area towns.",
-    "Checker to add published or GNIS coordinates for named public places only."
+    "Final blocker: fluoride added unknown for Artesian Southern Sussex Regional. Searched Artesian 2025 report, Delaware fluoridated list and Dagsboro report; no direct addition sentence for this system was found."
   ],
   "review": {
     "built_by": "Muse builder DE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker DE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population, eight wells, three formations and treatment against Artesian 2025 Southern Sussex report. Fixed seller list: removed Dagsboro DE00A0799 and Selbyville DE0000654 emergency entries because official and summary evidence shows normal flow onward from Artesian and no report shows flow into this system; ties are noted in backup. Fixed fluoride from yes to unknown because no direct Artesian addition sentence for this regional system was found and natural fluoride is a live alternative. CCR year used: 2025. Remaining final blocker: fluoride added unknown.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

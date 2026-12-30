@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.cityofdover.gov/media/Water_Wastewater/2025-consumer-confidence-report_final.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.cityofdover.gov/media/Water_Wastewater/2025-consumer-confidence-report_final.pdf"
       ]
@@ -40,25 +40,26 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Long Point Road Water Treatment Plant and wellhead micro plants",
-      "what_happens_here": "Many wells are micro plants treating on site. Treatment includes greensand filtration for iron and manganese, granular activated carbon, chlorination, fluoridation and pH adjustment in secondary summary. Checker to confirm from a city source.",
+      "what_happens_here": "Long Point Road Water Treatment Plant treats Columbia aquifer water. City council minutes describe ozone, activated carbon, lime, chlorine and fluoride for Columbia water; Cheswold water gets chlorine and fluoride, and Piney Point water gets chlorine only because its fluoride is naturally present. Many wells are micro plants in the 2021 Fitch description.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
+        "https://www.cityofdover.gov/events/7921/",
         "https://www.fitchratings.com/research/us-public-finance/fitch-affirms-dover-de-water-sewer-revs-at-aa-outlook-stable-11-03-2021",
-        "https://windowwashingguide.com/states/delaware/dover"
+        "https://www.cityofdover.gov/media/Water_Wastewater/2025-consumer-confidence-report_final.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Seven storage tanks",
-      "what_happens_here": "Seven tanks with over 5 million gallons of storage in 2021 Fitch summary.",
+      "what_happens_here": "Seven storage tanks with over 5 million gallons of storage capacity in the 2021 Fitch description. Current tank count was not confirmed in the 2025 city report.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.fitchratings.com/research/us-public-finance/fitch-affirms-dover-de-water-sewer-revs-at-aa-outlook-stable-11-03-2021"
       ]
@@ -71,7 +72,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.cityofdover.gov/media/Water_Wastewater/2025-consumer-confidence-report_final.pdf"
       ]
@@ -80,7 +81,7 @@
   "backup_sources": [
     {
       "name": "Three aquifers, 21 wells and storage",
-      "when_used": "Permitted withdrawal about 11 million gallons per day against about 5.2 million average demand in 2021, plus seven tanks, so single wells can rest.",
+      "when_used": "Permitted withdrawal about 11 million gallons per day against about 5.2 million average demand in 2021, plus seven tanks in that dated description, so single wells can rest. Figures are dated 2021, not current.",
       "sources": [
         "https://www.fitchratings.com/research/us-public-finance/fitch-affirms-dover-de-water-sewer-revs-at-aa-outlook-stable-11-03-2021"
       ]
@@ -88,23 +89,23 @@
   ],
   "treatment_local": {
     "steps": [
-      "Greensand filtration for iron and manganese",
-      "Granular activated carbon",
-      "Chlorination",
-      "Fluoridation",
-      "pH adjustment"
+      "Columbia aquifer: ozone and activated carbon filtration at Long Point Road",
+      "Cheswold aquifer: chlorine and fluoride addition",
+      "Piney Point aquifer: chlorine addition only",
+      "Lime treatment on Columbia water"
     ],
-    "filtered": "yes",
-    "notes": "Secondary summary lists greensand filtration, granular activated carbon, pre and post chlorination, fluoridation and pH adjustment, no softening. City report confirms chlorine and fluoride additive ranges. Checker to confirm filtration steps from a primary city source.",
+    "filtered": "partly",
+    "notes": "Filtered partly: Columbia aquifer water is filtered with activated carbon at Long Point Road, while the city description gives chemical addition only for the deep Cheswold and Piney Point legs. Builder greensand claim came from a weak secondary page and was removed. City treatment description is dated March 8, 2004; aquifer and well counts are current in the 2025 report.",
     "sources": [
-      "https://windowwashingguide.com/states/delaware/dover",
+      "https://www.cityofdover.gov/events/7921/",
       "https://www.cityofdover.gov/media/Water_Wastewater/2025-consumer-confidence-report_final.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "City 2025 report: fluoride 0.44 to 0.90 ppm, likely source includes water additive which promotes strong teeth.",
+    "added": "partly",
+    "notes": "Fluoride partly: city adds fluoride to Cheswold and Columbia aquifer water. Piney Point aquifer has naturally existing fluoride at a level that does not require additional fluoridation, so no fluoride is added to that leg. City 2025 report fluoride range 0.44 to 0.90 ppm.",
     "sources": [
+      "https://www.cityofdover.gov/events/7921/",
       "https://www.cityofdover.gov/media/Water_Wastewater/2025-consumer-confidence-report_final.pdf"
     ]
   },
@@ -118,17 +119,17 @@
   },
   "local_knowledge": "Dover sells water onward in some arrangements, but no normal purchase into Dover was found. Its own wells carry the city.",
   "open_questions": [
-    "Confirm filtration steps and current tank count from a primary city source.",
-    "Checker to add published or GNIS coordinates for named public places only."
+    "Classified: seven storage tanks and demand figures are dated 2021; current tank count not confirmed in the 2025 city report.",
+    "Classified: per aquifer treatment split is from city council minutes dated March 8, 2004; recheck for newer plant changes at final."
   ],
   "review": {
     "built_by": "Muse builder DE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker DE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population, 21 wells by aquifer in city 2025 report. Fixed treatment and fluoride from yes to partly, removed weak secondary filtration source, and dated the seven tank and demand figures to Fitch 2021. CCR year used: 2025, with city council minutes March 8, 2004 for the per aquifer treatment split. Remaining final blocker: current tank count and any treatment changes since the 2004 city description were not confirmed in a current primary city source.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
