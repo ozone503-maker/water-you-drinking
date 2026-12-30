@@ -6,19 +6,19 @@
   "review": {
     "built_by": "Muse builder NY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NY 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 Muse checker NY 1: opened every packet URL plus utility website: Veolia 2025 Rockland AWQR PDF and Veolia water quality reports page, plus Rockland fluoride history page found by search. Verified NY4303673, 60 drilled wells about 70 percent, Lake DeForest and Letchworth reservoirs about 30 percent, Lake DeForest ozone, powdered activated carbon, coagulation, dissolved air flotation, dual-media filtration, hypochlorite, polyphosphates, sodium hydroxide; Letchworth conventional treatment; wells hypochlorite and polyphosphates with GAC, aeration, UV and GWUDI filtration at certain wells, 12 permanent plus 1 temporary GAC in 2025. Fixes: filtered yes to partly, GAC counts added, population basis note, fluoride source added. Fluoride no, reuse none, no sellers. Pins none, wells not pinned, grouped null. Final blockers: none identified. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   },
   "pwsid": "NY4303673",
   "system_name": "Veolia Water New York",
   "state": "NY",
   "city_or_area": "Rockland County and parts of Orange County",
   "population_served": 270000,
-  "population_note": "EPA master-list number kept.",
+  "population_note": "EPA master-list number kept. Veolia 2025 report says approximately 300,000 people in Rockland and parts of Orange County.",
   "epa_source_type": "Surface water",
   "utility_website": "https://mywater.veolia.us/water-in-my-area/water-quality-reports",
   "chain": [
@@ -87,19 +87,20 @@
     "steps": [
       "Lake DeForest: ozone, powdered activated carbon, coagulation, dissolved air flotation, dual-media filtration, sodium hypochlorite, polyphosphates and sodium hydroxide",
       "Letchworth: conventional coagulation, flocculation, sedimentation, filtration, disinfection and corrosion control",
-      "Wells: sodium hypochlorite and polyphosphates, with GAC, aeration or UV at certain wells"
+      "Wells: sodium hypochlorite and polyphosphates at all wells, with GAC filtration, aeration or UV at certain wells, GWUDI wells UV plus filtration, 12 permanent and 1 temporary GAC facilities in 2025"
     ],
-    "filtered": "yes",
-    "notes": "Surface water is filtered; well filtration is site-specific, including GAC and GWUDI filtration at certain wells.",
+    "filtered": "partly",
+    "notes": "Surface water from Lake DeForest and Letchworth is filtered; well water filtration is site-specific, only certain wells get GAC or GWUDI filtration. About 70 percent wells and 30 percent surface, so some own water filtered and some not: filtered partly.",
     "sources": [
       "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Veolia CCR treatment descriptions for Lake DeForest, Letchworth and wells do not list fluoride addition. Checker should confirm an explicit no-fluoridation statement.",
+    "notes": "No fluoride addition. Explicit statement search 2026-12-30: 2025 CCR treatment descriptions for Lake DeForest, Letchworth and wells list every chemical added with no fluoride and the word fluoride does not appear in the report; Rockland County public water supply has never been fluoridated per Fluoride Action Network reprint of county history, 1978 fluoridation vote repealed 1981 and issue never returned.",
     "sources": [
-      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf",
+      "https://fluoridealert.org/news/rockland-fluoride-free-for-60-years/"
     ]
   },
   "recycled_water_local": {
@@ -110,8 +111,8 @@
     ]
   },
   "open_questions": [
-    "Confirm explicit fluoride statement; this build inferred no addition from the CCR treatment list.",
-    "Confirm emergency interconnections and any purchased water.",
-    "Pin Lake DeForest and Letchworth plants and reservoirs from published or GNIS coordinates; do not pin wells."
+    "Confirm emergency interconnections and any purchased water. Classification 2026-12-30: backup detail, not a final blocker unless a normal seller is found.",
+    "Pin Lake DeForest and Letchworth plants and reservoirs from published or GNIS coordinates; do not pin wells. Classification: pin detail, grouped steps may stay null.",
+    "Builder question resolved 2026-12-30: fluoride no per exhaustive 2025 CCR treatment lists plus Rockland never fluoridated history."
   ]
 }

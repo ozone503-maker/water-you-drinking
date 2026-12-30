@@ -6,40 +6,31 @@
       "name": "Syracuse City",
       "share_type": "blend",
       "share_percent": 3.2,
-      "notes": "OCWA purchases Skaneateles Lake water from the City of Syracuse; 3.2 percent of OCWA supply in 2024, up to 3 million gallons a day contracted.",
+      "notes": "OCWA purchases Skaneateles Lake water from the City of Syracuse; 3.2 percent of OCWA supply in 2024, contracted up to 3 million gallons a day. In 2025 Otisco was 44.1 percent and Lake Ontario 52.8 percent, leaving the Syracuse share as the small remainder; no exact 2025 Syracuse percent was published in the sources opened at check. Seller packet NY3304334 is missing and is a final blocker.",
       "sources": [
         "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf",
         "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "City of Syracuse Skaneateles Lake purchase",
-      "when_used": "Regular supplemental blend for part of the system, up to 3 million gallons a day; also listed in buys_water_from.",
-      "sources": [
-        "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf",
-        "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "local_knowledge": "",
   "review": {
     "built_by": "Muse builder NY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NY 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker NY 1. Attempted all 5 unique packet links: OCWA water quality page returned a robot challenge, other 4 opened. Report years: Clay 2025 report carrying OCWA 2025 figures, OCWA annual report year ended December 31, 2024, OCWA 2023 CCR, DEC SEQR findings March 23, 2026. Fixes: Lake Ontario share updated to 52.8 percent in 2025, Ontario plant name corrected, treatment steps made exact from the 2025 Clay report, corrosion control corrected to orthophosphate Otisco and sodium hydroxide Lake Ontario with the unsourced Skaneateles corrosion claim removed, duplicate backup entry for the normal Syracuse blend removed so the purchase lives only in buys_water_from, population note separated. Filtered yes for own Otisco and Lake Ontario water, fluoride yes, reuse none. Grouped plant step, no pins. Final blocker: missing seller packet NY3304334 Syracuse City. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   },
   "pwsid": "NY3304336",
   "system_name": "Onondaga County Water Authority (OCWA)",
   "state": "NY",
   "city_or_area": "Suburban Onondaga County and parts of Madison, Oneida, Oswego and Cayuga counties",
   "population_served": 350000,
-  "population_note": "EPA master-list number kept. OCWA reports about 98,400 residential accounts in 2025 in a customer report summary.",
+  "population_note": "EPA master-list number kept. OCWA 2024 annual report says 350,000 consumers and an estimated 500,000 population including wholesale residential customers; the 2025 Clay report summary says about 98,400 residential accounts.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.ocwa.org/water-quality/",
   "chain": [
@@ -60,11 +51,12 @@
       "step": 2,
       "kind": "lake",
       "name": "Lake Ontario",
-      "what_happens_here": "Lake Ontario supply provided 49.5 percent of OCWA water in 2024 through the Lake Ontario Water Treatment Plant.",
+      "what_happens_here": "Lake Ontario supply provided 52.8 percent of OCWA water on average in 2025, and 49.5 percent in 2024, through the Ontario Water Treatment Plant.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
       "sources": [
+        "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf",
         "https://ocwa.org/wp-content/uploads/2025/03/Annual-Report-Documentation.pdf",
         "https://zh.dec.ny.gov/sites/default/files/2026-03/micronseqrfindings.pdf"
       ]
@@ -72,8 +64,8 @@
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "Otisco Water Treatment Plant, Marcellus, and Lake Ontario Water Treatment Plant, Oswego",
-      "what_happens_here": "Otisco and Lake Ontario waters are filtered and disinfected by OCWA before distribution.",
+      "name": "Otisco Water Treatment Plant, Marcellus, and Ontario Water Treatment Plant",
+      "what_happens_here": "Otisco and Lake Ontario waters are coagulated with polyaluminum chloride, settled in contact basins, filtered, disinfected with sodium hypochlorite and fluoridated by OCWA before distribution. Purchased Skaneateles Lake water is treated by Syracuse before purchase and is covered in the seller packet.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
@@ -110,12 +102,16 @@
   ],
   "treatment_local": {
     "steps": [
-      "Filtration",
-      "Chlorine disinfection",
-      "Corrosion control: orthophosphate for Otisco and Skaneateles water, pH adjustment for Lake Ontario water"
+      "Polyaluminum chloride coagulation",
+      "Contact basin settling",
+      "Multimedia and dual media filtration with granular activated carbon",
+      "Sodium hypochlorite disinfection",
+      "Fluoridation at Otisco and Ontario plants",
+      "Corrosion control: orthophosphate for Otisco water, sodium hydroxide for Lake Ontario water",
+      "Lake Ontario raw water carbon dioxide pH suppression and seasonal potassium permanganate"
     ],
     "filtered": "yes",
-    "notes": "OCWA filters Otisco and Lake Ontario water; Syracuse Skaneateles water is treated by Syracuse before purchase.",
+    "notes": "OCWA filters its own Otisco and Lake Ontario water at both plants. Syracuse Skaneateles water is treated by Syracuse before purchase, so its filtration status belongs in seller packet NY3304334, not in this local field. Builder corrosion note corrected: orthophosphate is Otisco, sodium hydroxide is Lake Ontario; no Skaneateles corrosion claim is kept here.",
     "sources": [
       "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf",
       "https://www.ocwa.org/wp-content/uploads/2024/04/2023-CCR.pdf"
@@ -123,7 +119,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "OCWA provides drinking water with a controlled low level of fluoride, optimal dose 0.7 mg/L, monitored daily.",
+    "notes": "OCWA provides drinking water with a controlled low level of fluoride, optimal dose 0.7 mg/L, monitored daily; 2025 monitoring was within 0.1 mg/L of optimal 99 percent of the time for Otisco water and 100 percent for Lake Ontario water in the Clay report summary.",
     "sources": [
       "http://townofclayny.gov/sites/default/files/2026-05/2025awqr.pdf"
     ]
@@ -137,8 +133,8 @@
     ]
   },
   "open_questions": [
-    "Syracuse City is NY spare rank 11 and is outside the 10 core packets in this build; its seller packet is still needed before OCWA can be final.",
-    "Confirm current Otisco, Lake Ontario and Skaneateles percentages from the latest OCWA CCR.",
-    "Pin Otisco and Lake Ontario treatment plants from published or GNIS coordinates."
+    "Checker classification, final blocker: seller packet NY3304334 Syracuse City is missing. Syracuse is outside the 10 core packets in this build; its seller packet is still needed before OCWA can be final.",
+    "Checker classification, final review only: confirm exact current Syracuse share percent if OCWA publishes it; 2025 Otisco 44.1 percent and Lake Ontario 52.8 percent confirmed at check, Syracuse 3.2 percent is the 2024 figure.",
+    "Checker classification, not a check blocker: pin Otisco and Ontario treatment plants only from published or GNIS coordinates; grouped treatment step stays null."
   ]
 }

@@ -38,25 +38,32 @@
         "https://www.mcwa.com/my-water/my-water-where-your-water-comes-from/",
         "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf"
       ]
+    },
+    {
+      "name": "Minor purchases from Town of Ontario and City of Batavia",
+      "when_used": "MCWA operations report says it can also purchase water from Town of Ontario, Wayne County, and City of Batavia, Genesee County, minor in relation to overall system, for convenience or under agreements when MCWA became provider. Not modeled as normal buys_water_from sellers in this packet; Claude to decide if seller packets are needed before final.",
+      "sources": [
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf"
+      ]
     }
   ],
   "local_knowledge": "",
   "review": {
     "built_by": "Muse builder NY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NY 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 Muse checker NY 1: opened every packet URL plus utility website: MCWA 2025 AWQR (lcwsa.us PDF), Oakfield 2025 report, mcwa.com where-water and water-quality-reports pages, MCWA 2024 operations report, MCWA audit packet 2026.03.03, Rochester 2025 report page, ECWA 2025 AWQR. Verified identity, Lake Ontario primary, Shoremont Greece and Webster plants, Corfu well plant, purchases from Rochester and ECWA, boundaries change daily, third largest supplier claim, fluoride added, filtration at all plants including Corfu. Mutual exchange holds: Rochester report confirms City purchases MCWA Lake Ontario water, some city areas get Hemlock or Lake Ontario or mixture by season, and MCWA audit confirms net purchases from City $2,156,808 in 2025 and $1,901,205 in 2024, operations report calls Rochester purchases other major source under exchange agreement and MCWA provides Rochester up to 26 mgd. Keeping only MCWA buys Rochester NY2704518 as normal link avoids seller loop; reverse flow preserved in notes, not labeled emergency. Fixes: carbon absorption added to treatment steps, population basis note, minor Ontario and Batavia purchases added to backup_sources. Pins: none added, grouped steps stay null, no well or intake pins. Filtered yes, fluoride yes, reuse none. Final blockers: Claude decision on Ontario and Batavia minor seller packets; no missing normal seller among Rochester and ECWA. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   },
   "pwsid": "NY2701047",
   "system_name": "Monroe County Water Authority (MCWA)",
   "state": "NY",
   "city_or_area": "Monroe County and parts of neighboring counties, including Genesee County supply areas",
   "population_served": 525262,
-  "population_note": "EPA master-list number kept.",
+  "population_note": "EPA master-list number kept. MCWA 2025 report lists 801,503 retail and wholesale population served, which is a different basis.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.mcwa.com/my-water/water-quality/water-quality-reports/",
   "chain": [
@@ -129,15 +136,17 @@
     "steps": [
       "pH adjustment",
       "Coagulation",
+      "Carbon absorption",
       "Filtration",
       "Chlorine disinfection",
-      "Corfu: filtration, softening and chlorine disinfection"
+      "Corfu: filtration, carbon absorption, softening and chlorine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Shoremont, Webster and purchased-water producers use similar coagulation, filtration and disinfection; Corfu groundwater uses filtration, softening and chlorine.",
+    "notes": "Shoremont, Webster and purchased-water producers use similar pH adjustment, coagulation, filtration and disinfection, with carbon absorption in MCWA plants per operations report; Corfu groundwater uses filtration, carbon absorption, softening and chlorine. All own and purchased supply described is filtered, so filtered yes.",
     "sources": [
       "https://lcwsa.us/wp-content/uploads/2026/05/2-2025-MCWA-Water-Quality-Report.pdf",
-      "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf"
+      "https://villageofoakfieldny.gov/vertical/Sites/{D5DF5B3D-AC3C-4AAE-AE6A-6E0DFC85FD3C}/uploads/26_Water_Quality_Report_as_of_2025.pdf",
+      "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf"
     ]
   },
   "fluoride_local": {
@@ -158,6 +167,7 @@
   "open_questions": [
     "Mutual exchange resolved for the packet model, checker to confirm: MCWA buys Rochester Hemlock and Canadice water (other major source, net purchases from the City in 2024 and 2025) and Rochester buys MCWA Lake Ontario water for some city areas depending on season. Only MCWA buys Rochester is kept as a normal-supply buys_water_from link; the Rochester direction is preserved in NY2704518 backup_sources, chain and open_questions, not labeled emergency, because no source calls it emergency-only.",
     "Get purchased-water percentages or gross exchange volumes each direction for Rochester and ECWA if MCWA or Rochester publishes them.",
-    "Pin Shoremont, Webster and Corfu plants from published or GNIS coordinates."
+    "Pin Shoremont, Webster and Corfu plants from published or GNIS coordinates.",
+    "Final blocker classification 2026-12-30: Rochester NY2704518 and ECWA NY1400443 are normal sellers already in packet set. Town of Ontario and City of Batavia minor purchases are documented in backup_sources with PWSIDs not yet sourced; Claude decision needed on whether they are normal sellers requiring packets before final. Purchased percentages and plant pins are non-blocking detail."
   ]
 }
