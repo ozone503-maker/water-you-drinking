@@ -4,7 +4,7 @@
   "state": "WV",
   "city_or_area": "Berkeley County including the Martinsburg area",
   "population_served": 69372,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 69,372 kept exact. District 2024 CCR estimated 34,786 for WV3300218; that utility count is recorded here and does not replace the EPA master number. Checked 2026-12-30.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf",
   "special": "",
@@ -14,9 +14,10 @@
       "name": "City of Martinsburg",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "The district report lists Martinsburg City Of as a seller alongside its own Potomac River and well sources, so this is a blend. Share percent is not published in the sources used.",
+      "notes": "District 2024 CCR lists Martinsburg City Of as a seller alongside Potomac River and Spring Mills well sources, and Martinsburg reports seven interconnections to Berkeley County PSWD, so blend is kept with share_percent null because no share is published. Conflict classified 2026-12-30: the 2025 CCR source section lists only Potomac River and Wells A, B and D and omits Martinsburg, so current normal share versus interconnection use needs Claude or utility confirmation before final. Both systems filter and fluoridate, so the tap answer is not changed by the conflict.",
       "sources": [
-        "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf"
+        "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf",
+        "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf"
       ]
     }
   ],
@@ -111,34 +112,33 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added before water is pumped to distribution, to prevent tooth decay. Report fluoride was 0.72 ppm in 2024 testing.",
+    "notes": "Fluoride is added at the Potomac River Plant. Latest opened CCR, reporting year 2025, reports fluoride 0.74 ppm, range 0.55 to 0.74, with water additive in typical source. 2024 CCR reported 0.72 ppm.",
     "sources": [
-      "https://www.berkeleywater.org/sites/default/files/2025-06/wv019184-1.pdf",
+      "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf",
       "https://www.berkeleywater.org/sites/default/files/2025-09/potomac.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Potomac River surface water and Spring Mills Wells A, B and D groundwater, plus the Martinsburg seller relationship noted separately only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://www.berkeleywater.org/sites/default/files/2026-06/potomac.pdf"
     ]
   },
   "local_knowledge": "Berkeley County mixes Potomac River water, Spring Mills well water and bought City of Martinsburg water.",
   "open_questions": [
-    "Confirm the Martinsburg share and whether EPA-listed interconnections with the district Hedgesville and Bunker Hill systems are normal supply or emergency only; the district report used lists only Martinsburg as seller.",
-    "Pin Potomac River and the plant from GNIS or published coordinates; leave wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local classification for the Potomac River source."
+    "Final blocker: confirm current Martinsburg share and whether the relationship is normal blend supply or interconnection use, because the 2025 CCR omits Martinsburg from its source section while the 2024 CCR lists it as seller.",
+    "Final blocker: Hedgesville and Bunker Hill interconnections not resolved as normal or emergency from opened sources.",
+    "Pins left null; wells not pinned, river and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2025 CCR, 2024 CCR state template and 2024 CCR. Verified Potomac River plus Spring Mills Wells A, B and D, membrane filtration, UV, chlorine, fluoride and corrosion inhibitor, fluoride 0.74 ppm in 2025. Fixed population note with 2024 CCR estimate 34,786 against EPA master 69,372. Seller Martinsburg WV3300212 kept as blend, share null, with 2025 CCR omission classified as a final blocker. Reuse unknown changed to none. Final blockers: current Martinsburg share and share_type confirmation, Hedgesville and Bunker Hill interconnection status, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

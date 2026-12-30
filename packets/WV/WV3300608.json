@@ -2,11 +2,11 @@
   "pwsid": "WV3300608",
   "system_name": "West Virginia American Water Huntington District",
   "state": "WV",
-  "city_or_area": "Huntington, Cabell and Wayne counties, West Virginia, and Lawrence County, Ohio",
+  "city_or_area": "Huntington, Cabell and Wayne counties, West Virginia",
   "population_served": 98647,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf",
+  "utility_website": "https://es.amwater.com/ccr/huntington.pdf",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -20,7 +20,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+        "https://es.amwater.com/ccr/huntington.pdf"
       ]
     },
     {
@@ -33,7 +33,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+        "https://es.amwater.com/ccr/huntington.pdf"
       ]
     },
     {
@@ -46,7 +46,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+        "https://es.amwater.com/ccr/huntington.pdf"
       ]
     },
     {
@@ -59,7 +59,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+        "https://es.amwater.com/ccr/huntington.pdf"
       ]
     },
     {
@@ -72,7 +72,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+        "https://es.amwater.com/ccr/huntington.pdf"
       ]
     }
   ],
@@ -90,38 +90,38 @@
     "filtered": "yes",
     "notes": "Conventional surface water treatment at the Huntington plant.",
     "sources": [
+      "https://es.amwater.com/ccr/huntington.pdf",
       "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Naturally occurring fluoride plus fluoride added at the treatment plant achieves an optimal level of about 0.8 ppm in the report used.",
+    "notes": "West Virginia American Water adds fluoride to the Huntington supply as required by the West Virginia Department of Health, optimal level 0.7 ppm. Latest opened CCR, reporting year 2025, reports fluoride 0.72 ppm. Naturally occurring fluoride is also described in the 2023 report.",
     "sources": [
+      "https://es.amwater.com/ccr/huntington.pdf",
       "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Ohio River surface water only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://es.amwater.com/ccr/huntington.pdf"
     ]
   },
   "local_knowledge": "Huntington drinks the lower Ohio River where West Virginia, Ohio and Kentucky meet.",
   "open_questions": [
-    "Confirm emergency interconnections and any backup source.",
-    "Pin Ohio River and the treatment plant from GNIS or published coordinates; leave the intake unpinned unless the utility publishes it.",
-    "Settle recycled_water_local classification for the Ohio River source."
+    "Final blocker: emergency interconnections and any backup source not described in opened 2023 or 2025 CCRs.",
+    "Pins left null; intake not pinned, river and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2023 CCR and latest 2025 CCR. Verified Ohio River source, conventional coagulation, flocculation, sedimentation, filtration, disinfection, corrosion control and fluoridation, fluoride 0.72 ppm in 2025. Trimmed Lawrence County, Ohio from city_or_area because opened 2025 CCR supports Cabell and Wayne counties and the Ohio service claim was not verified in opened sources. Companywide 98 percent surface, 2 percent groundwater, 1 percent purchased graphic was not treated as a Huntington district leg. Reuse unknown changed to none. Final blockers: emergency interconnections and backup source not published in opened CCRs, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

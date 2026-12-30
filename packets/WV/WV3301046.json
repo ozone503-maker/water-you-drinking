@@ -6,7 +6,7 @@
   "population_served": 25603,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf",
+  "utility_website": "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -20,7 +20,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf"
       ]
     },
     {
@@ -33,20 +33,20 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "New River Regional Water Treatment Plant",
-      "what_happens_here": "Coagulation and settling followed by filtration and disinfection, with a corrosion inhibitor and fluoridation.",
+      "what_happens_here": "Coagulation, flocculation and sedimentation followed by filtration and disinfection, with corrosion control and fluoridation.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf"
       ]
     },
     {
@@ -59,7 +59,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf"
       ]
     },
     {
@@ -72,8 +72,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf",
-        "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf"
       ]
     }
   ],
@@ -81,47 +80,49 @@
   "treatment_local": {
     "steps": [
       "Coagulation",
-      "Settling",
+      "Flocculation",
+      "Sedimentation",
       "Filtration",
       "Disinfection",
       "Corrosion inhibitor",
       "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "Conventional surface water treatment at the New River Regional plant.",
+    "notes": "Conventional surface water treatment at the New River Regional plant, verified in latest opened CCR reporting year 2025. Builder settling wording replaced with flocculation and sedimentation.",
     "sources": [
-      "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf",
+      "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "West Virginia American Water adds fluoride to a level near 0.7 ppm in the New River system.",
+    "notes": "West Virginia American Water adds fluoride to the New River supply. Latest opened CCR, reporting year 2025, reports fluoride 0.59 ppm; earlier reports describe addition toward an optimal level near 0.7 ppm.",
     "sources": [
-      "https://www.amwater.com/wvaw/resources/PDF/newriver_2017.pdf"
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf",
+      "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list New River surface water only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://amwater.com/wvaw/resources/PDF/ccr/newriver_2024.pdf",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/water-quality-reports/newriver.pdf"
     ]
   },
   "local_knowledge": "Fayette County drinks the New River, one of the oldest rivers on the continent, on its way north to become the Kanawha.",
   "open_questions": [
-    "Confirm current treatment steps and fluoride level from the latest report, and any backup source or interconnection.",
-    "Pin New River and the plant from GNIS or published coordinates; leave the intake unpinned unless the utility publishes it.",
-    "Settle recycled_water_local classification for the New River source."
+    "Final blocker: confirm stale EPA-derived Fayetteville seller listing does not reflect a current purchase; opened 2025 CCR lists New River as the source and no seller.",
+    "Final blocker: backup source or emergency interconnection not described in opened CCRs.",
+    "Pins left null; intake not pinned, river and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2024 CCR, 2017 CCR and latest 2025 CCR. Verified New River source, Fayette County service communities, conventional treatment with flocculation and sedimentation, fluoride added, 0.59 ppm in 2025. No seller added: a secondary EPA-derived listing suggesting purchase from Fayetteville appears stale or reversed against the 2008 acquisition history found in checker search and the 2025 CCR sole New River source, classified for Claude before final. Companywide source graphic not treated as a district groundwater or purchased leg. Reuse unknown changed to none. Final blockers: stale seller listing confirmation, backup or interconnection not described, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

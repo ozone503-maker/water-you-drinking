@@ -4,7 +4,7 @@
   "state": "WV",
   "city_or_area": "Martinsburg, Berkeley County",
   "population_served": 16250,
-  "population_note": "Extra seller packet outside the master list core 10. Population 16,250 from EPA system record summary in sources used; checker to confirm against EPA ECHO.",
+  "population_note": "Extra seller packet outside the master list core 10. EPA figure 16,250 retained. City 2024 Source Water Protection Plan lists 15,652 served directly and Berkeley County PSWD as bulk purchaser with 2,477; checker verified 2026-12-30.",
   "epa_source_type": "Groundwater under the influence of surface water",
   "utility_website": "https://www.cityofmartinsburg.org/government/city-departments/water-sewer/water-wastewater-system-information",
   "special": "",
@@ -106,34 +106,33 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Both filtration plants include fluoridation; reported fluoride was 0.825 mg/L in EPA data summarized for this system.",
+    "notes": "Both Kilmer Springs and Big Springs filtration plants include fluoridation in city and 2024 source water protection plan descriptions. No current city CCR with a fluoride level was located in checker search 2026-12-30, so the builder EPA-summary level is not repeated as a sourced level here.",
+    "sources": [
+      "https://www.cityofmartinsburg.org/government/city-departments/water-sewer/water-wastewater-system-information",
+      "https://img1.wsimg.com/blobby/go/d3d564c4-3336-405e-a00c-cb6cf99a6ff7/downloads/MARTINSBURG%202024%20SWPP%20PUBLIC%20VERSION%20REDACTED.pdf?ver=1724241314208"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Kilmer Springs, Big Springs and the Big Springs well only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
       "https://www.cityofmartinsburg.org/government/city-departments/water-sewer/water-wastewater-system-information"
     ]
   },
-  "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
-    "sources": [
-      "https://www.cityofmartinsburg.org/government/city-departments/water-sewer/water-wastewater-system-information",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
-    ]
-  },
   "local_knowledge": "Martinsburg runs two spring-fed filtration plants and can carry the city on either one alone, which is why the county district buys from it.",
   "open_questions": [
-    "Extra seller packet, not in the 500 core list: built because Berkeley County PSWD buys from this system.",
-    "Confirm current population, source names, backup reservoir name and fluoride level from the city current report.",
-    "Pin the plants from published coordinates if available; leave springs and well unpinned unless the city publishes them.",
-    "Settle recycled_water_local classification for the spring sources."
+    "Final blocker: name of alternate raw water reservoir not given in opened city or 2024 plan sources.",
+    "Final blocker: current CCR fluoride level not located; fluoridation itself is verified at both plants.",
+    "Pins left null for springs and well; plant coordinates not added without a published coordinate source."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened city water page and 2024 Source Water Protection Plan. Verified two spring sources, two direct filtration plants with fluoridation, seven interconnections to Berkeley County PSWD, and unnamed alternate raw water reservoir backup. Fixed population note and removed unsourced fluoride level. Reuse unknown changed to none: spring and well sources only, no reuse program described. Final blockers: backup reservoir name not published in opened sources, no current CCR level located, null pins for springs and well by rule.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

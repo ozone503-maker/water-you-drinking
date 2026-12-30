@@ -47,7 +47,8 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://getmountainwater.com/blog/fairmont-water"
+        "https://getmountainwater.com/blog/fairmont-water",
+        "http://www.psc.state.wv.us/scripts/webdocket/ViewDocument.cfm?CaseActivityID=237161&NotType='WebDocket'"
       ]
     },
     {
@@ -60,6 +61,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
+        "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025",
         "https://getmountainwater.com/blog/fairmont-water"
       ]
     },
@@ -89,9 +91,11 @@
       "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "Membrane ultrafiltration plant. Step detail is from EPA treatment records as summarized in the source used because the city report does not describe treatment steps; checker to confirm with the city.",
+    "notes": "Membrane ultrafiltration plant. West Virginia PSC filing with 2006 engineering summary verifies the immersed ultrafiltration membrane plant; full step detail including permanganate, sequestration and pH adjustment is from EPA treatment records as summarized in the secondary source used, because the city CCR does not describe treatment steps. Step detail beyond ultrafiltration, chlorination and fluoridation is a final confirmation item. Checked 2026-12-30.",
     "sources": [
-      "https://getmountainwater.com/blog/fairmont-water"
+      "https://getmountainwater.com/blog/fairmont-water",
+      "http://www.psc.state.wv.us/scripts/webdocket/ViewDocument.cfm?CaseActivityID=237161&NotType='WebDocket'",
+      "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025"
     ]
   },
   "fluoride_local": {
@@ -103,27 +107,26 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Tygart Valley River surface water from a single intake only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025"
     ]
   },
   "local_knowledge": "Fairmont sits where the Tygart Valley and West Fork meet to form the Monongahela, and drinks from the Tygart side.",
   "open_questions": [
-    "Confirm treatment steps and fluoridation statement from a city source, and whether any backup intake or interconnection exists for the single river intake.",
-    "Pin Tygart Valley River and the plant from GNIS or published coordinates; leave the intake unpinned unless the city publishes it.",
-    "Settle recycled_water_local classification for the Tygart Valley River source."
+    "Final blocker: confirm full treatment step list and fluoridation statement from a current city source; ultrafiltration is PSC-verified, remaining steps are EPA records via secondary summary.",
+    "Final blocker: backup intake or emergency interconnection for the single Tygart Valley River intake not described in opened sources.",
+    "Pins left null; intake not pinned, river and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened city CCR covering calendar 2025, secondary EPA-record summary, and West Virginia PSC filing. Verified sole Tygart Valley River intake, population 30,586 matching master, fluoride 0.81 ppm highest with range 0.52 to 0.81 in 2025 and water additive in typical source, ultrafiltration membrane plant from PSC filing. Full chemical step list remains secondhand and is classified, not overstated. Reuse unknown changed to none. Final blockers: city confirmation of full treatment steps and fluoridation statement, backup intake or interconnection for the single intake, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -4,7 +4,7 @@
   "state": "WV",
   "city_or_area": "Morgantown and surrounding Monongalia County communities",
   "population_served": 66851,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 66,851 kept exact. Secondary EPA summary in sources used lists 64,644 served; recorded here only. Checked 2026-12-30.",
   "epa_source_type": "Surface water",
   "utility_website": "https://mub.org",
   "special": "",
@@ -26,14 +26,15 @@
     {
       "step": 2,
       "kind": "reservoir",
-      "name": "Cobun Creek Reservoir",
-      "what_happens_here": "Second surface water source, on Cobun Creek in Morgantown.",
+      "name": "Cobun Creek Reservoir and George B. Flegal Dam and Reservoir",
+      "what_happens_here": "Second surface water source on Cobun Creek. The George B. Flegal Dam and Reservoir, completed in 2023, provides backup raw water storage for Morgantown; normal river versus reservoir share was not verified from an opened official MUB source.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://cbpsdwater.com/documents/1153/Water_Quality_Report_2020_Based_on_2019_Data.pdf"
+        "https://cbpsdwater.com/documents/1153/Water_Quality_Report_2020_Based_on_2019_Data.pdf",
+        "https://www.thedaonline.com/news/morgantown/flegal-dam-and-reservoir-to-host-recreational-trail-facilities/article_7d7d1a6e-9af5-11ef-84f1-678be19008f1.html?utm_campaign=blox&utm_source=facebook&utm_medium=social"
       ]
     },
     {
@@ -89,7 +90,15 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "George B. Flegal Dam and Reservoir on Cobun Creek",
+      "when_used": "Backup raw water source completed in 2023; MUB communications director quoted in 2024 reporting said it can provide approximately 33 days of raw water for Morgantown. Older Cobun Creek Reservoir remains part of the Cobun Creek source system.",
+      "sources": [
+        "https://www.thedaonline.com/news/morgantown/flegal-dam-and-reservoir-to-host-recreational-trail-facilities/article_7d7d1a6e-9af5-11ef-84f1-678be19008f1.html?utm_campaign=blox&utm_source=facebook&utm_medium=social"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Pre-oxidation with chlorine",
@@ -108,35 +117,34 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoridation is listed in the EPA treatment record summary for this system and reported fluoride was about 0.59 to 0.61 ppm in buyer reports. Checker to confirm the utility own current statement.",
+    "notes": "Fluoridation is listed in the EPA treatment record summary for this system. Latest opened buyer CCR, Clay Battelle PSD report covering 2025, reports fluoride at the Morgantown Utility Board treatment plant of 0.41 ppm on April 3, 2025, with water additive in typical source. Earlier buyer report showed 0.59 to 0.61 ppm. MUB own current CCR was not located in checker search 2026-12-30.",
     "sources": [
+      "https://cbpsd.myruralwater.com/documents/1153/CCR_2026.pdf",
       "https://cbpsdwater.com/documents/1153/Water_Quality_Report_2020_Based_on_2019_Data.pdf",
       "https://www.tapwaterdata.com/utilities/wv/morgantown-utility-board"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Monongahela River and Cobun Creek Reservoir surface water, with Flegal Reservoir backup storage only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://mub.org",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://cbpsd.myruralwater.com/documents/1153/CCR_2026.pdf"
     ]
   },
   "local_knowledge": "Morgantown has two sources, the Monongahela River and Cobun Creek Reservoir in White Park, a second source many river cities do not have.",
   "open_questions": [
-    "Get the utility current Consumer Confidence Report and confirm treatment steps, fluoridation statement and the river versus reservoir share.",
-    "Confirm backup and emergency interconnections.",
-    "Pin Monongahela River, Cobun Creek Reservoir and the plant from GNIS or published coordinates; leave intakes unpinned unless the utility publishes them.",
-    "Settle recycled_water_local classification for these sources."
+    "Final blocker: get MUB own current CCR and confirm treatment steps, fluoridation statement and Monongahela versus Cobun Creek normal share from an official MUB source.",
+    "Final blocker: emergency interconnections beyond Flegal Reservoir backup not described in opened sources.",
+    "Pins left null; intakes not pinned, river, reservoir and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened mub.org homepage, Clay Battelle 2019 buyer report, Clay Battelle CCR covering 2025, secondary treatment summary, and Daily Athenaeum reporting quoting MUB on Flegal Dam and Reservoir. Verified Monongahela River plus Cobun Creek sources, added Flegal Reservoir completed 2023 as approximately 33-day backup, fluoride added with 0.41 ppm at MUB plant in 2025 buyer CCR. Treatment step detail remains EPA records via secondary summary and normal source share was not verified from an opened official MUB page, both classified. Reuse unknown changed to none. Final blockers: MUB own CCR, treatment steps, source share, emergency interconnections beyond Flegal, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

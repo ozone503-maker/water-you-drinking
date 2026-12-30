@@ -4,7 +4,7 @@
   "state": "WV",
   "city_or_area": "Beckley and Raleigh and Fayette county customers",
   "population_served": 47386,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population 47,386 kept exact. Utility website field points to the Glade Springs wholesale buyer CCR because Beckley own current CCR and website were not located in checker search 2026-12-30. Checked 2026-12-30.",
   "epa_source_type": "Surface water",
   "utility_website": "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
   "special": "",
@@ -27,7 +27,7 @@
       "step": 2,
       "kind": "aquifer",
       "name": "Sweeneysburg groundwater pool",
-      "what_happens_here": "Second source: groundwater from an entrapped subterranean pool about 275 feet below the surface, drawn by the Sweeneysburg plant. Customers south of Piney Creek receive water solely from Glade Creek.",
+      "what_happens_here": "Second source: groundwater from the Sweeneysburg well, drawn by the Sweeneysburg plant. Opened buyer reporting confirms the Sweeneysburg groundwater leg but does not publish its treatment steps or area share.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -40,7 +40,7 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Glade Creek and Sweeneysburg treatment plants",
-      "what_happens_here": "At Glade Creek: oxidant and coagulant in an inline mixer, flocculation, dissolved air flotation, chlorine disinfection, filtration through fine coal and silicate sand, then caustic soda, fluoride and orthophosphate.",
+      "what_happens_here": "At Glade Creek: oxidant and coagulant in an inline mixer, flocculation, dissolved air flotation, chlorine disinfection, filtration through fine coal and silicate sand, then caustic soda, fluoride and orthophosphate. Sweeneysburg plant treatment steps were not published in opened sources.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -90,41 +90,43 @@
       "Fluoridation",
       "Orthophosphate corrosion control"
     ],
-    "filtered": "yes",
-    "notes": "Glade Creek plant treatment as described by its wholesale buyer report; Sweeneysburg groundwater treatment detail was not in the sources used.",
+    "filtered": "unknown",
+    "notes": "Steps listed are the Glade Creek plant treatment verified in wholesale buyer reports. Filtered is unknown for the whole system because Glade Creek water is filtered, but Sweeneysburg groundwater treatment was not published in opened sources, so neither yes for all own water nor partly is sourced. Checked 2026-12-30.",
     "sources": [
-      "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf"
+      "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf",
+      "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
+      "https://wvlegals.com/annual-drinking-water-quality-report-2018-6/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Beckley Water Company adds fluoride to the water; Glade Creek fluoride was 0.832 ppm in the 2025 report.",
+    "notes": "Beckley Water Company adds fluoride at the Glade Creek plant; Glade Creek fluoride was 0.832 ppm in the 2025 Glade Springs report. Whether the Sweeneysburg leg is fluoridated was not published in opened sources and is a final blocker for area-level tap computation.",
+    "sources": [
+      "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
+      "https://amwater.com/wvaw/resources/PDF/glade-springs-2015.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Glade Creek Reservoir surface water and Sweeneysburg groundwater only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
       "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf"
     ]
   },
-  "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
-    "sources": [
-      "http://amwater.com/wvaw/resources/PDF/ccr/gladesprings_2025.pdf",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
-    ]
-  },
-  "local_knowledge": "Beckley runs two unlike sources: a creek reservoir in the hills and a deep entrapped groundwater pool at Sweeneysburg.",
+  "local_knowledge": "Beckley runs two unlike sources: Glade Creek Reservoir surface water and Sweeneysburg groundwater.",
   "open_questions": [
-    "Confirm Sweeneysburg treatment steps and the Glade Creek versus Sweeneysburg share by area from Beckley own current report.",
-    "Pin Glade Creek Reservoir and the plants from GNIS or published coordinates; leave the well unpinned unless the utility publishes it.",
-    "Settle recycled_water_local classification for Glade Creek Reservoir."
+    "Final blocker: get Beckley own current CCR and confirm Sweeneysburg treatment steps, whether that leg is filtered, and whether it is fluoridated.",
+    "Final blocker: Glade Creek versus Sweeneysburg share by area not published in opened sources.",
+    "Pins left null; well not pinned, reservoir and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened Glade Springs 2025 CCR, Glade Springs 2015 CCR and Town of Pax buyer report. Verified Glade Creek Reservoir about 1.3 billion gallons, Glade Creek treatment with dissolved air flotation and coal and silicate sand filtration, fluoride added at Glade Creek with 0.832 ppm in 2025, and Sweeneysburg groundwater as second source. Fixed filtered from yes to unknown because Sweeneysburg treatment is unpublished in opened sources; partly would also be unsourced. Trimmed unsupported entrapped-pool depth and Piney Creek area claims from chain and local knowledge. Reuse unknown changed to none. Final blockers: Beckley own current CCR, Sweeneysburg treatment, filtration and fluoridation, source share by area, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

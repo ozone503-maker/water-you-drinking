@@ -53,13 +53,14 @@
       "step": 4,
       "kind": "storage",
       "name": "Wheeling distribution storage",
-      "what_happens_here": "Treated water moves to tanks and distribution, including seven smaller systems that buy from Wheeling.",
+      "what_happens_here": "Treated water moves to tanks and distribution, including smaller systems that buy from Wheeling; a 2006 sanitary survey named Bethlehem, Ohio County PSD, Triadelphia, Valley Grove, Benwood for emergency only, and West Alexander.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://evogov.s3.amazonaws.com/media/97/media/148019.pdf"
+        "https://evogov.s3.amazonaws.com/media/97/media/148019.pdf",
+        "http://www.psc.state.wv.us/scripts/webdocket/ViewDocument.cfm?CaseActivityID=177990&NotType='WebDocket'"
       ]
     },
     {
@@ -78,9 +79,10 @@
   ],
   "backup_sources": [
     {
-      "name": "Five wells near the treatment plant",
-      "when_used": "Alternative source if the Ohio River becomes contaminated by a spill. The wells are not under the influence of surface water, are treated the same way as river water, and can provide approximately 50 percent of average daily usage.",
+      "name": "Seven wells near the treatment plant",
+      "when_used": "Alternative source if the Ohio River becomes contaminated by a spill. Transcription of the 2025 report published May 2026 says seven nearby wells, not under the influence of surface water, treated the same way, approximately 50 percent of average daily usage. The 2017 CCR said five wells; current count is updated from the 2025 report transcription and needs official CCR confirmation before final.",
       "sources": [
+        "https://waterqualitylookup.com/water-systems/wv/wv3303516-wheeling/",
         "https://evogov.s3.amazonaws.com/media/97/media/148019.pdf"
       ]
     }
@@ -103,33 +105,32 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride, as hydrofluorosilicic acid, is used in treatment; reported fluoride was about 0.656 mg/L in EPA data summarized for this system.",
+    "notes": "Fluoride as hydrofluorosilicic acid is used in treatment per the 2006 sanitary survey. Transcription of the 2025 report reports fluoride 0.711 ppm collected August 15, 2025, with water additive in typical source. Official 2025 CCR PDF was not located in checker search 2026-12-30.",
     "sources": [
+      "https://waterqualitylookup.com/water-systems/wv/wv3303516-wheeling/",
       "http://www.psc.state.wv.us/scripts/webdocket/ViewDocument.cfm?CaseActivityID=177990&NotType='WebDocket'"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No potable reuse source or program is described for this system; opened sources list Ohio River surface water with nearby well backup only. Upstream treated wastewater discharge alone is not classified indirect reuse for this packet without a utility, state or EPA classification for this supply. Checked 2026-12-30.",
     "sources": [
-      "https://www.wheelingwater.com",
-      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+      "https://waterqualitylookup.com/water-systems/wv/wv3303516-wheeling/"
     ]
   },
-  "local_knowledge": "Wheeling keeps five wells by the plant as a spill backup that can carry about half a normal day without the Ohio River.",
+  "local_knowledge": "Wheeling keeps wells by the plant as a spill backup that can carry about half a normal day without the Ohio River; the 2025 report transcription says seven wells, up from five in the 2017 report.",
   "open_questions": [
-    "Get the current Consumer Confidence Report and confirm treatment, fluoride level and well backup capacity are unchanged.",
-    "Pin Ohio River and the plant from GNIS or published coordinates; leave intake and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local classification for the Ohio River source."
+    "Final blocker: obtain official current Wheeling CCR to confirm seven-well backup count, fluoride level and treatment; checker used a transcription of the 2025 report because the official PDF was not located.",
+    "Pins left null; intake and wells not pinned, river and plant coordinates not added without GNIS or published coordinate source opened."
   ],
   "review": {
     "built_by": "Muse builder WV",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker WV 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened wheelingwater.com homepage with no readable text extracted, 2017 CCR, 2006 PSC sanitary survey, and transcription of the 2025 report published May 2026. Verified Ohio River source, conventional coagulation, flocculation, sedimentation, filtration, chlorine, corrosion control and hydrofluorosilicic acid fluoridation. Updated backup wells from five in 2017 to seven in the 2025 report transcription, fluoride 0.711 ppm in 2025, and qualified the resale list to the six systems named in 2006 instead of an unsourced seven. Reuse unknown changed to none. Final blockers: official current CCR to confirm well count, fluoride and treatment, null pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
