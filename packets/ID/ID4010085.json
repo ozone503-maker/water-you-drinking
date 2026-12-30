@@ -1,0 +1,113 @@
+{
+  "pwsid": "ID4010085",
+  "system_name": "Kuna City Of",
+  "state": "ID",
+  "city_or_area": "Kuna, Idaho",
+  "population_served": 32038,
+  "population_note": "32,038 is the EPA master list number.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "http://kunacity.id.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Treasure Valley and western Snake River Plain aquifers",
+      "what_happens_here": "Two aquifers sit under the Kuna area, the Treasure Valley Aquifer in Idaho Group sediments and the Western Snake River Plain Aquifer, per Idaho DEQ. City wells draw groundwater from this system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/22006",
+        "http://www2.deq.idaho.gov/water/SwaOnlineFiles/636616441010992248_ID4010085 Well 3, 4, 5 2002 SWA Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Nine drinking water wells",
+      "what_happens_here": "The City of Kuna has 9 drinking water wells. Wells 3 and 5 are used only for emergencies. Raw water from Well 4 exceeds the arsenic maximum contaminant level, so it is blended with water from Well 9 before distribution to lower total arsenic.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://kunacity.id.gov/DocumentCenter/View/10712/2025-CCR-?bidId"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Storage tanks and distribution",
+      "what_happens_here": "Historically water was stored in a 500,000 gallon tank at each well, with gaseous chlorine disinfection, per the 2002 DEQ assessment. Current tank total needs confirmation from the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://www2.deq.idaho.gov/water/SwaOnlineFiles/636616441010992248_ID4010085 Well 3, 4, 5 2002 SWA Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Kuna taps",
+      "what_happens_here": "Blended, disinfected well water serves Kuna. The 2025 report lists fluoride at 0.260 to 0.310 ppm and no violations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "http://kunacity.id.gov/DocumentCenter/View/10712/2025-CCR-?bidId"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency Wells 3 and 5",
+      "when_used": "Used only for emergencies, per the 2025 consumer confidence report.",
+      "sources": [
+        "http://kunacity.id.gov/DocumentCenter/View/10712/2025-CCR-?bidId"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection",
+      "Blending Well 4 with Well 9 for arsenic compliance"
+    ],
+    "filtered": "no",
+    "notes": "Treatment named is chlorine disinfection and blending for arsenic. No filtration is named in the 2025 report.",
+    "sources": [
+      "http://kunacity.id.gov/DocumentCenter/View/10712/2025-CCR-?bidId"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No. The City of Kuna does not add fluoride to its water, stated directly in the 2025 report. Natural fluoride was 0.260 to 0.310 ppm in 2025.",
+    "sources": [
+      "http://kunacity.id.gov/DocumentCenter/View/10712/2025-CCR-?bidId"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking water is groundwater wells. A separate Class C recycled water facility east of the city irrigates alfalfa and silage corn under an Idaho DEQ reuse permit; that is non-potable irrigation, not drinking water reuse, so potable reuse is none.",
+    "sources": [
+      "http://kunacity.id.gov/DocumentCenter/View/10712/2025-CCR-?bidId",
+      "https://www2.deq.idaho.gov/admin/LEIA/api/document/download/22006"
+    ]
+  },
+  "local_knowledge": "Nine wells, two kept for emergencies, and one well blended down for arsenic. Kuna growth, including data center demand east of town, rides entirely on Treasure Valley groundwater.",
+  "open_questions": [
+    "Checker: confirm current storage tank count and total, disinfectant form, and whether the 2.0 million gallon tank built for east-side growth is in city service.",
+    "Checker: confirm no normal-supply purchase from Veolia. None listed, to avoid seller loops."
+  ],
+  "review": {
+    "built_by": "Muse builder ID",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

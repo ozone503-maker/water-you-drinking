@@ -1,0 +1,106 @@
+{
+  "pwsid": "ID7100039",
+  "system_name": "Idaho Falls City Of",
+  "state": "ID",
+  "city_or_area": "Idaho Falls, Idaho",
+  "population_served": 69450,
+  "population_note": "69,450 is the EPA master list number.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.idahofallsidaho.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Eastern Snake River Plain Aquifer",
+      "what_happens_here": "Idaho Falls wells pump from the Eastern Snake River Plain Aquifer, the layered basalt aquifer under eastern Idaho.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-",
+        "https://idahofallsidaho.gov/DocumentCenter/View/17310/2023-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "21 groundwater wells",
+      "what_happens_here": "Idaho Falls supplies drinking water from 21 groundwater wells located throughout the city. The 2025 report lists population 69,450 and 26,464 service connections for system ID7100039.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Chlorine disinfection at the wells",
+      "what_happens_here": "A small amount of chlorine is added as a precaution against microbial contaminants that might enter the system. The 2025 chlorine result was 0.2 to 0.3 ppm.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://idahofallsidaho.gov/DocumentCenter/View/17310/2023-Water-Quality-Report",
+        "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Idaho Falls taps",
+      "what_happens_here": "Well water goes straight into city distribution. No river intake, treatment plant or purchased water is named in the reports used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection"
+    ],
+    "filtered": "no",
+    "notes": "Reports name deep wells and a small amount of chlorine. No filtration is named.",
+    "sources": [
+      "https://idahofallsidaho.gov/DocumentCenter/View/17310/2023-Water-Quality-Report",
+      "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Fluoride was 0.3 to 0.4 ppm in the 2025 report table, from erosion of natural deposits. Idaho DEQ, quoted in state reporting, says the only Idaho system that adds fluoride is Mountain Home Air Force Base, so Idaho Falls does not add it.",
+    "sources": [
+      "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-",
+      "https://fluoridealert.org/news/is-fluoride-in-your-idaho-water-what-to-know-as-utah-and-rfk-jr-fight-it/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Supply is 21 groundwater wells in the Eastern Snake River Plain Aquifer. No potable reuse is named, so none.",
+    "sources": [
+      "https://www.idahofallsidaho.gov/DocumentCenter/View/20558/2025-Water-Quality-Report-"
+    ]
+  },
+  "local_knowledge": "Straight from the basalt: 21 deep wells in the Eastern Snake River Plain Aquifer, a little chlorine, and out to the taps beside the Snake River the city is named for, without drinking the river.",
+  "open_questions": [
+    "Checker: find city storage tank count and capacity and add a storage step if published.",
+    "Checker: confirm well count is still 21 and no purchase from Falls Water Company or another neighbor. None listed, to avoid seller loops."
+  ],
+  "review": {
+    "built_by": "Muse builder ID",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
