@@ -1,0 +1,91 @@
+{
+  "pwsid": "WY5601415",
+  "system_name": "City of Casper",
+  "state": "WY",
+  "city_or_area": "Casper",
+  "population_served": 59000,
+  "population_note": "59,000 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.casperwy.gov/services/central_wyoming_regional_water_system/faq.php",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WY5600009",
+      "name": "Central Wyoming Regional Water System Joint Powers Board",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "All Casper water is purchased wholesale from CWRWS. Extra seller packet built in this folder.",
+      "sources": [
+        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
+        "https://www.casperwy.gov/services/central_wyoming_regional_water_system/rates.php"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "kind": "pipeline",
+      "name": "Wholesale delivery from Central Wyoming Regional Water System",
+      "what_happens_here": "Casper purchases wholesale finished water from the Central Wyoming Regional Water System Joint Powers Board. Follow the seller packet WY5600009 for the North Platte River and well chain, ozone, filtration and chloramines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
+        "https://www.casperwy.gov/services/central_wyoming_regional_water_system/rates.php"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "service_area",
+      "name": "Casper taps",
+      "what_happens_here": "The city distributes the purchased water and also sells on to consecutive systems. Casper does not treat its own water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+      ],
+      "step": 2
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "No local treatment; finished water purchased wholesale"
+    ],
+    "filtered": "n/a",
+    "notes": "Casper passes bought water through. Filtering happens at the seller: river share filtered, well share riverbank-filtered and ozonated. See seller packet WY5600009.",
+    "sources": [
+      "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf",
+      "https://www.casperwy.gov/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf?t=202508180935570"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Casper adds no fluoride locally and is reported among Wyoming's large cities that do not fluoridate. The seller's fluoride is picked up from its packet.",
+    "sources": [
+      "https://fluoridealert.org/news/barron-anti-fluoride-activists-emulating-the-anti-vaxxers/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Casper's own sources are none; it buys finished water. No local potable reuse. Seller reuse is picked up from WY5600009.",
+    "sources": [
+      "https://iflycasper.com/wp-content/uploads/2026/03/2025-City-of-Casper-CCR-Memo-Report-Wholesale.pdf"
+    ]
+  },
+  "local_knowledge": "Casper's glass is North Platte water bought wholesale from the regional board it majority-owns and operates: river water ozonated and filtered, well water ozonated, no added fluoride.",
+  "open_questions": [
+    "Checker: confirm no local booster chlorination or fluoride addition in city distribution."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

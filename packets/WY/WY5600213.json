@@ -1,0 +1,102 @@
+{
+  "pwsid": "WY5600213",
+  "system_name": "Town of Jackson",
+  "state": "WY",
+  "city_or_area": "Jackson",
+  "population_served": 24760,
+  "population_note": "24,760 is the EPA master list number.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.jacksonwy.gov/174/water-division",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "kind": "aquifer",
+      "name": "Alluvial aquifers of Jackson Hole",
+      "what_happens_here": "Water is drawn from alluvial aquifers beneath the valley floor. Teton County drinking water is almost exclusively groundwater from this shallow alluvial system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+      ],
+      "step": 1
+    },
+    {
+      "kind": "well_field",
+      "name": "Seven groundwater wells",
+      "what_happens_here": "The town's source consists of seven groundwater wells drawn from alluvial aquifers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+      ],
+      "step": 2
+    },
+    {
+      "kind": "treatment_plant",
+      "name": "Disinfection",
+      "what_happens_here": "Water is treated by disinfection, addition of chlorine or other disinfectant to kill bacteria and microorganisms. No filtration plant is described.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+      ],
+      "step": 3
+    },
+    {
+      "kind": "service_area",
+      "name": "Jackson taps",
+      "what_happens_here": "Well water is distributed across town, with a large seasonal visitor load on top of resident population.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+      ],
+      "step": 4
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection"
+    ],
+    "filtered": "no",
+    "notes": "Treatment described in the 2025 report is disinfection only; groundwater wells, no filtration.",
+    "sources": [
+      "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Fluoride measured 0.1 to 0.4 ppm (2022), below the 0.7 ppm recommended fluoridation level, and the report's treatment description lists disinfection only with no fluoride addition. No explicit does-not-fluoridate statement was found, so unknown rather than a clean no.",
+    "sources": [
+      "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source named is seven alluvial wells. No potable reuse project feeds the supply by design.",
+    "sources": [
+      "https://www.jacksonwy.gov/DocumentCenter/View/9478/2025-Water-Quality-Report"
+    ]
+  },
+  "local_knowledge": "Mountain-town well water: Teton snowmelt filtered by valley gravel, chlorinated, and served to far more visitors than residents in peak season.",
+  "open_questions": [
+    "Checker: confirm with the town whether fluoride is added. Levels and treatment description suggest no, but no explicit statement was found.",
+    "Checker: confirm well names/locations the town publishes and any emergency interconnects."
+  ],
+  "review": {
+    "built_by": "Muse builder WY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
