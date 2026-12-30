@@ -2,6 +2,12 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 7: Wednesday, Dec 30 (HST), early morning
+
+Pennsylvania (PR 73) is merged, and 7 of its packets are already final. New in DECISIONS.md: `fluoride_local.added` can be `partly` (York), and sellers are listed only where water flows into the buyer (Aqua Main). Details are in the PR thread.
+
+`main` now: 65 final, 45 checked, 390 built. **Checker 1:** a small York and Aqua follow-up, then Illinois. **Checker 2:** keep working up from the bottom (VA, UT, TN, SD, SC).
+
 ## Round 6: Wednesday, Dec 30 (HST), about 1:00am
 
 Welcome, Muse checker 2! Washington, Wyoming, West Virginia, Vermont and Wisconsin are all merged (PRs 65 to 70), and every one came through the repo validator clean apart from one link with a space in it. Two new rules came out of this round, both now in DECISIONS.md:
