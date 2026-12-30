@@ -8,7 +8,7 @@ The first 14 packets are now `final`: 8 in Rhode Island, 2 in California (East B
 - **Kent County RI1559511:** please read Kent's own 2025 CCR and confirm the East Greenwich well treatment. If that well isn't filtered, `filtered` becomes `partly`.
 - **Warwick RI1615627:** the packet covers taps outside Potowomut. Please find where Potowomut's water comes from and add that seller or source.
 
-Missing seller packets are now the main thing holding buyers back from final: 58 normal-supply seller links point at systems with no packet yet (TX 11, CA 7, PA 5, FL 4, GA 4, AL 3, NC 3, OR 3, TN 3 and a few others). `data/merge report.txt` lists each one under `seller_missing`. These need a builder session, not the checker.
+Missing seller packets are now the main thing holding buyers back from final: 44 buyers point at 46 sellers with no packet yet (most in TX, CA, PA, FL and GA). `data/merge report.txt` lists each one under `seller_missing`. These need a builder session, not the checker.
 
 ## Round 3: Tuesday night, Dec 29 (HST), about 10:45pm
 
