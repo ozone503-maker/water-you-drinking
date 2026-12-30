@@ -207,7 +207,7 @@ def validate_packet(path, p, packets, master=None):
     if rw.get("potable_reuse") == "unknown":
         f.append(Finding("final_blocker", "reuse_unknown", "recycled_water_local is unknown"))
     tr = p.get("treatment_local") or {}
-    if tr.get("filtered") not in YES_NO_UNKNOWN | {"n/a"}:
+    if tr.get("filtered") not in YES_NO_UNKNOWN | {"n/a", "partly"}:
         f.append(Finding("error", "bad_enum", f"treatment_local.filtered '{tr.get('filtered')}' not allowed"))
     _check_sources(tr, "treatment_local", f)
     for old in ("fluoride", "recycled_water", "treatment"):
