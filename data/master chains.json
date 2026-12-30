@@ -6624,9 +6624,9 @@
    "checked_by": "Muse checker CA 1",
    "checked_on": "2026-12-29",
    "checker_notes": "Checked 2026-12-29. Opened every unique packet URL (5 packet URLs: utility site, California SDWIS detail, 2024 annual water quality report, treatment page, Bureau of Reclamation Freeport material) plus 4 verification pages beyond the packet (2025 annual water quality report, recycled water page, November 6 2025 board memo on aqueduct repairs and interties, TopoQuest USGS place names page for Pardee Reservoir). Identity verified in SDWIS: CA0110005 EAST BAY MUD, surface water, population 1468000 matching the EPA master count, Oakland address. Chain, backup dry year Sacramento River supply, treatment and filtered yes verified against the 2025 report and treatment page. Fluoride added yes confirmed in the 2025 report, optimum and average 0.7 ppm. Recycled potable reuse none confirmed on the district recycled water page, which says recycled water is not added to drinking water. Seller CA0710003 emergency confirmed by SDWIS purchase listing plus the 2025 board memo raw intertie capacity, no share percent published. Fixes: updated 2024 report citations to the 2025 report, San Pablo plant out of service in 2025, corrected fluoride range and removed unsourced 1976 date, removed unsourced inline versus conventional treatment claim, added ozonation step for Sobrante and Upper San Leandro, added Pardee Reservoir GNIS pin 38.26331, -120.84521. Remaining blockers: missing emergency seller packet CA0710003 (not a validator final blocker while emergency), null coordinates on all chain steps except Pardee Reservoir including grouped reservoir and plant steps. Not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (EBMUD fluoridates at its plants). Reuse none and the emergency Contra Costa intertie hold.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -6647,11 +6647,11 @@
     "East Bay MUD: Fluoridation",
     "East Bay MUD: Corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "CA0110005",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -7860,9 +7860,9 @@
    "checked_by": "Muse checker CA 1",
    "checked_on": "2026-12-29",
    "checker_notes": "Checked 2026-12-29. Opened every unique packet URL (5 packet URLs: utilities page, treatment process page, 2024 consumer confidence report PDF, State Water Board order R5-2007-0086, Harvest Water fact sheet) plus 5 verification pages beyond the packet (city 2025 consumer confidence report page, California SDWIS Sacramento County listing and CA3410020 detail page, CEQAnet Water+ project page, California American Water Parkway 2025 report). One repeat open of the 2024 report at a later line offset failed with a rate limit error and was not repeated; the full report had already opened. Identity verified: CA3410020 CITY OF SACRAMENTO MAIN, surface water, population 527979 retained from the EPA master list, utility website loads and is the city utilities department. Chain 80 percent rivers and 20 percent wells, intakes, both plants, storage and taps verified against the city treatment page, 2025 report page and State Water Board order. Treatment and filtered yes verified, sand and anthracite filters at both river plants. Fluoride added yes confirmed for 2025 by the Parkway buyer report City of Sacramento table, average 0.7 ppm, plus hydrofluosilicic acid in the State Water Board order. Recycled potable reuse none: Harvest Water is SacSewer agricultural irrigation and habitat, not city drinking supply. Sellers: no normal purchase seller found in city sources; SDWIS interties classified in open_questions for Claude. Fixes: removed unsourced Sierra and northern California watershed geography and downtown confluence wording, updated 2024 report citations to the 2025 report page where it supports the fact, corrected backup wording so wells are a normal 20 percent supplement with no invented redundancy claim, added Parkway 2025 fluoride source. Pins added: none, every step is grouped, linear or unpublished, CEQAnet Fairbairn work area coordinates were not used because the plant step groups two plants. Remaining final blockers: null coordinates on all steps, intertie seller classification decision for Claude. Not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (city river plants add hydrofluosilicic acid). Reuse none holds.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -7880,11 +7880,11 @@
     "City of Sacramento Main: pH adjustment",
     "City of Sacramento Main: On site treatment at groundwater wells"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "CA3410020",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -62207,7 +62207,7 @@
     },
     {
      "pwsid": "RI1592024",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -62342,9 +62342,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus 2024 CCR and RI Health fluoridation page (5 links). CCR year used: reporting year 2024, latest found. Verified identity, EPA population, groundwater sole source, no seller, filtered no, fluoride no, Pawcatuck service. Fixed: Ashaway qualified out of current supply, well count updated to twelve wells at seven fields with active split unresolved, treatment chemicals named exactly, fluoride source replaced from 2018 CCR to 2024 CCR, storage and mileage dated to 2012 with Ledward demolition noted, Richmond tanker backup and no interconnections added, utility website changed from 2018 CCR archive to town billing page, reuse sources. Remaining final blockers: coordinates null (honest unknown); current active well split, current storage count and capacity, and Richmond agreement currency are honest unknowns.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride no holds: natural only, 0.17 ppm max in the Westerly CCR.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62357,11 +62357,11 @@
     "Westerly Water Department: Blended polyphosphate corrosion inhibitor",
     "Westerly Water Department: Miox mixed oxidant disinfection including chlorine"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1559512",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -62515,9 +62515,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus 2025 CCR and RI Health fluoridation page (7 links). CCR year used: 2025. Verified identity, EPA population retained against town count, aquifer chain, no normal seller, filtered no, fluoride no on official sources, storage and service area. Fixed: well inventory versus operated count separated and updated to six operated in 2025, treatment scope qualified, fluoride advocacy source removed, backup replaced with five interconnections and agreement status from the plan, unsupported EPA wholesale and sells-to-Kent wording removed, reuse sources. Remaining final blockers: coordinates null (honest unknown); which six wells operated, Well 10 status, interconnection agreement currency, and disinfection scope by well are honest unknowns.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride no holds: RIDOH-posted infrastructure plan (Jan 2026) lists caustic, phosphate inhibitor and hypochlorite only; 2025 CCR fluoride at most 0.2 ppm, natural.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62530,11 +62530,11 @@
     "Town of North Kingstown Water Department: Corrosion inhibitor addition",
     "Town of North Kingstown Water Department: Sodium hypochlorite disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1559517",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -62650,9 +62650,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened both packet links; latest CCR is the cited 2025 report (2 links). CCR year used: 2025. Verified identity, PWSID in CCR, EPA population retained, chain, no seller, treatment sequence, filtered yes by carbon filtration, fluoride yes, Harris Pond supplemental backup. Fixed: Harris Pond area clarified as watershed area, fluoride result added, reuse sourced to CCR plus DEM context. Remaining final blockers: coordinates null (honest unknown); CCR does not enumerate possible wholesale service, so service area is not broadened beyond opened evidence.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (2025 CCR, 0.99 ppm, added). Reuse none, filtered yes hold.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62669,11 +62669,11 @@
     "Woonsocket Water Division: Corrosion inhibitor addition",
     "Woonsocket Water Division: pH adjustment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1559518",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -62796,9 +62796,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 4 packet links plus fluoride suspension notice and treatment and quality page (6 links). CCR year used: 2025. Verified identity, EPA population, nine reservoirs, two plants, treatment, filtered yes, no seller, wholesale Portsmouth. Fixed: service area expanded to part of Portsmouth and Naval Undersea Warfare Center, fluoride suspension dated August 3, 2026 with not resumed status November 17, 2026 and suspension notice cited as controlling source, storage step sourced to utility pages, St. Marys spelling corrected, reuse sources, fluoride open question resolved and removed. Backup list stays empty: no distinct backup source named in opened sources, redundancy is nine reservoirs and two plants. Remaining final blockers: coordinates null (honest unknown).",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride no holds: city notice says the feed went offline Aug 3, 2026, no restart as of Nov 17. Recheck when Newport restarts it.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62814,11 +62814,11 @@
     "Newport Water Division (City of Newport): Disinfection",
     "Newport Water Division (City of Newport): pH adjustment and corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1592010",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -62975,9 +62975,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 5 packet links plus pwsb.org source-water and your-water pages (7 links). CCR year used: 2025. Verified identity, EPA population, no normal seller, treatment, filtered yes, fluoride yes. Fixed: utility website changed from CCR PDF to pwsb.org your-water page, replaced undated careers profile everywhere with utility pages, added wholesale Cumberland, wells reworded as parallel supplement feeding Happy Hollow intake, eight wells confirmed current, raw water pipeline and Lincoln tanks added, reuse sources. Backup decision: emergency well pumping date-qualified to its 2013 source and generic emergency interconnections added from WSSMP. Remaining final blockers: coordinates null (honest unknown); whether emergency direct well pumping is still current practice and interconnection names and capacities are honest unknowns.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (2025 CCR, added for tooth decay). Reuse none, filtered yes hold.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -62995,11 +62995,11 @@
     "Pawtucket Water Supply Board: Fluoride addition",
     "Pawtucket Water Supply Board: Orthophosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1592021",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -63129,9 +63129,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus Providence reports page, 2024 WSSMP update, and Warwick 2025 CCR (6 links). CCR year used: 2025, verified through East Providence and Warwick wholesale customer CCRs carrying Providence data; direct Providence 2025 PDF link was not exposed on its reports page. Verified identity, EPA population, chain order, no seller, treatment, filtered yes, fluoride yes. Fixed: added portion of Smithfield and seven wholesale customers, sourced Holton plant name and pipeline step to WSSMP instead of treatment page alone, added storage to pipeline step, rapid sand filtration, fluoride 2025 range, reuse sources. Remaining final blockers: coordinates null with no sourced public pin (honest unknown); no emergency purchase interconnection for Providence itself found in opened official sources (honest unknown, backup list left empty, none invented).",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (Providence Water treatment process page lists fluoridation; wholesale customers' 2025 CCRs carry 0.58 to 0.77 ppm). Reuse none and filtered yes hold.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -63170,11 +63170,11 @@
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1592024",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -63285,9 +63285,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 4 packet links. CCR year used: 2025, plus September 2025 CWIRP. Verified identity, EPA population, seller Providence share all, filtered n/a with local chlorination only, fluoride local no. Fixed: utility website changed from stale 2023 report page with a mistyped PWSID to the 2025 CCR, fluoride citation added CWIRP, backup rewritten from CWIRP specifics and unsupported EPA records sentence removed, Pawtucket Pipeline updated to 90 percent design in 2025, service exceptions added, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean, seller final, lookup reads right. Buys all its water from Providence (now final), adds chlorine only at Kent Heights. At the tap: fluoride yes, reuse none, filtered yes, all from Providence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -63306,15 +63306,15 @@
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1615610",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "RI1592024",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -63460,7 +63460,7 @@
     },
     {
      "pwsid": "RI1592024",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -63581,9 +63581,9 @@
    "checked_by": "Muse checker RI 1",
    "checked_on": "2026-12-29",
    "checker_notes": "QC 2026-12-29, Muse checker RI 1. Opened all 3 packet links plus 2025 CCR, August 2026 board packet, and authority about page (6 links). CCR year used: 2025, replacing 2017 CCR for current facts. Verified EPA population, seller Providence share all, service towns, fluoride local no. Fixed: 2017 CCR replaced, former reservoirs and Child Street plant removed as claimed emergency backup, East Providence backup rewritten with direction and capacity, Swansea emergency connection added, local chlorine injection step added with filtered n/a kept, fluoride sourced to 2025 CCR, utility website changed from old CCR PDF to authority page, Pawtucket Pipeline status noted, reuse sources. Remaining final blockers: coordinates null (honest unknown); seller Providence not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean, seller final, lookup reads right. Buys all its water from Providence through the East Bay Pipeline; Child Street plant out of service since 2011 (BCWA 2025 CCR). At the tap: fluoride yes, reuse none, filtered yes.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -63602,15 +63602,15 @@
     "Providence Water (City of Providence): Orthophosphate corrosion control",
     "Providence Water (City of Providence): Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "RI1647515",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "RI1592024",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -69300,9 +69300,9 @@
    "checked_by": "Muse checker TX 1",
    "checked_on": "2026-12-29",
    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 6 unique packet links. Replaced SEO and 1999/2001 reports with 2025 report and 2024 plan, ozone at all three plants, fluoride yes 2025 avg 0.627 ppm, reuse indirect with precise Elm Fork return flow and NTMWD exchange basis, filtered yes. Grouped steps null pin.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (since 1966, 2025 average 0.627 ppm). Reuse indirect holds on the Elm Fork return flow and NTMWD exchange basis. NTMWD consecutive link stays an open question.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69318,11 +69318,11 @@
     "DALLAS WATER UTILITY: Chloramine disinfection",
     "DALLAS WATER UTILITY: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TX0570004",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -69524,9 +69524,9 @@
    "checked_by": "Muse checker TX 1",
    "checked_on": "2026-12-29",
    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 6 unique packet links. Added Upper Valley plant, desalination and recharge official sources, Fred Hervey pin, fluoride no natural 2025 avg 0.58 ppm, reuse indirect verified, filtered yes.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride no holds: El Paso Water does not fluoridate, natural only. Reuse indirect holds (Hueco Bolson recharge).",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69539,11 +69539,11 @@
     "EL PASO WATER UTILITIES: Reverse osmosis desalination for brackish Hueco water",
     "EL PASO WATER UTILITIES: Free chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TX0710002",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -70140,6 +70140,7 @@
    "added": "yes",
    "notes": "2025 CCR fluoride 0.48 ppm, source language includes water additive which promotes strong teeth, proving addition by this system. Chemical name dropped, secondary only.",
    "sources": [
+    "https://corpuschristi.legistar.com/View.ashx?GUID=739EB06A-CCBC-49C8-AC35-CB8C056C1F91&ID=13218078&M=F",
     "https://www.corpuschristitx.gov/media/gbwlvhok/corpus-christi-web-report.pdf"
    ]
   },
@@ -70162,9 +70163,9 @@
    "checked_by": "Muse checker TX 1",
    "checked_on": "2026-12-29",
    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 8 unique packet links. Added Nueces Groundwater Program disclosure and CCR tension, Mary Rhodes order clarified, 3 reservoir pins, fluoride yes 2025 0.48 ppm, reuse none, filtered yes. No PWS seller, Texana is raw contract.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds and now rests on the city's Aug 2024 council memo (adding fluoride since 1950, hydrofluorosilicic acid supply contract) instead of CCR boilerplate. 2025 CCR 0.48 ppm; fluoride system upgrade at O.N. Stevens is delayed, so levels may stay below 0.7.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -70179,11 +70180,11 @@
     "CITY OF CORPUS CHRISTI: Chloramine disinfection",
     "CITY OF CORPUS CHRISTI: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TX1780003",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -70753,9 +70754,9 @@
    "checked_by": "Muse checker TX 1",
    "checked_on": "2026-12-29",
    "checker_notes": "Checker 2026-12-29, Muse checker TX 1. Opened all 5 unique packet links. Parallel lake intakes, capacities Davis 118, Ullrich 167, Handcox 50 MGD, Lake Austin GNIS pin, fluoride yes, filtered yes, reuse none to planned (indirect potable reuse by 2040, current reclaimed non-potable).",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: PWSID and name match EPA's service area layer; validator clean; Fluoride yes holds (since 1973, reaffirmed 2011). Reuse planned holds: reclaimed water is non-potable today.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -70772,11 +70773,11 @@
     "CITY OF AUSTIN WATER & WASTEWATER: Chloramine disinfection",
     "CITY OF AUSTIN WATER & WASTEWATER: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TX2270001",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
