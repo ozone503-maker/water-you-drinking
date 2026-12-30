@@ -55,3 +55,9 @@ python3 scripts/lookup.py --address "1120 SW 5th Ave, Portland, OR"
 - Some EPA populations are summer peaks (beach towns in Delaware and New Jersey) and one looks wrong (Tri Town Water Board in Massachusetts at 856,000). The `notes` column flags these.
 - Big wholesalers sell water to cities further down the list. The packet for a buyer points at its seller in `buys_water_from`, and the seller's customers list builds itself.
 - A few military bases and campuses made the top 10 in small states. They're real systems, flagged in the notes, and up to us whether they stay.
+
+## The phone app
+
+`app/` is the phone web page: one big "Where's my water from?" button that uses GPS, plus a typed address or city as backup. It asks EPA's service area map which system covers that spot, then shows the chain from source to tap on a map, with fluoride, recycled water and filtered answers. Cities that buy water show their seller's chain too. Anything not fully checked is labeled "Still being checked".
+
+`scripts/build_app.py` builds it into `public/` with a compact `chains.json`. `vercel.json` runs that build, so once the repo is imported into Vercel, every merge to main redeploys the app with the newest packets.
