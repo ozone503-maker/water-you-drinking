@@ -1,0 +1,152 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [
+    {
+      "name": "Chelsea Pumping Station, Hudson River, and southeast Queens groundwater wells",
+      "when_used": "Severe drought or emergency only; Chelsea can tap Hudson River water and Queens wells are an alternative groundwater supply, both requiring substantial work and filtration before normal use.",
+      "sources": [
+        "https://nychazardmitigation.com/documentation/hazard-profiles/drought/",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:NY7003493"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY7003493",
+  "system_name": "New York City System",
+  "state": "NY",
+  "city_or_area": "New York City, five boroughs; DEP also supplies upstate communities",
+  "population_served": 8271000,
+  "population_note": "EPA master-list number kept. DEP report says more than 8.2 million city residents plus about one million people in Westchester, Putnam, Orange and Ulster counties.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www1.nyc.gov/site/dep/about/drinking-water-supply-quality-report.page",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Catskill, Delaware and Croton watersheds",
+      "what_happens_here": "Nearly 2,000 square miles upstate in the Hudson Valley and Catskill Mountains, as far as 125 miles north of the city, feed 19 reservoirs and three controlled lakes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Catskill/Delaware and Croton reservoirs",
+      "what_happens_here": "Two primary surface-water supplies. In 2024 Catskill/Delaware provided 92.7 percent and Croton 7.3 percent of water delivered.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Catskill and Delaware aqueducts",
+      "what_happens_here": "Aqueducts convey Catskill and Delaware water by gravity to Kensico Reservoir in Westchester County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www1.nyc.gov/assets/dep/downloads/pdf/environmental-reviews/kensico-eastview-connection/chapter-1-project-description.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Kensico Reservoir",
+      "what_happens_here": "Balancing reservoir where Catskill and Delaware flows are blended before treatment and travel south.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www1.nyc.gov/assets/dep/downloads/pdf/environmental-reviews/kensico-eastview-connection/chapter-1-project-description.pdf",
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Catskill/Delaware UV Disinfection Facility and Croton filtration",
+      "what_happens_here": "Catskill/Delaware water is disinfected with chlorine and ultraviolet light and is not filtered under a Filtration Avoidance Determination. Croton water is filtered before disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Hillview Reservoir",
+      "what_happens_here": "Finished-water reservoir in Yonkers feeding city tunnels and distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www1.nyc.gov/assets/dep/downloads/pdf/environmental-reviews/kensico-eastview-connection/chapter-1-project-description.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "New York City taps",
+      "what_happens_here": "DEP delivers about one billion gallons a day to city residents, with additional supply to upstate communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection",
+      "Ultraviolet disinfection for Catskill/Delaware supply",
+      "Croton filtration",
+      "Food-grade phosphoric acid and sodium hydroxide for corrosion control"
+    ],
+    "filtered": "unknown",
+    "notes": "Mixed supply: most Catskill/Delaware water is unfiltered, Croton water is filtered. Enum has no partly value, so filtered is unknown pending checker or Claude ruling.",
+    "sources": [
+      "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "DEP adds fluoride at 0.7 mg/L as directed by NYC Health Department; 99.7 percent of Catskill/Delaware water produced in 2024 was fluoridated.",
+    "sources": [
+      "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "DEP report lists Catskill/Delaware and Croton surface-water supplies as the sources; no potable reuse source is listed.",
+    "sources": [
+      "https://doccs.ny.gov/system/files/documents/2025/06/municipal-supply-edg-2024-drinking-water-supply-quality-report_0.pdf"
+    ]
+  },
+  "open_questions": [
+    "Filtered enum needs a ruling for a mixed unfiltered Catskill/Delaware and filtered Croton supply.",
+    "Pin Kensico, Hillview and Croton plant from published or GNIS coordinates; watershed and reservoirs should be polygons, not single pins.",
+    "Confirm current status and permitted use of Chelsea and Queens emergency supplies."
+  ]
+}

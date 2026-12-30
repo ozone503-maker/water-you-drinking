@@ -1,0 +1,138 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NY7003493",
+      "name": "New York City System",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Yonkers obtains drinking water from the New York City Water Supply System through Lower Catskill Aqueduct connections; most water originates in Catskill and Delaware watersheds.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/9999",
+        "https://www.yonkersny.gov/DocumentCenter/View/4917/2021-Water-Quality-Report-PDF?bidId="
+      ]
+    },
+    {
+      "pwsid": "",
+      "name": "Westchester County Water District #1",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Water also enters Yonkers from eight interconnections to WCWD #1 Kensico-Bronx pipeline; southern interconnections are sourced from NYC Lower Delaware Aqueduct, upper pipeline treatment differs and does not add fluoride.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY5903465",
+  "system_name": "Yonkers City",
+  "state": "NY",
+  "city_or_area": "City of Yonkers, Westchester County",
+  "population_served": 211569,
+  "population_note": "EPA master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.yonkersny.gov/Archive.aspx?AMID=52",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Catskill and Delaware watersheds",
+      "what_happens_here": "Most Yonkers water originates in protected Catskill and Delaware watershed areas west of the Hudson River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/4917/2021-Water-Quality-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Kensico Reservoir",
+      "what_happens_here": "Catskill and Delaware aqueduct water is blended at Kensico Reservoir in Westchester County before traveling south toward Hillview Reservoir in Yonkers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "NYC aqueduct connections and WCWD #1 Kensico-Bronx pipeline",
+      "what_happens_here": "Yonkers takes water from two NYC Lower Catskill Aqueduct connections and eight WCWD #1 Kensico-Bronx pipeline interconnections.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Yonkers distribution storage and piping",
+      "what_happens_here": "Water enters 385 miles of distribution piping in older report descriptions and serves Yonkers metered connections.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/4917/2021-Water-Quality-Report-PDF?bidId="
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Yonkers taps",
+      "what_happens_here": "City of Yonkers Bureau of Water distributes purchased surface water to city customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local source treatment described; upstream NYC DEP chlorine, ultraviolet disinfection, corrosion control and fluoride for aqueduct and lower K-B water",
+      "WCWD #1 upper K-B water treated similarly by Westchester County except fluoride addition"
+    ],
+    "filtered": "n/a",
+    "notes": "Yonkers passes through purchased treated water; treatment is upstream by NYC DEP or Westchester County.",
+    "sources": [
+      "https://www.yonkersny.gov/DocumentCenter/View/9999"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Yonkers itself does not add fluoride in the sources used. NYC DEP fluoridates Catskill/Delaware water; WCWD #1 upper K-B water is treated except for fluoride addition, so at-the-tap fluoride depends on entry point.",
+    "sources": [
+      "https://www.yonkersny.gov/DocumentCenter/View/9999"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Yonkers source is purchased NYC surface water through aqueduct and WCWD #1 pipeline; no local potable reuse source is listed.",
+    "sources": [
+      "https://www.yonkersny.gov/DocumentCenter/View/9999"
+    ]
+  },
+  "open_questions": [
+    "Find WCWD #1 PWSID and build its seller packet; it is outside the 10 core packets in this build and blocks final.",
+    "Get current purchase percentages for NYC direct versus WCWD #1.",
+    "Confirm whether Yonkers adds any local chlorine booster or corrosion chemical after entry points."
+  ]
+}

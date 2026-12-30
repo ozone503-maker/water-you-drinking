@@ -1,0 +1,117 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY4303673",
+  "system_name": "Veolia Water New York",
+  "state": "NY",
+  "city_or_area": "Rockland County and parts of Orange County",
+  "population_served": 270000,
+  "population_note": "EPA master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://mywater.veolia.us/water-in-my-area/water-quality-reports",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "60 drilled wells in Rockland County",
+      "what_happens_here": "About 70 percent of supply is from wells located throughout the county.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: individual well pins not sourced.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake DeForest and Letchworth reservoirs",
+      "what_happens_here": "About 30 percent of supply is surface water from Lake DeForest and Letchworth reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Lake DeForest and Letchworth water treatment plants",
+      "what_happens_here": "Lake DeForest uses ozone, dissolved air flotation and dual-media filtration; Letchworth uses conventional chemical addition, mixing, flocculation, sedimentation, filtration, disinfection and corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Well treatment stations",
+      "what_happens_here": "All wells get sodium hypochlorite disinfection and polyphosphates for corrosion control; certain wells get granular activated carbon, aeration, ultraviolet disinfection, and GWUDI wells get UV and filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Veolia Rockland taps",
+      "what_happens_here": "Customers receive blended well and reservoir water depending on location and operations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Lake DeForest: ozone, powdered activated carbon, coagulation, dissolved air flotation, dual-media filtration, sodium hypochlorite, polyphosphates and sodium hydroxide",
+      "Letchworth: conventional coagulation, flocculation, sedimentation, filtration, disinfection and corrosion control",
+      "Wells: sodium hypochlorite and polyphosphates, with GAC, aeration or UV at certain wells"
+    ],
+    "filtered": "yes",
+    "notes": "Surface water is filtered; well filtration is site-specific, including GAC and GWUDI filtration at certain wells.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Veolia CCR treatment descriptions for Lake DeForest, Letchworth and wells do not list fluoride addition. Checker should confirm an explicit no-fluoridation statement.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Veolia Rockland sources listed are drilled wells and Lake DeForest and Letchworth reservoirs; no potable reuse source is listed.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/w_b26_2025_AWQR_NY_Rockland.pdf"
+    ]
+  },
+  "open_questions": [
+    "Confirm explicit fluoride statement; this build inferred no addition from the CCR treatment list.",
+    "Confirm emergency interconnections and any purchased water.",
+    "Pin Lake DeForest and Letchworth plants and reservoirs from published or GNIS coordinates; do not pin wells."
+  ]
+}

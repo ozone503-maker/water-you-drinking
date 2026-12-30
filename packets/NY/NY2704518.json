@@ -1,0 +1,149 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [
+    {
+      "name": "MCWA Lake Ontario water at Mt. Read Boulevard pump station (exchange agreement zone supply, not emergency)",
+      "when_used": "Normal seasonal zone supply, not emergency-only: Rochester purchases MCWA Lake Ontario water pumped into city distribution at Mt. Read Boulevard pump station, and some city areas receive Hemlock water, Lake Ontario water or a mixture depending on season. This direction is intentionally not in buys_water_from: MCWA lists Rochester as a normal blend seller (Rochester purchases are MCWA other major source under the 2011 exchange agreement, with MCWA net purchases from the City in 2025 and 2024), and DECISIONS.md makes a mutual normal-supply seller loop an error. Keeping both directions as normal sellers would loop, and no source supports calling the Rochester purchase emergency, so it is preserved here, in the chain and in open_questions with sources instead.",
+      "sources": [
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/2026.03.03-Packet-Audit-Committee-Meeting.pdf",
+        "https://www.mcwa.com/my-water/my-water-where-your-water-comes-from/"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse builder NY",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "NY2704518",
+  "system_name": "Rochester City",
+  "state": "NY",
+  "city_or_area": "City of Rochester, with wholesale partners in Lima, Livingston County and MCWA areas",
+  "population_served": 210000,
+  "population_note": "EPA master-list number kept. Rochester report also says 210,000 people in the city.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofrochester.gov/departments/bureau-water",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Hemlock-Canadice watershed",
+      "what_happens_here": "City acquired nearly 7,000 acres of watershed land; lakes are in largely undeveloped Hemlock Canadice State Forest designated in 2010.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.cityofrochester.gov/2025-water-quality-report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Hemlock Lake and Canadice Lake",
+      "what_happens_here": "Hemlock Lake has been Rochester primary source since 1876; Canadice Lake was added in 1919 for additional capacity.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Hemlock Water Filtration Plant",
+      "what_happens_here": "Direct filtration plant, capacity 48 million gallons a day, using pH adjustment, coagulation, filtration, disinfection and fluoridation.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Gravity pipelines to Rochester",
+      "what_happens_here": "Treated Hemlock water flows to the city by gravity through three large pipelines, with wholesale sales along the way, including to MCWA, whose packet lists Rochester as a normal blend seller.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Rush, Cobbs Hill and Highland Park reservoirs",
+      "what_happens_here": "Treated water is stored in city reservoirs before distribution; MCWA Lake Ontario water also enters at Mt. Read Boulevard pump station under the exchange agreement, and some city areas receive Hemlock water, Lake Ontario water or a mixture depending on season. That purchased-water direction is recorded in backup_sources, not buys_water_from, to avoid a mutual normal-supply seller loop with MCWA (see open_questions).",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+        "https://www.cityofrochester.gov/2025-water-quality-report",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/10-2024-Report-on-Operations-and-Accomplishments.pdf",
+        "https://mcwa-wordpress-media.s3.amazonaws.com/wp-content/uploads/2026.03.03-Packet-Audit-Committee-Meeting.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Rochester taps",
+      "what_happens_here": "City Water Bureau provides water to 210,000 people and businesses in Rochester.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not sourced in this build; use service-area or named-feature geometry later.",
+      "sources": [
+        "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "pH adjustment with carbon dioxide for corrosion control",
+      "Coagulation",
+      "Direct filtration",
+      "Chlorine disinfection",
+      "Fluoridation"
+    ],
+    "filtered": "yes",
+    "notes": "Hemlock plant is a direct filtration plant with coagulation, filtration, disinfection and fluoridation.",
+    "sources": [
+      "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Rochester provides controlled low-level fluoride at optimal 0.7 mg/L; levels were within 0.1 mg/L of optimal 99 percent of the time in the report year cited.",
+    "sources": [
+      "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+      "https://www.cityofrochester.gov/2025-water-quality-report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Rochester sources listed are Hemlock and Canadice lakes plus purchased MCWA Lake Ontario water; no potable reuse source is listed.",
+    "sources": [
+      "https://www.cityofrochester.gov/sites/default/files/2026-05/2605%20Water%20Quality%20Report%20for%202025-V4.pdf",
+      "https://www.cityofrochester.gov/2025-water-quality-report"
+    ]
+  },
+  "open_questions": [
+    "Mutual exchange resolved for the packet model, checker to confirm: Rochester buys MCWA Lake Ontario water for some city areas depending on season, and MCWA buys Rochester Hemlock and Canadice water as its other major source, with MCWA reporting net purchases from the City in 2025 ($2,156,808) and 2024 ($1,901,205). Only MCWA buys Rochester (NY2701047) is kept as a normal-supply buys_water_from link; the Rochester purchase is preserved in backup_sources and the chain, not labeled emergency, because no source calls it emergency-only.",
+    "Get MCWA purchase percentage, gross exchange volumes each direction, or seasonal share if Rochester or MCWA publishes them.",
+    "Pin Hemlock plant and city reservoirs from published or GNIS coordinates."
+  ]
+}
