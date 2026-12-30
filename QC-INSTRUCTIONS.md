@@ -292,3 +292,7 @@ Flagging one packet does not stop the state. Land the clean packets, name the bl
 ## Paste-ready start note
 
 QC bot: pull `main` in `ozone503-maker/water-you-drinking`, confirm commit `3dd7245` or newer, read `QC-INSTRUCTIONS.md`, claim one state at stage `check`, and QC every packet in that state against its sources. Sellers before buyers. Open every link. Fix with sources or flag exact blockers. Mark only clean packets `checked`, never `final`, run the validator, and open one packet-only PR per state with checked and blocked PWSIDs named.
+
+## Round notes from Claude
+
+Claude leaves findings and next steps for each QC round in `QC-NOTES-FROM-CLAUDE.md`, newest round on top.
