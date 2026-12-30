@@ -1,0 +1,148 @@
+{
+  "pwsid": "VA3810900",
+  "system_name": "City of Virginia Beach",
+  "state": "VA",
+  "city_or_area": "Virginia Beach",
+  "population_served": 437994,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://virginiabeach.gov",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "VA3710100",
+      "name": "City of Norfolk",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Virginia Beach water is surface water treated at Norfolk's Moores Bridges Water Treatment Plant and pumped into Virginia Beach distribution; the city rechlorinates and distributes it.",
+      "sources": [
+        "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf",
+        "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Gaston",
+      "what_happens_here": "Source lake in Brunswick County on the Virginia, North Carolina border.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://virginiabeach.gov/connect/blog/2026-water-quality-report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Lake Gaston Water Supply Pipeline",
+      "what_happens_here": "76 mile pipeline carries Lake Gaston water east to Lake Prince in Suffolk.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://virginiabeach.gov/connect/blog/2026-water-quality-report",
+        "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Prince",
+      "what_happens_here": "Norfolk owned and operated reservoir in Suffolk receiving the pipeline water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://virginiabeach.gov/connect/blog/2026-water-quality-report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Norfolk Moores Bridges Water Treatment Plant",
+      "what_happens_here": "Filtering and disinfection of Lake Prince water, blended with Norfolk supply, before pumping to Virginia Beach.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://virginiabeach.gov/connect/blog/2026-water-quality-report",
+        "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Finished water to Virginia Beach",
+      "what_happens_here": "Treated water is pumped into the Virginia Beach distribution system and rechlorinated by the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Virginia Beach taps",
+      "what_happens_here": "City customers; Navy bases in the city are on separate systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Norfolk in town lakes, deep wells and river pump overs",
+      "when_used": "During extended dry periods Norfolk supplements its lakes with deep wells and pump overs from the Blackwater and Nottoway Rivers, and in town lakes in Norfolk and Virginia Beach supplement supply.",
+      "sources": [
+        "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Rechlorination and distribution only; filtration and disinfection happen at Norfolk's Moores Bridges plant"
+    ],
+    "filtered": "n/a",
+    "notes": "Virginia Beach buys finished water from Norfolk and distributes it; it does not filter locally.",
+    "sources": [
+      "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf",
+      "https://cnrma.cnic.navy.mil/Portals/81/CNRMA/Documents/Environmental/CCR/2021%202022%20CCR%20Reports/2022%20JEB%20Fort%20Story%20Consumer%20Confidence%20Report.pdf?ver=4BXq7TUyRlNJkEYT3pdV1g=="
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Fluoride is added upstream by Norfolk; Virginia Beach reports fluoride added to prevent tooth decay in its finished water but does not add it locally. The seller packet carries the yes.",
+    "sources": [
+      "https://s3.us-east-1.amazonaws.com/virginia-beach-departments-docs/pu/About/Water-Quality/2026-Water-Quality-Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse in the Lake Gaston supply. Regionally, HRSD SWIFT will recharge the Potomac Aquifer with highly treated wastewater, but that aquifer is not Virginia Beach's drinking source.",
+    "sources": [
+      "https://www.hrsd.com/node/1481"
+    ]
+  },
+  "local_knowledge": "Virginia Beach has almost no fresh water of its own, so its glass travels 76 miles from Lake Gaston and gets treated by Norfolk before it reaches the beach.",
+  "open_questions": [
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder VA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

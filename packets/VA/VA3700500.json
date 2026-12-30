@@ -1,0 +1,143 @@
+{
+  "pwsid": "VA3700500",
+  "system_name": "Newport News Waterworks",
+  "state": "VA",
+  "city_or_area": "Newport News, Hampton, Poquoson, York County and part of James City County",
+  "population_served": 407300,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.nnva.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Diascund Creek Reservoir",
+      "what_happens_here": "Primary surface water source, supplemented by the Chickahominy River as weather dictates.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Chickahominy River above Walkers Dam",
+      "what_happens_here": "River water pumped and transferred through pipes to Waterworks reservoirs for storage when available.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Five Waterworks reservoirs",
+      "what_happens_here": "Waterworks owns and operates five reservoirs that store and supply water to its two treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Lee Hall and Harwood's Mill Water Treatment Plants",
+      "what_happens_here": "Screens, alum and polymer coagulation, clarification, ozone disinfection, filtration, lime, fluoride, zinc orthophosphate corrosion control and chloramines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "desalination",
+      "name": "Lee Hall brackish groundwater reverse osmosis",
+      "what_happens_here": "Very small amounts of brackish deep well groundwater are treated separately by reverse osmosis and blended with treated surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Newport News Waterworks taps",
+      "what_happens_here": "Regional provider for five jurisdictions on the Virginia Peninsula.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Chickahominy River transfers and brackish groundwater wells",
+      "when_used": "Chickahominy River water supplements Diascund Creek Reservoir as weather patterns dictate; brackish Lee Hall wells provide a small second source treated by reverse osmosis.",
+      "sources": [
+        "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Screens",
+      "Alum and polymer coagulation",
+      "Clarification",
+      "Ozone primary disinfection",
+      "Filtration",
+      "Lime pH adjustment",
+      "Fluoride addition",
+      "Zinc orthophosphate corrosion control",
+      "Chloramine secondary disinfection",
+      "Reverse osmosis for brackish well water"
+    ],
+    "filtered": "yes",
+    "notes": "Full conventional surface water treatment with ozone at two plants, plus membrane treatment for the small brackish groundwater stream.",
+    "sources": [
+      "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to help prevent tooth decay, following Virginia Department of Health guidance at the 0.7 mg/L optimum.",
+    "sources": [
+      "https://www.nnva.gov/DocumentCenter/View/37965/Water-Quality-Report-Interactive-2024"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "No deliberate potable reuse in the current Diascund and Chickahominy supply. HRSD is building its first full scale SWIFT facility at the James River Treatment Plant in Newport News to recharge the Potomac Aquifer with drinking water quality treated wastewater; that aquifer is not Waterworks' current source, so this is planned regional reuse, not today's glass.",
+    "sources": [
+      "https://www.hrsd.com/node/1563"
+    ]
+  },
+  "local_knowledge": "Peninsula water is stored rain: Diascund Creek and the Chickahominy fill five reservoirs, and a little salty well water gets reverse osmosis at Lee Hall before blending in.",
+  "open_questions": [
+    "Checker should confirm planned versus none for recycled_water_local: SWIFT recharges an aquifer Waterworks does not currently drink from.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder VA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "pwsid": "VA6059501",
+  "system_name": "Fairfax County Water Authority (Fairfax Water)",
+  "state": "VA",
+  "city_or_area": "Fairfax County and Northern Virginia wholesale",
+  "population_served": 1121613,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.fairfaxwater.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "DC0000001",
+      "name": "Washington Aqueduct Division, U.S. Army Corps of Engineers",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "A smaller part of the Fairfax Water service area receives Potomac River water treated at the Washington Aqueduct Dalecarlia and McMillan plants; Fairfax Water's own Corbalis and Griffith plants supply the rest of its interconnected system. No published share percent recorded.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
+        "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Potomac River",
+      "what_happens_here": "Raw water for the James J. Corbalis Jr. plant at the northern end of Fairfax County, and for the Washington Aqueduct plants serving part of the area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Occoquan Reservoir",
+      "what_happens_here": "Fed by the Occoquan River and Bull Run; supplies the Frederick P. Griffith Jr. plant on the southern border of Fairfax County. Highly treated reclaimed water from the Upper Occoquan Service Authority returns to this watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
+        "https://pubs.acs.org/doi/abs/10.1021/acs.est.2c01555"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Corbalis and Griffith Water Treatment Plants",
+      "what_happens_here": "Coagulation and sedimentation, ozone at Fairfax Water's own plants, activated carbon and sand filtration, chlorine disinfection, corrosion inhibitor and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Washington Aqueduct finished-water connections",
+      "what_happens_here": "Dalecarlia and McMillan treated Potomac water feeds the same interconnected distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
+        "https://www.nab.usace.army.mil/Missions/Washington-Aqueduct/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Interconnected distribution and storage",
+      "what_happens_here": "The four plants feed one interconnected system serving Fairfax County and wholesale customers across Northern Virginia.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Fairfax Water taps",
+      "what_happens_here": "Homes and businesses, plus wholesale systems that buy Fairfax Water finished water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.fairfaxcounty.gov/news/node/252"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Two primary sources plus Washington Aqueduct supply",
+      "when_used": "Potomac River and Occoquan Reservoir plants at opposite ends of the county feed an interconnected system, with Aqueduct plants as a further supply, so one source or plant can back up another.",
+      "sources": [
+        "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Sedimentation",
+      "Ozone (Corbalis and Griffith)",
+      "Activated carbon and sand filtration",
+      "Chlorine disinfection, chloramine residual in distribution",
+      "Corrosion inhibitor",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Fairfax Water treats its own Potomac and Occoquan water at Corbalis and Griffith; the Aqueduct share is treated by the Army Corps.",
+    "sources": [
+      "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at Fairfax Water's plants to protect teeth; finished water reported around 0.6 ppm in recent reports.",
+    "sources": [
+      "https://www.fairfaxwater.org/sites/default/files/newsletters/ccr_2018.pdf",
+      "https://www.fairfaxcounty.gov/news/node/252"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "The Occoquan Reservoir is a deliberate indirect potable reuse system: highly treated reclaimed water from the Upper Occoquan Service Authority is returned to Bull Run and the Occoquan watershed, then withdrawn and treated again at Griffith. The Potomac supply is not a deliberate reuse project.",
+    "sources": [
+      "https://pubs.acs.org/doi/abs/10.1021/acs.est.2c01555"
+    ]
+  },
+  "local_knowledge": "Virginia's biggest water utility runs on two rivers at opposite ends of Fairfax County, and the southern one, the Occoquan, is the nation's first large scale indirect potable reuse reservoir.",
+  "open_questions": [
+    "Share percent for Washington Aqueduct finished water was not found in the sources read; recorded as blend with null percent. Seller DC0000001 has no packet yet, a final blocker.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder VA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
