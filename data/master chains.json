@@ -63844,7 +63844,7 @@
     "step": 4,
     "kind": "well_field",
     "name": "Upper Floridan Aquifer wells",
-    "what_happens_here": "Groundwater wells, including in the Levy and Bluffton areas, add to the supply, especially in high demand periods.",
+    "what_happens_here": "Parallel high-demand source: Upper Floridan wells in Bluffton, Hardeeville and Levy add to supply, especially in high demand periods. Well-leg treatment not settled in opened official sources.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -63889,20 +63889,21 @@
     "Sedimentation",
     "Inclined plate settlers",
     "Dual-media sand and anthracite filtration",
-    "Chlorine and chloramine disinfection"
+    "Chloramine disinfection, with periodic free chlorine"
    ],
-   "filtered": "yes",
-   "notes": "Similar conventional treatment trains at Chelsea and Purrysburg: lime, alum, sedimentation, plate settlers, dual-media filtration, disinfection.",
+   "filtered": "partly",
+   "notes": "Chelsea and Purrysburg conventional trains filter Savannah River water. Filtered changed yes to partly 2026-12-30 because high-demand Floridan well leg is not shown filtered in opened official sources. BJWSA taste page confirms chloramine, periodic free chlorine, PAC for taste and odor.",
    "sources": [
     "https://www.tpomag.com/editorial/2013/03/time_to_think_wso",
-    "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
+    "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId=",
+    "https://www.bjwsa.org/186/Taste-Odor"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is listed as a water additive which promotes strong teeth, about 0.82 to 0.87 ppm at Purrysburg in the 2023 report.",
+   "notes": "Fluoride additive promoting strong teeth. Latest opened CCR calendar 2025: highest 0.55 ppm, range 0.44 to 0.55 ppm. Builder 0.82 to 0.87 ppm was older Purrysburg data.",
    "sources": [
-    "https://bjwsa.org/DocumentCenter/View/1028/2024-Consumer-Confidence-Report-PDF"
+    "https://www.bjwsa.org/DocumentCenter/View/1475/2026-Consumer-Confidence-Report-PDF?bidId="
    ]
   },
   "recycled_water_local": {
@@ -63921,18 +63922,18 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. CCR calendar 2025 used. Fixes: Hardeeville wells added, fluoride updated to 2025 range, chloramine sourced from BJWSA page, filtered yes to partly for unsettled well leg. Reuse none, state plan 2025. Open questions classified honest unknown: current well count, ASR status, Purrysburg expansion, well treatment. Final blockers: those items. Null coords do not block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "Beaufort-Jasper Water & Sewer Authority: Lime pH adjustment",
@@ -63940,13 +63941,13 @@
     "Beaufort-Jasper Water & Sewer Authority: Sedimentation",
     "Beaufort-Jasper Water & Sewer Authority: Inclined plate settlers",
     "Beaufort-Jasper Water & Sewer Authority: Dual-media sand and anthracite filtration",
-    "Beaufort-Jasper Water & Sewer Authority: Chlorine and chloramine disinfection"
+    "Beaufort-Jasper Water & Sewer Authority: Chloramine disinfection, with periodic free chlorine"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "SC0720003",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -63958,7 +63959,7 @@
   "city_or_area": "Sangaree and Berkeley County",
   "population_served": 95345,
   "population_note": "EPA master list count retained exactly as listed.",
-  "epa_source_type": "Surface water (purchased)",
+  "epa_source_type": "Surface water",
   "utility_website": "https://bcws.berkeleycountysc.gov/customers/water-quality/",
   "special": "",
   "buys_water_from": [
@@ -63971,6 +63972,17 @@
     "sources": [
      "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=698&tinwsys_st_code=SC&wsnumber=SC0820002",
      "https://bcws.berkeleycountysc.gov/customers/water-quality/"
+    ]
+   },
+   {
+    "pwsid": "SC1010001",
+    "name": "Charleston Water System",
+    "share_type": "emergency",
+    "share_percent": null,
+    "notes": "SC DWW detail lists one active Charleston connection P08149 plus inactive Charleston connections and inactive wells. Sangaree 2025 CCR normal source is Lake Moultrie only, so Charleston recorded emergency only, excluded from normal glass. Trigger not published in opened sources.",
+    "sources": [
+     "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=698&tinwsys_st_code=SC&wsnumber=SC0820002",
+     "https://bcws.b-cdn.net/wp-content/uploads/docs/2025-Sangaree-CCR-SC0820002.pdf"
     ]
    }
   ],
@@ -64003,8 +64015,8 @@
   ],
   "backup_sources": [
    {
-    "name": "Charleston Water System connection",
-    "when_used": "State system detail lists a Charleston Water System connection as inactive; former wells are also listed inactive. Checker to confirm emergency status.",
+    "name": "Charleston Water System active connection",
+    "when_used": "State detail lists one active Charleston connection; normal CCR source remains Lake Moultrie. Recorded as emergency seller, trigger unpublished. Former wells inactive.",
     "sources": [
      "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=698&tinwsys_st_code=SC&wsnumber=SC0820002"
     ]
@@ -64016,14 +64028,14 @@
    "notes": "Sangaree does not treat its own supply; it distributes treated water bought from the Santee Cooper Lake Moultrie Regional system, with chloramines maintained in distribution.",
    "sources": [
     "https://bcws.berkeleycountysc.gov/customers/water-quality/",
-    "https://BCWS.b-cdn.net/wp-content/uploads/docs/2022-Sangaree-CCR.pdf"
+    "https://bcws.b-cdn.net/wp-content/uploads/docs/2025-Sangaree-CCR-SC0820002.pdf"
    ]
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Sangaree adds no fluoride itself. The seller maintains fluoride concentrations; the app picks that up from the seller packet.",
+   "notes": "Sangaree adds no fluoride itself. Seller Santee Cooper maintains fluoride, 0.64 ppm in Sangaree 2025 CCR; seller packet carries added fluoride.",
    "sources": [
-    "https://BCWS.b-cdn.net/wp-content/uploads/docs/2022-Sangaree-CCR.pdf"
+    "https://bcws.b-cdn.net/wp-content/uploads/docs/2025-Sangaree-CCR-SC0820002.pdf"
    ]
   },
   "recycled_water_local": {
@@ -64036,25 +64048,27 @@
   },
   "local_knowledge": "Sangaree's glass is Lake Moultrie water treated by Santee Cooper and bought wholesale.",
   "open_questions": [
-   "Checker: confirm whether the inactive Charleston connection and old wells are usable emergency backups before final.",
+   "Checker: confirm Charleston active connection trigger and whether any normal Charleston share exists before final.",
    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked buyer after seller. Report year 2025 Sangaree CCR replaces 2022. Major seller correction: builder inactive Charleston claim corrected, one active Charleston connection added as emergency seller, normal all Lake Moultrie retained. EPA source type set to master Surface water, purchased nature in chain and sellers. Local fluoride no, treatment n/a pure distributor. Reuse none. Final blocker: Charleston trigger or normal share confirmation. Null coords do not block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "none",
    "filtered": "yes",
-   "notes": [],
+   "notes": [
+    "Emergency backup water can come from Charleston Water System."
+   ],
    "treatment": [
     "Lake Moultrie Regional Water System: Conventional surface water treatment",
     "Lake Moultrie Regional Water System: Filtration",
@@ -64065,11 +64079,11 @@
    "from": [
     {
      "pwsid": "SC0820002",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "SC0820008",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -64080,7 +64094,7 @@
   "state": "SC",
   "city_or_area": "Moncks Corner and wholesale buyers in Berkeley and Dorchester counties",
   "population_served": 25,
-  "population_note": "EPA lists 25 direct retail people served; this is a wholesale system selling treated Lake Moultrie water to member systems whose populations are counted in their own packets.",
+  "population_note": "EPA lists 25 direct retail people served; wholesale system selling treated Lake Moultrie water to member systems whose populations are counted in their own packets. Checker 2026-12-30: Santee Cooper confirms wholesale role and members; state detail opened but population table was not in extracted text, so 25 retained unverified as final blocker.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.santeecooper.com/community/regional-water-systems/",
   "special": "wholesaler_only",
@@ -64120,7 +64134,8 @@
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://www.santeecooper.com/community/regional-water-systems/",
-     "https://www.summervillecpw.com/vertical/sites/%7B430AA375-15FF-48A2-AE35-430AA712DF82%7D/uploads/Water_Quality_Report_Reporting_Year_2025(1).pdf"
+     "https://www.summervillecpw.com/vertical/sites/%7B430AA375-15FF-48A2-AE35-430AA712DF82%7D/uploads/Water_Quality_Report_Reporting_Year_2025(1).pdf",
+     "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=704&tinwsys_st_code=SC&wsnumber=SC0820008"
     ]
    },
    {
@@ -64175,12 +64190,12 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked extra seller first. Sources opened incl Santee Cooper regional page, Summerville reporting year 2025 report, Sangaree 2025 CCR, SC DWW detail. Pipeline length conflict preserved: Santee Cooper says 20 miles, buyer CCRs say 26 miles. Fluoride yes maintained, 0.64 ppm plant 2025. Reuse none per 2025 SC State Water Plan. Final blockers: confirm EPA retail pop 25, pipeline length, explicit filtration step beyond conventional treatment wording. Null coords do not block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [
    {
@@ -64204,7 +64219,7 @@
    "from": [
     {
      "pwsid": "SC0820008",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -64225,24 +64240,24 @@
     "step": 1,
     "kind": "reservoir",
     "name": "Bushy Park Reservoir",
-    "what_happens_here": "Primary surface source in Berkeley County.",
+    "what_happens_here": "Parallel surface source in Berkeley County; not sequential with Edisto River.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+     "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
     ]
    },
    {
     "step": 2,
     "kind": "river",
     "name": "Edisto River",
-    "what_happens_here": "Second surface source, in Dorchester County.",
+    "what_happens_here": "Parallel second surface source in Dorchester County; both sources feed Hanahan.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+     "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
     ]
    },
    {
@@ -64261,7 +64276,7 @@
     "step": 4,
     "kind": "treatment_plant",
     "name": "Hanahan Water Treatment Plant",
-    "what_happens_here": "pH adjustment, alum coagulation, sedimentation, filtration, chlorine dioxide and chloramine disinfection, fluoride addition.",
+    "what_happens_here": "pH adjustment, alum coagulation, flocculation, sedimentation, sand gravel and anthracite filtration, chlorine dioxide, chloramine residual, fluoride addition.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -64287,7 +64302,8 @@
     "name": "Bushy Park Reservoir and Edisto River",
     "when_used": "Two surface sources feed one plant through deep tunnels, so either source can carry more of the load.",
     "sources": [
-     "https://charlestonwater.com/ArchiveCenter/ViewFile/Item/62"
+     "https://www.charlestonwater.com/149/Water-Treatment",
+     "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
     ]
    }
   ],
@@ -64295,8 +64311,9 @@
    "steps": [
     "pH adjustment",
     "Alum coagulation",
+    "Flocculation",
     "Sedimentation",
-    "Filtration",
+    "Sand, gravel and anthracite filtration",
     "Chlorine dioxide disinfection",
     "Chloramine residual",
     "Fluoride addition"
@@ -64309,9 +64326,10 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is added at Hanahan to support dental health.",
+   "notes": "Fluoride added at Hanahan for dental health. Buyer St Johns 2025 report table for Charleston SC1010001: fluoride 0.24 ppm, range 0.07 to 0.24, additive to reduce tooth decay.",
    "sources": [
-    "https://www.charlestonwater.com/149/Water-Treatment"
+    "https://www.charlestonwater.com/149/Water-Treatment",
+    "https://stjohnswaterco.myruralwater.com/documents/810/CCR_2025.pdf"
    ]
   },
   "recycled_water_local": {
@@ -64330,14 +64348,19 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Latest fluoride evidence buyer 2025 report plus Charleston treatment page; old 2011 archive source removed. Fixes: parallel sources clarified, flocculation and filter media added, fluoride level updated. Reuse none. Open question classified honest unknown: current Bushy Park versus Edisto share, not published in opened sources. Final blocker: source share if Claude requires it. Null coords do not block final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in Charleston Water's 2025 report (fluoride 'Added for dental health') and its FAQ (adjusted to about 0.7 mg/L). Reuse none (river or reservoir intake, de facto rule). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
+   {
+    "pwsid": "SC0820002",
+    "name": "BCWSA Sangaree Water District",
+    "share_type": "emergency"
+   },
    {
     "pwsid": "SC1010002",
     "name": "Mount Pleasant Waterworks",
@@ -64352,17 +64375,18 @@
    "treatment": [
     "Charleston Water System: pH adjustment",
     "Charleston Water System: Alum coagulation",
+    "Charleston Water System: Flocculation",
     "Charleston Water System: Sedimentation",
-    "Charleston Water System: Filtration",
+    "Charleston Water System: Sand, gravel and anthracite filtration",
     "Charleston Water System: Chlorine dioxide disinfection",
     "Charleston Water System: Chloramine residual",
     "Charleston Water System: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC1010001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -64374,7 +64398,7 @@
   "city_or_area": "Mount Pleasant",
   "population_served": 91500,
   "population_note": "EPA master list count retained exactly as listed.",
-  "epa_source_type": "Surface water and groundwater",
+  "epa_source_type": "Surface water",
   "utility_website": "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
   "special": "",
   "buys_water_from": [
@@ -64386,7 +64410,7 @@
     "notes": "Wholesale contract for treated surface water from Bushy Park Reservoir and the Edisto River, blended with local RO groundwater depending on address. No published share percent found.",
     "sources": [
      "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
-     "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+     "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
     ]
    }
   ],
@@ -64425,7 +64449,7 @@
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
      "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
-     "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+     "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
     ]
    },
    {
@@ -64437,7 +64461,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+     "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
     ]
    },
    {
@@ -64460,19 +64484,28 @@
     "sources": [
      "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
     ]
+   },
+   {
+    "name": "Deep Well 6 different aquifer",
+    "when_used": "Town minutes Aug 31 2026: MPW drilling Deep Well 6 into different previously untapped aquifer, intended primary supply for next hundred years. Future supply, not current normal glass.",
+    "sources": [
+     "https://www.tompsc.com/AgendaCenter/ViewFile/Minutes/_08312026-2254"
+    ]
    }
   ],
   "treatment_local": {
    "steps": [
+    "1.0 micron prefiltration",
     "Reverse osmosis",
     "Raw groundwater blend-back about 10 percent",
-    "Chloramine disinfection"
+    "Chloramine disinfection",
+    "Corrosion control pH and alkalinity"
    ],
-   "filtered": "yes",
-   "notes": "Local supply is reverse-osmosis-treated Charleston Aquifer groundwater with blend-back and chloramines.",
+   "filtered": "partly",
+   "notes": "Local RO leg is filtered, but about 10 percent raw groundwater blend-back is unfiltered by design to restore minerals and natural fluoride. Filtered changed yes to partly 2026-12-30. Purchased Charleston leg filtered in seller packet.",
    "sources": [
     "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
-    "https://cms7files1.revize.com/mountpleasantww/bus-directory/Document_center/News/MPW-2018CCR-Web.pdf"
+    "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf"
    ]
   },
   "fluoride_local": {
@@ -64484,9 +64517,9 @@
   },
   "recycled_water_local": {
    "potable_reuse": "planned",
-   "notes": "No potable reuse is in the current supply. MPW has investigated direct potable reuse in a feasibility study as a potential future supply option; reclaimed effluent currently goes to landscape irrigation or discharge.",
+   "notes": "Planned retained: no potable reuse in current supply. MPW investigated direct potable reuse feasibility and Aug 31 2026 town minutes say MPW exploring potable reuse as long term strategy. Reclaimed effluent currently irrigation or discharge, not potable.",
    "sources": [
-    "https://seda.memberclicks.net/assets/site/Newsletters/2022%20February%20Recovery%20Zone%20FINAL.pdf",
+    "https://www.tompsc.com/AgendaCenter/ViewFile/Minutes/_08312026-2254",
     "https://cms7files1.revize.com/mountpleasantww/Document_center/Your%20Water/Annual%20Water%20Quality%20Report/AnnualDrinkingWaterReport_2025_SinglePage_website.pdf",
     "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
    ]
@@ -64499,27 +64532,30 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked buyer after Charleston seller. Report file named 2025 contains 2024 annual report content, recorded as report year 2024. Failed 2018 CCR and SEDA sources removed, town minutes 2026 added. Fixes: EPA source type master Surface water with groundwater mix in chain, prefiltration and corrosion steps, filtered yes to partly for raw blend-back, Deep Well 6 future backup, planned reuse retained with current exploring status. Local fluoride no natural blend-back, seller fluoride separate. Final blockers: groundwater versus purchased share, DPR project status, ASR4 and Gramling status. Null coords do not block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "partly",
    "potable_reuse": "planned",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
+    "Mount Pleasant Waterworks: 1.0 micron prefiltration",
     "Mount Pleasant Waterworks: Reverse osmosis",
     "Mount Pleasant Waterworks: Raw groundwater blend-back about 10 percent",
     "Mount Pleasant Waterworks: Chloramine disinfection",
+    "Mount Pleasant Waterworks: Corrosion control pH and alkalinity",
     "Charleston Water System: pH adjustment",
     "Charleston Water System: Alum coagulation",
+    "Charleston Water System: Flocculation",
     "Charleston Water System: Sedimentation",
-    "Charleston Water System: Filtration",
+    "Charleston Water System: Sand, gravel and anthracite filtration",
     "Charleston Water System: Chlorine dioxide disinfection",
     "Charleston Water System: Chloramine residual",
     "Charleston Water System: Fluoride addition"
@@ -64528,11 +64564,11 @@
    "from": [
     {
      "pwsid": "SC1010002",
-     "status": "built"
+     "status": "checked"
     },
     {
      "pwsid": "SC1010001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -64545,7 +64581,7 @@
   "population_served": 426057,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.greenvillewater.com/documents/CCR-2025.pdf",
+  "utility_website": "https://www.greenvillewater.com/water-resources/water-quality",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -64553,24 +64589,24 @@
     "step": 1,
     "kind": "reservoir",
     "name": "Table Rock Reservoir and North Saluda Reservoir",
-    "what_happens_here": "Protected Blue Ridge foothill reservoirs in northern Greenville County supply the Stovall plant.",
+    "what_happens_here": "Parallel leg: protected Blue Ridge foothill reservoirs in northern Greenville County supply Stovall plant.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+     "https://www.greenvillewater.com/water-resources/water-quality"
     ]
    },
    {
     "step": 2,
     "kind": "lake",
     "name": "Lake Keowee",
-    "what_happens_here": "Lake Keowee supplies the Adkins plant under a state surface water withdrawal permit.",
+    "what_happens_here": "Parallel leg: Lake Keowee supplies Adkins plant, not Stovall.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+     "https://www.greenvillewater.com/water-resources/water-quality"
     ]
    },
    {
@@ -64582,7 +64618,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+     "https://www.greenvillewater.com/water-resources/water-quality"
     ]
    },
    {
@@ -64594,7 +64630,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+     "https://www.greenvillewater.com/water-resources/water-quality"
     ]
    },
    {
@@ -64606,7 +64642,7 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+     "https://www.greenvillewater.com/water-resources/water-quality"
     ]
    }
   ],
@@ -64615,7 +64651,7 @@
     "name": "Three-source, two-plant supply",
     "when_used": "Table Rock, North Saluda and Lake Keowee feed two separate plants, so no single reservoir or plant is the whole supply.",
     "sources": [
-     "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+     "https://www.greenvillewater.com/water-resources/water-quality"
     ]
    }
   ],
@@ -64632,21 +64668,21 @@
    "filtered": "yes",
    "notes": "Stovall uses dissolved air flotation instead of sedimentation; Adkins is conventional filtration. Both filter and disinfect.",
    "sources": [
-    "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+    "https://www.greenvillewater.com/water-resources/water-quality"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is provided to prevent tooth decay; 2025 report lists about 0.6 ppm at both plants.",
+   "notes": "Fluoride added as final treatment step per Greenville Water quality page. Builder 0.6 ppm 2025 CCR value removed 2026-12-30 because CCR PDF fetch was rate limited in checker session and value was not checker-verified from opened page.",
    "sources": [
-    "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+    "https://www.greenvillewater.com/water-resources/water-quality"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
    "sources": [
-    "https://www.greenvillewater.com/documents/CCR-2025.pdf",
+    "https://www.greenvillewater.com/water-resources/water-quality",
     "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
    ]
   },
@@ -64658,12 +64694,12 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Greenville CCR-2025 PDF fetch failed rate limited and was replaced in packet with opened official water quality and treatment page confirming Adkins 90 MGD conventional, Stovall 75 MGD DAF, anthracite filtration, chloramines, fluoride added, corrosion control. Report year gap: latest CCR itself not opened. Reuse none. Final blocker: Claude confirm 2025 CCR fluoride level and capacities at final. Null coords do not block final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in Greenville Water's 2025 CCR ('Added during treatment to prevent tooth decay', average 0.7 ppm). Reuse none (river or reservoir intake, de facto rule). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -64680,11 +64716,11 @@
     "Greenville Water: Fluoride addition",
     "Greenville Water: Corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC2310001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -64695,9 +64731,9 @@
   "state": "SC",
   "city_or_area": "Horry County and the Grand Strand",
   "population_served": 252840,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list retail 252840 retained. SC DWW detail also lists wholesale population 81083.",
   "epa_source_type": "Surface water",
-  "utility_website": "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
+  "utility_website": "https://www.gswsa.com/products_and_services.cfm?page=19",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -64710,37 +64746,59 @@
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
-     "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+     "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
+     "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf"
     ]
    },
    {
     "step": 2,
     "kind": "treatment_plant",
     "name": "Bull Creek Regional Water Treatment Plant",
-    "what_happens_here": "Regional surface water plant treating Bull Creek water for GSWSA customers and wholesale buyers including Conway, Little River and Loris.",
+    "what_happens_here": "45 MGD regional surface plant treating Bull Creek water for GSWSA retail and wholesale buyers including Conway, Little River and Loris.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
-     "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+     "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
+     "https://www.gmcnetwork.com/offices/gmc-office-charleston/"
     ]
    },
    {
     "step": 3,
+    "kind": "well_field",
+    "name": "Active blend wells and ASR wells",
+    "what_happens_here": "Parallel groundwater leg: state detail lists many active wells and ASR wells; engineering project page lists 4 blend wells and 17 ASR wells. ASR wells store treated surface water off peak for peak and emergency withdrawal; blend well treatment not shown filtered.",
+    "lat": null,
+    "lon": null,
+    "coords_from": "No sourced pin recorded; wells not pinned.",
+    "sources": [
+     "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=2674&tinwsys_st_code=SC&wsnumber=SC2620004",
+     "https://www.gswsa.com/products_and_services.cfm?page=19",
+     "https://www.gmcnetwork.com/offices/gmc-office-charleston/"
+    ]
+   },
+   {
+    "step": 4,
     "kind": "service_area",
     "name": "Grand Strand Bull Creek taps",
-    "what_happens_here": "Treated Bull Creek water serves GSWSA retail and wholesale customers.",
+    "what_happens_here": "Bull Creek treated water, ASR recovered water and blend well water serve GSWSA retail and wholesale taps.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report"
+     "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf"
     ]
    }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+   {
+    "name": "Aquifer storage and recovery wells",
+    "when_used": "GSWSA stores treated surface water in ASR wells off peak for emergencies and peak demand; 17 ASR wells in operation or development, nearly 2 billion gallons storage, 11 MGD withdrawal per GSWSA.",
+    "sources": [
+     "https://www.gswsa.com/products_and_services.cfm?page=19"
+    ]
+   }
+  ],
   "treatment_local": {
    "steps": [
     "Surface water treatment",
@@ -64748,49 +64806,50 @@
     "Chloramine and chlorine disinfection",
     "Fluoride addition"
    ],
-   "filtered": "yes",
-   "notes": "Bull Creek is a surface water treatment plant; buyer reports list chloramine and chlorine disinfectants and treated surface water from the Great Pee Dee watershed.",
+   "filtered": "partly",
+   "notes": "Bull Creek surface plant filters river water and ASR water was treated before storage. Filtered changed yes to partly 2026-12-30 because active blend wells enter system and opened sources do not show that groundwater leg filtered.",
    "sources": [
-    "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
-    "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+    "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
+    "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=2674&tinwsys_st_code=SC&wsnumber=SC2620004",
+    "https://www.gswsa.com/products_and_services.cfm?page=19",
+    "https://www.gmcnetwork.com/offices/gmc-office-charleston/"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is listed as a drinking water additive to prevent tooth decay in Bull Creek water in buyer reports.",
+   "notes": "Fluoride added at surface plant and natural groundwater fluoride can raise entry point range. Conway 2025 buyer report GSWSA table: fluoride 0.50 ppm RAA, range 0.49 to 1.80, erosion plus water additive promoting strong teeth. Table sample date is labeled 2026 in that report, noted as inconsistency.",
    "sources": [
-    "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report"
+    "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf"
    ]
   },
   "recycled_water_local": {
    "potable_reuse": "none",
    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
    "sources": [
-    "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf",
+    "https://www.conwaysc.gov/Conway%20%26%20Conway%20Rural%202025.pdf",
     "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
    ]
   },
   "local_knowledge": "Bull Creek water is Great Pee Dee watershed water, not Waccamaw River water; the Waccamaw feeds the separate Myrtle Beach plant via the Intracoastal Waterway.",
   "open_questions": [
-   "Checker: pull GSWSA's own current Bull Creek CCR to confirm treatment steps, fluoride level and any groundwater blending in this system before final.",
-   "No backup source was confirmed in the sources checked.",
+   "Checker: GSWSA own Bull Creek CCR still not opened; confirm blend well treatment and current well count before final.",
    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Buyer report year 2025 Conway used, failed North Myrtle Beach source removed. Major fixes: active blend and ASR wells added to chain, ASR backup added, wholesale population note, fluoride natural plus added range, filtered yes to partly. Reuse none; ASR is treated drinking water storage, not wastewater reuse. Final blockers: GSWSA own CCR, blend well treatment. Null coords do not block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "yes",
    "potable_reuse": "none",
-   "filtered": "yes",
+   "filtered": "partly",
    "notes": [],
    "treatment": [
     "Grand Strand Water & Sewer Authority, Bull Creek: Surface water treatment",
@@ -64802,7 +64861,7 @@
    "from": [
     {
      "pwsid": "SC2620004",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
@@ -64813,9 +64872,9 @@
   "state": "SC",
   "city_or_area": "Columbia, Richland and Lexington counties",
   "population_served": 354068,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list 354068 retained. Columbia Water page says approximately 409,000 customers in Richland and Lexington counties; customers are not converted to population.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf",
+  "utility_website": "https://columbiascwater.net/about-drinking-water/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -64823,7 +64882,7 @@
     "step": 1,
     "kind": "river",
     "name": "Broad River via the Columbia Canal",
-    "what_happens_here": "Broad River water reaches the Canal plant through the historic Columbia Canal.",
+    "what_happens_here": "Parallel leg: Broad River water reaches Canal plant through Columbia Canal.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -64835,7 +64894,7 @@
     "step": 2,
     "kind": "lake",
     "name": "Lake Murray",
-    "what_happens_here": "Lake Murray, impounding the Saluda River, supplies the Lake Murray plant.",
+    "what_happens_here": "Parallel leg: Lake Murray impounding Saluda River supplies Lake Murray plant.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -64883,16 +64942,17 @@
   "backup_sources": [
    {
     "name": "Alternate Congaree River intake",
-    "when_used": "Under construction to supply the Canal plant from the Congaree River and reduce sole reliance on the Columbia Canal after the 2015 flood.",
+    "when_used": "Under construction in 2024 report to supply Canal plant from Congaree River, up to 80 MGD pumping capacity in that report, reducing sole reliance on Columbia Canal. Not recorded as current supply.",
     "sources": [
      "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf"
     ]
    },
    {
     "name": "Two plants on two sources",
-    "when_used": "Canal and Lake Murray plants back each other up; the city increased Lake Murray pumping during a 2024 chlorite event at the Canal plant.",
+    "when_used": "Canal and Lake Murray plants on two sources back each other up. Builder claim about increased Lake Murray pumping during 2024 chlorite event removed 2026-12-30 as not verified in opened sources.",
     "sources": [
-     "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf"
+     "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf",
+     "https://columbiascwater.net/about-drinking-water/"
     ]
    }
   ],
@@ -64906,17 +64966,18 @@
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Conventional surface water treatment at both plants, with chlorine dioxide and chloramines reported in the CCR.",
+   "notes": "Conventional surface treatment steps retained from builder; opened CCR text confirms chlorine dioxide, chloramines, turbidity treatment technique and fluoride, but filtration diagram text was not extracted. Final blocker: confirm exact filtration media from Columbia treatment page or 2025 report.",
    "sources": [
     "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf",
-    "https://columbiascwater.net/wp-content/uploads/2024/12/2023-Columbia-Water-Consumer-Confidence-Report.pdf"
+    "https://columbiascwater.net/wp-content/uploads/2024/12/2023-Columbia-Water-Consumer-Confidence-Report.pdf",
+    "https://columbiascwater.net/about-drinking-water/"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is a water additive in Columbia's supply, reported at 0.70 ppm highest level in 2023 to promote strong teeth.",
+   "notes": "Fluoride additive promoting strong teeth. 2024 report highest 0.83 ppm, range 0 to 0.83. Builder 0.70 ppm was 2023.",
    "sources": [
-    "https://columbiascwater.net/wp-content/uploads/2024/12/2023-Columbia-Water-Consumer-Confidence-Report.pdf"
+    "https://columbiascwater.net/wp-content/uploads/2025/06/2024ColumbiaWaterQualityReport_Proof3BWFINAL-002.pdf"
    ]
   },
   "recycled_water_local": {
@@ -64935,12 +64996,12 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Report year 2024 latest opened own report. Fixes: parallel legs, fluoride updated, Congaree capacity and construction status, unverified chlorite pumping claim removed, utility customer count in population_note only. Reuse none. Open question classified: Congaree in-service date not settled in opened official sources. Final blockers: Congaree status, exact filtration media source. Null coords do not block final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: a Dec 2025 report in The State quotes Columbia's assistant city manager on continuing fluoridation (about $240,000 a year). Columbia's own 2025 report lists fluoride but doesn't say in the excerpt I read that it is added. Reuse none (river or reservoir intake, de facto rule). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -64956,11 +65017,11 @@
     "City of Columbia Water: Chloramine residual",
     "City of Columbia Water: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC4010001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -65042,9 +65103,10 @@
   "backup_sources": [
    {
     "name": "Lake H. Taylor Blalock and Whitlock plant",
-    "when_used": "Third man-made lake, formed where the North Pacolet joins the Bowen and Reservoir #1 system; the Myles W. Whitlock Jr. facility is designed to treat Blalock water when in operation.",
+    "when_used": "Lake Blalock third lake. Whitlock plant offline per May 26 2026 Spartanburg Water minutes; SCDES approved Blalock as supplemental raw source to Municipal Reservoir #1 while Whitlock offline, evaluation underway. Not normal treated blend.",
     "sources": [
-     "https://www.spartanburgwater.org/our-water"
+     "https://www.spartanburgwater.org/our-water",
+     "https://www.spartanburgwater.org/files/files/MinutesWater_and_budget_session_May2026.pdf"
     ]
    }
   ],
@@ -65054,11 +65116,14 @@
     "Chlorine and chlorine dioxide",
     "Alum and poly-aluminum chloride coagulation",
     "Lime and polymer addition",
+    "Powdered activated carbon as needed",
+    "Sedimentation",
     "Filtration",
+    "Corrosion inhibitor",
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Conventional treatment at R.B. Simms, per buyer report treatment description.",
+   "notes": "Conventional treatment at R.B. Simms per buyer report: screening, chlorine and chlorine dioxide, coagulation, PAC as needed, sedimentation, filtration, corrosion inhibitor, fluoride finally.",
    "sources": [
     "https://www.lcfwd.com/water_reports/LCFWDwaterreport2022.pdf",
     "https://www.spartanburgwater.org/files/files/Spartanburg_Water_Quality_Report_2024.pdf"
@@ -65088,12 +65153,12 @@
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Report year 2024 own report opened; 2025 report existence noted in search but not opened, fluoride target 0.70 ppm and 2024 value retained. Fixes: sedimentation PAC corrosion steps added, Whitlock offline May 2026 and Blalock supplemental raw evaluation, Landrum Hogback and Vaughn Creek plant treated as separate system not in SC4210001 CCR. Reuse none. Final blocker: confirm Whitlock and Blalock status at final. Null coords do not block final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed in Spartanburg Water's 2025 report ('Added to prevent tooth decay') and its fluoridation page (targets 0.70 ppm). Reuse none (river or reservoir intake, de facto rule). Filtered answer from the checker's evidence.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -65112,14 +65177,17 @@
     "Spartanburg Water System: Chlorine and chlorine dioxide",
     "Spartanburg Water System: Alum and poly-aluminum chloride coagulation",
     "Spartanburg Water System: Lime and polymer addition",
+    "Spartanburg Water System: Powdered activated carbon as needed",
+    "Spartanburg Water System: Sedimentation",
     "Spartanburg Water System: Filtration",
+    "Spartanburg Water System: Corrosion inhibitor",
     "Spartanburg Water System: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC4210001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -65143,6 +65211,26 @@
     "notes": "SJWD purchased 32,635,000 gallons from Spartanburg Water in 2025, about 1.13 percent of total volume produced.",
     "sources": [
      "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+    ]
+   },
+   {
+    "pwsid": "SC2310005",
+    "name": "Greer CPW",
+    "share_type": "emergency",
+    "share_percent": null,
+    "notes": "SC DWW detail lists active Greer CPW connection and purchase row. SJWD 2025 CCR normal wholesale purchase is Spartanburg only, so Greer recorded emergency only. Greer also buys from SJWD in state detail, suggesting interconnection.",
+    "sources": [
+     "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4483&tinwsys_st_code=SC&wsnumber=SC4220006"
+    ]
+   },
+   {
+    "pwsid": "SC2320003",
+    "name": "Blue Ridge Water Co Inc",
+    "share_type": "emergency",
+    "share_percent": null,
+    "notes": "SC DWW detail lists active Blue Ridge connection and purchase row. SJWD 2025 CCR normal wholesale purchase is Spartanburg only, so Blue Ridge recorded emergency only, trigger unpublished.",
+    "sources": [
+     "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4483&tinwsys_st_code=SC&wsnumber=SC4220006"
     ]
    }
   ],
@@ -65198,10 +65286,10 @@
   ],
   "backup_sources": [
    {
-    "name": "Spartanburg Water wholesale purchase",
-    "when_used": "Wholesale supplement, about 1.13 percent of 2025 volume; recorded as a blend seller so the glass answer includes Spartanburg fluoride.",
+    "name": "Greer CPW and Blue Ridge interconnections",
+    "when_used": "Active state-listed connections recorded as emergency sellers; normal 2025 CCR supply is own Tyger River plants plus 1.13 percent Spartanburg blend.",
     "sources": [
-     "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+     "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4483&tinwsys_st_code=SC&wsnumber=SC4220006"
     ]
    }
   ],
@@ -65236,25 +65324,28 @@
   },
   "local_knowledge": "SJWD drinks Tyger River water from Lyman Lake, Lake Cooley and North Tyger Reservoir, with no fluoride added locally.",
   "open_questions": [
-   "Checker: state detail also lists active Greer CPW and Blue Ridge Water connections; confirm whether they are normal supply, emergency, or sales connections before final. Only the CCR-documented Spartanburg blend is recorded as a seller.",
+   "Checker: confirm Greer CPW and Blue Ridge connection triggers and that no normal share exists before final.",
    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "built"
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked buyer after Spartanburg seller. Report year 2025 CCR. Spartanburg blend 1.13 percent utility published retained. Seller corrections: Greer SC2310005 and Blue Ridge SC2320003 active connections added emergency only, duplicate Spartanburg backup removed. Local fluoride no ND 2025, seller fluoride separate. Reuse none. Final blocker: emergency trigger confirmation. Emergency sellers have no packets in SC folder, excluded from normal glass. Null coords do not block final.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no confirmed in SJWD's 2025 CCR ('SJWD does not add fluoride'). Buys about 1 percent of its water from Spartanburg Water (now final). Reuse none.",
+   "claude_checked_on": "2026-12-30",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
    "fluoride": "partly",
    "potable_reuse": "none",
    "filtered": "yes",
-   "notes": [],
+   "notes": [
+    "Emergency backup water can come from Greer CPW.",
+    "Emergency backup water can come from Blue Ridge Water Co Inc."
+   ],
    "treatment": [
     "SJWD Water District, Middle Tyger: Sedimentation",
     "SJWD Water District, Middle Tyger: Multi-media filtration",
@@ -65265,18 +65356,21 @@
     "Spartanburg Water System: Chlorine and chlorine dioxide",
     "Spartanburg Water System: Alum and poly-aluminum chloride coagulation",
     "Spartanburg Water System: Lime and polymer addition",
+    "Spartanburg Water System: Powdered activated carbon as needed",
+    "Spartanburg Water System: Sedimentation",
     "Spartanburg Water System: Filtration",
+    "Spartanburg Water System: Corrosion inhibitor",
     "Spartanburg Water System: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC4220006",
-     "status": "built"
+     "status": "final"
     },
     {
      "pwsid": "SC4210001",
-     "status": "built"
+     "status": "final"
     }
    ]
   }
@@ -65287,9 +65381,9 @@
   "state": "SC",
   "city_or_area": "Rock Hill and York County wholesale buyers",
   "population_served": 89850,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list 89850 retained. Rock Hill own 2025 report says treats and distributes to 75,798 within city, plus wholesale Fort Mill, Tega Cay, City of York, River Hills, Catawba Indian Nation and small private suppliers.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF",
+  "utility_website": "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -65297,7 +65391,7 @@
     "step": 1,
     "kind": "lake",
     "name": "Lake Wylie",
-    "what_happens_here": "Reservoir on the Catawba River in the Catawba-Wateree basin, on the North Carolina and South Carolina border north of Rock Hill.",
+    "what_happens_here": "Parallel source: reservoir on Catawba River in Catawba-Wateree basin north of Rock Hill, with surface intake.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -65309,12 +65403,13 @@
    {
     "step": 2,
     "kind": "intake",
-    "name": "Lake Wylie raw water intake",
-    "what_happens_here": "Raw water is pumped from the lake; the city maintains a 200-foot buffer around the intake structure. Intake location is not pinned.",
+    "name": "Lake Wylie and Catawba River raw water intakes",
+    "what_happens_here": "Raw water pumped from Lake Wylie and Catawba River intakes to Cherry Road plant; 200 foot buffer around Lake Wylie intake in buyer reports. Intake locations not pinned.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
+     "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report",
      "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
     ]
    },
@@ -65322,12 +65417,12 @@
     "step": 3,
     "kind": "treatment_plant",
     "name": "Cherry Road Water Filter Plant",
-    "what_happens_here": "City-owned filter plant filtering and treating Lake Wylie surface water.",
+    "what_happens_here": "Conventional surface plant: coagulation, flocculation, sedimentation, filtration, disinfection, corrosion control.",
     "lat": null,
     "lon": null,
     "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
     "sources": [
-     "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
+     "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report"
     ]
    },
    {
@@ -65343,26 +65438,37 @@
     ]
    }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+   {
+    "name": "Dual raw water intakes",
+    "when_used": "Lake Wylie and Catawba River intakes both feed Cherry Road plant, giving source redundancy. No emergency trigger published in opened report.",
+    "sources": [
+     "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report"
+    ]
+   }
+  ],
   "treatment_local": {
    "steps": [
-    "Coagulation and flocculation",
+    "Coagulation",
+    "Flocculation",
     "Sedimentation",
     "Filtration",
-    "Chlorine disinfection",
+    "Disinfection",
+    "Corrosion control",
     "Fluoride addition"
    ],
    "filtered": "yes",
-   "notes": "Conventional filtration at the Cherry Road plant; buyer reports list chlorine and fluoride in finished water.",
+   "notes": "Rock Hill own 2025 report confirms conventional treatment and corrosion control. Chlorine in finished water from buyer reports; chlorine dioxide not added as unsourced in opened 2025 report.",
    "sources": [
+    "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report",
     "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
    ]
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is listed as a water additive which promotes strong teeth, 0.64 ppm in 2025 buyer report data for Rock Hill water.",
+   "notes": "Fluoride additive promoting strong teeth, 0.64 ppm in Rock Hill own 2025 report and buyer reports.",
    "sources": [
-    "https://www.yorkcountysc.gov/DocumentCenter/View/10379/2025-East-Water-Quality-ReportPDF"
+    "https://www.yorkcountysc.gov/DocumentCenter/View/10080/2025-Rock-Hill-Water-Quality-Report"
    ]
   },
   "recycled_water_local": {
@@ -65375,19 +65481,17 @@
   },
   "local_knowledge": "Rock Hill drinks Lake Wylie water off the Catawba River, treated on Cherry Road.",
   "open_questions": [
-   "Checker: pull Rock Hill's own current CCR to confirm treatment train details and any Catawba River direct intake before final.",
-   "No backup source was confirmed in the sources checked.",
    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
    "built_by": "Muse builder SC",
    "built_on": "2026-12-29",
-   "checked_by": "",
-   "checked_on": "",
-   "checker_notes": "",
+   "checked_by": "Muse checker SC 2",
+   "checked_on": "2026-12-30",
+   "checker_notes": "2026-12-30 checked. Rock Hill own report year 2025 opened, resolving builder OQ. Major fixes: Catawba River intake added, dual intake backup, city and wholesale population note, own CCR source. Reuse none. Final blockers: none identified beyond Claude final pass. Null coords do not block final.",
    "claude_check": "",
    "claude_checked_on": "",
-   "status": "built"
+   "status": "checked"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65396,17 +65500,19 @@
    "filtered": "yes",
    "notes": [],
    "treatment": [
-    "City of Rock Hill Water: Coagulation and flocculation",
+    "City of Rock Hill Water: Coagulation",
+    "City of Rock Hill Water: Flocculation",
     "City of Rock Hill Water: Sedimentation",
     "City of Rock Hill Water: Filtration",
-    "City of Rock Hill Water: Chlorine disinfection",
+    "City of Rock Hill Water: Disinfection",
+    "City of Rock Hill Water: Corrosion control",
     "City of Rock Hill Water: Fluoride addition"
    ],
    "all_sources_final": false,
    "from": [
     {
      "pwsid": "SC4610002",
-     "status": "built"
+     "status": "checked"
     }
    ]
   }
