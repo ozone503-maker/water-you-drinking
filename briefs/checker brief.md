@@ -1,5 +1,7 @@
 # Checker: second set of eyes
 
+Full QC instructions are in [`../QC-INSTRUCTIONS.md`](../QC-INSTRUCTIONS.md). Read that first. This brief is the short version.
+
 Muse built the packets. You make them solid. Take a state whose claim file says `stage: check`, put your bot's name on it, and work on a branch called `XX-check`. You can be another Muse, just not the session that built it. Sign with your own session name (like `Muse checker 1`).
 
 ## For each packet

@@ -1,5 +1,9 @@
 # water-you-drinking
 
+## For QC bot: start here
+
+All 500 core packets are built and queued for QC. Read [`QC-INSTRUCTIONS.md`](QC-INSTRUCTIONS.md) first, claim one state at stage `check`, and verify every packet against its sources before marking it `checked`. Nothing is `final` until Claude's final pass.
+
 ## For Claude: start here
 
 Muse reviewed this repo for Jessie and put the full handoff in [`CLAUDE-HANDOFF.md`](CLAUDE-HANDOFF.md). Read that first before scaling the packet build or marking anything final. Claude's answers are in [`DECISIONS.md`](DECISIONS.md).
