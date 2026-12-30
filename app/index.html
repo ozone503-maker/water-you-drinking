@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Water You Drinking?</title>
+<meta name="description" content="Tap one button and see where the glass of tap water in front of you came from.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Water You Drinking?</h1>
+  <p class="tag">Where your glass of tap water came from, from the rain to the tap.</p>
+</header>
+<main>
+  <button id="gps" class="big">💧 Where's my water from?</button>
+  <form id="addr">
+    <input id="q" type="text" placeholder="or type an address or city" autocomplete="street-address" aria-label="Address or city">
+    <button type="submit">Look up</button>
+  </form>
+  <p id="msg" class="msg" role="status"></p>
+  <div id="map" hidden></div>
+  <div id="results"></div>
+</main>
+<footer>
+  <p>Water systems and service areas from US EPA records. Source chains traced from each utility's own reports, every fact linked to its source. Answers marked "Still being checked" haven't had their second check yet.</p>
+</footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="app.js"></script>
+</body>
+</html>
