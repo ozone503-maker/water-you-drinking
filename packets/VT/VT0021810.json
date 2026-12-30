@@ -1,0 +1,95 @@
+{
+  "pwsid": "VT0021810",
+  "system_name": "Colchester Water System",
+  "state": "VT",
+  "city_or_area": "Colchester",
+  "population_served": 11299,
+  "population_note": "EPA population from the master list. EPA source type is purchased surface water; all normal supply is bought treated from Champlain Water District.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.champlainwater.org/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "VT0005092",
+      "name": "Champlain Water District",
+      "share_type": "all",
+      "share_percent": 100,
+      "notes": "Every glass is bought treated Lake Champlain water from CWD. This system adds no fluoride and does no filtration locally; the app inherits CWD answers through the seller packet.",
+      "sources": [
+        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf",
+        "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
+        "https://champlainwater.org/AgendaCenter/ViewFile/ArchivedMinutes/_01142025-252"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Champlain Water District transmission and storage",
+      "what_happens_here": "Treated, filtered, fluoridated water arrives from CWD's Peter L. Jacob plant through its transmission mains and county storage tanks. The chain continues in the CWD packet, VT0005092.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "https://www.champlainwater.org/ArchiveCenter/ViewFile/Item/103"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "Colchester taps",
+      "what_happens_here": "Local distribution only: bought water is delivered to homes and businesses in Colchester.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "https://champlainwater.org/AgendaCenter/ViewFile/ArchivedMinutes/_01142025-252"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Passes bought CWD water through local distribution; no local filtration plant. Filtration happens at CWD.",
+    "sources": [
+      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+      "http://healthvermont.gov/sites/default/files/document/env-epht-buyer-seller-list.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride added locally. Vermont lists this as a consecutive system: optimally fluoridated only because CWD fluoridates, with no additional fluoride added here.",
+    "sources": [
+      "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
+      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; supply is purchased treated surface water and seller reuse is followed through the CWD packet.",
+    "sources": [
+      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+    ]
+  },
+  "local_knowledge": "New merged system: Colchester Town, Colchester Fire District 1 and Fire District 3 were combined into Colchester Water System WSID 21810, owned and operated by CWD's distribution department. Malletts Bay Water Company remains separate.",
+  "open_questions": [
+    "Checker: confirm the merged system's own CCR name and whether any part still receives water through Winooski, which older CWD reports describe for Malletts Bay only."
+  ],
+  "review": {
+    "built_by": "Muse builder VT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

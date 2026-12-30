@@ -1,0 +1,115 @@
+{
+  "pwsid": "VT0005254",
+  "system_name": "Barre City Water System",
+  "state": "VT",
+  "city_or_area": "Barre City",
+  "population_served": 14000,
+  "population_note": "EPA population from the master list.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.barrecity.org/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Orange, Vermont headwater streams and springs",
+      "what_happens_here": "Surface water fed by streams and springs in the Town of Orange is stored in three impoundments owned by the City of Barre.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Thurman W. Dix Reservoir and Upper and Lower Orange Reservoirs",
+      "what_happens_here": "Dix Reservoir holds 588 million gallons and about 93 percent of the raw untreated water; the upper and lower Orange reservoirs hold the rest.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf",
+        "https://legislature.vermont.gov/Documents/2026/Workgroups/Senate%20Natural%20Resources/Bills/S.224/Witness%20documents/S.224~Nicolas%20Storellicastro~Dix%20Reservoir~1-27-2026.pdf",
+        "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Barre water treatment and filtration facility",
+      "what_happens_here": "About 6 million gallon per day treatment facility. Chlorine residual is maintained and fluoride is dosed to about 0.7 ppm in the 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030",
+        "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Barre City taps",
+      "what_happens_here": "City distribution; Barre Town also buys Dix Reservoir water as a consecutive system, per its own CCR source list.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf",
+        "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "filtration",
+      "chlorine disinfection",
+      "fluoridation",
+      "corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Barre treats its reservoir surface water at its own filtration facility; the 2025 CCR reports chlorine residual and fluoride at 0.7 ppm.",
+    "sources": [
+      "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf",
+      "https://www.barretown.org/VT0005566_CCR_2024%20Barre%20Town%20for%20website.pdf?t=202505011501030"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoridating since 1968; 2025 CCR fluoride highest value 0.7 ppm as a water additive.",
+    "sources": [
+      "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf",
+      "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed; listed sources are Dix Reservoir and the upper and lower Orange reservoirs.",
+    "sources": [
+      "https://www.barrecity.org/client_media/files/DPW/Water/2025.City.of.Barre.CCR.pdf"
+    ]
+  },
+  "local_knowledge": "",
+  "open_questions": [
+    "Checker: confirm the plant's exact treatment train steps from the city, and add GNIS pins for Dix and Orange reservoirs.",
+    "2025 CCR lists a trihalomethane MCL violation in Q3 2025, later returned to compliance with flushing hydrants; checker may note it, it does not change the chain."
+  ],
+  "review": {
+    "built_by": "Muse builder VT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

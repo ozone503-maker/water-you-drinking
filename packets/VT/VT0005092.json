@@ -1,0 +1,133 @@
+{
+  "pwsid": "VT0005092",
+  "system_name": "Champlain Water District",
+  "state": "VT",
+  "city_or_area": "South Burlington and 12 municipal systems in Chittenden County",
+  "population_served": 1,
+  "population_note": "EPA lists population served as 1 because CWD is a wholesaler; its 2024 water quality report says it serves 83,500 customers through municipal systems. Seller extra built because South Burlington, Colchester and Essex Town buy from it.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.champlainwater.org/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Champlain, Shelburne Bay",
+      "what_happens_here": "Deep, cold offshore source water. Shelburne Bay holds about 33 billion gallons; the intake sits far offshore away from shoreline contamination.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+        "https://www.champlainwater.org/ArchiveCenter/ViewFile/Item/103"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Dual deep-water intakes in Shelburne Bay",
+      "what_happens_here": "Two intakes about 2,500 feet offshore at about 75 feet deep draw raw lake water to shore. No pin: intake location is described, not published as coordinates.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.champlainwater.org/ArchiveCenter/ViewFile/Item/103",
+        "https://www.town.williston.vt.us/vertical/sites/{F506B13C-605B-4878-8062-87E5927E49F0}/uploads/Williston_CWD_Update.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Peter L. Jacob Water Treatment Facility, South Burlington",
+      "what_happens_here": "Preoxidation, primary disinfection with free chlorine, coagulation and adsorption clarification, deep-bed multimedia filtration, fluoridation, pH adjustment, secondary disinfection (monochloramine residual) and corrosion control. Reliable capacity about 20 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.town.williston.vt.us/vertical/sites/{F506B13C-605B-4878-8062-87E5927E49F0}/uploads/Williston_CWD_Update.pdf",
+        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Three transmission mains and 19 storage tanks",
+      "what_happens_here": "Treated water moves through three transmission mains to 19 storage tanks totaling 15.5 million gallons across the county service area, with booster pumping to higher elevations.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.champlainwater.org/ArchiveCenter/ViewFile/Item/103"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "12 municipal water systems in Chittenden County",
+      "what_happens_here": "Wholesale delivery to South Burlington, Shelburne, Williston, Essex, Essex Junction, Jericho, Winooski, Milton, the Colchester systems and Malletts Bay Water Company. Retail taps belong to those buyer systems.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins for public named places; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.champlainwater.org/ArchiveCenter/ViewFile/Item/103",
+        "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "preoxidation",
+      "primary disinfection (free chlorine)",
+      "coagulation and adsorption clarification",
+      "deep-bed multimedia filtration",
+      "fluoridation",
+      "pH adjustment",
+      "secondary disinfection (monochloramine)",
+      "corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "CWD filters and disinfects Lake Champlain water itself before wholesale delivery.",
+    "sources": [
+      "https://www.town.williston.vt.us/vertical/sites/{F506B13C-605B-4878-8062-87E5927E49F0}/uploads/Williston_CWD_Update.pdf",
+      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "CWD adds fluoride under the Vermont Department of Health fluoridation program; fluoridating since 1973. Buyer systems add none locally and inherit this through the seller packet.",
+    "sources": [
+      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+      "https://healthvermont.org/sites/default/files/document/hpdp-oh-flouride-levels-public-water-systems.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed; the listed source is Lake Champlain surface water. Treated wastewater discharged to the lake is not a listed supply source for this system.",
+    "sources": [
+      "http://www.town.williston.vt.us/vertical/Sites/%7BF506B13C-605B-4878-8062-87E5927E49F0%7D/uploads/2025_Water_Quality_Report.pdf",
+      "https://sdwis.epa.gov/ords/safewater/f?p=136:103::::RP,103:P103_STATE,P103_WATER_SYSTEM_NAME:VT,CHAMPLAIN%20WATER%20DISTRICT"
+    ]
+  },
+  "local_knowledge": "Chartered by the Vermont Legislature in 1971, online in 1973. First utility in the country to receive the Partnership for Safe Water Excellence in Water Treatment award.",
+  "open_questions": [
+    "Checker: add GNIS or published pins for Shelburne Bay and the treatment facility if published.",
+    "Confirm current buyer list against the latest CWD report; Colchester systems were merged into VT0021810 after older reports listed them separately."
+  ],
+  "review": {
+    "built_by": "Muse builder VT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
