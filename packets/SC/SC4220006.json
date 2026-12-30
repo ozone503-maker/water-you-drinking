@@ -18,6 +18,26 @@
       "sources": [
         "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
+    },
+    {
+      "pwsid": "SC2310005",
+      "name": "Greer CPW",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "SC DWW detail lists active Greer CPW connection and purchase row. SJWD 2025 CCR normal wholesale purchase is Spartanburg only, so Greer recorded emergency only. Greer also buys from SJWD in state detail, suggesting interconnection.",
+      "sources": [
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4483&tinwsys_st_code=SC&wsnumber=SC4220006"
+      ]
+    },
+    {
+      "pwsid": "SC2320003",
+      "name": "Blue Ridge Water Co Inc",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "SC DWW detail lists active Blue Ridge connection and purchase row. SJWD 2025 CCR normal wholesale purchase is Spartanburg only, so Blue Ridge recorded emergency only, trigger unpublished.",
+      "sources": [
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4483&tinwsys_st_code=SC&wsnumber=SC4220006"
+      ]
     }
   ],
   "chain": [
@@ -72,10 +92,10 @@
   ],
   "backup_sources": [
     {
-      "name": "Spartanburg Water wholesale purchase",
-      "when_used": "Wholesale supplement, about 1.13 percent of 2025 volume; recorded as a blend seller so the glass answer includes Spartanburg fluoride.",
+      "name": "Greer CPW and Blue Ridge interconnections",
+      "when_used": "Active state-listed connections recorded as emergency sellers; normal 2025 CCR supply is own Tyger River plants plus 1.13 percent Spartanburg blend.",
       "sources": [
-        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4483&tinwsys_st_code=SC&wsnumber=SC4220006"
       ]
     }
   ],
@@ -110,17 +130,17 @@
   },
   "local_knowledge": "SJWD drinks Tyger River water from Lyman Lake, Lake Cooley and North Tyger Reservoir, with no fluoride added locally.",
   "open_questions": [
-    "Checker: state detail also lists active Greer CPW and Blue Ridge Water connections; confirm whether they are normal supply, emergency, or sales connections before final. Only the CCR-documented Spartanburg blend is recorded as a seller.",
+    "Checker: confirm Greer CPW and Blue Ridge connection triggers and that no normal share exists before final.",
     "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
   ],
   "review": {
     "built_by": "Muse builder SC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker SC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "2026-12-30 checked buyer after Spartanburg seller. Report year 2025 CCR. Spartanburg blend 1.13 percent utility published retained. Seller corrections: Greer SC2310005 and Blue Ridge SC2320003 active connections added emergency only, duplicate Spartanburg backup removed. Local fluoride no ND 2025, seller fluoride separate. Reuse none. Final blocker: emergency trigger confirmation. Emergency sellers have no packets in SC folder, excluded from normal glass. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
