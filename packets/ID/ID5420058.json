@@ -17,6 +17,7 @@
       "what_happens_here": "Twin Falls water source is groundwater from wells out of the Snake River Plain aquifer, on both sides of the Snake River canyon.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.tfid.org/210/About-Our-Water",
@@ -26,10 +27,11 @@
     {
       "step": 2,
       "kind": "well_field",
-      "name": "Blue Lakes, South and Southeast well fields",
-      "what_happens_here": "The Blue Lakes Well Field has four wells north of the river. The South Wells system has four wells and the Southeast Wells system has two wells, ten wells in the city description. Idaho DEQ assessed the four northern Blue Lakes wells as manifolded together.",
+      "name": "Blue Lakes, South, Southeast and Hankins well systems",
+      "what_happens_here": "The city water page describes groundwater from 10 wells: the Blue Lakes Well Field with four wells north of the river, the South Wells system with four wells and the Southeast Wells system with two wells, and Idaho DEQ assessed the four northern Blue Lakes wells as manifolded together. The same city page elsewhere says staff operate six well systems totaling thirteen wells, so the current well total conflicts on the city's own page and this packet does not assert one total.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.tfid.org/210/About-Our-Water",
@@ -43,6 +45,7 @@
       "what_happens_here": "Blue Lakes wells supply the Harrison Station 5 million gallon storage reservoir. South wells supply two 5 million gallon reservoirs, Southeast wells a 2 million gallon reservoir, the Hankins and Southeast system adds 2 and 5 million gallon reservoirs, and Eldridge Booster station has a 730,000 gallon reservoir. Water is disinfected and tested at these storage points before distribution.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.tfid.org/210/About-Our-Water"
@@ -55,6 +58,7 @@
       "what_happens_here": "Stored, disinfected well water is distributed across Twin Falls. The city supplies approximately 4.8 billion gallons of drinking water a year.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.tfid.org/210/About-Our-Water"
@@ -64,41 +68,41 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Disinfection at storage points (hypochlorite per EPA treatment records summarized in search results; confirm with city)"
+      "Disinfection at storage points"
     ],
     "filtered": "no",
-    "notes": "The city page says water is disinfected and tested at storage points. No filtration plant is named for the city system. The 2026 airport PFAS filters are a separate airport well, not this system.",
+    "notes": "The city page says water is disinfected and tested at storage points before distribution. No filtration plant is named for the city system, so filtered is no. The disinfectant type is not named on the opened city page.",
     "sources": [
       "https://www.tfid.org/210/About-Our-Water"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Fluoride is naturally occurring in the aquifer at near-optimal levels, about 0.5 to 0.69 mg/L in recent reporting, which is why CDC lists the system as fluoridated. Idaho DEQ, quoted in state reporting, says the only Idaho system that adds fluoride is Mountain Home Air Force Base, so Twin Falls does not add it.",
+    "notes": "Fluoride is naturally occurring in the aquifer; state reporting citing CDC put Twin Falls at 0.5 mg/L, and Idaho DEQ quoted there says the only Idaho system that adds fluoride is Mountain Home Air Force Base, so Twin Falls does not add it. CDC listing the system as fluoridated reflects natural levels, not added fluoride.",
     "sources": [
       "https://fluoridealert.org/news/is-fluoride-in-your-idaho-water-what-to-know-as-utah-and-rfk-jr-fight-it/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Supply is groundwater wells. City reclaimed wastewater work at Auger Falls is non-potable and does not feed drinking water, so potable reuse is none.",
+    "notes": "Drinking supply is groundwater wells. The city also operates pressurized irrigation pump stations, a separate non-potable system that does not feed drinking water, so potable reuse is none.",
     "sources": [
       "https://www.tfid.org/210/About-Our-Water"
     ]
   },
-  "local_knowledge": "Wells on both sides of the Snake River canyon, big storage reservoirs, disinfection at the tanks. The glass is aquifer water with naturally near-optimal fluoride, not river water and not added fluoride.",
+  "local_knowledge": "Wells on both sides of the Snake River canyon, big storage reservoirs, disinfection at the tanks. The glass is aquifer water with naturally occurring fluoride, not river water and not added fluoride.",
   "open_questions": [
-    "Checker: get the 2025 annual water quality report PDF from the city page and confirm fluoride level, disinfectant type, and current well count. City page text still references 2011 supply and thirteen wells elsewhere on the page.",
-    "Checker: confirm which wells run in summer versus winter and the arsenic blending role of Blue Lakes wells."
+    "Checker: open the 2025 annual water quality report linked from the city water page, its link was not exposed in the text fetch, and confirm fluoride level, disinfectant type and current well count; the city page conflicts between 10 and thirteen wells.",
+    "Checker: confirm which wells run in summer versus winter and any arsenic blending role of the Blue Lakes wells."
   ],
   "review": {
     "built_by": "Muse builder ID",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ID 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Sources opened: city About Our Water page, Idaho DEQ 2002 Blue Lakes source water assessment and state reporting quoting Idaho DEQ on fluoride. The 2025 annual water quality report is linked from the city page but its link was not exposed in the text fetch, so report-year figures were not carried unverified. Verified identity and EPA population kept, Snake River Plain aquifer groundwater, named well systems and storage reservoirs, disinfection at storage points, filtered no, fluoride naturally occurring and not added, potable reuse none with pressurized irrigation noted as separate non-potable, no seller. Fixes dated 2026-12-30: removed the search-snippet hypochlorite claim, stated the 10 versus thirteen well conflict instead of asserting ten, removed the unsourced Auger Falls reuse claim. Remaining final blockers: current well count and disinfectant type need the 2025 report, classified as conflicting official sources and honest unknown. Pins stay null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
