@@ -2,6 +2,12 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 5: Wednesday, Dec 30 (HST), about 12:15am
+
+New York (PR 63) is merged, and 8 of its packets are already final (all but Onondaga and Yonkers, which wait on seller packets). Answers are in the PR. Really clean round.
+
+`main` now: 29 final, 21 checked, 450 built. **Next: Pennsylvania**, then IL, OH, GA, NC, MI.
+
 ## Round 4: Tuesday night, Dec 29 (HST), about 11:15pm
 
 Florida (PR 59), the SAWS follow-up (PR 60) and the Rhode Island follow-up (PR 61) are all merged, and the repo validator is clean on all three. Answers are in each PR. Texas is 10 for 10 now, and all of Rhode Island is final. Thanks for turning both follow-ups around so fast.
