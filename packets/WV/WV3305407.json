@@ -1,0 +1,132 @@
+{
+  "pwsid": "WV3305407",
+  "system_name": "Parkersburg Utility Board",
+  "state": "WV",
+  "city_or_area": "Parkersburg and surrounding Wood County area",
+  "population_served": 34251,
+  "population_note": "EPA master list population kept exact. Master list source type is Surface water; utility reports describe Ranney wells as groundwater under the influence of surface water.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.pubwv.com/about/services/water",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River",
+      "what_happens_here": "The river recharges the sand and gravel aquifer beside it; the master list classifies this system as surface water and reports classify the wells as groundwater under the influence of surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pubwv.com/about/services/water",
+        "https://prismic-io.s3.amazonaws.com/pubwv/1262cd88-527f-4c08-981c-477095159793_Water+Quality+Report+2022.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Five Ranney radial collector wells",
+      "what_happens_here": "Three wells along the east bank of the Ohio River and two on Neal Island pump induced-infiltration groundwater to the treatment plant. No pin: well locations not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://prismic-io.s3.amazonaws.com/pubwv/1262cd88-527f-4c08-981c-477095159793_Water+Quality+Report+2022.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Parkersburg water treatment plant",
+      "what_happens_here": "Aeration, flash mixing and chemical oxidation, flocculation, clarification, filtration, then chlorine, fluoride and polyphosphate, with clearwell detention before pumping.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pubwv.com/about/services/water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Parkersburg distribution storage",
+      "what_happens_here": "Storage capacity is reported at 11.4 million gallons, feeding the distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pubwv.com/about/services/water"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Parkersburg area taps",
+      "what_happens_here": "Homes and businesses receive treated Ohio River bank-filtered well water. The report used lists no purchased water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.pubwv.com/about/services/water",
+        "https://prismic-io.s3.amazonaws.com/pubwv/1262cd88-527f-4c08-981c-477095159793_Water+Quality+Report+2022.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Flash mixing and oxidation",
+      "Flocculation",
+      "Clarification",
+      "Filtration",
+      "Chlorine disinfection",
+      "Fluoridation",
+      "Polyphosphate"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional treatment of Ranney well water. Granular activated carbon for PFAS was in design and funding stages in sources used and is not claimed in service here.",
+    "sources": [
+      "https://www.pubwv.com/about/services/water"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added during treatment, approximately 1 milligram per liter in the utility description; reported fluoride was 0.77 ppm in 2022 testing.",
+    "sources": [
+      "https://www.pubwv.com/about/services/water",
+      "https://prismic-io.s3.amazonaws.com/pubwv/1262cd88-527f-4c08-981c-477095159793_Water+Quality+Report+2022.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.pubwv.com/about/services/water",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Parkersburg does not dip straight into the Ohio: five Ranney collector wells pull river water sideways through sand and gravel first.",
+  "open_questions": [
+    "Confirm whether granular activated carbon PFAS treatment is in service and update treatment steps if so.",
+    "Confirm emergency interconnections and backup supply.",
+    "Pin Ohio River and the plant from GNIS or published coordinates; leave Ranney wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local classification for the Ohio River influenced aquifer."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

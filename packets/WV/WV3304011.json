@@ -1,0 +1,139 @@
+{
+  "pwsid": "WV3304011",
+  "system_name": "Putnam Public Service District",
+  "state": "WV",
+  "city_or_area": "Scott Depot, Teays Valley and Putnam County service areas",
+  "population_served": 26410,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.putnampsd.com/water-quality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "WV3302016",
+      "name": "West Virginia American Water Kanawha Valley District",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "The district report lists WVAWC-Kanawha Valley Dist as seller alongside its own reservoir sources, so this is a blend. Share percent is not published in the sources used.",
+      "sources": [
+        "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Poplar Fork Reservoir",
+      "what_happens_here": "20-million-gallon reservoir near the treatment plant collecting raw water from the Lower Kanawha River watershed. The district report spells it Popular Fork Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf",
+        "https://www.govtech.com/public-safety/Putnam-PSD-adding-early-alert-water-testing-system.html"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Jonathan Larck Reservoir",
+      "what_happens_here": "560-million-gallon reservoir about a mile northeast of Poplar Fork; water is held here, enough for about three to six months, until it enters the plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf",
+        "https://www.govtech.com/public-safety/Putnam-PSD-adding-early-alert-water-testing-system.html"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Putnam PSD water treatment plant, Scott Depot",
+      "what_happens_here": "Sedimentation basin settles turbidity prior to filtration; the district report monitors filtered water turbidity as the indicator of filtration effectiveness. Bought Kanawha Valley water blends with district treated water in the system.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf",
+        "https://www.govtech.com/public-safety/Putnam-PSD-adding-early-alert-water-testing-system.html"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Putnam PSD distribution storage",
+      "what_happens_here": "Treated and bought water move into distribution storage and mains.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Putnam County taps",
+      "what_happens_here": "Homes and businesses receive district reservoir water blended with bought Kanawha Valley Elk River water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Sedimentation",
+      "Filtration",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Own-plant treatment detail in sources used is limited to sedimentation and filtration with disinfection byproducts monitored; checker to confirm the full step list and disinfectant from the district.",
+    "sources": [
+      "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf",
+      "https://www.govtech.com/public-safety/Putnam-PSD-adding-early-alert-water-testing-system.html"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown for this system own plant in this build. Reported fluoride was 0.69 ppm in 2020, but the sources used do not say whether Putnam PSD adds fluoride itself or the level comes from blended bought Kanawha Valley water, which is fluoridated. Checker to settle from the district.",
+    "sources": [
+      "https://www.putnampsd.com/_files/ugd/5810e6_6bf2768c82664f2f9ef105f1f63ed4b3.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.putnampsd.com/water-quality",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Putnam banked its own water: Poplar Fork feeds the big Larck Reservoir, which can hold months of supply, and the district still blends in bought Elk River water.",
+  "open_questions": [
+    "Confirm whether Putnam PSD adds fluoride at its own plant, the bought water share, and the full treatment step list.",
+    "Confirm Poplar Fork versus Popular Fork spelling in current district documents.",
+    "Pin both reservoirs and the plant from GNIS or published coordinates.",
+    "Settle recycled_water_local classification for the reservoir sources."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

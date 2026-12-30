@@ -1,0 +1,127 @@
+{
+  "pwsid": "WV3300608",
+  "system_name": "West Virginia American Water Huntington District",
+  "state": "WV",
+  "city_or_area": "Huntington, Cabell and Wayne counties, West Virginia, and Lawrence County, Ohio",
+  "population_served": 98647,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River",
+      "what_happens_here": "Drinking water is supplied by surface water from the lower Ohio River, which joins the Big Sandy River at Kenova.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Ohio River intake",
+      "what_happens_here": "Raw Ohio River water enters the Huntington treatment plant. No pin: intake location not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Huntington Water Treatment Plant",
+      "what_happens_here": "Coagulation, flocculation and sedimentation followed by filtration and disinfection, with a corrosion inhibitor and fluoridation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Huntington distribution storage",
+      "what_happens_here": "Treated water moves into distribution for Huntington area customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Huntington area taps",
+      "what_happens_here": "Homes and businesses receive treated Ohio River water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
+      "Corrosion inhibitor",
+      "Fluoridation"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional surface water treatment at the Huntington plant.",
+    "sources": [
+      "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Naturally occurring fluoride plus fluoride added at the treatment plant achieves an optimal level of about 0.8 ppm in the report used.",
+    "sources": [
+      "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://amwater.com/wvaw/resources/PDF/ccr/ccr_huntington_2023.pdf",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Huntington drinks the lower Ohio River where West Virginia, Ohio and Kentucky meet.",
+  "open_questions": [
+    "Confirm emergency interconnections and any backup source.",
+    "Pin Ohio River and the treatment plant from GNIS or published coordinates; leave the intake unpinned unless the utility publishes it.",
+    "Settle recycled_water_local classification for the Ohio River source."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "pwsid": "WV3302502",
+  "system_name": "City of Fairmont",
+  "state": "WV",
+  "city_or_area": "Fairmont and surrounding Marion County resale communities",
+  "population_served": 30586,
+  "population_note": "EPA master list population kept exact.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Tygart Valley River",
+      "what_happens_here": "The city draws all of its water from one intake on the Tygart Valley River, above its confluence with the West Fork River where the Monongahela begins.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025",
+        "https://getmountainwater.com/blog/fairmont-water"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Tygart Valley River intake",
+      "what_happens_here": "Single raw water intake for the Fairmont plant. No pin: intake location not pinned from sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Fairmont Water Filtration Plant",
+      "what_happens_here": "EPA treatment records summarized for the plant list coagulation and ultrafiltration, permanganate for iron and manganese, sequestration, pH adjustment, chlorination and fluoridation. The plant uses membrane technology.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://getmountainwater.com/blog/fairmont-water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Fairmont distribution storage",
+      "what_happens_here": "Treated water moves to storage and distribution for Fairmont and resale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://getmountainwater.com/blog/fairmont-water"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fairmont area taps",
+      "what_happens_here": "Homes and businesses receive treated Tygart Valley River water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Ultrafiltration membrane filtration",
+      "Permanganate oxidation",
+      "Sequestration",
+      "pH adjustment",
+      "Chlorination",
+      "Fluoridation"
+    ],
+    "filtered": "yes",
+    "notes": "Membrane ultrafiltration plant. Step detail is from EPA treatment records as summarized in the source used because the city report does not describe treatment steps; checker to confirm with the city.",
+    "sources": [
+      "https://getmountainwater.com/blog/fairmont-water"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoridation is listed in the EPA treatment record summary; city report fluoride was 0.81 ppm highest, range 0.52 to 0.81, in 2025.",
+    "sources": [
+      "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025",
+      "https://getmountainwater.com/blog/fairmont-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the source water in the chain and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.fairmontwv.gov/DocumentCenter/View/4649/Fairmont-Consumer-Confidence-Report-2025",
+      "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
+    ]
+  },
+  "local_knowledge": "Fairmont sits where the Tygart Valley and West Fork meet to form the Monongahela, and drinks from the Tygart side.",
+  "open_questions": [
+    "Confirm treatment steps and fluoridation statement from a city source, and whether any backup intake or interconnection exists for the single river intake.",
+    "Pin Tygart Valley River and the plant from GNIS or published coordinates; leave the intake unpinned unless the city publishes it.",
+    "Settle recycled_water_local classification for the Tygart Valley River source."
+  ],
+  "review": {
+    "built_by": "Muse builder WV",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
