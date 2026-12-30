@@ -1,0 +1,144 @@
+{
+  "pwsid": "SD4600294",
+  "system_name": "Sioux Falls",
+  "state": "SD",
+  "city_or_area": "Sioux Falls",
+  "population_served": 216462,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "SD4602288",
+      "name": "Lewis and Clark Regional Water System",
+      "share_type": "blend",
+      "share_percent": 62,
+      "notes": "City report says 62 percent of supply was purchased from Lewis and Clark in 2025, blended with city-treated Big Sioux River and aquifer water; parts of town get city water, Lewis and Clark water, or a blend. Seller packet built as an extra in packets/SD.",
+      "sources": [
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Big Sioux River",
+      "what_happens_here": "Surface water source for the city plant, drawn through diversion channels; the city also uses groundwater, so river use varies with conditions.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Big Sioux Aquifer and Middle Skunk Creek Aquifer",
+      "what_happens_here": "Groundwater well fields feed the city Water Purification Plant alongside river water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Sioux Falls Water Purification Plant",
+      "what_happens_here": "City plant softens and treats river and well water: aeration, coagulation and lime softening, sedimentation, mixed-media filtration, activated carbon taste and odor control, disinfection, corrosion control and fluoridation in the state record.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Lewis and Clark treated water pipeline",
+      "what_happens_here": "Purchased treated water from the Lewis and Clark Regional Water System enters the city system and blends with city-treated water; see buys_water_from and the seller packet for its Missouri River aquifer chain.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Sioux Falls taps",
+      "what_happens_here": "Blended city and purchased water is distributed across Sioux Falls.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency well and reciprocal emergency tie with Lewis and Clark",
+      "when_used": "State records list an emergency groundwater well for Sioux Falls and an emergency purchased-water tie from Sioux Falls in the Lewis and Clark record; not the usual glass, and not listed as a seller to avoid a loop.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Coagulation and lime softening",
+      "Sedimentation",
+      "Mixed-media filtration",
+      "Activated carbon taste and odor control",
+      "Disinfection and corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "What the city plant does to its own river and well water; purchased Lewis and Clark water arrives already treated.",
+    "sources": [
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "City plant fluoridates (fluorosilicic acid in the state treatment record); city fluoride reported about 0.5 to 0.76 ppm in recent reports, listed as an additive to promote strong teeth.",
+    "sources": [
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0294hbk.pdf",
+      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is Big Sioux River, Big Sioux and Middle Skunk Creek aquifers, and purchased Lewis and Clark water.",
+    "sources": [
+      "https://www.siouxfalls.gov/resident-services/utilities-billing/water/water-quality/water-report/water-monitoring"
+    ]
+  },
+  "local_knowledge": "Sioux Falls is a two-supply city: its own Big Sioux plant water is harder than the Lewis and Clark water it buys, and the mix depends on which part of town the tap is in.",
+  "open_questions": [
+    "Confirm current purchased share against the newest CCR before final; 62 percent is the 2025 figure found in secondary summaries of the city and state report.",
+    "Confirm how often Big Sioux River surface water is actually drawn versus aquifer wells in a normal year.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

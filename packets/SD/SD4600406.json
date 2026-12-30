@@ -1,0 +1,126 @@
+{
+  "pwsid": "SD4600406",
+  "system_name": "Rapid City",
+  "state": "SD",
+  "city_or_area": "Rapid City",
+  "population_served": 72009,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.rcgov.org/index.php?option=com_docman&view=list&slug=water-division&sort=created_on&direction=desc&Itemid=149&layout=table",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Rapid Creek watershed, Deerfield and Pactola Reservoirs",
+      "what_happens_here": "Black Hills snowmelt and rain feed Rapid Creek through Deerfield and Pactola Reservoirs west of the city; reservoir releases supply downstream city intakes and irrigation.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Rapid Creek",
+      "what_happens_here": "Creek water reaches the city surface water treatment facilities at Mount View and Jackson Springs.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Minnelusa and Madison Aquifers",
+      "what_happens_here": "Eight city wells draw from the Minnelusa and Madison aquifers, and two infiltration galleries (Jackson Springs and Girl Scouts) tap the Rapid Creek alluvium.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Mount View and Jackson Springs treatment facilities",
+      "what_happens_here": "Surface water is treated at the city plants; well and gallery entry points are separately treated and monitored, with fluoridation noted at entry points in the state record.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota",
+        "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0406.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Rapid City taps",
+      "what_happens_here": "Treated creek, gallery and well water is distributed across Rapid City; the city also sells water to Ellsworth AFB per the state record.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0406.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Minnelusa and Madison wells and infiltration galleries",
+      "when_used": "Groundwater and gallery sources supplement Rapid Creek surface water and provide redundancy when creek supply is limited.",
+      "sources": [
+        "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional surface water treatment at Mount View and Jackson Springs",
+      "Treatment and disinfection at well and gallery entry points"
+    ],
+    "filtered": "yes",
+    "notes": "Surface supply is filtered at city plants; groundwater entry points are treated separately. Checker to confirm current filtration process details plant by plant from the newest CCR.",
+    "sources": [
+      "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota",
+      "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0406.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "State drinking water record states this system fluoridates at its entry points, including Jackson Springs and well treat sites.",
+    "sources": [
+      "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0406.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is Rapid Creek surface water, infiltration galleries, and Minnelusa and Madison aquifer wells.",
+    "sources": [
+      "https://www.softprowatersystems.com/pages/rapid-city-water-company-south-dakota"
+    ]
+  },
+  "local_knowledge": "Rapid City drinks from the Black Hills three ways at once: Rapid Creek off Pactola and Deerfield, creek-side galleries, and deep limestone wells.",
+  "open_questions": [
+    "Confirm current plant-by-plant treatment steps and source shares from the 2025 Drinking Water Quality Report on the city Water Division page.",
+    "Rapid Valley Sanitary District is a separate neighboring system that can buy city water in heavy demand; it is not part of this packet.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

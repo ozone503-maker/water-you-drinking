@@ -1,0 +1,120 @@
+{
+  "pwsid": "SD4600356",
+  "system_name": "Watertown Municipal Utilities",
+  "state": "SD",
+  "city_or_area": "Watertown",
+  "population_served": 23230,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.watertownmu.com/about/public-docs/water-policies-statistics/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "North Big Sioux Aquifer",
+      "what_happens_here": "Groundwater under the Watertown area is the sole source; the utility pumps from local wells into its treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/DWQPDFs/0356ccr.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Rauville, Conifer and Town well fields",
+      "what_happens_here": "Utility statistics list 9 wells at Rauville, 18 at Conifer and 3 at Town, about 30 wells total with combined pumping capacity over 12.5 million gallons per day. Well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.watertownmu.com/about/public-docs/water-policies-statistics/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Watertown Town Plants 1, 2 and 3",
+      "what_happens_here": "Well water is treated at the town plants (combined capacity 14.8 million gallons per day) with aeration, filtration, lime and soda ash softening, disinfection, fluoridation and corrosion control in state and EPA treatment summaries.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.watertownmu.com/about/public-docs/water-policies-statistics/",
+        "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0356.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Storage tanks and clearwells",
+      "what_happens_here": "Seven storage tanks and three clearwell basins hold about 7.43 million gallons before and within distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.watertownmu.com/about/public-docs/water-policies-statistics/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Watertown taps",
+      "what_happens_here": "Treated groundwater is distributed across Watertown, averaging about 3.76 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/DWQPDFs/0356ccr.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Filtration",
+      "Lime and soda ash softening",
+      "Disinfection",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Well water is softened and filtered at the municipal plants.",
+    "sources": [
+      "https://www.watertownmu.com/about/public-docs/water-policies-statistics/",
+      "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0356.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "State drinking water record states this system fluoridates.",
+    "sources": [
+      "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0356.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is groundwater produced from local wells.",
+    "sources": [
+      "https://danr.sd.gov/wrimage/DW/DWQPDFs/0356ccr.pdf"
+    ]
+  },
+  "local_knowledge": "Watertown runs one of the biggest well fields in the state list, about thirty wells in three fields feeding three town plants.",
+  "open_questions": [
+    "Confirm current treatment chemical train plant by plant; statistics page confirms wells, plants and storage, state record confirms fluoridation.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

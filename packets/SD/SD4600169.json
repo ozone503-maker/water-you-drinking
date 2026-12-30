@@ -1,0 +1,131 @@
+{
+  "pwsid": "SD4600169",
+  "system_name": "Huron",
+  "state": "SD",
+  "city_or_area": "Huron",
+  "population_served": 14263,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "SD4602175",
+      "name": "Mid-Dakota Rural Water System",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "City report: primary source is Mid-Dakota Rural Water from Oahe Reservoir on the Missouri River, blended with the secondary West Well Field supply. No published share percent found. Seller packet built as an extra in packets/SD.",
+      "sources": [
+        "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Warren Aquifer, West Well Field",
+      "what_happens_here": "Secondary local source: six city wells in the West Well Field within the Warren Aquifer, three miles west of Huron. Well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Huron groundwater treatment plant",
+      "what_happens_here": "Local well water is treated at the city groundwater plant with aeration, potassium permanganate, sedimentation, green sand filtration, disinfection, corrosion control and fluoridation in the state record.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Mid-Dakota treated water pipeline",
+      "what_happens_here": "Primary supply arrives as treated Mid-Dakota water from Lake Oahe; see seller packet for the reservoir-to-plant chain.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138",
+        "https://mdrws.com/about/history/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Huron taps",
+      "what_happens_here": "Blended Mid-Dakota and local well water is distributed across Huron; chloramines are the disinfectant form reported by the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "James River and old James River plant",
+      "when_used": "Historic source listed in the state record alongside the old plant; current city report names Mid-Dakota primary and West Well Field secondary, so James River is treated as legacy or emergency capacity. Checker to confirm status.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf",
+        "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Potassium permanganate treatment",
+      "Sedimentation",
+      "Green sand filtration",
+      "Disinfection",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "What Huron does to its own West Well Field water; Mid-Dakota water arrives already treated.",
+    "sources": [
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "City report notes fluoride is added in the treatment process to aid prevention of tooth decay, and the state record lists fluoridation at the groundwater plant; Mid-Dakota seller water is also fluoridated.",
+    "sources": [
+      "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138",
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0169hbk.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is purchased Lake Oahe water blended with Warren Aquifer wells.",
+    "sources": [
+      "https://huronsd.gov/ArchiveCenter/ViewFile/Item/138"
+    ]
+  },
+  "local_knowledge": "Huron sits on the James River but mostly drinks Lake Oahe water piped in by Mid-Dakota, blended with its own Warren Aquifer wells west of town.",
+  "open_questions": [
+    "Confirm blend share percent if the city or Mid-Dakota publishes one.",
+    "Confirm James River intake and old plant status: emergency, standby, or retired.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

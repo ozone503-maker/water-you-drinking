@@ -1,0 +1,107 @@
+{
+  "pwsid": "SD4600423",
+  "system_name": "Yankton",
+  "state": "SD",
+  "city_or_area": "Yankton",
+  "population_served": 15411,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.cityofyankton.org/departments_services/water/index.php",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Missouri River alluvial aquifer at Yankton",
+      "what_happens_here": "City supply shifted from direct Missouri River surface water to well water from the river alluvium; the 2025 city report identifies the source as groundwater from municipal wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Yankton collector well and municipal wells",
+      "what_happens_here": "A collector well project supplies the new purification facility; well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Yankton Water Purification Facility",
+      "what_happens_here": "Well water is aerated to oxidize iron, held in a retention tank, run through multimedia filtration, then reverse osmosis, in a facility designed for up to 10 million gallons per day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Yankton taps",
+      "what_happens_here": "Treated groundwater is distributed across Yankton. Bon Homme-Yankton Rural Water is a separate provider outside the city system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofyankton.org/departments_services/water/index.php"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration for iron oxidation",
+      "Retention",
+      "Multimedia filtration",
+      "Reverse osmosis"
+    ],
+    "filtered": "yes",
+    "notes": "New purification facility treats groundwater with aeration, multimedia filtration and reverse osmosis.",
+    "sources": [
+      "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride reported 0.61 to 0.76 ppm in 2025, inside the state-required 0.5 to 0.9 mg/L adjustment range for community systems over 500 people; reverse osmosis removes fluoride, so finished-water levels in that range indicate adjustment after treatment. Checker to confirm the feeder in the current CCR or DANR record.",
+    "sources": [
+      "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx",
+      "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is groundwater from municipal and collector wells treated by reverse osmosis.",
+    "sources": [
+      "https://mazzei.net/wp-content/uploads/2022/11/Yankton-WTP_2022-11-18_LR.pdf"
+    ]
+  },
+  "local_knowledge": "Yankton stopped drinking the river directly and started drinking through its bank: collector-well groundwater polished by reverse osmosis.",
+  "open_questions": [
+    "Confirm fluoride feeder and current CCR source wording; city website water page found in this build is outdated and still describes river plants.",
+    "Confirm whether any direct Missouri River intake remains as emergency backup.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
