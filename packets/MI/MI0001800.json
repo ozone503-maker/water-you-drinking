@@ -1,0 +1,107 @@
+{
+  "pwsid": "MI0001800",
+  "system_name": "Detroit Water and Sewerage Department (City of Detroit)",
+  "state": "MI",
+  "city_or_area": "Detroit, Michigan",
+  "population_served": 633218,
+  "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://detroitmi.gov/departments/water-and-sewerage-department/dwsd-resources/about-dwsd",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MI0002838",
+      "name": "Great Lakes Water Authority",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Detroit buys all of its treated water from GLWA. Detroit customers are served by the four GLWA plants that treat Detroit River water; DWSD delivers it through more than 2,700 miles of city water mains. Share percent not published in the sources used, so share_percent is null.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "GLWA transmission lines into Detroit",
+      "what_happens_here": "GLWA treats drinking water and transports it to Detroit's distribution system through transmission lines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "DWSD water mains",
+      "what_happens_here": "DWSD delivers treated water to neighborhoods through more than 2,700 miles of water mains to the service line of each home or business.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Detroit taps",
+      "what_happens_here": "Treated Detroit River water reaches Detroit homes and businesses through the DWSD distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased finished water through local mains"
+    ],
+    "filtered": "n/a",
+    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+    "sources": [
+      "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+    "sources": [
+      "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+    "sources": [
+      "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+    ]
+  },
+  "local_knowledge": "Detroit built the regional system, then leased the plants to GLWA in 2016; DWSD still runs the city's 2,700 miles of mains.",
+  "open_questions": [
+    "Pin public named places from GNIS or published coordinates; seller intakes stay unpinned unless GLWA publishes them.",
+    "Confirm any local booster chlorination, storage or emergency interconnection not described in the report used.",
+    "Backup or emergency source beyond seller plant redundancy was not found in the sources used; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder MI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

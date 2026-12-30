@@ -1,0 +1,107 @@
+{
+  "pwsid": "MI0006900",
+  "system_name": "City of Warren Water Division",
+  "state": "MI",
+  "city_or_area": "Warren, Michigan",
+  "population_served": 134056,
+  "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cityofwarren.org/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MI0002838",
+      "name": "Great Lakes Water Authority",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Warren buys all of its water from GLWA; its report's mineral analysis is for GLWA's Northeast plant, which treats Detroit River water, and the city operates the mains to each service line. Share percent not published in the sources used, so share_percent is null.",
+      "sources": [
+        "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006900",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "GLWA Northeast plant supply to Warren",
+      "what_happens_here": "Warren's source water comes from the Detroit River through GLWA; the report prints the Northeast tap water mineral analysis for the delivered water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Warren water mains",
+      "what_happens_here": "The City of Warren operates the system of water mains that carry GLWA water to each home's service line.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Warren taps",
+      "what_happens_here": "Purchased finished Detroit River water is distributed to Warren homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased finished water through local mains"
+    ],
+    "filtered": "n/a",
+    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+    "sources": [
+      "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006900"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+    "sources": [
+      "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0006900",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+    "sources": [
+      "https://www.cityofwarren.org/wp-content/uploads/2026/04/Water-Quality-Report-2025-April-Draft.pdf"
+    ]
+  },
+  "local_knowledge": "Warren's glass is Detroit River water treated at GLWA's Northeast plant, then city mains the rest of the way.",
+  "open_questions": [
+    "Pin public named places from GNIS or published coordinates; seller intakes stay unpinned unless GLWA publishes them.",
+    "Confirm any local booster chlorination, storage or emergency interconnection not described in the report used.",
+    "Backup or emergency source beyond seller plant redundancy was not found in the sources used; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder MI",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
