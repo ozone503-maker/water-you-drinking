@@ -1,0 +1,114 @@
+{
+  "pwsid": "IN5241005",
+  "system_name": "Indiana American Water - Johnson County",
+  "state": "IN",
+  "city_or_area": "Greenwood, Franklin, New Whiteland and Johnson County area, Indiana",
+  "population_served": 86813,
+  "population_note": "EPA and master-list number kept.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.amwater.com/inaw/water-quality/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Johnson County groundwater aquifer",
+      "what_happens_here": "The raw supply is groundwater, with sources rated high susceptibility to contamination in the state assessment summarized by the utility.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Six well fields, 22 wells",
+      "what_happens_here": "Groundwater is obtained from 22 wells in six well fields. No pins: well locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Marlin/Orme, Sugar Creek and London Road Water Treatment Plants",
+      "what_happens_here": "The 2025 report gives separate plant results for Marlin/Orme, Sugar Creek and London Road. Its general treatment note says groundwater supplies are disinfected with chlorine. The London Road plant also supplements the connected Johnson and Shelby County system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc",
+        "https://amwater.com/inaw/resources/about-us/doing-business-with-us/solutions-for-communities/indiana-amwater-connecting-johnson-and-shelby-counties.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Johnson County area taps",
+      "what_happens_here": "Treated groundwater is distributed to Greenwood, Franklin, New Whiteland and nearby Johnson County customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc",
+        "https://amwater.com/inaw/resources/about-us/doing-business-with-us/solutions-for-communities/indiana-amwater-connecting-johnson-and-shelby-counties.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "London Road interconnect with Shelby County system",
+      "when_used": "Regional backup and supplement: Indiana American describes Johnson and Shelby counties as a connected system, with London Road supplementing supply from the other plants across both counties. Checker to confirm how this is used for Johnson County customers in an emergency.",
+      "sources": [
+        "https://amwater.com/inaw/resources/about-us/doing-business-with-us/solutions-for-communities/indiana-amwater-connecting-johnson-and-shelby-counties.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection for groundwater",
+      "Fluoride addition as required by local ordinance"
+    ],
+    "filtered": "unknown",
+    "notes": "Unknown in this build. The 2025 report names three treatment plants and chlorine disinfection but does not describe filtration steps for Marlin/Orme, Sugar Creek or London Road in the text used.",
+    "sources": [
+      "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Indiana American Water says it adds fluoride to the Johnson County supply as required by local ordinance; 2024 plant results were 0.54 to 0.60 ppm.",
+    "sources": [
+      "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report describes groundwater wells as the raw supply and does not describe a potable reuse source for this system.",
+    "sources": [
+      "https://www.amwater.com/ccr/johnsoncounty.pdf?kinawcamp=rsrc-ctr-cwp-voc"
+    ]
+  },
+  "local_knowledge": "South of Indianapolis, Greenwood and Franklin drink Johnson County well water from 22 wells and three plants, tied into Shelby County through the London Road plant.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm whether Marlin/Orme, Sugar Creek and London Road filter the groundwater, and what iron, manganese or softening steps each runs.",
+    "Confirm the London Road and Shelby County interconnect: backup, blend, or sale for resale only, and whether any seller packet link is needed without creating a loop."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

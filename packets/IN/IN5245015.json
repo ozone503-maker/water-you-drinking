@@ -1,0 +1,113 @@
+{
+  "pwsid": "IN5245015",
+  "system_name": "Indiana American Water - Northwest",
+  "state": "IN",
+  "city_or_area": "Gary, Hobart, Merrillville, Portage, Chesterton, Burns Harbor, Porter, South Haven and nearby northwest Indiana communities",
+  "population_served": 210510,
+  "population_note": "EPA and master-list number kept.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.amwater.com/inaw/water-quality/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Michigan",
+      "what_happens_here": "The raw drinking water supply comes from Lake Michigan.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/lakeporter.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Lake Michigan intakes for Borman Park and Ogden Dunes",
+      "what_happens_here": "Lake water is taken in for the two filtration plants. No pin: intake locations were not published in the source used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/lakeporter.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Borman Park and Ogden Dunes Water Treatment Plants",
+      "what_happens_here": "Water treatment is provided at two water filtration plants. The 2025 report lists turbidity as an indicator of filtration effectiveness at both plants and chloramines in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/lakeporter.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Northwest Indiana taps",
+      "what_happens_here": "Treated Lake Michigan water is distributed to Gary and the surrounding northwest Indiana service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.amwater.com/ccr/lakeporter.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Lake Station groundwater plant",
+      "when_used": "Back-up drinking water source. An additional groundwater plant with six wells in Lake Station serves as a back-up source.",
+      "sources": [
+        "https://www.amwater.com/ccr/lakeporter.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration at Borman Park and Ogden Dunes plants",
+      "Chloramine disinfection for surface water in distribution",
+      "Fluoride addition as required by local ordinance"
+    ],
+    "filtered": "yes",
+    "notes": "The utility calls Borman Park and Ogden Dunes water filtration plants and reports filtered-water turbidity for both.",
+    "sources": [
+      "https://www.amwater.com/ccr/lakeporter.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Indiana American Water says it adds fluoride to the Northwest Indiana Operations supply as required by local ordinance. Checker note: the same 2025 report lists 2025 fluoride as not detected at Borman Park and 0.14 ppm at Ogden Dunes, so current feed practice needs confirmation.",
+    "sources": [
+      "https://www.amwater.com/ccr/lakeporter.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name Lake Michigan and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.amwater.com/ccr/lakeporter.pdf"
+    ]
+  },
+  "local_knowledge": "Gary's glass starts in Lake Michigan and is split between two lakefront filtration plants, Borman Park and Ogden Dunes, with a six-well Lake Station plant held as backup.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Resolve the fluoride conflict: the 2025 report says fluoride is added by ordinance, but lists not detected at Borman Park and 0.14 ppm at Ogden Dunes for 2025. Confirm whether feed was interrupted or changed."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

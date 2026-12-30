@@ -1,0 +1,108 @@
+{
+  "pwsid": "IN5271014",
+  "system_name": "South Bend Water Works",
+  "state": "IN",
+  "city_or_area": "South Bend, Indiana",
+  "population_served": 115000,
+  "population_note": "EPA and master-list number kept. The 2026 report says an average of 15.3 million gallons a day was treated and distributed to 115,000 customers in 2025.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://southbendin.gov/department/public-works/utilities-division/water-works/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "St. Joseph Tributary Valley System and St. Joseph and Hilltop aquifers",
+      "what_happens_here": "South Bend uses groundwater from these aquifer systems as its drinking water sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Nine wellfields",
+      "what_happens_here": "Nine wellfields are available for use, with wells ranging from 104 to 237 feet below ground surface. No pins: well locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf",
+        "https://southbendin.gov/department/public-works/utilities-division/water-works/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Treatment plant at each wellfield",
+      "what_happens_here": "There is a treatment plant at each wellfield. Some plants filter naturally occurring iron and manganese, and two have granular activated carbon for volatile organic compounds. All plants add fluoride and chlorine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "South Bend taps",
+      "what_happens_here": "Treated groundwater moves through more than 550 miles of water main to homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://southbendin.gov/department/public-works/utilities-division/water-works/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Iron and manganese filtration at some wellfield plants",
+      "Granular activated carbon at two plants for volatile organic compounds",
+      "Chlorine disinfection at all plants",
+      "Fluoride addition at all plants"
+    ],
+    "filtered": "yes",
+    "notes": "Some wellfield plants filter iron and manganese and two use granular activated carbon; the city also says it optimizes production from three filtration plants. Not every plant is described the same way, so checker should confirm the filtered answer for the whole system.",
+    "sources": [
+      "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf",
+      "https://southbendin.gov/department/public-works/utilities-division/water-works/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "All treatment plants add fluoride for dental health.",
+    "sources": [
+      "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report describes groundwater wells as the raw supply and does not describe a potable reuse source for this system.",
+    "sources": [
+      "https://southbendin.gov/wp-content/uploads/2026/04/2026_CCR_Web.pdf"
+    ]
+  },
+  "local_knowledge": "South Bend does not drink the St. Joseph River: it drinks the aquifers under it, from nine wellfields with a treatment plant at each one.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm whether filtered should stay yes for the whole system when only some plants filter iron and manganese and two use granular activated carbon.",
+    "Backup source beyond nine-wellfield redundancy was not separately named in the sources used; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

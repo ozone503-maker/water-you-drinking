@@ -1,0 +1,108 @@
+{
+  "pwsid": "IN5245020",
+  "system_name": "Hammond Water Works Department",
+  "state": "IN",
+  "city_or_area": "Hammond, Indiana and wholesale customers",
+  "population_served": 78384,
+  "population_note": "EPA and master-list number kept. Hammond also sells finished water wholesale; Highland, for example, reports purchasing finished water from Hammond Waterworks.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://hammondwaterworks.com/faq/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lake Michigan",
+      "what_happens_here": "Hammond Water Works Department is a surface water system supplied from Lake Michigan.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Lake Michigan intake",
+      "what_happens_here": "The 2025 report lists the source as Lake Michigan Intake, Lake Michigan surface water. No pin: intake location not published in the source used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Hammond Lake Michigan Filtration Plant",
+      "what_happens_here": "Hammond reports turbidity monitoring as an indicator of filtration effectiveness. Older Hammond reporting says the plant changed to granular activated carbon filter media in 1995 to control taste and odor.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf",
+        "https://www.gohammond.com/wp-content/uploads/2024/11/hammond_water_quality_report_2013.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Hammond taps and wholesale delivery",
+      "what_happens_here": "Treated Lake Michigan water serves Hammond and wholesale customers such as Highland, which purchases finished water from Hammond.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf",
+        "https://www.highland.in.gov/mt-content/uploads/2026/06/2025-highland-water-quality-report-2025-proof.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Filtration, with granular activated carbon filter media reported by Hammond",
+      "Chlorination, reflected in disinfection byproduct reporting",
+      "Fluoride as a water additive in the contaminant table"
+    ],
+    "filtered": "yes",
+    "notes": "Hammond calls its plant a filtration plant, monitors turbidity for filtration effectiveness, and reported granular activated carbon filter media.",
+    "sources": [
+      "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf",
+      "https://www.gohammond.com/wp-content/uploads/2024/11/hammond_water_quality_report_2013.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The 2025 report lists fluoride at 0.673 ppm and gives its typical source as erosion of natural deposits and water additive which promotes strong teeth. Checker should confirm an explicit current fluoridation statement from Hammond, since the CCR table wording is generic.",
+    "sources": [
+      "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name Lake Michigan and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://hammondwaterworks.com/wp-content/uploads/2026/05/ccr.pdf"
+    ]
+  },
+  "local_knowledge": "Hammond runs its own Lake Michigan filtration plant and sells finished water onward, so neighboring towns' glasses start at Hammond's intake too.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Confirm current treatment sequence and disinfectant residual, and an explicit fluoridation statement, from Hammond's filtration plant page or latest report."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
