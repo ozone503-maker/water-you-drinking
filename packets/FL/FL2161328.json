@@ -1,0 +1,137 @@
+{
+  "pwsid": "FL2161328",
+  "system_name": "JEA Major Grid",
+  "state": "FL",
+  "city_or_area": "Jacksonville, most of Duval County and northwest St. Johns County",
+  "population_served": 826664,
+  "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.jea.com/About/Water_Supply/Constituents/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Floridan Aquifer",
+      "what_happens_here": "All JEA drinking water is drawn from the Floridan Aquifer, about 1,000 feet below land surface in the Major Grid report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.jea.com/About/Water_Supply/Constituents/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "JEA wellfields",
+      "what_happens_here": "Over 130 wells in earlier reports pump groundwater to treatment plants. Individual wells are not pinned here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.jea.com/About/Water_Supply/Constituents/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "JEA water treatment plants",
+      "what_happens_here": "Water flows through an aerator to remove sulfur odor, is stored in reservoirs, then disinfected with chlorine. Ozone is used at two plants for sulfide removal and taste and odor.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.jea.com/About/Water_Supply/Constituents/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Plant reservoirs",
+      "what_happens_here": "Treated water is held in reservoirs at the plants before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.jea.com/About/Water_Supply/Constituents/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Major Grid distribution pipelines",
+      "what_happens_here": "Chlorinated water enters thousands of miles of water lines for distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.jea.com/About/Water_Supply/Constituents/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Jacksonville Major Grid taps",
+      "what_happens_here": "The Major Grid supplies most of Duval County and the northwest part of St. Johns County. Smaller JEA grids have separate report tables.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+        "https://www.jea.com/About/Water_Supply/Constituents/"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration to remove sulfur odor",
+      "Ozone at two plants for sulfide removal",
+      "Chlorine disinfection after reservoir storage"
+    ],
+    "filtered": "no",
+    "notes": "The CCR process described is aeration, storage and chlorine, with ozone at two plants. No filtration step is described for the Major Grid.",
+    "sources": [
+      "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+      "https://www.jea.com/About/Water_Supply/Constituents/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "JEA states it does not and has never added fluoride. Fluoride occurs naturally in the Floridan Aquifer at low levels.",
+    "sources": [
+      "https://www.jea.com/uploadedFiles/jea.com/About/Water_Supply/Water_Quality_Reports/WQR%20_read-version-v5_5.26.pdf",
+      "https://www.jea.com/About/Water_Supply/Constituents/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "JEA H2.0 Purification Program is planned indirect potable reuse: further purify reclaimed water to drinking quality to replenish the aquifer. A 1 MGD demonstration center was under construction; this is not yet the usual glass.",
+    "sources": [
+      "https://www.jea.com/purifiedwater",
+      "https://www.jea.com/about/building_for_the_community"
+    ]
+  },
+  "local_knowledge": "Glass story: deep Floridan limestone water, aerated for sulfur, chlorinated, no added fluoride ever. Future H2.0 purified reclaimed water would recharge the same aquifer.",
+  "open_questions": [
+    "Confirm H2.0 demonstration center operating status and whether any purified water had reached the aquifer by the build date; utility pages described construction and expected completion, not routine supply.",
+    "No backup source was listed because no distinct emergency source was found in the CCR process description; checker to confirm interconnects."
+  ],
+  "review": {
+    "built_by": "Muse builder FL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

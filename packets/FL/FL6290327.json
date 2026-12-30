@@ -1,0 +1,190 @@
+{
+  "pwsid": "FL6290327",
+  "system_name": "City of Tampa Water Department",
+  "state": "FL",
+  "city_or_area": "Tampa and parts of unincorporated Hillsborough County",
+  "population_served": 733886,
+  "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.tampa.gov/water/about-us",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "FL6296139",
+      "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
+      "share_type": "seasonal",
+      "share_percent": null,
+      "notes": "Tampa buys treated regional groundwater, surface water and desalinated seawater from Tampa Bay Water when the Hillsborough River cannot meet demand during extended or extreme dry periods. No share percent is claimed here. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report",
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Hillsborough River watershed",
+      "what_happens_here": "Rainfall in the Hillsborough River basin is Tampa primary source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Hillsborough River",
+      "what_happens_here": "Primary raw water source for the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Hillsborough River Reservoir",
+      "what_happens_here": "River water is held behind the dam for withdrawal to treatment; Tampa Bypass Canal and aquifer storage supplement in dry periods.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report",
+        "https://townwatercheck.com/fl/tampa"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "intake",
+      "name": "David L. Tippin intake",
+      "what_happens_here": "Raw river water enters the Tippin facility. Intake coordinates are not pinned here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "David L. Tippin Water Treatment Facility",
+      "what_happens_here": "Surface-water treatment plant with peak capacity about 120 MGD. Treatment summarized from the city report includes coagulation and clarification, ozone, biologically activated carbon filtration, pH and corrosion adjustment, and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report",
+        "https://townwatercheck.com/fl/tampa"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "pipeline",
+      "name": "Tampa distribution mains",
+      "what_happens_here": "More than 2,200 miles of water mains in a 220 square mile service area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Tampa taps",
+      "what_happens_here": "Homes and businesses in Tampa and parts of unincorporated Hillsborough County, more than 733,000 people by the city count.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Aquifer Storage and Recovery System",
+      "when_used": "Excess water, up to 1.2 billion gallons, is stored underground for later use in dry periods.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    },
+    {
+      "name": "Tampa Bay Water purchases",
+      "when_used": "Extended or extreme dry periods when the river cannot meet demand.",
+      "sources": [
+        "https://www.tampa.gov/water/about-us",
+        "https://www.tampa.gov/water/water-quality-report"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Screening and coagulation/flocculation",
+      "Clarification and sedimentation",
+      "Ozone primary disinfection",
+      "Biologically activated carbon filtration",
+      "Lime and caustic pH and corrosion adjustment",
+      "Chloramine secondary disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Tippin is a filtered surface-water plant.",
+    "sources": [
+      "https://www.tampa.gov/water/about-us",
+      "https://www.tampa.gov/water/water-quality-report",
+      "https://townwatercheck.com/fl/tampa"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "City states that in accordance with a 2025 state law it no longer adds fluoride. Only naturally occurring fluoride remains.",
+    "sources": [
+      "https://www.tampa.gov/water/about-us",
+      "https://www.tampa.gov/water/water-quality-report",
+      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "PURE would redirect up to 50 MGD of highly treated reclaimed water to aquifer recharge and recovery, Hillsborough River Reservoir delivery, sale, injection or direct potable reuse options. It is a proposal under study and design, not the current glass.",
+    "sources": [
+      "https://www.tampabaywater.org/blog/tampa-bay-water-monitors-tampas-pure-project/",
+      "https://www.tampa.gov/sites/default/files/rfq/docs/21-C-00044%20RFQ%20jU.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Hillsborough River water treated at Tippin, backed by underground stored water and Tampa Bay Water in drought. PURE reclaimed water is the planned future twist.",
+  "open_questions": [
+    "Confirm current PURE alternative selected and construction status; sources found options and design, not operating potable reuse.",
+    "Confirm a utility-published Tampa Bay Water share percent for a normal year before adding share_percent; a secondary 2025 figure was not used as the packet percent.",
+    "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+  ],
+  "review": {
+    "built_by": "Muse builder FL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

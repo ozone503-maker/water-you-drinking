@@ -1,0 +1,141 @@
+{
+  "pwsid": "FL4504393",
+  "system_name": "Palm Beach County Water Utilities",
+  "state": "FL",
+  "city_or_area": "Eastern Palm Beach County service area, unincorporated county plus Royal Palm Beach, Greenacres and Haverhill",
+  "population_served": 671114,
+  "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Biscayne Aquifer (eastern system)",
+      "what_happens_here": "Eastern source water is the surficial Biscayne Aquifer, collected about 150 feet underground. The county CCR also describes a western Floridan system for Belle Glade, Pahokee and South Bay; see open question on system split.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Eastern wellfields",
+      "what_happens_here": "Pumps draw from the most permeable layer of the Biscayne Aquifer to four eastern drinking water plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Four eastern water treatment plants",
+      "what_happens_here": "Five county plants in total use lime softening with ion exchange, nanofiltration, or reverse osmosis matched to source water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Plant reservoirs",
+      "what_happens_here": "Treated water leaves plant reservoirs after disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "County distribution grid",
+      "what_happens_here": "More than 2,500 miles of water lines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Eastern Palm Beach County taps",
+      "what_happens_here": "Unincorporated Palm Beach County plus Royal Palm Beach, Greenacres and Haverhill in the eastern service area described in the report summaries.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf",
+        "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Lime softening and ion exchange at some plants",
+      "Nanofiltration or reverse osmosis membrane treatment at others",
+      "Granular filtration after lime softening and ion exchange",
+      "Chloramine disinfection in the eastern area; chlorine in the western area"
+    ],
+    "filtered": "yes",
+    "notes": "Eastern plants filter or membrane-treat groundwater before chloramine disinfection.",
+    "sources": [
+      "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
+      "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf",
+      "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "County discontinued fluoride as an additive before July 1, 2025, ahead of the statewide requirement. Older triennial fluoride results predate the stop.",
+    "sources": [
+      "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter",
+      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "Reclaimed water is used for irrigation, wetlands and cooling. The Green Cay Phase 2 project is described as a 2 MGD indirect potable reuse project to purify reclaimed water, convey it to park lakes and recharge the aquifer; operating potable supply was not confirmed, so planned.",
+    "sources": [
+      "https://discover.pbc.gov/waterutilities/Pages/Reclaimed-Water.aspx",
+      "http://www.pbcgov.com/pubInf/Agenda/20230822/3K5.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: shallow Biscayne wells in the east, softened or membrane-treated, chloramine in the pipes. Green Cay purified reclaimed water is the planned indirect reuse chapter.",
+  "open_questions": [
+    "Verify whether FL4504393 is eastern system only and the western Glades system is a separate PWSID; CCR covers eastern and western regions, and a secondary source listed the western plant under a different PWSID. Packet chain is eastern to match the large population.",
+    "Confirm Green Cay indirect potable reuse operating status and whether purified water reaches drinking wells; found project funding and objectives, not routine supply confirmation.",
+    "No backup source listed; checker to confirm emergency interconnects with neighboring utilities."
+  ],
+  "review": {
+    "built_by": "Muse builder FL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
