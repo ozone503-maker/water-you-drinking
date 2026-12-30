@@ -14,10 +14,10 @@
       "name": "Community Water System",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Emergency and drought supply only: Conway Corp reports bringing in water from Community Water System, whose source is Greers Ferry Lake, when Brewer Lake is strained, and an agreement involving Greers Ferry Lake water in severe drought or emergencies. Not the usual glass, and no packet is built for this emergency seller here because Community Water System also purchases from Conway, which would loop the seller chain.",
+      "notes": "Emergency and drought supply only: Conway Corp reports bringing in water from Community Water Systems during the 2025 to 2026 drought, and its collection page describes an agreement with Community Water System involving Greers Ferry Lake water in severe drought or emergencies. Not the usual glass. No packet is built for this emergency seller here because Community Water System also purchases from Conway, which would loop the seller chain.",
       "sources": [
-        "https://www.triarkradio.com/local-news/conway-corp-shares-plans-for-water-investment",
-        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/",
+        "https://conwaycorp.com/water-curtailment/"
       ]
     }
   ],
@@ -43,7 +43,8 @@
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/",
+        "https://conwaycorp.com/water-curtailment/"
       ]
     },
     {
@@ -67,24 +68,25 @@
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Cadron Creek",
-      "when_used": "Backup source, brought in when Brewer Lake is low or strained.",
+      "when_used": "Backup source, brought in when Brewer Lake is low or strained, including the 2025 to 2026 drought.",
       "sources": [
-        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/",
-        "https://www.triarkradio.com/local-news/conway-corp-shares-plans-for-water-investment"
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/",
+        "https://conwaycorp.com/water-curtailment/"
       ]
     },
     {
       "name": "Greers Ferry Lake via Community Water System",
-      "when_used": "Severe drought or emergency shortage, under agreement and emergency purchases.",
+      "when_used": "Severe drought or emergency shortage, under agreement and emergency purchases; Conway Corp reported bringing in Community Water Systems water during the 2025 to 2026 drought.",
       "sources": [
-        "https://501lifemag.com/clean-water-means-enhanced-quality-of-life/"
+        "https://conwaycorp.com/water-collection-treatment-and-distribution/",
+        "https://conwaycorp.com/water-curtailment/"
       ]
     }
   ],
@@ -102,32 +104,32 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Arkansas rules require producing systems serving 5,000 or more to maintain optimum fluoride, and downstream reports list Conway Corp fluoride around 0.76 to 1.0 ppm as a water additive.",
+    "notes": "Conway Corp states it resumed adding fluoride at Arkansas Department of Health levels on September 28, 2026 after a temporary hydrofluorosilicic acid shortage, and that Arkansas law requires systems serving 5,000 or more to add fluoride.",
     "sources": [
-      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20",
-      "https://health.arkansas.gov/eng/105"
+      "https://conwaycorp.com/fluoride-restored-to-conways-drinking-water/",
+      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "Brewer Lake is the primary source, with Cadron Creek backup and Greers Ferry Lake emergency supply through Community Water System. No reclaimed-water source or potable reuse project is named; the future Greers Ferry intake is a raw surface-water supply project, not reuse.",
     "sources": [
-      "https://conwaycorp.com/water-collection-treatment-and-distribution/"
+      "https://conwaycorp.com/water-collection-treatment-and-distribution/",
+      "https://conwaycorp.com/water-curtailment/"
     ]
   },
   "local_knowledge": "Brewer Lake water treated at the Roger Q. Mills plant, with Cadron Creek and Greers Ferry emergency help in drought.",
   "open_questions": [
-    "Confirm current emergency purchase terms with Community Water System and whether Greers Ferry water has entered normal supply; note the mutual purchase relationship would loop if both packets list each other as sellers.",
-    "Pin public named places from GNIS or a utility map."
+    "Map pins remain null in this pass: no sourced GNIS or published pin was added, and no coordinate was invented. Null pins are a non-blocking map gap, not a checked-status blocker."
   ],
   "review": {
     "built_by": "Muse builder AR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked identity, Brewer Lake chain, Roger Q. Mills filtration, fluoride, reuse, backup and emergency seller. Report/page years: Conway Corp collection and treatment page, December 7, 2026 water curtailment page, and September 28, 2026 fluoride-restored notice. Fixes: replaced weaker conflicting secondary sources with Conway Corp official pages, confirmed Community Water System AR0000101 is emergency and drought only and currently used in drought, kept share percent null, and replaced downstream fluoride evidence with Conway Corp own statement including the temporary September 2026 interruption and restoration. Final blockers: emergency seller has no packet in this PR by design to avoid a mutual-purchase loop; Claude to decide if an emergency-seller packet is required before final. Map pins null as classified.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

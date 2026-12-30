@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "lake",
       "name": "Lake Hamilton",
-      "what_happens_here": "Surface-water source treated at the Ouachita Plant.",
+      "what_happens_here": "Parallel surface-water source treated at the Ouachita Plant; it does not flow through Lake Ricks.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
@@ -26,7 +26,7 @@
       "step": 2,
       "kind": "lake",
       "name": "Lake Ricks",
-      "what_happens_here": "Surface-water source treated at the Lakeside Plant.",
+      "what_happens_here": "Parallel surface-water source treated at the Lakeside Plant; it does not flow through Lake Hamilton.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
@@ -38,7 +38,7 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Ouachita and Lakeside Water Treatment Plants",
-      "what_happens_here": "The Ouachita Plant treats Lake Hamilton water and the Lakeside Plant treats Lake Ricks water.",
+      "what_happens_here": "The Ouachita Plant treats Lake Hamilton water and the Lakeside Plant treats Lake Ricks water, in parallel.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
@@ -48,26 +48,43 @@
     },
     {
       "step": 4,
-      "kind": "service_area",
-      "name": "Hot Springs taps",
-      "what_happens_here": "Homes and businesses receive treated water from Lakes Hamilton and Ricks.",
+      "kind": "lake",
+      "name": "Lake Ouachita",
+      "what_happens_here": "Additional surface-water source brought in by the completed Lake Ouachita Water Supply Project, with about 17 miles of transmission infrastructure and a tunnel through Blakely Mountain.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+        "https://www.hotspringsar.gov/m/newsflash/Home/Detail/4539"
       ]
-    }
-  ],
-  "backup_sources": [
+    },
     {
-      "name": "Lake Ouachita intake and Randall Road plant",
-      "when_used": "New supply project reported by the city; the 2025 annual report still names Lakes Hamilton and Ricks as the sources, so checker should confirm whether Ouachita water is in normal service yet.",
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "New Lake Ouachita water treatment plant",
+      "what_happens_here": "The city reported the Lake Ouachita project completed in October 2026, with raw Lake Ouachita water flowing toward the new treatment plant and 15 million gallons per day of additional treatment capacity.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://www.CityHS.net/ArchiveCenter/ViewFile/Item/745"
+        "https://www.hotspringsar.gov/m/newsflash/Home/Detail/4539"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Hot Springs taps",
+      "what_happens_here": "Homes and businesses receive treated water from Lakes Hamilton and Ricks, with Lake Ouachita additional capacity completed in 2026.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
+      "sources": [
+        "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf",
+        "https://www.hotspringsar.gov/m/newsflash/Home/Detail/4539"
       ]
     }
   ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Conventional surface-water treatment",
@@ -76,9 +93,10 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Two surface-water treatment plants; turbidity results are reported for the Ouachita Plant as a filtration indicator.",
+    "notes": "Surface-water treatment plants with filtration; turbidity results are reported as a filtration indicator in the 2025 report, and the city reported a new Lake Ouachita treatment plant with 15 million gallons per day additional capacity completed in 2026.",
     "sources": [
-      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf",
+      "https://www.hotspringsar.gov/m/newsflash/Home/Detail/4539"
     ]
   },
   "fluoride_local": {
@@ -91,24 +109,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "Lakes Hamilton, Ricks and Ouachita are the named surface-water sources, with no reclaimed-water source or potable reuse project named in the 2025 report or the 2026 Lake Ouachita project release.",
     "sources": [
-      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf"
+      "https://garlandar.countycommons.us/files/hotsprings-ccr-2025.pdf",
+      "https://www.hotspringsar.gov/m/newsflash/Home/Detail/4539"
     ]
   },
-  "local_knowledge": "Lake Hamilton and Lake Ricks water through the Ouachita and Lakeside plants. Note the famous Hot Springs thermal springs are not the drinking-water source named in the report.",
+  "local_knowledge": "Lake Hamilton and Lake Ricks water through the Ouachita and Lakeside plants, with Lake Ouachita additional supply completed in 2026. Note the famous Hot Springs thermal springs are not the drinking-water source named in the report.",
   "open_questions": [
-    "Confirm whether the Lake Ouachita intake and Randall Road treatment plant are in normal service, and if so move Ouachita into the main chain.",
-    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+    "Map pins remain null in this pass: no sourced GNIS or published pin was added, and no coordinate was invented. Null pins are a non-blocking map gap, not a checked-status blocker."
   ],
   "review": {
     "built_by": "Muse builder AR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked identity, parallel lake and plant legs, filtration, fluoride and reuse. CCR year: 2025, plus City of Hot Springs October 14, 2026 Lake Ouachita project release. Fixes: moved Lake Ouachita and the new treatment plant from backup into the main chain as completed additional capacity, without asserting the Randall Road plant name where the October 2026 city release does not name it; clarified Hamilton and Ricks are parallel; did not add Lake Dillon from stale downstream boilerplate because the city 2025 report omits it. Fluoride yes rests on 2025 report average about 0.57 ppm as a water additive plus Arkansas rule. Final blockers: none for table answers; map pins null as classified.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
