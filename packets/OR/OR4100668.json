@@ -1,0 +1,144 @@
+{
+  "pwsid": "OR4100668",
+  "system_name": "Rockwood Water People's Utility District",
+  "state": "OR",
+  "city_or_area": "Rockwood area of Gresham and east Multnomah County, Oregon",
+  "population_served": 65443,
+  "population_note": "65,443 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://rwpud.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OR4100657",
+      "name": "Portland Water Bureau",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Rockwood purchased some water from Portland historically. Transition to 100% Cascade groundwater with goal June 2026; Portland Bull Run/Columbia South Shore retained in report as regional sources. Checker confirm emergency intertie terms.",
+      "sources": [
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Sand and Gravel Aquifer",
+      "what_happens_here": "Protected groundwater up to 1,400 feet below surface, about 600 feet at Cascade wells per report. Deepest aquifer in Portland Basin.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+        "https://rwpud.org/cascade-groundwater-alliance-faq/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Cascade Well Field",
+      "what_happens_here": "Jointly owned and operated by Rockwood PUD and City of Gresham. Used since 2004 as summer supplement, expanded through Cascade Groundwater Alliance to full supply.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Cascade Groundwater Alliance treatment plants",
+      "what_happens_here": "Filtration removes iron and manganese, small free chlorine dose oxidizes and disinfects, no ammonia. Main plant on Halsey Street plus smaller Glendoveer-area plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://rwpud.org/cascade-groundwater-alliance-faq/",
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Cascade reservoirs and Rockwood storage",
+      "what_happens_here": "Cascade reservoirs and Bella Vista Reservoir, transmission pipelines to Rockwood distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+        "https://www.greshamoregon.gov/globalassets/city-departments/environmental-services/water-resources/2026-drinking-water-quality-report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Rockwood taps",
+      "what_happens_here": "By June 2026 water delivered to tap 100% groundwater per 2026 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Portland Bull Run Watershed and Columbia South Shore Well Field",
+      "when_used": "Former wholesale supply and regional backup. Bull Run primary historically, Columbia South Shore supplements or replaces Bull Run in summer, turbidity, maintenance and emergencies.",
+      "sources": [
+        "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Iron and manganese filtration",
+      "Free chlorine oxidation and disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "CGA groundwater filtration, free chlorine without ammonia.",
+    "sources": [
+      "https://rwpud.org/cascade-groundwater-alliance-faq/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoridation step in CGA treatment description. Reports list fluoride from natural deposits at low levels, max about 0.15 ppm in earlier report. No explicit does-not-add statement found.",
+    "sources": [
+      "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf",
+      "https://rwpud.org/cascade-groundwater-alliance-faq/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Sand and Gravel Aquifer groundwater with Portland as backup. No potable reuse.",
+    "sources": [
+      "https://rwpud.org/wp-content/uploads/CCR-2026-for-2025-5.pdf"
+    ]
+  },
+  "local_knowledge": "Bought Portland Bull Run for decades, built its own deep wells with Gresham to own the supply and dodge Bull Run filtration costs.",
+  "open_questions": [
+    "Confirm Portland purchase is now emergency-only intertie versus ended; 2026 report says purchases some water while transition completes.",
+    "EPA master list surface water type versus current groundwater primary.",
+    "Fluoride explicit no-add confirmation from district."
+  ],
+  "review": {
+    "built_by": "Muse builder OR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

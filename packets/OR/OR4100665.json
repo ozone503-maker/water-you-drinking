@@ -1,0 +1,141 @@
+{
+  "pwsid": "OR4100665",
+  "system_name": "Tualatin Valley Water District",
+  "state": "OR",
+  "city_or_area": "Portland west side and Washington County communities including Aloha, Cedar Mill, Bethany and Cooper Mountain",
+  "population_served": 224600,
+  "population_note": "224,600 is the EPA master list number. Oregon Drinking Water Services lists 226,241.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.tvwd.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OR4100657",
+      "name": "Portland Water Bureau",
+      "share_type": "blend",
+      "share_percent": 73,
+      "notes": "73% of TVWD supply purchased from Portland last year (2025 data in 2026 report). Portland primary source Bull Run, augmented by Columbia South Shore Well Field. Willamette Water Supply System expected to replace Portland purchases starting mid to late 2027, not yet delivering.",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+      ]
+    },
+    {
+      "pwsid": "OR4100379",
+      "name": "Joint Water Commission",
+      "share_type": "blend",
+      "share_percent": 27,
+      "notes": "27% last year from JWC, jointly owned by TVWD and Hillsboro, Beaverton and Forest Grove. Sources Hagg Lake, Barney Reservoir and seasonal Tualatin River flow, treated and filtered at JWC plant near Forest Grove.",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
+        "https://YourWater.Oregon.gov/purch.php?pwsno=00379"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Bull Run Watershed and upper Tualatin River watershed",
+      "what_happens_here": "Two bought supplies blend in TVWD: Portland Bull Run water (unfiltered surface water from Mount Hood National Forest, plus Columbia South Shore groundwater when needed) and JWC upper Tualatin surface water from Hagg Lake, Barney Reservoir and seasonal river flow.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Portland and Joint Water Commission treatment",
+      "what_happens_here": "Portland disinfects Bull Run water; JWC water is treated and filtered at the JWC water treatment plant near Forest Grove before delivery to TVWD.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "TVWD reservoirs, pump stations and pipes",
+      "what_happens_here": "TVWD monitors and moves blended water through its pipes, pump stations and reservoirs. Fluoride is added in much of the service area (see fluoride_local).",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
+        "http://www.tvwd.org/1327/Fluoride"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Tualatin Valley taps",
+      "what_happens_here": "Homes, schools, daycare centers and hospitals in the district. Metzger portion is not fluoridated.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
+        "http://www.tvwd.org/1327/Fluoride"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Grabhorn aquifer storage and recovery well, Cooper Mountain",
+      "when_used": "Treated drinking water stored underground in winter, pumped back in hot summer months for peak demand. Can store over 300 million gallons. Not used last year but available as needed.",
+      "sources": [
+        "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Blending of Portland and JWC supplies",
+      "Sodium fluoride addition in fluoridated portion of service area"
+    ],
+    "filtered": "unknown",
+    "notes": "Blend: JWC portion is filtered, Portland Bull Run portion is unfiltered, so no single yes/no fits. TVWD itself mainly distributes bought treated water.",
+    "sources": [
+      "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data",
+      "http://www.tvwd.org/1327/Fluoride"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "TVWD fluoridates a significant portion of its service area including Cooper Mountain, Aloha, Cedar Mill, Bethany and West Hills at target 0.7 ppm with sodium fluoride. Metzger portion is not fluoridated. This is TVWD's own addition, not Portland's.",
+    "sources": [
+      "http://www.tvwd.org/1327/Fluoride",
+      "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources are Portland and JWC surface/groundwater plus ASR storage of treated drinking water. ASR is not wastewater reuse. No potable reuse in the water quality report.",
+    "sources": [
+      "https://www.tvwd.org/DocumentCenter/View/747/Current-Water-Quality-Report---2025-Data"
+    ]
+  },
+  "local_knowledge": "Two-seller blend that flips with season and demand, plus a big underground ASR savings account on Cooper Mountain. Willamette River supply coming mid to late 2027 will replace Portland purchases.",
+  "open_questions": [
+    "Willamette Water Supply System delivery date slipped to mid to late 2027 per TVWD news; checker confirm still not delivering at check time and add as seller/source then.",
+    "Filtered enum for a filtered/unfiltered blend: built as unknown with explanation; checker decide convention."
+  ],
+  "review": {
+    "built_by": "Muse builder OR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

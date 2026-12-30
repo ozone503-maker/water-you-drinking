@@ -1,0 +1,132 @@
+{
+  "pwsid": "OR4100513",
+  "system_name": "Medford Water Commission",
+  "state": "OR",
+  "city_or_area": "Medford and partner cities Central Point, Eagle Point, Jacksonville and Phoenix, Oregon",
+  "population_served": 106068,
+  "population_note": "106,068 is the EPA master list number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.medfordwater.org",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Big Butte Springs watershed",
+      "what_happens_here": "About 88 square miles of largely undeveloped forest, mostly Rogue River National Forest. Medford Water owns nearly 3,700 acres around the springs.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "spring",
+      "name": "Big Butte Springs",
+      "what_happens_here": "Primary source since 1927. Groundwater springs on lower slopes of Mt. McLoughlin near Butte Falls, cold and clear, collected underground and never see daylight until taps.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+        "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Big Butte Springs treatment facility",
+      "what_happens_here": "No filtration needed. Disinfection by chlorination on site, plus sodium hydroxide pH adjustment added February 2024.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Transmission mains to Medford",
+      "what_happens_here": "Spring water travels underground by transmission main into the distribution system, blending with Rogue River water in summer when both run.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+        "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Medford area taps",
+      "what_happens_here": "Medford plus partner cities Central Point, Eagle Point, Jacksonville and Phoenix and Elk City Water District.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "",
+      "sources": [
+        "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Rogue River via Robert A. Duff Water Treatment Plant",
+      "when_used": "Supplemental surface supply in warmer summer months when water use more than triples. Ozonation, coagulation, settling, filtration, chlorination and sodium hydroxide pH adjustment at Duff plant.",
+      "sources": [
+        "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+        "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Big Butte Springs: chlorination disinfection only, sodium hydroxide pH adjustment",
+      "Rogue River at Duff plant: ozonation, coagulation, settling, filtration, chlorination, sodium hydroxide"
+    ],
+    "filtered": "yes",
+    "notes": "Springs portion is unfiltered (disinfection only); Rogue River portion is filtered. Filtered yes reflects the Duff plant portion.",
+    "sources": [
+      "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf",
+      "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Medford Water does not add fluoride.",
+    "sources": [
+      "https://www.medfordwater.org/your-water/water-quality-information/water-quality-faqs-issues/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources are Big Butte Springs groundwater and Rogue River surface water only. No potable reuse.",
+    "sources": [
+      "https://www.medfordwater.org/wp-content/uploads/2024/06/Consumer-Confidence-Report.pdf"
+    ]
+  },
+  "local_knowledge": "Winter glass is Mt. McLoughlin spring water that never saw daylight. Summer glass blends in Rogue River water as demand triples.",
+  "open_questions": [
+    "Filtered enum for springs-unfiltered plus river-filtered blend; built yes with note, checker confirm convention.",
+    "Duff plant expansion 45 to 65 MGD status at check time."
+  ],
+  "review": {
+    "built_by": "Muse builder OR",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
