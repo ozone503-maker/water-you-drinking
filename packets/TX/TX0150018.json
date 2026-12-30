@@ -1,0 +1,246 @@
+{
+  "pwsid": "TX0150018",
+  "system_name": "SAN ANTONIO WATER SYSTEM",
+  "state": "TX",
+  "city_or_area": "San Antonio, Texas",
+  "population_served": 2643729,
+  "population_note": "2,643,729 is EPA's count, kept as is. SAWS distributed 269,848 acre-feet of potable water in 2025. Source: https://www.saws.org/your-water/management-sources/",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.saws.org",
+  "special": "EPA lists surface water, but SAWS is mostly groundwater: the Edwards Aquifer is over half the supply, diversified with Vista Ridge, Trinity, Carrizo, Canyon Lake surface water, brackish desalination and aquifer storage and recovery. Recycled water is a large non-potable system, not drinking water.",
+  "buys_water_from": [
+    {
+      "pwsid": "",
+      "name": "Canyon Regional Water Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+      ]
+    },
+    {
+      "pwsid": "",
+      "name": "GBRA Western Canyon Water Supply",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+      ]
+    },
+    {
+      "pwsid": "",
+      "name": "Oliver Ranch",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+      ]
+    },
+    {
+      "pwsid": "",
+      "name": "Schertz Seguin Local Government Corporation",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+      ]
+    },
+    {
+      "pwsid": "",
+      "name": "Texas Water Supply Co.",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+      ]
+    },
+    {
+      "pwsid": "",
+      "name": "Vista Ridge LLC",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Purchased supply blended with SAWS' own Edwards and other sources; seller PWSID not verified in this build.",
+      "sources": [
+        "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Edwards Aquifer recharge zone",
+      "what_happens_here": "Rain falls on limestone hills northwest of San Antonio and sinks through fractures into the Edwards Aquifer; the aquifer and catchment cover about 8,000 square miles across 13 counties.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Edwards Aquifer",
+      "what_happens_here": "Massive underground limestone reservoir and source for over half of San Antonio's drinking water; naturally filtered, hard water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Trinity, Carrizo, Simsboro and Wilcox aquifers",
+      "what_happens_here": "Diversified groundwater: Trinity since 2002, Carrizo, Simsboro via Vista Ridge (70 percent of Vista Ridge production), and brackish Wilcox for desalination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "reservoir",
+      "name": "Canyon Lake",
+      "what_happens_here": "Surface water from Canyon Lake, delivered purified to northwest San Antonio since 2006 via the GBRA Western Canyon project.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "SAWS well fields and pump stations",
+      "what_happens_here": "Edwards and other aquifer water is pumped from wells to pump stations, where chlorine and fluoride are added as water enters distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/fluoride/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "desalination",
+      "name": "H2Oaks Center brackish desalination",
+      "what_happens_here": "Reverse osmosis treats brackish Wilcox Aquifer water from nearly 1,500 feet underground, about 10 to 12 million gallons a day; brine is injected more than a mile deep. H2Oaks also hosts aquifer storage and recovery and local Carrizo supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/",
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "pipeline",
+      "name": "Vista Ridge Pipeline and integration pipelines",
+      "what_happens_here": "Vista Ridge brings Simsboro and Carrizo groundwater from Burleson County area to San Antonio; integration pipelines blend the sources across the city.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "storage",
+      "name": "H2Oaks Aquifer Storage and Recovery",
+      "what_happens_here": "Edwards Aquifer water is stored underground at H2Oaks in wet times and recovered in drought; 1,623 acre-feet stored in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "step": 9,
+      "kind": "service_area",
+      "name": "San Antonio taps",
+      "what_happens_here": "Blended groundwater, Canyon Lake surface water and desalinated water reach San Antonio homes; recycled water goes separately to golf courses, parks, industry and the River Walk.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "H2Oaks Aquifer Storage and Recovery",
+      "when_used": "Stored Edwards water recovered during drought and high demand.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    },
+    {
+      "name": "Vista Ridge, Canyon Lake and desalination supplies",
+      "when_used": "Year-round diversification so Edwards pumping can be cut under drought restrictions.",
+      "sources": [
+        "https://www.saws.org/your-water/management-sources/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection at pump stations",
+      "Fluoride addition at pump stations",
+      "Reverse osmosis for brackish Wilcox water at H2Oaks",
+      "Conventional treatment for Canyon Lake surface water by supplier"
+    ],
+    "filtered": "yes",
+    "notes": "Edwards groundwater needs little treatment beyond disinfection and fluoride; surface and brackish supplies are filtered or membrane treated. Filtered marked yes because part of the blend is filtered or reverse-osmosis treated.",
+    "sources": [
+      "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/",
+      "https://www.saws.org/your-water/fluoride/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "SAWS adds hydrofluorosilicic acid since August 2002 under a 2000 voter ordinance, raising natural about 0.3 ppm to about 0.7 ppm; Trinity Aquifer water needs no addition. 2025 tests ranged under 0.5 to 0.69 ppm.",
+    "sources": [
+      "https://www.saws.org/your-water/fluoride/",
+      "https://www.saws.org/your-water/water-quality/water-quality-report/water-quality-report-san-antonio-water-system/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "SAWS recycled water is non-potable: more than 130 miles of purple pipe to golf courses, parks, commercial and industrial customers and the River Walk, 60,503 acre-feet delivered in 2025. It is not piped into drinking water.",
+    "sources": [
+      "https://my.saws.org/edwards-aquifer-and-beyond-learn-about-san-antonios-other-water-sources/",
+      "https://www.saws.org/your-water/management-sources/"
+    ]
+  },
+  "local_knowledge": "San Antonio was once 100 percent Edwards Aquifer in 1995; today 13 projects from seven sources. The glass is usually Edwards groundwater, but the blend shifts with drought stage and neighborhood.",
+  "open_questions": [
+    "PWSIDs for the six purchased-water sellers named in the CCR.",
+    "Current percent share by source for the main system in a normal year.",
+    "Coordinates for H2Oaks, Canyon Lake intake and major well fields."
+  ],
+  "review": {
+    "built_by": "Muse builder TX",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

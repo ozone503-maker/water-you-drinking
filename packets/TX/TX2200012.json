@@ -1,0 +1,185 @@
+{
+  "pwsid": "TX2200012",
+  "system_name": "CITY OF FORT WORTH",
+  "state": "TX",
+  "city_or_area": "Fort Worth, Texas",
+  "population_served": 955900,
+  "population_note": "955,900 is EPA's count. Fort Worth Water says 1.4 million people rely on it every day counting wholesale customers. Source: https://fortworthwatersofteners.com/",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.fortworthtexas.gov/departments/water",
+  "special": "100 percent surface water bought raw, mostly from Tarrant Regional Water District lakes, treated at five city plants. Fort Worth owns Lake Worth; TRWD owns and operates Bridgeport, Eagle Mountain, Cedar Creek and Richland-Chambers.",
+  "buys_water_from": [
+    {
+      "pwsid": "",
+      "name": "Tarrant Regional Water District",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Raw untreated surface water purchase; Fort Worth treats it locally. TRWD is a raw-water wholesaler and no drinking-water PWSID for it was verified in this build. Lake Worth is city-owned and Benbrook is Army Corps, so not every gallon is TRWD water despite the all share for purchased raw supply.",
+      "sources": [
+        "https://www.ci.crowley.tx.us/media/23576"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "West Fork and Clear Fork Trinity River watersheds",
+      "what_happens_here": "Rain in north Texas watersheds fills the TRWD reservoir chain west and southeast of Fort Worth.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Bridgeport, Eagle Mountain Lake, Lake Worth and Benbrook Lake",
+      "what_happens_here": "Western chain: Bridgeport releases to Eagle Mountain, then toward Lake Worth; Benbrook stores Clear Fork water. Fort Worth owns Lake Worth, Army Corps is responsible for Benbrook.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.ci.crowley.tx.us/media/23576"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Richland-Chambers and Cedar Creek reservoirs",
+      "what_happens_here": "Southeast TRWD reservoirs pumped northwest to Fort Worth and Arlington through TRWD pipelines, including the Integrated Pipeline.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf",
+        "https://www.ci.crowley.tx.us/media/23576"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "river",
+      "name": "Clear Fork Trinity River",
+      "what_happens_here": "Named source alongside the lakes in Fort Worth's report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.ci.crowley.tx.us/media/23576"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "TRWD raw water pipelines",
+      "what_happens_here": "TRWD delivers raw lake water to Fort Worth's five treatment plants; blended raw water can be routed to Rolling Hills, Holly or Westside plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/2-0-existing-water-distribution-system.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "North Holly, South Holly, Rolling Hills, Eagle Mountain and Westside Water Treatment Plants",
+      "what_happens_here": "Five plants treat raw water: ozone primary disinfection, coagulation, filtration (microfiltration membranes at Westside), fluoride and monochloramine for distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.fortworthtexas.gov/departments/water/about-us/history",
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "storage",
+      "name": "Pressure planes, tanks and pump stations",
+      "what_happens_here": "Ten pressure planes with storage and pumping move treated water across the city and to wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/2-0-existing-water-distribution-system.pdf"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "service_area",
+      "name": "Fort Worth taps",
+      "what_happens_here": "Lake water treated at one of five plants reaches Fort Worth homes and wholesale cities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Trinity River Authority Tarrant County Water Supply Project",
+      "when_used": "Emergency or supplemental treated water; Fort Worth took some from October 31 to November 17, 2025 per its report summary.",
+      "sources": [
+        "https://ziptapreport.com/utility/fort-worth/"
+      ]
+    },
+    {
+      "name": "Southeast reservoirs via Integrated Pipeline",
+      "when_used": "Drought supply when western lakes fall; Cedar Creek and Richland-Chambers backstop the West Fork chain.",
+      "sources": [
+        "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ozonation",
+      "Coagulation and sedimentation",
+      "Filtration, microfiltration at Westside",
+      "Fluoride addition",
+      "Monochloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "All five plants filter; Eagle Mountain was first in Texas to use ozone as primary disinfectant and Westside first in the system to use microfiltration membranes.",
+    "sources": [
+      "https://www.fortworthtexas.gov/departments/water/about-us/history",
+      "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "A small amount of fluoride is added for dental health; 2025 report fluoride up to 0.90 with range 0.14 to 0.90.",
+    "sources": [
+      "http://fortworthtexas.gov/files/assets/public/v/1/water/documents/wqr-english-2013data.pdf",
+      "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Fort Worth has reclaimed water operations, but no potable reuse into drinking supply was verified in sources read; supply is described as 100 percent surface water from lakes.",
+    "sources": [
+      "https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/drinking-water/wqr/2025-wqr_web.pdf"
+    ]
+  },
+  "local_knowledge": "The Holly plants treat Lake Worth water in the middle of the city, Rolling Hills takes southeast reservoir water, and Eagle Mountain and Westside serve the growing north and west.",
+  "open_questions": [
+    "TRWD raw-water PWSID if one exists, and exact purchased share versus city-owned Lake Worth.",
+    "Reclaimed water: any indirect potable component via Trinity return flows?",
+    "Coordinates for reservoirs and five plants."
+  ],
+  "review": {
+    "built_by": "Muse builder TX",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

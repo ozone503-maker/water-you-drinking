@@ -1,0 +1,208 @@
+{
+  "pwsid": "TX1520002",
+  "system_name": "LUBBOCK PUBLIC WATER SYSTEM",
+  "state": "TX",
+  "city_or_area": "Lubbock, Texas",
+  "population_served": 266450,
+  "population_note": "266,450 is EPA's count, kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.mylubbock.us",
+  "special": "High Plains blend: 61 percent Ogallala groundwater and 39 percent surface water in 2025. Canadian River Municipal Water Authority supplies Lake Meredith plus Roberts County wells, Lubbock adds Bailey County wells and Lake Alan Henry, treating at North and South plants.",
+  "buys_water_from": [
+    {
+      "pwsid": "",
+      "name": "Canadian River Municipal Water Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Raw blended Lake Meredith surface water and Roberts County Ogallala groundwater delivered to Lubbock North Water Treatment Plant; Lubbock is a CRMWA member city and treats it locally. No CRMWA drinking-water PWSID verified in this build. City plan put CRMWA at roughly two-thirds of annual use in 2019-2023 planning years.",
+      "sources": [
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Canadian River basin and High Plains recharge",
+      "what_happens_here": "Rain and runoff in the Canadian River basin fill Lake Meredith; slow High Plains recharge feeds the Ogallala, which is being drawn down by pumping.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Meredith",
+      "what_happens_here": "Canadian River reservoir north of Lubbock, historically salty from natural brine, blended with fresher groundwater before delivery.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363",
+        "http://tapwaterguide.org/city/lubbock/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Ogallala Aquifer",
+      "what_happens_here": "Groundwater provides 61 percent of Lubbock usage in 2025 through Roberts County and Bailey County well fields.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "well_field",
+      "name": "Roberts County Well Field (CRMWA)",
+      "what_happens_here": "CRMWA wells northeast of Borger blend Ogallala water with Lake Meredith water in the CRMWA pipeline to Lubbock.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "Bailey County Well Field",
+      "what_happens_here": "City-owned wells in Bailey and Lamb counties tapping the Ogallala, one of Lubbock's own sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "reservoir",
+      "name": "Lake Alan Henry",
+      "what_happens_here": "City surface supply southeast of Lubbock; with Lake Meredith it accounts for 39 percent of 2025 usage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "pipeline",
+      "name": "CRMWA pipeline and Lake Alan Henry pipeline",
+      "what_happens_here": "CRMWA blended raw water pipelines south to Lubbock terminal storage; Lake Alan Henry water is pumped to the South plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "storage",
+      "name": "Raw water terminal storage reservoirs",
+      "what_happens_here": "CRMWA operates a 250 million gallon raw reservoir near the North plant and Lubbock owns a 400 million gallon raw terminal storage reservoir beside it.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+      ]
+    },
+    {
+      "step": 9,
+      "kind": "treatment_plant",
+      "name": "Lubbock North and South Water Treatment Plants",
+      "what_happens_here": "North plant conventionally treats CRMWA blend for Lubbock and six southern CRMWA cities; South plant treats Lake Alan Henry water. Chloramine residual in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf",
+        "https://ngblueprint.com/blog/whole-house-water-filtration-lubbock-tx"
+      ]
+    },
+    {
+      "step": 10,
+      "kind": "service_area",
+      "name": "Lubbock taps",
+      "what_happens_here": "Blended Ogallala, Lake Meredith and Lake Alan Henry water reaches Lubbock homes and wholesale systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates in this build; pin from GNIS or utility map at check stage.",
+      "sources": [
+        "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Bailey County wells and Lake Alan Henry",
+      "when_used": "City-owned supplies balancing CRMWA deliveries and Lake Meredith drought cuts.",
+      "sources": [
+        "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363",
+        "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf"
+      ]
+    },
+    {
+      "name": "Lake 7",
+      "when_used": "Future local reservoir in permitting, targeted to begin impounding in 2032 in secondary summary; not a current source.",
+      "sources": [
+        "https://cleanairandwater.net/lubbock-texas/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Conventional treatment at North plant for CRMWA blend",
+      "Treatment at South plant for Lake Alan Henry water",
+      "Chloramine disinfection residual"
+    ],
+    "filtered": "yes",
+    "notes": "Surface and blended raw water is conventionally treated and filtered at city plants; groundwater blending keeps salts and fluoride within limits.",
+    "sources": [
+      "https://public.destinyhosted.com/lubbodocs/2024/REGCCM/20240528_1150/12538_22.08_-_Water_Consv_Plan_Drought_Cont_Plan_-_2024.04.19_-_Redline.pdf",
+      "http://tapwaterguide.org/city/lubbock/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride added; fluoride is natural from Ogallala groundwater, reported natural level about 0.66 mg/L and 2025 average 0.74 ppm, range 0.64 to 0.85, blended to stay within limits.",
+    "sources": [
+      "https://www.detoxwater.com/water-quality/is-there-fluoride-in-lubbock-water/",
+      "https://ngblueprint.com/blog/whole-house-water-filtration-lubbock-tx"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "No potable reuse source named in Lubbock CCR sources read; supply is Ogallala groundwater plus Lake Meredith and Lake Alan Henry surface water. Effluent reuse for land application or power cooling was not verified as drinking supply.",
+    "sources": [
+      "https://www.mylubbock.us/ArchiveCenter/ViewFile/Item/363"
+    ]
+  },
+  "local_knowledge": "Lubbock drinks far-away water: Panhandle lake and wells from the north, Ogallala wells from the west, and Lake Alan Henry from the southeast, blended to tame salt and fluoride.",
+  "open_questions": [
+    "CRMWA PWSID if any, and 2025 percent share by each of the four sources.",
+    "Lake 7 permitting status from city source.",
+    "Coordinates for Lake Meredith, Lake Alan Henry, well fields and plants."
+  ],
+  "review": {
+    "built_by": "Muse builder TX",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
