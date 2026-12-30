@@ -1,0 +1,183 @@
+{
+  "pwsid": "FL6521405",
+  "system_name": "Pinellas County Utilities",
+  "state": "FL",
+  "city_or_area": "Pinellas County Utilities service area including Largo, Seminole, Palm Harbor and unincorporated county",
+  "population_served": 506353,
+  "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://pinellas.gov/current-water-sources",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "FL6296139",
+      "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Pinellas customers receive Tampa Bay Water regional blend, and county Eldridge-Wilde Wellfield groundwater is treated then blended with the Tampa Bay Water blend. No share percent claimed. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources",
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Floridan Aquifer",
+      "what_happens_here": "Eleven regional wellfields pumping the Floridan Aquifer are the primary regional groundwater source, and Eldridge-Wilde is the county wellfield.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Alafia River, Hillsborough River and Tampa Bypass Canal",
+      "what_happens_here": "Primary regional treated surface water sources.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "C.W. Bill Young Regional Reservoir",
+      "what_happens_here": "Stores surplus surface water for the regional supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "desalination",
+      "name": "Hillsborough Bay seawater desalination",
+      "what_happens_here": "Hillsborough Bay is the primary seawater source for the regional desalinated supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "Eldridge-Wilde Wellfield",
+      "what_happens_here": "County groundwater undergoes hydrogen sulfide removal, free chlorine primary disinfection, then chloramine formation before blending with Tampa Bay Water at the Regional Treatment Facility.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "S.K. Keller Water Treatment Plant and Regional Treatment Facility blending",
+      "what_happens_here": "Pinellas further treats blended water: chloramine residual adjustment, sodium hydroxide pH stabilization and polyphosphate corrosion inhibitor, then booster stations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Pinellas County Utilities taps",
+      "what_happens_here": "County utility customers; St. Petersburg and Clearwater run separate systems even though water also reaches some neighboring cities wholesale.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+        "https://pinellas.gov/current-water-sources",
+        "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-pinellas-county"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Tampa Bay Water source diversity",
+      "when_used": "Regional blend shifts among groundwater, surface water and desalinated seawater with weather and demand.",
+      "sources": [
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Hydrogen sulfide removal for Eldridge-Wilde groundwater",
+      "Free chlorine primary disinfection, then chloramine formation",
+      "Chloramine residual adjustment on blended water",
+      "Sodium hydroxide pH stabilization",
+      "Polyphosphate corrosion inhibitor"
+    ],
+    "filtered": "no",
+    "notes": "Local Pinellas treatment described has no filtration step. Filtration happens upstream in Tampa Bay Water surface and desalination treatment, which belongs to the seller packet.",
+    "sources": [
+      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+      "https://pinellas.gov/current-water-sources"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Pinellas discontinued addition of fluoride per recent legislation; naturally occurring level reported at 0.15 to 0.50 ppm.",
+    "sources": [
+      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+      "https://pinellas.gov/current-water-sources",
+      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Current supply described is Tampa Bay Water groundwater, surface water and desalinated seawater plus Eldridge-Wilde groundwater. No reclaimed water is listed in the drinking blend.",
+    "sources": [
+      "https://pinellas.gov/wp-content/uploads/2026/06/CCR_Water_2025.pdf",
+      "https://pinellas.gov/current-water-sources",
+      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+      "https://www.tampabaywater.org/water-quality-report-2025/",
+      "https://public-inspection.federalregister.gov/2021-22830.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Tampa Bay Water three-source blend cut with Pinellas own Eldridge-Wilde groundwater at Keller, chloramine and corrosion inhibitor before the booster stations.",
+  "open_questions": [
+    "Confirm Eldridge-Wilde share percent if the county publishes one; none was used.",
+    "EPA records also list St. Petersburg and Tampa Bay Water Cypress Creek as sellers to Pinellas; checker to decide whether those are emergency or interconnect entries beyond the CCR-described Tampa Bay Water blend.",
+    "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+  ],
+  "review": {
+    "built_by": "Muse builder FL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "pwsid": "FL3480962",
+  "system_name": "Orlando Utilities Commission",
+  "state": "FL",
+  "city_or_area": "City of Orlando and parts of unincorporated Orange County",
+  "population_served": 536466,
+  "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.ouc.com/wp-content/uploads/2025/04/2024_Water-Quality-Report.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Lower Floridan Aquifer",
+      "what_happens_here": "OUC water comes from the Lower Floridan Aquifer, in many places a quarter-mile below the surface, fed by rainwater filtering through sand and rock.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "OUC wells at water plants",
+      "what_happens_here": "Well pumps at OUC plants draw from the Lower Floridan Aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Seven OUC water service plants",
+      "what_happens_here": "Ozone treatment oxidizes hydrogen sulfide for taste and odor and reduces chlorine needed; sodium hypochlorite chlorine disinfection follows.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Finished water storage",
+      "what_happens_here": "Treated water is held before distribution to customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "OUC distribution system",
+      "what_happens_here": "About a 200 square mile service area in report summaries.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando",
+        "https://completewaterguide.com/is-orlando-tap-water-safe/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Orlando OUC taps",
+      "what_happens_here": "City of Orlando and parts of unincorporated Orange County. Other Orlando addresses may be on Orange County Utilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Future Lake Nona reverse osmosis plant",
+      "when_used": "Planned deeper Lower-Lower Floridan brackish supply to expand options for growth; wells were being drilled in the 2025 report, not yet the usual glass.",
+      "sources": [
+        "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+        "https://floridatapreport.com/water-report/orlando"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ozone oxidation of hydrogen sulfide",
+      "Sodium hypochlorite chlorine disinfection",
+      "pH adjustment reported in earlier OUC reports"
+    ],
+    "filtered": "no",
+    "notes": "Current OUC process described is ozone plus chlorine. No plant filtration step is described; the aquifer itself is described as naturally filtering recharge.",
+    "sources": [
+      "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+      "https://floridatapreport.com/water-report/orlando"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "As of July 2025 OUC stopped adding fluoride in accordance with direction from the state of Florida. Natural fluoride remains at low levels.",
+    "sources": [
+      "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+      "https://floridatapreport.com/water-report/orlando",
+      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Drinking source is Lower Floridan groundwater only in the OUC report. City of Orlando reclaimed water is for outdoor irrigation, is not for human consumption, and must not connect to potable lines; that is not potable reuse in this glass.",
+    "sources": [
+      "http://espanol.ouc.com/wp-content/uploads/2026/04/2025_Water-Quality-Report-2026-05.pdf",
+      "https://floridatapreport.com/water-report/orlando",
+      "https://www.orlando.gov/Parks-the-Environment/Get-Reclaimed-Water"
+    ]
+  },
+  "local_knowledge": "Glass story: a quarter-mile down in the Lower Floridan, ozone for sulfur, chlorine for the pipes, no surface water and no added fluoride since July 2025.",
+  "open_questions": [
+    "Confirm Lake Nona RO plant completion date and whether it had entered service by check date; 2025 report described drilling wells for the future plant.",
+    "Confirm sodium hydroxide pH adjustment is still current in the latest plant process before final; it was explicit in older OUC reports."
+  ],
+  "review": {
+    "built_by": "Muse builder FL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

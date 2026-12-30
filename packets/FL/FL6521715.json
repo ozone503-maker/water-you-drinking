@@ -1,0 +1,186 @@
+{
+  "pwsid": "FL6521715",
+  "system_name": "City of St. Petersburg",
+  "state": "FL",
+  "city_or_area": "City of St. Petersburg",
+  "population_served": 349979,
+  "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.stpete.org/news_detail_T30_R1426.php",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "FL6296139",
+      "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "St. Petersburg buys every drop from Tampa Bay Water and treats it at its own Cosme plant. Share is all bought raw regional supply, locally treated. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "sources": [
+        "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+        "https://www.stpete.org/news_detail_T30_R1426.php",
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf",
+        "https://www.clearquestwater.com/post/st-petersburg-water-quality-guide-hardness-source"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Floridan Aquifer regional wellfields",
+      "what_happens_here": "Groundwater portion of the Tampa Bay Water blend comes from regional wellfields pumping the Floridan Aquifer.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf",
+        "https://www.clearquestwater.com/post/st-petersburg-water-quality-guide-hardness-source"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Alafia River, Hillsborough River and Tampa Bypass Canal",
+      "what_happens_here": "Surface portion of the regional blend.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "C.W. Bill Young Regional Reservoir",
+      "what_happens_here": "Stored surplus river and canal water supplies the regional plant in dry times.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "desalination",
+      "name": "Tampa Bay Seawater Desalination Plant",
+      "what_happens_here": "Desalinated seawater is the third source in the regional blend.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Tampa Bay Water delivery to Cosme",
+      "what_happens_here": "Regional blend is delivered to the city Cosme plant in northwest Hillsborough County, about 26 to 30 miles from St. Petersburg in report summaries.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+        "https://www.stpete.org/news_detail_T30_R1426.php",
+        "https://aquapro.services/st-petersburg-water-treatment/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "Cosme Water Treatment Plant",
+      "what_happens_here": "City treatment includes aeration, lime softening to help corrosion control, disinfection with chloramines, and filtration. Sodium hydroxide maintains stable pH.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+        "https://www.stpete.org/news_detail_T30_R1426.php"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "St. Petersburg taps",
+      "what_happens_here": "City of St. Petersburg Water Resources customers, separate from Pinellas County Utilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "sources": [
+        "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+        "https://www.stpete.org/news_detail_T30_R1426.php"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Tampa Bay Water source diversity",
+      "when_used": "Blend shifts toward groundwater in drought, which the city noted can raise hardness when Cosme softening is offline.",
+      "sources": [
+        "https://www.stpete.org/news_detail_T30_R1718.php"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Aeration",
+      "Lime softening",
+      "Filtration",
+      "Chloramine disinfection",
+      "Sodium hydroxide pH stabilization"
+    ],
+    "filtered": "yes",
+    "notes": "Cosme filters the bought regional blend locally, so filtered is yes even though share_type is all.",
+    "sources": [
+      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+      "https://www.stpete.org/news_detail_T30_R1426.php"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "City ceased adding fluoride the week of June 16, 2025 to comply with Senate Bill 700 by July 1, 2025. Naturally occurring fluoride remains and is monitored.",
+    "sources": [
+      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+      "https://www.stpete.org/news_detail_T30_R1426.php",
+      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Supply is Tampa Bay Water groundwater, surface water and desalinated seawater treated at Cosme. No reclaimed water is listed in the drinking blend.",
+    "sources": [
+      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
+      "https://www.stpete.org/news_detail_T30_R1426.php",
+      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
+      "https://www.tampabaywater.org/water-quality-report-2025/",
+      "https://public-inspection.federalregister.gov/2021-22830.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: no city-owned source; Tampa Bay Water blend piped to Cosme in Hillsborough County, lime-softened and filtered, then south to St. Pete taps.",
+  "open_questions": [
+    "Confirm whether Cosme softening rehabilitation noted in 2026 city updates affects the normal treatment description at final check; packet describes the normal CCR process.",
+    "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+  ],
+  "review": {
+    "built_by": "Muse builder FL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
