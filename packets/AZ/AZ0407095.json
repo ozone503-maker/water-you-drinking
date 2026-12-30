@@ -50,7 +50,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Val Vista, Brown Road and Signal Butte water treatment plants",
-      "what_happens_here": "Val Vista treats SRP water with conventional filtration, fluoridation, chlorine dioxide and chlorine. Brown Road treats CAP water the same way. Signal Butte treats CAP water with ballasted flocculation, ozone and chlorine. In 2024 about 39 percent came through the City Zone SRP source and about 58 percent through the Eastern and Southern CAP source.",
+      "what_happens_here": "Val Vista treats SRP water with conventional filtration, fluoridation, chlorine dioxide and chlorine and is jointly owned with Phoenix, with 90 million gallons per day for Mesa in the CCR. Brown Road treats CAP water the same way at 72 million gallons per day. Signal Butte treats CAP water with ballasted flocculation, ozone and chlorine at 24 million gallons per day. In 2024 about 39 percent came through the City Zone SRP source and about 58 percent through the Eastern and Southern CAP source.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -62,7 +62,7 @@
       "step": 5,
       "kind": "well_field",
       "name": "Mesa deep aquifer wells",
-      "what_happens_here": "City wells supply drinking water across Mesa zones. The CCR describes eighteen deep aquifer wells in the City Zone, chlorinated and typically blended with Val Vista surface water, with wells also in the other zones.",
+      "what_happens_here": "City wells supply drinking water across Mesa zones. The CCR describes 18 deep aquifer wells in the City Zone and 16 deep aquifer wells in the Eastern and Southern Zones, 34 total in that report context. Wells are chlorinated and typically blended, and sometimes customers receive only groundwater.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -101,15 +101,15 @@
       "Chlorine dioxide and chlorine disinfection",
       "Chlorination of well water"
     ],
-    "filtered": "yes",
-    "notes": "This system filters surface water at three plants and chlorinates wells before blending.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: Val Vista and Brown Road use conventional filtration. Signal Butte is described with ballasted flocculation, ozone and chlorine, and wells are chlorinated before blending, so filtered is partly rather than yes for every stream.",
     "sources": [
       "https://www.mesaaz.gov/files/content/public/v/16/utilities/water-wastewater/water-quality/english-water-quality-report-2024.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Mesa fluoridates drinking water. The city says fluoridation began in 1999 by voter approval.",
+    "added": "partly",
+    "notes": "Checker correction 2026-12-30: Mesa fluoridates drinking water and says fluoridation began in 1999 by voter approval. The CCR names fluoridation at Val Vista and Brown Road, while Signal Butte and chlorinated well water are not shown to receive the same plant addition, so added is partly.",
     "sources": [
       "https://www.mesaaz.gov/files/content/public/v/16/utilities/water-wastewater/water-quality/english-water-quality-report-2024.pdf"
     ]
@@ -123,18 +123,16 @@
   },
   "local_knowledge": "Local knowledge: Mesa is three water cities in one, SRP in the City Zone, CAP in the east and south, wells underneath, and effluent traded and recharged to stretch the rivers.",
   "open_questions": [
-    "Checker: confirm Val Vista ownership and operating split with Phoenix and whether Mesa should list Phoenix as a seller or shared plant only.",
-    "Checker: confirm current well count by zone. Builder found eighteen City Zone wells in the CCR text and did not invent a system total.",
-    "Checker: confirm how Gila River Indian Community exchange water and Granite Reef credits are accounted in the potable blend."
+    "Exact Gila River Indian Community exchange accounting and Granite Reef credit recovery share in the normal potable blend remain unknown. Reuse classification as indirect is sourced by recharge stored underground until pumped for use."
   ],
   "review": {
     "built_by": "Muse builder AZ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AZ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population and source type match the master list. Opened Mesa CCR with 2024 data issued in 2025 and wastewater treatment page. Fixes: Val Vista treated as jointly owned with Phoenix, not a Phoenix seller; well count resolved as 18 City Zone plus 16 Eastern and Southern Zone deep aquifer wells in CCR context; filtered changed yes to partly and fluoride changed yes to partly because Signal Butte and well streams are not shown to receive the same filtration and fluoridation as Val Vista and Brown Road; reuse kept indirect for Granite Reef and Salt River recharge stored until pumped. Remaining blockers for final: exchange and credit accounting share unknown, coordinates null with no sourced pin added.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

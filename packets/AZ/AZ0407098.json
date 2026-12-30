@@ -62,19 +62,19 @@
       "step": 5,
       "kind": "reclaimed_water",
       "name": "Scottsdale Water Campus Advanced Water Treatment Facility",
-      "what_happens_here": "Recycled water is further treated by ozonation, membrane ultrafiltration, reverse osmosis and ultraviolet photolysis, then injected through dry wells through about 400 feet of natural filtration to the drinking water aquifer. Scottsdale calls this indirect potable reuse and says it is not sending advanced purified water directly into the drinking system at this time.",
+      "what_happens_here": "Recycled water is further treated by ozonation, membrane ultrafiltration, reverse osmosis and ultraviolet photolysis, then injected through dry wells through about 400 feet of natural filtration to the drinking water aquifer. This is a recharge leg for future recovery, not direct distribution today. Scottsdale received the first Arizona direct potable reuse permit in 2019 and the 2025 CCR describes planning to integrate purified water into the blend as early as 2029.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://www.scottsdaleaz.gov/water/water-supply-recycling/advanced-water-purification/"
+        "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/annual-reports/2025-water-quality-report.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "well_field",
       "name": "Scottsdale groundwater wells",
-      "what_happens_here": "21 active wells supplied about 5 percent in the 2024 portfolio. Central Groundwater Treatment Facility and North Indian Bend Wash granular activated carbon facility treat groundwater from the North Indian Bend Wash Superfund site area.",
+      "what_happens_here": "21 active wells supplied about 5 percent in the 2024 portfolio and generally support summer peaking. Central Groundwater Treatment Facility and North Indian Bend Wash granular activated carbon facility treat groundwater from the North Indian Bend Wash Superfund site area, but sources opened do not prove every well stream is filtered the same way.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -100,7 +100,6 @@
       "name": "Groundwater wells and recharged aquifer storage",
       "when_used": "Wells and aquifer storage are tapped when other supplies are restricted. Scottsdale recharges nearly two billion gallons of purified recycled water annually to replenish drinking water supply.",
       "sources": [
-        "https://www.scottsdaleaz.gov/water/water-supply-recycling/advanced-water-purification/",
         "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/annual-reports/2025-water-quality-report.pdf"
       ]
     }
@@ -108,12 +107,13 @@
   "treatment_local": {
     "steps": [
       "Conventional surface water treatment at CAP plant",
-      "Ultrafiltration membranes and granular activated carbon at Chaparral",
+      "Ultrafiltration membranes and granular activated carbon at Chaparral and parts of the CAP plant system",
       "Granular activated carbon for North Indian Bend Wash groundwater",
-      "Arsenic treatment facilities for groundwater and Chaparral"
+      "Arsenic treatment facilities for groundwater and Chaparral",
+      "Chlorine disinfection"
     ],
-    "filtered": "yes",
-    "notes": "This system filters surface water and treats some groundwater through granular activated carbon and arsenic facilities.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: surface and recycled streams receive membrane, granular activated carbon or conventional filtration, and some groundwater receives granular activated carbon or arsenic treatment. Sources opened do not prove every active well stream is filtered, so filtered is partly.",
     "sources": [
       "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/annual-reports/2025-water-quality-report.pdf",
       "https://www.scottsdaleaz.gov/water/water-quality/drinking-water"
@@ -128,25 +128,25 @@
   },
   "recycled_water_local": {
     "potable_reuse": "indirect",
-    "notes": "Scottsdale has performed indirect potable reuse for more than 30 years, recharging ultra purified recycled water into the drinking water aquifer. Direct advanced purification into distribution is being evaluated and permitted, not current normal supply.",
+    "notes": "Scottsdale performs indirect potable reuse by recharging ultra purified recycled water into the drinking water aquifer, with over 70 billion gallons injected since 1998 in the 2025 CCR. Direct advanced purification into distribution is permitted and planned for as early as 2029, not current normal supply.",
     "sources": [
-      "https://www.scottsdaleaz.gov/water/water-supply-recycling/advanced-water-purification/"
+      "https://www.scottsdaleaz.gov/docs/default-source/scottsdaleaz/water/water-quality/annual-reports/2025-water-quality-report.pdf",
+      "https://www.scottsdaleaz.gov/water/water-quality/drinking-water"
     ]
   },
-  "local_knowledge": "Local knowledge: Scottsdale is the reuse city, Colorado River water first, SRP second, and wastewater polished by reverse osmosis and put back underground for a decade before it can return to a tap.",
+  "local_knowledge": "Local knowledge: Scottsdale is the reuse city, Colorado River water first, SRP second, and wastewater polished by reverse osmosis and put back underground for future recovery.",
   "open_questions": [
-    "Checker: confirm direct advanced water purification permit and start status at check time.",
-    "Checker: confirm current portfolio percentages after 2024 and North Indian Bend Wash well status.",
-    "Checker: confirm disinfection chemicals at CAP and Chaparral from the current CCR process description."
+    "Direct advanced purification start date should be rechecked at final. The 2025 CCR describes planning to integrate purified water into the blend as early as 2029, so direct reuse is not claimed as current.",
+    "Portfolio percentages are dated to 2024 in the 2025 CCR. Recheck current portfolio and North Indian Bend Wash well status at final."
   ],
   "review": {
     "built_by": "Muse builder AZ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AZ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population and source type match the master list. Opened Scottsdale 2025 CCR and drinking water page. The advanced purification page failed to open with a browser service limit and was removed, replaced by the opened CCR and drinking water page. Fixes: fluoride no kept from explicit city statement; filtered changed yes to partly because not every well stream is proven filtered; reuse kept indirect for aquifer recharge, with direct purification planned as early as 2029 and not current; chlorine disinfection added. Remaining blockers for final: direct reuse timing and current portfolio need recheck, coordinates null with no sourced pin added.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

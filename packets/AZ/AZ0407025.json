@@ -51,7 +51,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Phoenix five water treatment plants",
-      "what_happens_here": "24th Street, Deer Valley and Val Vista treat Salt River Project water, with Val Vista shared with Mesa. Union Hills and Lake Pleasant treat Colorado River water. Plants use pretreatment, coagulation and flocculation, filtration including granular activated carbon media, then chlorine disinfection and storage.",
+      "what_happens_here": "24th Street, Deer Valley and Val Vista treat Salt River Project water, with Val Vista jointly owned or shared with Mesa rather than bought from Mesa. Union Hills and Lake Pleasant treat Colorado River water. Plants use pretreatment, coagulation and flocculation, filtration including granular activated carbon media, chlorine disinfection, fluoride addition and storage.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -64,7 +64,7 @@
       "step": 5,
       "kind": "well_field",
       "name": "City of Phoenix groundwater wells",
-      "what_happens_here": "About 20 city operated groundwater wells supplied roughly the remaining 2 percent in the report year and support areas far from treatment plants and underground storage.",
+      "what_happens_here": "About 20 city operated groundwater wells supplied roughly the remaining 2 percent in the 2025 report year and support areas far from treatment plants and underground storage. This is a parallel leg: well water is disinfected and enters distribution without passing through the five surface water plants, so it is not plant filtered or fluoride added there.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -125,23 +125,23 @@
       "Chlorine disinfection",
       "Fluoride addition"
     ],
-    "filtered": "yes",
-    "notes": "This system filters surface water at five plants. Well water enters distribution as a small blend.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: surface water is filtered at five plants, including granular activated carbon and other media. The small well leg enters distribution as a blend without plant filtration, so filtered is partly, not yes for every glass.",
     "sources": [
       "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf",
       "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/our-infrastructure.html"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Phoenix adds a small quantity of fluoride during treatment to prevent tooth decay.",
+    "added": "partly",
+    "notes": "Checker correction 2026-12-30: Phoenix adds a small quantity of fluoride during surface water treatment to prevent tooth decay. Well water entering distribution as a small blend does not receive that plant addition, so added is partly.",
     "sources": [
       "https://WWW.PHOENIX.GOV/waterservicessite/Documents/wsdprimarywqr.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "indirect",
-    "notes": "Phoenix recycles most wastewater for agriculture, energy, irrigation, wetland use and aquifer recharge, so reclaimed water recharged to groundwater is indirect reuse. Pure Water Phoenix advanced purification for direct drinking supply is planned and under construction, not yet the normal glass.",
+    "notes": "Phoenix recycles most wastewater for agriculture, energy, irrigation, wetland use and aquifer recharge. Reclaimed water recharged to groundwater that supports the supply aquifer is indirect reuse. Pure Water Phoenix advanced purification for direct drinking supply is planned and under construction, with demonstration recharge before direct distribution, so direct reuse is not the current normal glass.",
     "sources": [
       "https://www.phoenix.gov/administration/departments/waterservices/water-quality/advanced-purified-water.html",
       "https://www.phoenix.gov/administration/departments/waterservices/development-infrastructure/cave-creek-plant.html"
@@ -149,18 +149,17 @@
   },
   "local_knowledge": "Local knowledge: Phoenix is a canal city, Salt and Verde water through SRP, Colorado water through CAP, five plants, a small well blend, and Pure Water Phoenix coming next.",
   "open_questions": [
-    "Checker: confirm the Val Vista operating split with Mesa and whether any treated water purchase, rather than shared plant capacity, should be listed as a seller.",
-    "Checker: confirm Pure Water Phoenix Cave Creek status and dates at check time. Builder found construction and a planned demonstration recharge period, not direct distribution.",
-    "Emergency interconnects with neighboring systems were not found in the CCR or infrastructure pages tried. Checker to confirm from ADEQ or EPA SDWIS facility records."
+    "Emergency interconnects with neighboring systems were not confirmed in the 2025 CCR or infrastructure pages opened. Honest unknown after official sources checked; no emergency seller is listed without a source.",
+    "Pure Water Phoenix Cave Creek status and dates should be rechecked at final because construction and demonstration timing can move."
   ],
   "review": {
     "built_by": "Muse builder AZ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AZ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population and source type match the master list. Opened Phoenix 2025 CCR, infrastructure page, advanced purified water page and Cave Creek page. Fixes: Val Vista treated as shared plant capacity, not a Mesa seller; filtered changed yes to partly and fluoride changed yes to partly because the small well leg bypasses plant filtration and plant fluoride addition; reuse kept indirect for aquifer recharge, with Pure Water Phoenix direct supply still planned and under construction. Remaining blockers for final: emergency interconnects unconfirmed in official sources opened; coordinates remain null because no sourced pin was added.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -51,7 +51,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "North Water Treatment Plant and Santan Vista Water Treatment Plant",
-      "what_happens_here": "North plant treats SRP water with coagulation, flocculation, sedimentation, filtration, ozonation and chlorine. Santan Vista, shared with Chandler, treats CAP water with ballasted flocculation, filtration, ozone and on site sodium hypochlorite.",
+      "what_happens_here": "North plant treats SRP water with coagulation, flocculation, sedimentation, filtration, ozonation and chlorine. Santan Vista, shared with Chandler and operated by Gilbert, treats CAP water with ballasted flocculation, filtration, ozone and on site sodium hypochlorite. The 2025 CCR gives Santan Vista capacity as 48 million gallons per day, with Chandler using 24 million gallons per day.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -63,7 +63,7 @@
       "step": 5,
       "kind": "well_field",
       "name": "Gilbert groundwater wells",
-      "what_happens_here": "Groundwater from 20 wells supplements surface supplies during high demand and can go directly to distribution or fill a storage reservoir.",
+      "what_happens_here": "Groundwater from 20 wells supplements surface supplies during high demand and canal maintenance and can go directly to distribution or fill a storage reservoir. Some well sites have ion exchange or adsorptive media, but the well leg as a whole is not shown to pass through the two surface plant filtration trains.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -110,19 +110,20 @@
     "steps": [
       "Coagulation, flocculation, sedimentation and filtration at North plant",
       "Ballasted flocculation and filtration at Santan Vista",
-      "Ozonation and ozone",
+      "Ozonation at North and ozone at Santan Vista",
       "Chlorine and sodium hypochlorite disinfection",
-      "Fluoridation"
+      "Fluoridation at the two surface water treatment plants",
+      "Ion exchange or adsorptive media at some well sites"
     ],
-    "filtered": "yes",
-    "notes": "This system filters surface water at two plants.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: surface water is filtered at North and Santan Vista. Wells supplement during high demand and can go directly to distribution, with only some well sites described as having ion exchange or adsorptive media, so filtered is partly.",
     "sources": [
       "https://www.gilbertaz.gov/home/showpublisheddocument/54483/639183476630708025"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Fluoride is added to a level of 0.7 parts per million, per the Gilbert water quality report.",
+    "added": "partly",
+    "notes": "Checker correction 2026-12-30: fluoride is added at the two surface water treatment plants to a level of 0.7 parts per million, per the Gilbert 2025 water quality report. Well water can go directly to distribution and is not shown to receive that plant addition, so added is partly.",
     "sources": [
       "https://www.gilbertaz.gov/home/showpublisheddocument/54483/639183476630708025"
     ]
@@ -136,18 +137,17 @@
   },
   "local_knowledge": "Local knowledge: Gilbert runs on two rivers and its own recycled water, SRP through the North plant, CAP through Santan Vista, wells for peaks, and reclaimed water soaking back into the aquifer at the Riparian Preserve and other recharge sites.",
   "open_questions": [
-    "Checker: confirm Santan Vista ownership, operation and capacity split with Chandler.",
-    "Checker: confirm North Water Treatment Plant reconstruction and granular activated carbon status, and any PFAS well status, at check time.",
-    "Checker: confirm how much recharged reclaimed water is recovered into potable wells in a normal year versus held as reserve."
+    "North Water Treatment Plant reconstruction, granular activated carbon in service status and PFAS well status should be rechecked at final. Checker did not claim reconstruction equipment as current treatment without a current in service source.",
+    "Exact share of recharged reclaimed water recovered into potable wells in a normal year versus held as reserve remains unknown. Classification as indirect is sourced by recharge to the aquifer as a future source and shortage reserve."
   ],
   "review": {
     "built_by": "Muse builder AZ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AZ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population and source type match the master list. Opened Gilbert 2025 CCR, water quality page and reclaimed water page. Fixes: Santan Vista capacity updated to 48 million gallons per day with Chandler using 24, shared plant capacity not a Chandler seller; filtered changed yes to partly and fluoride changed yes to partly because wells can go directly to distribution; reuse kept indirect for four recharge facilities replenishing the aquifer as future source and reserve. Remaining blockers for final: normal year recovered recharge share unknown, North reconstruction and PFAS well status need final recheck, coordinates null with no sourced pin added.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

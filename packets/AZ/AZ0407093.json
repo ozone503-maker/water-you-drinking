@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "watershed",
       "name": "Salt River and Verde River watersheds",
-      "what_happens_here": "Runoff from the Salt and Verde watersheds is stored in lakes managed by SRP and delivered by canal. SRP was about 55 percent in the 2025 report summary found.",
+      "what_happens_here": "Runoff from the Salt and Verde watersheds is stored in lakes managed by SRP and delivered by canal. A June 10, 2025 city presentation put the 2024 potable mix at about 51 percent SRP, 47 percent CAP and 2 percent groundwater.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -27,7 +27,7 @@
       "step": 2,
       "kind": "reservoir",
       "name": "Lake Powell, Lake Mead and Lake Pleasant",
-      "what_happens_here": "Colorado River runoff is stored in Lake Powell, Lake Mead and Lake Pleasant and delivered through the CAP canal. CAP was about 41 percent in the 2025 report summary found.",
+      "what_happens_here": "Colorado River runoff is stored in Lake Powell, Lake Mead and Lake Pleasant and delivered through the CAP canal. A June 10, 2025 city presentation put CAP at about 47 percent of the 2024 potable mix.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -52,7 +52,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Cholla, Oasis and Pyramid Peak water treatment plants",
-      "what_happens_here": "Cholla and Oasis treat SRP water. Pyramid Peak treats CAP water and is shared with Peoria in regional arrangements. Groundwater is pumped from wells and treated on site or at Oasis.",
+      "what_happens_here": "Cholla and Oasis treat SRP water. Pyramid Peak treats CAP water and is jointly owned with Peoria, not a Peoria seller. Groundwater is pumped from wells and treated on site or at Oasis.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -64,7 +64,7 @@
       "step": 5,
       "kind": "well_field",
       "name": "Glendale and SRP wells",
-      "what_happens_here": "Groundwater was about 4 percent in the 2025 summary. Glendale can pump a limited amount of groundwater when needed and uses stored underground credits from recharge.",
+      "what_happens_here": "Groundwater was about 2 percent in the 2024 potable mix in the June 10, 2025 presentation. That presentation listed 5 active city wells, 5 more in design, construction or planning, 7 SRP wells and 1 SRP well under construction. Glendale can pump limited groundwater when needed and uses stored underground credits from recharge.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -100,19 +100,19 @@
   "treatment_local": {
     "steps": [
       "Surface water filtration at Cholla, Oasis and Pyramid Peak",
-      "Chlorine disinfection",
+      "Chlorine dioxide gas disinfection at the water treatment plant",
       "Groundwater treatment on site or at Oasis"
     ],
-    "filtered": "yes",
-    "notes": "This system filters surface water. Checker to confirm plant by plant media and disinfectant details from city process pages, as the CCR text found emphasizes filtration effectiveness and chlorine byproducts.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: surface water filtration is supported and the city names chlorine dioxide gas, not plain chlorine, as the plant disinfectant. Groundwater is treated on site or at Oasis, and the sources opened do not prove every well stream passes plant filtration, so filtered is partly.",
     "sources": [
       "https://www.glendaleaz.gov/files/assets/city/v/1/water/documents/2025-water-quality-report-web-r1.pdf",
       "https://destinyhosted.com/glenddocs/2025/AACC/20250610_5502/11465%5FItem%5F2%5F%2D%5FWater%5FResources%5FUpdate%5FPresentation%2Epdf"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Arizona Department of Health Services listed Glendale among Arizona communities that fluoridate their water supply to the optimal level. Builder did not find a current Glendale page stating the addition point, so checker must confirm current practice before final.",
+    "added": "unknown",
+    "notes": "Checker correction 2026-12-30: unknown whether Glendale currently adds fluoride. ADHS listed Glendale among Arizona communities that fluoridate, but that page is old and references expected final guidance by spring 2011. Checker searched the Glendale 2025 CCR, Your Water page and drought page and found no current city sentence stating fluoride addition, addition point or target. A measured fluoride level or table boilerplate is not proof of addition. Unknown fluoride blocks final.",
     "sources": [
       "https://directorsblog.health.azdhs.gov/the-scoop-on-fluoride/",
       "https://www.glendaleaz.gov/files/assets/city/v/1/water/documents/2025-water-quality-report-web-r1.pdf"
@@ -128,18 +128,17 @@
   },
   "local_knowledge": "Local knowledge: Glendale is a two river blend, SRP through Cholla and Oasis, Colorado River through Pyramid Peak, wells and banked credits behind them.",
   "open_questions": [
-    "Checker: confirm current fluoride addition with a Glendale or ADEQ source newer than the ADHS list. Builder tried Glendale CCR, Your Water and drought pages and found no addition statement.",
-    "Checker: confirm Pyramid Peak ownership, operation and Peoria share, and whether any treated water sale should be listed.",
-    "Checker: confirm current well count and SRP well agreement count."
+    "Current fluoride addition remains unknown after Glendale 2025 CCR, Your Water, drought page and old ADHS list were checked. Honest unknown and final blocker.",
+    "Well counts are dated to the June 10, 2025 presentation and include planned or under construction wells. Recheck active counts at final."
   ],
   "review": {
     "built_by": "Muse builder AZ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AZ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population and source type match the master list. Opened Glendale 2025 CCR, Your Water page, drought page, June 10 2025 city presentation and old ADHS fluoride page. Fixes: disinfectant corrected to chlorine dioxide gas; chain percentages replaced with dated 2024 mix from the June 2025 presentation; Pyramid Peak treated as joint ownership with Peoria, not a seller; filtered changed yes to partly; fluoride changed yes to unknown because the only addition list found is old ADHS material and current city sources opened do not state addition. Reuse kept indirect for recharge credits withdrawn by wells. Remaining blockers for final: unknown fluoride, dated well counts, coordinates null with no sourced pin added.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
