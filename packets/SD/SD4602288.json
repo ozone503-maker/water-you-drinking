@@ -1,0 +1,132 @@
+{
+  "pwsid": "SD4602288",
+  "system_name": "Lewis and Clark Regional Water System",
+  "state": "SD",
+  "city_or_area": "Vermillion treatment plant, wholesale to southeast South Dakota, northwest Iowa and southwest Minnesota",
+  "population_served": 300000,
+  "population_note": "Extra seller packet, not on the master list. State record lists population served 300,000 with system population 0 and 20 service connections, a wholesaler count covering member systems including Sioux Falls.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://lcrws.org/wp-content/uploads/19Jun2025_Appraisal-Level-Study.pdf",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River at Vermillion",
+      "what_happens_here": "The river recharges the adjacent alluvial aquifer that the system's wells draw from; the plentiful source is the Missouri River at Vermillion.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Missouri River aquifer wells and collector well",
+      "what_happens_here": "Wells along the bank of the Missouri River south of Vermillion, including a collector well, draw aquifer water recharged by the river. Well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Lewis and Clark treatment plant north of Vermillion",
+      "what_happens_here": "Lime softening plant about three miles north of Vermillion: softening, recarbonation, sand and anthracite filtration for iron and manganese, disinfection with chlorine and ammonia, corrosion control and fluoride addition, with clearwell storage and high service pumping.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Lewis and Clark transmission pipelines",
+      "what_happens_here": "Treated water moves through hundreds of miles of pipeline to 20 member cities and rural systems in three states, including Sioux Falls.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
+        "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo2288.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Member system taps",
+      "what_happens_here": "Wholesale water is delivered to member systems, which distribute it to their own taps; this system has no ordinary retail taps of its own.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo2288.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency tie with Sioux Falls",
+      "when_used": "State record lists Sioux Falls as an emergency purchased source for Lewis and Clark; reciprocal emergency only, not listed as a seller to avoid a loop with Sioux Falls buying Lewis and Clark water as normal supply.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Lime softening",
+      "Recarbonation",
+      "Sand and anthracite filtration",
+      "Chlorine and ammonia disinfection",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Lime softening and filtration at the Vermillion plant.",
+    "sources": [
+      "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/2288hbk.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at the treatment plant; state record states this system fluoridates and lists fluorosilicic acid.",
+    "sources": [
+      "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html",
+      "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo2288.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is Missouri River aquifer groundwater treated at Vermillion.",
+    "sources": [
+      "https://www.health.mn.gov/communities/environment/water/waterline/featurestories/lewisclark.html"
+    ]
+  },
+  "local_knowledge": "Lewis and Clark is the tri-state pipeline that lets Sioux Falls and nineteen other members drink Missouri River aquifer water instead of only their local sources.",
+  "open_questions": [
+    "Confirm current plant capacity and expansion phase status; appraisal study describes expansion beyond 45 million gallons per day.",
+    "Confirm population served figure for a wholesaler packet; state record number includes member populations.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

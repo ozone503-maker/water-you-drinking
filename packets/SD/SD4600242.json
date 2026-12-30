@@ -1,0 +1,116 @@
+{
+  "pwsid": "SD4600242",
+  "system_name": "Pierre",
+  "state": "SD",
+  "city_or_area": "Pierre",
+  "population_served": 14091,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Missouri River at Pierre",
+      "what_happens_here": "Since December 2022 Pierre's supply is treated Missouri River surface water, replacing the old groundwater wells after a 2018 public vote approved the new plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Pierre Missouri River intake",
+      "what_happens_here": "River water is drawn through the city intake to the new treatment facility; intake location is not pinned beyond the city description.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Pierre membrane drinking water treatment facility",
+      "what_happens_here": "Membrane treatment facility with 8.8 million gallon per day design capacity removes minerals that stained fixtures under the old well supply and produces about 30 percent softer water; chloramine disinfection is reported in transition guidance.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
+        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Pierre taps",
+      "what_happens_here": "Treated river water is distributed through more than 100 miles of city water main.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Former Missouri Aquifer wells",
+      "when_used": "Eleven groundwater wells were the supply before the river plant; checker to confirm whether any remain as emergency backup.",
+      "sources": [
+        "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Membrane filtration",
+      "Mineral removal and softening effect",
+      "Chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "New membrane facility treats Missouri River surface water.",
+    "sources": [
+      "https://ae2sbeyond.ae2s.com/pierre-residents-overwhelmingly-support-new-drinking-water-treatment-facility-intake-improvements/",
+      "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "2024 CCR fluoride range found in secondary summary was 0 to 0.50 ppm, below the state 0.5 to 0.9 mg/L adjustment range, so whether Pierre adds fluoride at the new plant could not be confirmed in this build. Checker to confirm from the current CCR or DANR record rather than guessing.",
+    "sources": [
+      "https://danr.sd.gov/OfficeOfWater/DrinkingWater/Flouride.aspx",
+      "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is treated Missouri River surface water.",
+    "sources": [
+      "https://www.cityofpierre.org/CivicAlerts.aspx?AID=931&ARC=1142"
+    ]
+  },
+  "local_knowledge": "Pierre voted to stop drinking its manganese-staining wells and built a membrane plant on the Missouri instead; the switch finished in December 2022.",
+  "open_questions": [
+    "Confirm fluoride_local yes or no at the new membrane plant; left unknown rather than guessed.",
+    "Confirm membrane process details, intake description, and whether old wells remain as backup.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

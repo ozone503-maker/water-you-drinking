@@ -1,0 +1,111 @@
+{
+  "pwsid": "SD4600214",
+  "system_name": "Mitchell",
+  "state": "SD",
+  "city_or_area": "Mitchell",
+  "population_served": 15651,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.cityofmitchellsd.gov/DocumentCenter/View/3981/2022-Drinking-Water-Report",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "SD4600865",
+      "name": "BY Water District (Bon Homme-Yankton Rural Water System)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "2025 city report: the water consumed in Mitchell was Bon Homme-Yankton Rural water drawn from the Missouri River, surface water purchased from another system. Seller packet built as an extra in packets/SD.",
+      "sources": [
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+        "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0865.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Bon Homme-Yankton pipeline to Mitchell",
+      "what_happens_here": "Treated Missouri River water from the B-Y plant south of Tabor began flowing to Mitchell in November 2003 through 66 miles of pipeline with a 2 million gallon reservoir and pump and meter stations; see seller packet for the river-to-plant chain.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "Mitchell reservoir and distribution storage",
+      "what_happens_here": "Purchased water enters Mitchell storage and distribution; combined plant plus B-Y capacity raised daily capacity from about 6 to 9 million gallons when the pipeline was built.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Mitchell taps",
+      "what_happens_here": "Purchased B-Y water is distributed across Mitchell.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Lake Mitchell and Mitchell Water Treatment Plant",
+      "when_used": "Lake Mitchell on Firesteel Creek was Mitchell's sole source from 1928 and the city plant remains as local capacity; the 2025 report says consumed water was purchased B-Y water, so the lake plant is treated here as backup or supplemental capacity, not the normal glass. Checker to confirm current operating status.",
+      "sources": [
+        "https://danr.sd.gov/Conservation/WatershedProtection/ReportsPublications/tmdl_firesteelfinalseg2.pdf",
+        "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Normal supply is purchased treated water passed through to distribution; the city does not filter the usual glass itself. Lake Mitchell plant treatment applies only when that local source runs.",
+    "sources": [
+      "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Mitchell does not add fluoride to the purchased normal supply in the sources used; fluoride in the glass comes from the B-Y seller, which fluoridates. Checker to confirm whether the Lake Mitchell plant adds fluoride when it runs.",
+    "sources": [
+      "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report",
+      "https://danr.sd.gov/wrimage/DW/SysInfo/sysinfo0865.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: normal supply is purchased Missouri River water from B-Y, with Lake Mitchell as local backup.",
+    "sources": [
+      "https://CITYOFMITCHELL.ORG/DocumentCenter/View/6199/2025-Drinking-Water-Report"
+    ]
+  },
+  "local_knowledge": "Mitchell traded its lake for the Missouri: since 2003 the normal glass is B-Y river water piped 66 miles from south of Tabor, with Lake Mitchell held in reserve.",
+  "open_questions": [
+    "Confirm Lake Mitchell plant current status: standby, seasonal, or retired, and whether any normal-year blend share exists. If a blend exists, change share_type from all to blend.",
+    "Confirm fluoride and treatment at the local plant when it operates.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

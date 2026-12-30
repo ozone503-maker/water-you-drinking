@@ -1,0 +1,129 @@
+{
+  "pwsid": "SD4600020",
+  "system_name": "Aberdeen",
+  "state": "SD",
+  "city_or_area": "Aberdeen",
+  "population_served": 27989,
+  "population_note": "EPA and master-list number kept as is.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.aberdeen.sd.us/71/Water-Works-Treatment-Plant",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Elm River",
+      "what_happens_here": "The city treatment plant sits northeast of Aberdeen on the Elm River south of Ordway; river water is a permanent source in the state record.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.aberdeen.sd.us/71/Water-Works-Treatment-Plant",
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0020hbk.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Aberdeen municipal wells",
+      "what_happens_here": "Groundwater wells supplement Elm River surface water and are treated at the plant; well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0020hbk.pdf",
+        "https://www.aberdeen.sd.us/198/Water-Treatment-Process"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Aberdeen Water Works Treatment Plant",
+      "what_happens_here": "River and well water is pretreated with rapid settling, sand and polymer, and potassium permanganate as needed, then carbon, lime and soda ash softening, clarification, recarbonation, corrosion inhibitor, filtration, disinfection and fluoridation. Plant capacity was raised to 11 million gallons per day in the 2005 upgrade.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.aberdeen.sd.us/198/Water-Treatment-Process",
+        "https://www.aberdeen.sd.us/71/Water-Works-Treatment-Plant"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Aberdeen taps",
+      "what_happens_here": "Treated water is sent into town for distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.aberdeen.sd.us/198/Water-Treatment-Process"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Eyestone Pit",
+      "when_used": "Listed as an emergency surface water source in the state record, treated at the plant when used.",
+      "sources": [
+        "https://danr.sd.gov/wrimage/DW/pwshandbook/0020hbk.pdf"
+      ]
+    },
+    {
+      "name": "Future Missouri River supply through the WINS partnership",
+      "when_used": "Aberdeen, WEB Water and BDM Rural Water are developing Missouri River supply through WINS; not the current normal supply in this build, so no seller is listed yet. Checker to revisit before final.",
+      "sources": [
+        "https://www.aberdeennews.com/story/news/local/2026/08/18/aberdeen-secures-missouri-river-water-supply-with-wins-project/91291720007/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Pretreatment rapid settling with sand and polymer",
+      "Potassium permanganate for taste and odor as needed",
+      "Carbon addition",
+      "Lime and soda ash softening and clarification",
+      "Recarbonation and corrosion inhibitor",
+      "Filtration",
+      "Disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "City process page describes the full train from pretreatment to filters, disinfection and fluoride.",
+    "sources": [
+      "https://www.aberdeen.sd.us/198/Water-Treatment-Process"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "City process page: water is disinfected and fluoridated before being sent into town; state record lists fluoridation with fluorosilicic acid.",
+    "sources": [
+      "https://www.aberdeen.sd.us/198/Water-Treatment-Process",
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0020hbk.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable wastewater reuse in the sources used: supply is Elm River surface water blended with municipal wells.",
+    "sources": [
+      "https://www.aberdeen.sd.us/198/Water-Treatment-Process",
+      "https://danr.sd.gov/wrimage/DW/pwshandbook/0020hbk.pdf"
+    ]
+  },
+  "local_knowledge": "Aberdeen softens a prairie blend of Elm River water and well water at a plant northeast of town that has grown in stages since 1934.",
+  "open_questions": [
+    "Confirm whether any WINS Missouri River water has begun reaching Aberdeen as a normal supply; if so, add WEB Water as a blend seller and update the chain.",
+    "Confirm current well count and river-versus-well share in a normal year.",
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them."
+  ],
+  "review": {
+    "built_by": "Muse builder SD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
