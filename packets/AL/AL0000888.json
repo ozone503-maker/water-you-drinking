@@ -1,0 +1,121 @@
+{
+  "pwsid": "AL0000888",
+  "system_name": "Madison County Water Department",
+  "state": "AL",
+  "city_or_area": "Unincorporated Madison County around Huntsville, Meridianville, Hazel Green and New Market",
+  "population_served": 119100,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.madisoncountyal.gov/departments/water-department/annual-drinking-water-report",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AL0000882",
+      "name": "Huntsville Utilities Water Dept.",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "EPA lists Madison County as surface water purchased from another system, buying from Huntsville Utilities. Every normal glass is bought treated water in this build; checker to confirm any own wells in current CCR.",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/"
+      ]
+    },
+    {
+      "pwsid": "AL0000893",
+      "name": "New Hope Water System",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "EPA also lists New Hope as a seller connection; encoded emergency, not the usual glass, pending checker confirmation of normal versus backup use. Seller packet not built in AL core 10.",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Huntsville Utilities interconnections",
+      "what_happens_here": "Treated water bought from Huntsville Utilities enters the county distribution system through interconnections.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "storage",
+      "name": "County distribution storage tanks",
+      "what_happens_here": "Bought treated water is stored and pumped through county mains; checker to name tanks from county records.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.madisoncountyal.gov/departments/water-department/annual-drinking-water-report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Madison County taps",
+      "what_happens_here": "County customers outside Huntsville city service receive bought Huntsville treated water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/",
+        "https://www.madisoncountyal.gov/departments/water-department/annual-drinking-water-report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "New Hope Water System interconnection",
+      "when_used": "Backup or supplemental connection listed by EPA; checker to confirm when used.",
+      "sources": [
+        "https://tapwatermap.com/al/huntsville/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local treatment plant in this build; treated water is bought from Huntsville Utilities"
+    ],
+    "filtered": "n/a",
+    "notes": "Pass-through buyer in this build. Checker to confirm any local chlorination or booster treatment.",
+    "sources": [
+      "https://tapwatermap.com/al/huntsville/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition found; fluoride in the glass comes from seller Huntsville Utilities, which adds fluoride by city ordinance. Checker to confirm from county CCR.",
+    "sources": [
+      "https://tapwatermap.com/al/huntsville/",
+      "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; this is a purchased-water system. Seller reuse is followed through Huntsville packet.",
+    "sources": [
+      "https://tapwatermap.com/al/huntsville/"
+    ]
+  },
+  "local_knowledge": "Glass story: Huntsville treated Tennessee River and well water, bought by the county and delivered to county taps.",
+  "open_questions": [
+    "Checker: confirm Madison County has no own wells or treatment in the current CCR, and confirm New Hope connection share type.",
+    "Checker: build seller packet AL0000893 if New Hope is a normal supply, not emergency."
+  ],
+  "review": {
+    "built_by": "Muse builder AL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

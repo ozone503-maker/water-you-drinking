@@ -1,0 +1,153 @@
+{
+  "pwsid": "AL0000738",
+  "system_name": "Central Alabama Water",
+  "state": "AL",
+  "city_or_area": "Birmingham and parts of Jefferson, Shelby, St. Clair, Blount and Walker counties",
+  "population_served": 653322,
+  "population_note": "EPA master list number kept exactly. Utility material describes service across five counties and other reports cite about 770,000 people; that count is not substituted here.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://caw-al.gov/education/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Warrior River and Cahaba River basins",
+      "what_happens_here": "Rainfall collects in the Warrior and Cahaba river basins north and east of Birmingham.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/education/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Sipsey Fork, Mulberry Fork and Cahaba River",
+      "what_happens_here": "The Sipsey and Mulberry forks of the Warrior River and the Cahaba River feed the treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/education/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Inland Lake and Lake Purdy",
+      "what_happens_here": "Managed reservoirs store raw water before treatment; Inland Lake serves Carson and Putnam, Lake Purdy serves Shades Mountain with the Cahaba River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/education/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "intake",
+      "name": "River and reservoir intakes and pump stations",
+      "what_happens_here": "Pump stations deliver raw water from the forks, Inland Lake and Lake Purdy to the four plants. Intake pins are not published here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/education/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Carson, Putnam, Shades Mountain and Western treatment plants",
+      "what_happens_here": "Four plants deliver an average of about 110 million gallons a day across five counties. Carson takes Inland Lake or Sipsey Fork, Putnam takes Inland Lake and both forks, Shades Mountain takes Cahaba River and Lake Purdy, Western takes both forks.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/education/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Distribution storage and pump stations",
+      "what_happens_here": "Treated water moves through pump stations, reservoirs and more than 4,150 miles of mains.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/central-alabama-water-discontinues-adding-fluoride-to-drinking-water/"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Birmingham area taps",
+      "what_happens_here": "Homes and businesses in Birmingham and the five-county service area receive the treated river and reservoir water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://caw-al.gov/education/",
+        "https://caw-al.gov/central-alabama-water-discontinues-adding-fluoride-to-drinking-water/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Alternate river and reservoir sources",
+      "when_used": "Plants can draw on Inland Lake, Lake Purdy and either Warrior fork depending on conditions; checker to confirm drought operating rules.",
+      "sources": [
+        "https://caw-al.gov/education/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Intake screening",
+      "Chemical addition and rapid mixing",
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional filtered surface water treatment at four plants.",
+    "sources": [
+      "https://caw-al.gov/education/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Central Alabama Water announced March 20, 2026 it is no longer adding fluoride; natural fluoride in source water is about 0.1 mg/L. Some plants had stopped earlier, checker to confirm current plant by plant status.",
+    "sources": [
+      "https://caw-al.gov/central-alabama-water-discontinues-adding-fluoride-to-drinking-water/",
+      "https://caw-al.gov/fluoride/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is named; supply is Warrior and Cahaba surface water. Upstream treated wastewater returns were not counted as this system own reuse in this build.",
+    "sources": [
+      "https://caw-al.gov/education/"
+    ]
+  },
+  "local_knowledge": "Glass story: Warrior forks and Cahaba River water held in Inland Lake and Lake Purdy, treated at Carson, Putnam, Shades Mountain or Western. Fluoride addition ended in 2026.",
+  "open_questions": [
+    "Checker: confirm whether upstream wastewater returns should make recycled_water_local indirect.",
+    "Checker: confirm fluoride stop dates by plant, some reportedly stopped in 2023 to 2024."
+  ],
+  "review": {
+    "built_by": "Muse builder AL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

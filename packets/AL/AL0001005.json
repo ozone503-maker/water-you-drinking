@@ -1,0 +1,132 @@
+{
+  "pwsid": "AL0001005",
+  "system_name": "Mobile Area Water and Sewer System (MAWSS)",
+  "state": "AL",
+  "city_or_area": "Mobile and parts of Mobile County",
+  "population_served": 279000,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.mawss.com/uploads/water-quality-report-2017.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Converse Reservoir watershed",
+      "what_happens_here": "Springs, streams and rainfall in a 103 square mile watershed entirely within Mobile County feed the reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.mawss.com/uploads/water-quality-report-2017.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Converse Reservoir (Big Creek Lake)",
+      "what_happens_here": "The 3,600 acre reservoir west of Mobile provides all drinking water for MAWSS customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.mawss.com/uploads/water-quality-report-2017.pdf",
+        "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-mobile-al"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Big Creek Lake intake",
+      "what_happens_here": "Raw lake water is pumped to the treatment plants. Intake pin not published here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-mobile-al"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "E. M. Stickney and Myers water treatment plants",
+      "what_happens_here": "Raw water goes to the Stickney and Myers plants for clarification, filtration, pH adjustment, fluoridation and chlorination.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-mobile-al"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Distribution storage tanks",
+      "what_happens_here": "Finished water is stored and sent into the mains; checker to name storage from current MAWSS records.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-mobile-al"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Mobile taps",
+      "what_happens_here": "Mobile homes and businesses receive treated Big Creek Lake water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.mawss.com/uploads/water-quality-report-2017.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Enhanced chemical coagulation",
+      "Clarification and sedimentation",
+      "Filtration",
+      "pH adjustment",
+      "Fluoridation",
+      "Chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional filtered surface water treatment with multiple barriers including coagulation, filtration and disinfection.",
+    "sources": [
+      "https://www.mawss.com/uploads/water-quality-report-2017.pdf",
+      "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-mobile-al"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "MAWSS adds fluorosilicic acid; recent report fluoride up to 1.813 ppm, below the 4 ppm federal maximum. Checker to confirm target dose from current CCR.",
+    "sources": [
+      "https://www.culligan.com/blog/featured-article/can-you-safely-drink-the-tap-water-in-mobile-al"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is named; the reservoir fed by springs, streams and rainfall provides all drinking water.",
+    "sources": [
+      "https://www.mawss.com/uploads/water-quality-report-2017.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: rain, springs and streams into Big Creek Lake, then Stickney or Myers plant to Mobile taps. One reservoir, whole city.",
+  "open_questions": [
+    "Checker: replace the 2017 report link with the current MAWSS CCR and confirm plant capacities and storage names."
+  ],
+  "review": {
+    "built_by": "Muse builder AL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

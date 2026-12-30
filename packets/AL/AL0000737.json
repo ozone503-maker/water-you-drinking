@@ -1,0 +1,134 @@
+{
+  "pwsid": "AL0000737",
+  "system_name": "Bessemer Water Service",
+  "state": "AL",
+  "city_or_area": "Bessemer, Jefferson County",
+  "population_served": 86091,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://bessemeral.org/resident",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AL0001782",
+      "name": "Governmental Utility Service Corporation (Bessemer GUSC)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Bessemer purchases water from GUSC, which draws from surface waters of the Warrior River. Seller packet not built in AL core 10, missing seller blocks final.",
+      "sources": [
+        "https://www.ewg.org/tapwater/system.php?pws=AL0000737",
+        "https://www.softprowatersystems.com/pages/bessemer-water-service-water-company-alabama"
+      ]
+    },
+    {
+      "pwsid": "AL0000738",
+      "name": "Central Alabama Water",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "EPA lists Bessemer as also buying from Central Alabama Water. Share percent not published in sources read; checker to confirm normal blend versus emergency.",
+      "sources": [
+        "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Warrior River basin surface water via GUSC",
+      "what_happens_here": "Source water begins in the Warrior River basin and is treated by the seller before purchase; seller chain is followed through GUSC packet once built.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.softprowatersystems.com/pages/bessemer-water-service-water-company-alabama"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "GUSC and Central Alabama Water interconnections",
+      "what_happens_here": "Treated purchased water enters Bessemer distribution through seller interconnections.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Bessemer distribution storage",
+      "what_happens_here": "Purchased treated water is stored and pumped through Bessemer mains; checker to name tanks from utility records.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Bessemer taps",
+      "what_happens_here": "Bessemer homes and businesses receive purchased treated surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Warrior River Water Authority interconnection",
+      "when_used": "Neighboring Warrior River system has an emergency interconnection agreement with Bessemer Water System.",
+      "sources": [
+        "https://warriorriverwater.com/wordpress1/wp-content/uploads/2024/03/2023-CCR-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local treatment plant in this build; treated water is purchased"
+    ],
+    "filtered": "n/a",
+    "notes": "Purchased surface water pass-through in this build. Checker to confirm any local booster chlorination.",
+    "sources": [
+      "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/",
+      "https://www.ewg.org/tapwater/system.php?pws=AL0000737"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition found; fluoride depends on sellers. GUSC fluoride practice is unknown until its packet is built, Central Alabama Water stopped adding fluoride in 2026. Checker to confirm from Bessemer CCR.",
+    "sources": [
+      "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/",
+      "https://caw-al.gov/central-alabama-water-discontinues-adding-fluoride-to-drinking-water/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source; this is a purchased-water system. Seller reuse is followed through seller packets.",
+    "sources": [
+      "https://taprecordatlas.com/alabama/bessemer-water-service-al0000737/"
+    ]
+  },
+  "local_knowledge": "Glass story: Warrior River water treated by GUSC, plus Central Alabama Water, bought and delivered to Bessemer taps.",
+  "open_questions": [
+    "Checker: build seller packet AL0001782 GUSC; missing seller blocks final.",
+    "Checker: confirm Central Alabama Water share type and any local treatment or fluoride addition from Bessemer CCR."
+  ],
+  "review": {
+    "built_by": "Muse builder AL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

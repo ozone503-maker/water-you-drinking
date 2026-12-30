@@ -1,0 +1,161 @@
+{
+  "pwsid": "AL0000833",
+  "system_name": "Limestone County Water & Sewer Auth.",
+  "state": "AL",
+  "city_or_area": "Limestone County, Athens area, Ardmore, Madison area and nearby Tennessee communities",
+  "population_served": 90900,
+  "population_note": "EPA master list number kept exactly.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "AL0000824",
+      "name": "Athens Utilities",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "LCWSA purchases water from Athens Utilities and mixes it with its own Elk River and well water. Seller packet not built in AL core 10, missing seller blocks final.",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+        "https://taprecordatlas.com/alabama/limestone-county-water-and-sewer-auth-al0000833/"
+      ]
+    },
+    {
+      "pwsid": "AL0001084",
+      "name": "Decatur, Municipal Utilities Board of",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "LCWSA purchases water from Decatur Utilities and mixes it with its own water. Decatur is AL spare rank 11, packet not built in this core 10 push, missing seller blocks final.",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Elk River watershed",
+      "what_happens_here": "Rainfall in Tennessee and north Alabama feeds the Elk River flowing into Limestone County.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Elk River",
+      "what_happens_here": "Surface water is pumped from the Elk River at the North Limestone Treatment Facility about five miles north of Elkmont.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Lawson and Newby wells",
+      "what_happens_here": "Groundwater is pumped from Lawson and Newby wells to the Binford Turner Treatment Facility on Highway 31 South in Tanner. Well pins are not published here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "North Limestone and Binford Turner treatment facilities",
+      "what_happens_here": "North Limestone uses coagulation, sedimentation and filtration on Elk River water. Binford Turner uses ultrafiltration on well water, removing particles down to 0.01 microns.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Distribution storage tanks",
+      "what_happens_here": "Own treated water is mixed with purchased Athens and Decatur water and stored for distribution; checker to name storage.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Limestone County taps",
+      "what_happens_here": "About 30,000 customers in Athens, Ardmore, Madison, East Lauderdale and nearby Tennessee areas receive the blended supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Huntsville Utilities and Madison County interconnections",
+      "when_used": "LCWSA also purchases from Huntsville Utilities and Madison County Water Department per its CCR. Those reciprocal connections are recorded here as backups, not buys_water_from, to avoid a seller cycle with Huntsville and Madison County packets. Checker to confirm normal shares and cycle-safe encoding.",
+      "sources": [
+        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+        "https://taprecordatlas.com/alabama/limestone-county-water-and-sewer-auth-al0000833/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation, sedimentation and filtration at North Limestone",
+      "Ultrafiltration at Binford Turner",
+      "Disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Elk River water is conventionally filtered; Lawson and Newby well water is ultrafiltered.",
+    "sources": [
+      "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CCR fluoride result was not detected in the report read and no fluoride addition is described; fluoride in bought Athens, Decatur, Huntsville or Madison water is followed through sellers where encoded. Checker to confirm current fluoridation practice.",
+    "sources": [
+      "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is named; supply is Elk River surface water, wells and purchased water. Upstream Elk River wastewater discharges were not counted as own reuse.",
+    "sources": [
+      "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+      "https://www.athensalabama.us/DocumentCenter/View/828/2016-Water-Report?bidId="
+    ]
+  },
+  "local_knowledge": "Glass story: Elk River water and ultrafiltered well water blended with bought Athens and Decatur water, plus Huntsville and Madison interconnections.",
+  "open_questions": [
+    "Checker: build seller packets AL0000824 Athens and AL0001084 Decatur; missing sellers block final.",
+    "Checker: confirm Huntsville and Madison County purchase shares and whether they must be blend sellers with a cycle-safe model change.",
+    "Checker: confirm fluoride addition yes or no from current CCR."
+  ],
+  "review": {
+    "built_by": "Muse builder AL",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
