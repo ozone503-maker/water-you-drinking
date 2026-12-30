@@ -2,9 +2,9 @@
   "pwsid": "NJ1225001",
   "system_name": "Middlesex Water Company",
   "state": "NJ",
-  "city_or_area": "Middlesex County communities including Edison and Woodbridge area",
+  "city_or_area": "Eastern Middlesex County retail communities including Woodbridge, South Amboy, Carteret, Metuchen, parts of Edison and South Plainfield, plus wholesale contract communities",
   "population_served": 233376,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. Company system page says contract area about 110 square miles, population about 219,000, retail about 61,000 customers.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.middlesexwater.com",
   "special": "",
@@ -13,9 +13,11 @@
       "pwsid": "NJ2004002",
       "name": "NJ American Water - Raritan",
       "share_type": "blend",
-      "share_percent": 8,
-      "notes": "Purchased water from New Jersey American Water Raritan was 8 percent of supply in 2023, alongside 78 percent surface water and 14 percent wells.",
+      "share_percent": 7,
+      "notes": "Checker 2026-12-30: purchased treated water from NJ American Water Raritan, about 7 percent of supply on current company system page and 2023 operations testimony normal mix 74 surface, 19 wells, 7 purchased. Builder had 8 percent from 2023 CCR mix 78, 14, 8.",
       "sources": [
+        "https://www.middlesexwater.com/middlesex-water-company/",
+        "https://www.middlesexwater.com/wp-content/uploads/2023/05/PT-3-Testimony-of-Robert-K.-Fullagar.pdf",
         "https://www.middlesexwater.com/wp-content/uploads/2024/06/MWC_CCR_2024_E-copy.pdf"
       ]
     }
@@ -72,12 +74,14 @@
     {
       "step": 5,
       "kind": "well_field",
-      "name": "Park Avenue and Tingley Lane wellfields",
-      "what_happens_here": "System wells produced about 14 percent of 2023 supply, with PFAS treatment added at Park Avenue.",
+      "name": "Park Avenue, Tingley Lane, Sprague Avenue and Maple Avenue wellfields",
+      "what_happens_here": "Brunswick aquifer wells, about 19 percent of normal supply on current system page; Park Avenue has granular activated carbon PFAS treatment. Company page says 31 wells, 2023 testimony listed 27 installed wells, count not used as exact total.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://www.middlesexwater.com/middlesex-water-company/",
+        "https://www.middlesexwater.com/wp-content/uploads/2023/05/PT-3-Testimony-of-Robert-K.-Fullagar.pdf",
         "https://www.middlesexwater.com/wp-content/uploads/2024/06/MWC_CCR_2024_E-copy.pdf"
       ]
     },
@@ -124,16 +128,17 @@
       "Chlorination",
       "Wellfield treatment including granular activated carbon for PFAS at Park Avenue"
     ],
-    "filtered": "yes",
-    "notes": "Carl J. Olsen plant clarifies, ozonates, filters and chlorinates canal water; wellfields are treated separately.",
+    "filtered": "partly",
+    "notes": "Checker 2026-12-30: filtered partly. Carl J. Olsen surface plant has mixed media filtration and Park Avenue wellfield has GAC treatment; other groundwater wellfields are disinfection and air stripping type treatment, not filtration. Builder had filtered yes.",
     "sources": [
+      "https://www.middlesexwater.com/wp-content/uploads/2023/05/PT-3-Testimony-of-Robert-K.-Fullagar.pdf",
       "https://www.middlesexwater.com/wp-content/uploads/2024/06/MWC_CCR_2024_E-copy.pdf",
-      "https://www.middlesexwater.com/wp-content/uploads/2023/05/PT-3-Testimony-of-Robert-K.-Fullagar.pdf"
+      "https://www.middlesexwater.com/middlesex-water-company/"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Reported fluoride in Middlesex water is about 0.09 ppm, far below fluoridation target, and no local fluoride addition is described; East Brunswick, a wholesale customer, adds its own fluoride after receipt. Purchased Raritan water may carry added fluoride from the seller. Checker to confirm no local addition.",
+    "notes": "Checker 2026-12-30: Middlesex fluoride reported 0.09 ppm in 2024 results in Helmetta 2025 report table for NJ1225001, far below fluoridation target, no local addition in treatment descriptions. East Brunswick wholesale customer adds own fluoride after receipt, not local. Purchased Raritan water may carry seller fluoride. Builder note preserved.",
     "sources": [
       "https://www.helmettaboro.com/FCpdf/Helmetta2025CCRv2%2Epdf",
       "https://www.middlesexwater.com/wp-content/uploads/2024/06/MWC_CCR_2024_E-copy.pdf"
@@ -141,7 +146,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none. Delaware and Raritan Canal upstream discharge is de facto. Raw canal water purchased from NJ Water Supply Authority is a source step, Middlesex treats it, not a treated seller. Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
       "https://www.middlesexwater.com/wp-content/uploads/2024/06/MWC_CCR_2024_E-copy.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
@@ -149,18 +154,16 @@
   },
   "local_knowledge": "Canal water from the Delaware basin, treated in Edison and blended with Brunswick aquifer wells and a slice of purchased Raritan water.",
   "open_questions": [
-    "Share percents are the published 2023 mix, 78 surface, 14 wells, 8 purchased; checker to refresh from the latest report.",
-    "Local fluoride addition is recorded as no from reported levels and absence in treatment descriptions; checker to get a direct utility statement.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+    "Seller NJ2004002 must be final before this packet can be final."
   ],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against Middlesex 2023 CCR, current system page updated 2026-12-21, and May 2023 operations testimony. Fixed: Raritan share 8 to 7 percent, city_or_area and population_note expanded, filtered yes to partly, fluoride no at 0.09 ppm. Final blockers: seller NJ2004002 not final until Claude finals it.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

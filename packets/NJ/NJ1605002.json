@@ -91,8 +91,8 @@
       ]
     },
     {
-      "name": "Emergency interconnections with Newark, Jersey City and Veolia",
-      "when_used": "Water is sometimes supplemented through emergency interconnections from other providers, including Newark Pequannock, Jersey City and Veolia Haworth plants; recorded as backup to avoid mutual seller loops.",
+      "name": "Emergency interconnections with Newark Pequannock and Jersey City",
+      "when_used": "Main service area water is sometimes supplemented through emergency interconnections from Newark Pequannock WTP and Jersey City WTP. Checker 2026-12-30 removed Veolia Haworth: Veolia appears in PVWC Lodi service area report, not main service area. Backup only, avoids mutual loops.",
       "sources": [
         "https://www.pvwc.com/files/assets/pvwc/v/1/documents/ccrs-_-wqr/2025ccr_2024wqr-pvwc.pdf"
       ]
@@ -120,7 +120,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none. Passaic River upstream wastewater discharge is de facto. Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
       "https://www.pvwc.com/files/assets/pvwc/v/1/documents/ccrs-_-wqr/2025ccr_2024wqr-pvwc.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
@@ -128,18 +128,16 @@
   },
   "local_knowledge": "Paterson, Clifton and Passaic drink Passaic River water polished at Little Falls, blended with Wanaque reservoir water bought from the district commission.",
   "open_questions": [
-    "Purchased Wanaque share percent is not stated as a clean official figure in the report checked, so share_percent is null.",
-    "Seller packet for NJ1613001 is not in the core 10 and was not built in this wave, following the CA wave precedent; it blocks final until built.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+    "Missing seller packet NJ1613001 blocks final. Purchased Wanaque share percent is not published, share_percent null."
   ],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against PVWC 2025 CCR based on 2024 data and checker read of 2026 report based on 2025 data text: main area Clifton, Paterson, Passaic, Prospect Park, Woodland Park, Little Falls treatment, blend with NJDWSC Wanaque, fluoride not added low natural. Fixed emergency backup by removing Veolia Haworth for main area. Filtered yes local, fluoride no with utility sentence. Final blockers: missing seller packet NJ1613001; share percent unpublished.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

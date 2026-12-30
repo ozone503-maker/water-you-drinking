@@ -87,8 +87,8 @@
       "Surface water treatment and filtration at the Delaware River plant",
       "Chlorine disinfection of groundwater and surface supplies"
     ],
-    "filtered": "yes",
-    "notes": "The Delaware River Regional plant treats the surface supply; all supplies are chlorine disinfected. Checker to confirm detailed plant steps from the full report.",
+    "filtered": "partly",
+    "notes": "Checker 2026-12-30: filtered partly. Delaware River surface supply is treated and filtered at Delaware River Regional plant; groundwater wells are chlorine disinfected only. Builder had filtered yes.",
     "sources": [
       "https://amwater.com/ccr/delaware.pdf",
       "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf"
@@ -96,32 +96,29 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "The report describes naturally occurring fluoride in the groundwater, with no fluoride addition described for the Western system.",
+    "notes": "Checker 2026-12-30: 2025 CCR sentence, NJAW Western System has naturally-occurring fluoride in the groundwater. No fluoride addition described.",
     "sources": [
       "https://amwater.com/ccr/delaware.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none. Delaware River upstream discharge is de facto. Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
-      "http://amwater.com/njaw/resources/PDF/ccr/delaware_2024.pdf",
+      "https://amwater.com/ccr/delaware.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
     ]
   },
   "local_knowledge": "Delaware River water blended with coastal plain aquifer wells, chlorine disinfected, no fluoride added.",
-  "open_questions": [
-    "An older typical quality sheet mentions purchased Maple Shade groundwater; the 2024 report does not, so no seller is recorded pending checker confirmation.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against 2025 CCR (generic delaware.pdf) and 2024 CCR: one intake, 42 wells incl 5 seasonal, aquifers, 38 percent surface and 62 percent groundwater. Fixed filtered yes to partly, fluoride no with utility sentence. Maple Shade purchase is old SWAP era; 2025 CCR source list is one intake plus own wells, no normal seller recorded. Final blockers: none local; null coords do not block.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

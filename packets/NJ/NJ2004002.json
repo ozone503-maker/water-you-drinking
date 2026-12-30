@@ -19,6 +19,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "http://amwater.com/resources/ccr/raritan.pdf",
         "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
       ]
     },
@@ -31,6 +32,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "http://amwater.com/resources/ccr/raritan.pdf",
         "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
       ]
     },
@@ -43,6 +45,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "http://amwater.com/resources/ccr/raritan.pdf",
         "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
       ]
     },
@@ -68,15 +71,17 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "http://amwater.com/resources/ccr/raritan.pdf",
         "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "One purchased surface water source",
-      "when_used": "The report counts one purchased surface water source alongside its own intakes and wells; the seller is not named in the pages checked, so it is recorded here pending checker identification rather than as a guessed seller.",
+      "name": "One purchased surface water source, unnamed in CCR",
+      "when_used": "2025 and 2024 CCRs count 98 wells, 7 surface intakes and 1 purchased surface water source from Millstone River, Raritan River and Delaware and Raritan Canal sources. Seller is not named; checker treats canal raw water supply as source step unless a treated seller PWSID is proven. No guessed seller recorded.",
       "sources": [
+        "http://amwater.com/resources/ccr/raritan.pdf",
         "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
       ]
     }
@@ -88,15 +93,16 @@
       "Chlorine disinfection for groundwater supplies",
       "Fluoride addition in certain areas"
     ],
-    "filtered": "yes",
-    "notes": "Surface supplies are treated with chloramines and groundwater disinfected with chlorine, per the report; filtration is part of surface treatment, checker to confirm plant by plant steps.",
+    "filtered": "partly",
+    "notes": "Checker 2026-12-30: filtered partly. Surface supplies are treated and filtered at system plants and finished with chloramines; groundwater supplies are disinfected with chlorine only. Builder had filtered yes.",
     "sources": [
+      "http://amwater.com/resources/ccr/raritan.pdf",
       "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "In certain areas fluoride is added at 0.6 to 0.8 ppm at the treatment plant, but fluoridation at the Raritan-Millstone plant has been suspended since 2022 plant upgrades, so added fluoride is area and plant dependent right now. Checker must settle current status before final.",
+    "added": "partly",
+    "notes": "Checker 2026-12-30: fluoride partly. 2025 CCR utility sentences: Raritan System has naturally-occurring fluoride in the groundwater; in certain areas fluoride is added 0.6 to 0.8 ppm at the treatment plant; due to plant upgrades in 2022 fluoridation at Raritan-Millstone plant is suspended, temporary absence. 2024 CCR lists added-fluoride and without-added-fluoride communities. Current added fluoride is area and plant dependent, main plant area not currently receiving added fluoride from Raritan-Millstone. Builder had yes.",
     "sources": [
       "http://amwater.com/resources/ccr/raritan.pdf",
       "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
@@ -104,26 +110,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none. Raritan, Millstone and canal upstream discharge is de facto. Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
-      "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf",
+      "http://amwater.com/resources/ccr/raritan.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
     ]
   },
   "local_knowledge": "A river, a canal and 98 wells blended across central Jersey, with fluoride added in some areas and paused at the main plant.",
   "open_questions": [
-    "Current fluoride status after the Raritan-Millstone suspension needs a dated utility confirmation; enum is yes because the system adds fluoride in certain areas.",
-    "The one purchased surface water source is unnamed in the report pages checked; checker to identify the seller and PWSID from NJDEP records.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+    "One purchased surface water source is unnamed in CCRs; checker records no guessed seller. Claude to decide if NJDEP records prove a treated seller PWSID, which would then block final until that packet exists and is final."
   ],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against 2025 CCR generic raritan.pdf and 2024 CCR: 98 wells, 7 intakes, 1 purchased surface source, aquifers, 92 percent surface and 8 percent groundwater, communities with and without added fluoride. Fixed filtered yes to partly, fluoride yes to partly with suspension sentence. Final blockers: unnamed purchased surface source needs Claude decision if it is a treated seller with PWSID or raw canal source step; no seller guessed.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

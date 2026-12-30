@@ -4,7 +4,7 @@
   "state": "NJ",
   "city_or_area": "Wildwood, North Wildwood, West Wildwood and Wildwood Crest",
   "population_served": 218472,
-  "population_note": "EPA master list count retained exactly as listed; master list flags it as likely a summer peak for a shore town, far above year-round island population.",
+  "population_note": "EPA master list count retained exactly as listed; master list flags it as likely a summer peak for a shore town, far above year-round island population. State planning report: Wildwood year-round population 5,157 in 2020 census, summer population far higher across the Wildwoods.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://wildwoodnj.gov",
   "special": "seasonal_population",
@@ -19,8 +19,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
-        "http://www.state.nj.us/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
+        "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf",
+        "https://nj.gov/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
       ]
     },
     {
@@ -32,8 +32,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
-        "http://www.state.nj.us/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
+        "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf",
+        "https://nj.gov/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
       ]
     },
     {
@@ -45,7 +45,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf"
+        "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf"
       ]
     },
     {
@@ -57,8 +57,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
-        "http://www.state.nj.us/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
+        "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf",
+        "https://nj.gov/state/bac/planning/documents/meeting-materials/2026-08-05-SPC-Wildwood-Recommendation-Report.pdf"
       ]
     }
   ],
@@ -67,7 +67,7 @@
       "name": "Multiple aquifer well sources",
       "when_used": "Wells across four aquifers give the utility source flexibility; no purchased backup supply was found in the report checked.",
       "sources": [
-        "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf"
+        "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf"
       ]
     }
   ],
@@ -75,43 +75,40 @@
     "steps": [
       "Chlorine disinfection"
     ],
-    "filtered": "unknown",
-    "notes": "The 2023 report checked names the well sources but does not describe a filtration process; EPA disinfectant records list chlorine. Filtered is unknown pending a utility treatment description.",
+    "filtered": "no",
+    "notes": "Checker 2026-12-30: 2024 CCR lists Rio Grande wells as source and chlorine 0.4 ppm as water additive used to control microbes; no filtration plant or process is described. Groundwater disinfection is not filtration, so filtered no. Builder had unknown and a weak commercial source, removed.",
     "sources": [
-      "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
-      "https://checktapwater.com/zip/08242"
+      "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "The 2023 report checked does not state whether fluoride is added, and Wildwood does not appear among the fluoride-adjusted systems summarized from NJDEP's list. Unknown pending utility confirmation.",
+    "added": "no",
+    "notes": "Checker 2026-12-30: 2024 CCR detected-substances table lists chlorine and no fluoride, and the word fluoride does not appear in the report; NJDEP fluoride-adjusted list has no Wildwood entry. Added fluoride at target would be detected, so added no. Builder had unknown.",
     "sources": [
-      "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+      "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf",
       "https://www.nj.gov/dep/watersupply/pdf/fluoride_pws.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none.  Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
-      "https://wildwoodnj.gov/files/watersewer-2023-Consumer-Confidence-Report.pdf",
+      "https://wildwoodnj.gov/files/watersewer-2024-CCR.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
     ]
   },
   "local_knowledge": "The Wildwoods drink mainland well water pumped from Rio Grande, a summer-peak system where the EPA population is many times the winter town.",
   "open_questions": [
-    "Fluoride addition and any filtration beyond disinfection are unknown from the 2023 report checked; checker to pull the latest Wildwood CCR and treatment description.",
-    "Latest CCR located was reporting year 2023; checker to replace with the current report.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+    "Latest CCR located is reporting year 2024; no 2025 Wildwood CCR found on wildwoodnj.gov in checker search 2026-12-30."
   ],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against 2024 CCR, latest located, replacing builder 2023 CCR: PWSID 0514001, Rio Grande wells, four aquifers, 17 wells, chlorine table. Fixed filtered unknown to no and fluoride unknown to no with reasoning in notes, removed checktapwater weak source. Service area four Wildwoods retained from builder and state planning Regional Center grouping. Final blockers: none local if Claude accepts absence evidence; null coords do not block.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
