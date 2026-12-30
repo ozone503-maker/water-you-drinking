@@ -12,12 +12,13 @@
     {
       "pwsid": "NH1621010",
       "name": "Pennichuck Water Works (Nashua Core)",
-      "share_type": "emergency",
+      "share_type": "blend",
       "share_percent": null,
-      "notes": "MVD has an agreement to purchase up to 1 mgd from Pennichuck through a Route 101A connection in South Merrimack, typically used during flushing and available during seasonally high demand or emergencies, with a separate emergency connection on Route 3. Use was heavy while PFAS treatment was built, about 50 percent of supply in the year before June 2023, and as-needed purchases continued in 2025; coded emergency, not the usual glass, and checker to confirm the current share type and volume.",
+      "notes": "MVD has an agreement to purchase up to 1 mgd from Pennichuck through a Route 101A connection in South Merrimack, typically used during flushing and available during seasonally high demand or emergencies, with a separate emergency connection on Route 3. Use was heavy while PFAS treatment was built, about 50 percent of supply in the year before June 2023, and as-needed purchases continued in 2025; coded emergency, not the usual glass, and checker to confirm the current share type and volume. Checker correction 2026-12-30: share_type emergency corrected to blend. NH PUC Order 26,848 records a special contract September 1, 2023 to August 2026 plus renewals with a minimum purchase of 121,992 CCF a year, 250,000 gallons a day, maximum 500,000 gallons a day, supplemental as needed when wells are out or summer usage is heavy, so water flows in during normal operation and is not backup only. The 2025 CCR frames 2025 use as temporary supplement during routine maintenance with Pennichuck results included. No share percent is published, so share_percent stays null.",
       "sources": [
         "https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf",
-        "https://pennichuck.com/wp-content/uploads/2023/06/22-085_2023-06-14_nhpuc_order-26848.pdf"
+        "https://pennichuck.com/wp-content/uploads/2023/06/22-085_2023-06-14_nhpuc_order-26848.pdf",
+        "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
       ]
     }
   ],
@@ -86,13 +87,6 @@
   ],
   "backup_sources": [
     {
-      "name": "Pennichuck Water Works interconnection",
-      "when_used": "Up to 1 mgd purchased through the South Merrimack connection during flushing, seasonally high demand or emergencies, plus a separate Route 3 emergency connection.",
-      "sources": [
-        "https://merrimackvillagewaterworks.specialdistrict.org/files/a033d7a65/Sanitary-Survey-EPA-ID-1531010-Merrimack-Village-District-2021.pdf"
-      ]
-    },
-    {
       "name": "Manchester Water Works emergency connection",
       "when_used": "A separate emergency connection with Manchester exists, complicated by Manchester using chloramine while MVD uses free chlorine.",
       "sources": [
@@ -117,7 +111,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Merrimack Village District is not on the NHDES list of fluoridated community systems and its 2025 CCR treatment and source description lists no fluoride addition.",
+    "notes": "Merrimack Village District is not on the NHDES list of fluoridated community systems and its 2025 CCR treatment and source description lists no fluoride addition. Checker 2026-12-30: no fluoride mention in the 2025 report and MVD is not on the NHDES fluoridated list; Pennichuck seller fluoride no is not copied into local.",
     "sources": [
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
       "https://www.mvdwaternh.gov/files/8c6098700/2026+WATER+QUALITY+REPORT.pdf"
@@ -132,17 +126,17 @@
   },
   "local_knowledge": "Merrimack Village is a groundwater district that had to build PFAS carbon treatment for its wells, leaning on Pennichuck water while the plants were built.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null; well locations are not pinned.",
-    "Checker to confirm the current Pennichuck purchase volume and whether share_type should stay emergency or become blend, the status of Well 3 emergency-only use and Well 9, and the on-hold artificial recharge proposal for Wells 4 and 5."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Well 3 emergency only intent and Well 9 permitting from the 2021 sanitary survey, and the artificial recharge proposal for Wells 4 and 5, are not settled in sources opened; the 2025 report still describes six wells with water from each well filtered. Classified honest unknown for Claude final pass; table answers do not change. Manchester emergency connection stays backup only, no normal flow shown, so no Manchester seller entry."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 25500 kept, chain Merrimack and Hollis aquifers to six wells to PFAS and iron manganese treatment to tanks and boosters to Merrimack taps, filtered yes (each well filtered), fluoride no local, reuse none. Fixed: Pennichuck seller share_type emergency corrected to blend on the PUC contract minimum purchase, 2025 CCR added as seller source, Pennichuck removed from backups to avoid double counting. CCR year used: 2025 data, 2026 report. Remaining final blockers: seller Pennichuck NH1621010 must be final before this packet is final; null pins only otherwise.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -86,16 +86,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Portsmouth-Dover emergency interconnection",
-      "when_used": "Planned emergency interconnection across the General Sullivan Bridge to improve regional resiliency; design funding was approved in 2022 and the link was in design and capital planning, so checker to confirm whether it is built and in service.",
-      "sources": [
-        "https://www.portsmouthnh.gov/city/press-releases/drinking-water-and-groundwater-commission-votes-fund-design-emergency-water",
-        "https://www.dover.nh.gov/Assets/services/online-services/dover-download/Dover%20Download,%20August%204,%202023.pdf"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Coagulation",
@@ -106,15 +97,15 @@
       "Fluoride addition",
       "Poly/ortho-phosphate corrosion and sequestering treatment"
     ],
-    "filtered": "yes",
-    "notes": "Surface water is coagulated, floated and dual-media filtered in Madbury; well water receives sodium hypochlorite and poly/ortho-phosphate, with fluoride added at the Greenland Well.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: filtered partly. Bellamy Reservoir surface water is coagulated, dissolved air floated and dual media filtered at Madbury; the seven groundwater wells receive sodium hypochlorite and poly/ortho-phosphate chemical treatment only, and Greenland PFAS treatment was still in design and bidding in the 2025 Year in Review, so well water is not plant-filtered. Builder note retained: surface train and well chemical treatment as described. Pease Tradeport is a separate system managed by Portsmouth and supplied partly by Portsmouth; city_or_area keeps the retail area.",
     "sources": [
       "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Portsmouth adds fluoride as hydrofluorosilicic acid at the Madbury plant and at the Greenland Well, and NHDES lists Portsmouth Water Works among fluoridated systems; the CCR does not list fluoride addition at Portsmouth Well 1 or Collins Well, so the blend varies by source.",
+    "added": "partly",
+    "notes": "Checker correction 2026-12-30: fluoride partly. Fluoride as hydrofluorosilicic acid is added at the Madbury plant and at the Greenland Well; the CCR does not list fluoride addition at Portsmouth Well 1 or Collins Well, and the four Madbury wells blend with fluoridated treated surface water, so parts of the system are fluoridated and parts are not. NHDES lists Portsmouth among fluoridated systems at about 37,000 people; EPA population 33000 is kept. Builder note retained: Madbury and Greenland addition, blend varies by source.",
     "sources": [
       "https://www.cityofportsmouth.com/sites/default/files/2025-06/NewCastleCCR2024_FINAL_CityWebsite.pdf",
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
@@ -130,17 +121,17 @@
   },
   "local_knowledge": "Portsmouth blends a reservoir in Madbury and Dover with a ring of wells, and the exact glass depends on which side of the city the tap is on.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null; well locations are not pinned.",
-    "Checker to confirm the current well count (city pages have said three Madbury wells, four Madbury wells, and seven or eight wells in all), the status of the Dover emergency interconnection, and PFAS GAC treatment construction at the Greenland, Portsmouth and Collins wells."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Well count settled for this check: 2024 CCR prepared by Portsmouth counts four Madbury wells plus Portsmouth Well 1, Collins and Greenland, and the 2025 Year in Review counts seven groundwater well sources; older distribution page counts of eight wells and three Madbury wells are superseded. Dover emergency interconnection removed from backups: the May 14, 2025 NHDOT General Sullivan Bridge presentation states the emergency Dover to Portsmouth waterline will not be accommodated, so it is not built and not a seller. PFAS GAC at Greenland, Portsmouth and Collins wells was design stage in 2025; recheck at final."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 33000 kept with NHDES about 37,000 noted in fluoride notes, chain Bellamy watershed to reservoir to seven wells to Madbury facility to Newington booster to regional taps, no sellers, reuse none. Fixed: filtered yes corrected to partly (surface filtered, wells chemical only), fluoride yes corrected to partly (Madbury plant and Greenland Well only), Dover planned backup removed because the May 2025 NHDOT deck says the waterline will not be accommodated. CCR year used: New Castle reporting year 2024 prepared by Portsmouth, plus Portsmouth 2025 Year in Review. Remaining final blockers: none named; null pins only, PFAS design status to recheck at final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

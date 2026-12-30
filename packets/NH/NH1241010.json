@@ -73,15 +73,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Court Street and West Street wells",
-      "when_used": "Groundwater wells supplement the Roxbury reservoirs in the same distribution system, with different blends on different days.",
-      "sources": [
-        "https://keenenh.gov/wp-content/uploads/2025/06/WQR-Keene-2025-CM-Web-FINAL.pdf"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Filtration of reservoir water",
@@ -89,15 +81,15 @@
       "pH adjustment to make water less acidic",
       "Unfiltered but disinfected well water"
     ],
-    "filtered": "yes",
-    "notes": "The majority surface supply is filtered, disinfected and made less acidic; the well portion is not filtered but is disinfected and pH-adjusted, so not every glass is plant-filtered.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: filtered partly. The majority Roxbury reservoir supply is filtered, disinfected and made less acidic at the Water Treatment Facility; the four Court and West Street well portion is not filtered, only disinfected and pH adjusted, and blends differ by day, so not every glass is plant-filtered. Builder note retained: majority surface filtered, well portion unfiltered.",
     "sources": [
       "https://keenenh.gov/wp-content/uploads/2025/06/WQR-Keene-2025-CM-Web-FINAL.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Keene does not add fluoride to its water, according to the city water and wastewater operations manager quoted in the Keene Sentinel, and Keene is not on the NHDES fluoridated systems list; small amounts detected are naturally occurring.",
+    "notes": "Keene does not add fluoride to its water, according to the city water and wastewater operations manager quoted in the Keene Sentinel, and Keene is not on the NHDES fluoridated systems list; small amounts detected are naturally occurring. Checker 2026-12-30: utility operations manager sentence quoted in the Keene Sentinel is that Keene does not add fluoride to its water, maximum 0.2 ppm naturally occurring; Keene is not on the NHDES fluoridated list and no fluoride appears in the CCR regulated table.",
     "sources": [
       "https://www.keenesentinel.com/life_and_style/health_fitness/calendar-to-benefit-pulmonary-rehab-at-local-hospital/article_baa2dbb3-18de-5f6f-a25c-9bd4615a5db4.html",
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
@@ -112,17 +104,17 @@
   },
   "local_knowledge": "Keene is two waters in one pipe: filtered Roxbury reservoir water for most of the glass, unfiltered but disinfected city well water making up the rest.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null; well locations are not pinned.",
-    "Checker to confirm Babbidge spelling and capacity figures against the current city CCR."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Babbidge spelling settled: Keene CCR source assessment and the North Swanzey report assessment section both use Babbidge Reservoir; one North Swanzey paragraph variant Babbage is not followed. Court and West Street wells removed from backup_sources because they are a normal chain supplement, not backup only."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 30000 kept, chain Woodward Pond to Babbidge Reservoir to Court and West Street wells to Keene facility to Keene and North Swanzey taps, no sellers, fluoride no, reuse none. Fixed: filtered yes corrected to partly (reservoir majority filtered, well water unfiltered) and normal well supplement removed from backups. CCR year used: Keene reporting year 2024, 2025 file, plus North Swanzey 2026 report for the buyer view. Remaining final blockers: none named; null pins only.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

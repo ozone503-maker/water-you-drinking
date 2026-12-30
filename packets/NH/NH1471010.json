@@ -108,22 +108,25 @@
       "Corrosion control"
     ],
     "filtered": "yes",
-    "notes": "The 50 mgd conventional plant uses rapid mixing, coagulation, flocculation, sedimentation, intermediate ozone, deep-bed granular activated carbon filtration and residual disinfection; treatment also includes chloramines, fluoride, soda ash and phosphoric acid for corrosion control.",
+    "notes": "The 50 mgd conventional plant uses rapid mixing, coagulation, flocculation, sedimentation, intermediate ozone, deep-bed granular activated carbon filtration and residual disinfection; treatment also includes chloramines, fluoride, soda ash and phosphoric acid for corrosion control. Checker 2026-12-30: the utility Water Supply page lists the same train and post-filtration chemicals including ammonia and sodium hypochlorite (chloramine), zinc orthophosphate, fluoride and soda ash; the 2025 CCR (2026 report) confirms both plants.",
     "sources": [
       "https://www.manchesternh.gov/Departments/Water-Works/Water-Supply",
-      "https://pennichuck.com/pdf/CCR-E7.pdf"
+      "https://pennichuck.com/pdf/CCR-E7.pdf",
+      "https://www.centralhooksettwater.org/documents/1389/2026_MWW_CCR.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "NHDES lists Manchester Water Works, PWS 1471010, as a fluoridated system using fluorosilicic acid since 2000, serving Manchester and parts of Auburn, Bedford, Goffstown and Hooksett.",
+    "notes": "NHDES lists Manchester Water Works, PWS 1471010, as a fluoridated system using fluorosilicic acid since 2000, serving Manchester and parts of Auburn, Bedford, Goffstown and Hooksett. Checker 2026-12-30: utility own sentence on its Water Supply page lists fluoride (dental protection) among post-filtration chemicals, and the 2025 CCR states the public water supply is fluoridated, fluoride average about 0.69 ppm.",
     "sources": [
-      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
+      "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
+      "https://www.manchesternh.gov/Departments/Water-Works/Water-Supply",
+      "https://www.centralhooksettwater.org/documents/1389/2026_MWW_CCR.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse source is described in the utility sources used; the supply described is Lake Massabesic plus the Merrimack River radial collector well. Checker to confirm whether upstream treated wastewater discharges to the Merrimack River should count as indirect reuse for this packet.",
+    "notes": "No planned potable reuse project is described in the utility sources used; the supply is Lake Massabesic plus the Merrimack River radial collector well. Checker 2026-12-30: upstream treated wastewater discharge to the Merrimack River is de facto reuse and codes none per DECISIONS and Claude Round 6; indirect is only for planned projects. Builder note retained: checker was to confirm the classification, now settled.",
     "sources": [
       "https://www.manchesternh.gov/Departments/Water-Works/Water-Supply",
       "https://www.centralhooksettwater.org/documents/1389/2026_MWW_CCR.pdf"
@@ -131,17 +134,17 @@
   },
   "local_knowledge": "A Manchester glass is mostly Lake Massabesic water, with a newer riverbank-filtered Merrimack River source in Hooksett blended into the same regional system.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
-    "Checker to confirm the recycled-water classification for the Merrimack River source and the current split between Lake Massabesic and Merrimack River production."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Production split between Lake Massabesic and the Merrimack River source is not published in the sources opened; classified honest unknown, not a table answer and not a blocker."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 123500 kept with about 160,000 consumers in population_note, chain watershed to lake to Hooksett radial collector well to both plants to network to taps, Tower Hill Pond supplement, filtered yes, fluoride yes, reuse none. Fixed: added utility Water Supply page and 2025 CCR as treatment and fluoride sources with the utility own fluoride sentence; settled Merrimack de facto reuse as none. CCR year used: 2025 data, 2026 report. Remaining final blockers: none named; null pins only.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

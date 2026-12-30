@@ -84,16 +84,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Cocheco Well",
-      "when_used": "Supplemental and redundant secondary groundwater source, about 10 to 25 percent of needs, often restricted during warmer months.",
-      "sources": [
-        "https://www.rochesternh.gov/public-works/files/2025-ccr",
-        "https://storymaps.arcgis.com/stories/dc587d818703473d9948d22ef095f63b"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Coagulation with aluminum sulfate",
@@ -107,15 +98,15 @@
       "Blended phosphate corrosion control",
       "Groundwater aeration for hydrogen sulfide and carbon dioxide"
     ],
-    "filtered": "yes",
-    "notes": "The surface train is coagulation, flocculation, settling and filtration; Cocheco Well groundwater is aerated and receives chlorine, fluoride, sodium bicarbonate and blended phosphate.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: filtered partly. The Strafford Road surface plant runs coagulation, flocculation, settling and filtration; Cocheco Well groundwater, about 10 to 25 percent of needs, is aerated for hydrogen sulfide and carbon dioxide and receives chlorine, fluoride, sodium bicarbonate and blended phosphate with no filtration step, so not every glass is plant-filtered. Builder note retained: surface train and well treatment as described.",
     "sources": [
       "https://www.rochesternh.gov/public-works/files/2025-ccr"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Both Rochester facilities add fluoride, the city adjusts fluoride to about 0.7 mg/L, and NHDES lists Rochester Water Department, PWS 2001010, as fluoridated with sodium fluoride since 1981.",
+    "notes": "Both Rochester facilities add fluoride, the city adjusts fluoride to about 0.7 mg/L, and NHDES lists Rochester Water Department, PWS 2001010, as fluoridated with sodium fluoride since 1981. Checker 2026-12-30: 2025 CCR utility sentences list fluoride for dental health at the surface plant and fluoride at the groundwater facility, so both legs are fluoridated and fluoride stays yes.",
     "sources": [
       "https://www.rochesternh.gov/public-works/files/2025-ccr",
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf"
@@ -130,17 +121,17 @@
   },
   "local_knowledge": "Rochester drinks Berry River watershed water stored in two reservoirs, with a well that quietly covers a tenth to a quarter of the city.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null; the well location is not pinned.",
-    "Checker to confirm Round Pond versus Tufts Reservoir naming in older reports against the current CCR."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Round Pond naming settled: the 2025 CCR names Rochester Reservoir and Round Pond Reservoir as the Berry River watershed storage, surface plant drawing primarily from Rochester Reservoir; older Tufts naming is not followed. Cocheco Well removed from backup_sources because it is a normal 10 to 25 percent chain source, not backup only. Salmon Falls Pump Station appears in the 2025 CCR projects list with no supply detail opened; not added to the chain, classified future project to watch at final."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 25000 kept, chain Berry River watershed to Rochester and Round Pond Reservoirs to Cocheco Well to Strafford Road plant to tanks and mains to Rochester and small corner of Lebanon, Maine taps, no sellers, fluoride yes both facilities, reuse none. Fixed: filtered yes corrected to partly (surface filtered, well aeration and chemicals only) and normal Cocheco source removed from backups. CCR year used: 2025. Remaining final blockers: none named; null pins only.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

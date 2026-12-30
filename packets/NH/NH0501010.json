@@ -26,7 +26,7 @@
       "step": 2,
       "kind": "river",
       "name": "Contoocook River pumping station",
-      "what_happens_here": "The city can supplement the lake supply when necessary by using its pumping station on the Contoocook River, moving river water toward Penacook Lake.",
+      "what_happens_here": "Contoocook River water is pumped toward Penacook Lake to supplement the lake supply; city committee minutes of May 11, 2022 say Penacook Lake alone cannot yield sufficient supply and the river transfer provides needed capacity, about half of a 6 mgd maximum safe yield pumped daily. Checker correction 2026-12-30: this is regular capacity transfer as needed, not a rare emergency only.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
@@ -44,7 +44,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
       "sources": [
-        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
+        "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588",
+        "https://www.concordnh.gov/water"
       ]
     },
     {
@@ -84,21 +85,26 @@
   ],
   "treatment_local": {
     "steps": [
-      "Conventional treatment: cleaning, filtration and disinfection",
+      "Coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Disinfection",
       "Fluoride addition",
       "pH and alkalinity adjustment",
       "Monochloramine residual disinfection"
     ],
     "filtered": "yes",
-    "notes": "Penacook Lake and Contoocook River water is cleaned, filtered and disinfected at the Hutchins Street plant; fluoride is then added and chlorine converted to monochloramine.",
+    "notes": "Penacook Lake and Contoocook River water is cleaned, filtered and disinfected at the Hutchins Street plant; fluoride is then added and chlorine converted to monochloramine. Checker 2026-12-30: current city water page names traditional surface treatment, coagulation, flocculation, sedimentation and filtration, 10 mgd plant capacity, about 4 mgd average; steps expanded to the named train.",
     "sources": [
       "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588",
-      "https://www.concordnh.gov/WaterQuality2015"
+      "https://www.concordnh.gov/WaterQuality2015",
+      "https://www.concordnh.gov/water"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "NHDES lists Concord Water Department, PWS 0501010, as fluoridated with fluorosilicic acid, 1978 to present, and the city CCR says fluoride is added after filtration.",
+    "notes": "NHDES lists Concord Water Department, PWS 0501010, as fluoridated with fluorosilicic acid, 1978 to present, and the city CCR says fluoride is added after filtration. Checker 2026-12-30: utility own sentence in the city report is that next, fluoride is added, after cleaning, filtration and disinfection.",
     "sources": [
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
       "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
@@ -106,24 +112,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse source is described in the city CCR sources used; the sources described are Penacook Lake, the Contoocook River supplement and the emergency Soucook River wells. Checker to confirm whether upstream treated wastewater discharges should count as indirect reuse for the river supplement.",
+    "notes": "No planned potable reuse project is described in the city sources used; sources are Penacook Lake, the Contoocook River transfer and emergency Soucook River wells. Checker 2026-12-30: upstream treated wastewater discharge to the Contoocook River is de facto reuse and codes none per DECISIONS and Claude Round 6. Builder note retained: checker was to confirm the classification, now settled.",
     "sources": [
       "https://www.concordnh.gov/ArchiveCenter/ViewFile/Item/4588"
     ]
   },
   "local_knowledge": "Concord is a lake town with a river behind it: Penacook Lake first, Contoocook River water pumped in when the lake needs help, and emergency wells on the Soucook.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
-    "Checker to confirm current Contoocook River pumping frequency and the recycled-water classification for that supplement."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Latest CCR: the City of Concord 2026 Annual Water Quality Report (2025 monitoring) could not be loaded from the city archive on 2026-12-30; secondary indexes of it agree with the answers here (Penacook primary, Contoocook transfer, Sanders wellfield emergency, fluoride average 0.70 ppm). Classified for Claude final pass to re-open the latest CCR; answers rest on the 2019 city report utility sentence, the NHDES fluoridation list and the current city treatment page."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 44215 kept with NHDES about 44,200 in population_note, chain Penacook Lake to Contoocook transfer to Hutchins Street plant to distribution to taps, Sanders and Soucook emergency wells, filtered yes, fluoride yes, reuse none. Fixed: Contoocook transfer reworded as regular capacity supplement per 2022 minutes, treatment steps expanded to the city named train with current city page added as source, de facto reuse settled as none. CCR year used: 2019 report, 2018 data, plus NHDES list and current city page; latest 2026 report (2025 data) could not be loaded and is named for Claude final pass. Remaining final blockers: latest CCR re-open at final; null pins only otherwise.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
