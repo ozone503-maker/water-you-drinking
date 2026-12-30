@@ -1,0 +1,154 @@
+{
+  "pwsid": "MD0130002",
+  "system_name": "Howard County D.P.W. Distribution",
+  "state": "MD",
+  "city_or_area": "Howard County",
+  "population_served": 286158,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.howardcountymd.gov/waterqualityreport",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MD0300002",
+      "name": "City of Baltimore",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Howard County is a consecutive system purchasing wholesale water from Baltimore City for all public-water areas except the North Laurel area east of I-95 and south of Patuxent Range Road. Geographic blend, no published share percent recorded.",
+      "sources": [
+        "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
+      ]
+    },
+    {
+      "pwsid": "MD0150005",
+      "name": "Washington Suburban Sanitary Commission (WSSC Water)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Residents east of I-95 and south of Patuxent Range Road, the North Laurel area, receive WSSC water from Laurel. Geographic blend, no published share percent recorded.",
+      "sources": [
+        "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf",
+        "https://www.howardcountymd.gov/News120226b"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Liberty, Loch Raven and Prettyboy reservoirs",
+      "what_happens_here": "Baltimore's three reservoirs store the surface water that supplies most of Howard County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.howardcountymd.gov/News120226b",
+        "https://www.baltimorecity.gov/publicworks/water-system-in-the-city/supplying-your-drinking-water"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Baltimore Ashburton and Montebello filtration plants",
+      "what_happens_here": "Baltimore treats reservoir water, and in drought a Susquehanna blend at Montebello, before wholesale delivery to Howard County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.howardcountymd.gov/News120226b"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Patuxent and Potomac rivers via WSSC Water",
+      "what_happens_here": "WSSC treats Patuxent reservoir and Potomac River water for the North Laurel portion of the county.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf",
+        "https://www.wsscwater.com/waterquality"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Wholesale entry points into Howard County",
+      "what_happens_here": "Treated water enters the county distribution system at entry points including Route 40 and All Saints Road monitoring locations named in the county report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Howard County taps",
+      "what_happens_here": "County homes and businesses on public water; the county distributes and monitors, it does not run its own treatment plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Two wholesale suppliers",
+      "when_used": "Baltimore City and WSSC supply different parts of the county, and Baltimore can supplement its reservoirs with Susquehanna River water in drought, as it began doing for Howard County in December 2026.",
+      "sources": [
+        "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf",
+        "https://www.howardcountymd.gov/News120226b"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Distribution and monitoring only; treatment at Baltimore City and WSSC plants"
+    ],
+    "filtered": "n/a",
+    "notes": "Howard County purchases finished wholesale water from both suppliers and passes it through its distribution system.",
+    "sources": [
+      "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Howard County adds no fluoride locally; both sellers fluoridate at their own plants, so the glass is fluoridated upstream.",
+    "sources": [
+      "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf",
+      "https://content.govdelivery.com/accounts/MDBALT/bulletins/412b10b",
+      "https://www.wsscwater.com/news/2026/april/wssc-water-temporarily-reduces-fluoride-levels-drinking-water-due-nationwide-supply"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse; supply is purchased Baltimore and WSSC surface water with no deliberate reuse project in the county system found in sources read.",
+    "sources": [
+      "https://www.howardcountymd.gov/sites/default/files/2025-06/ccr2025YK.pdf"
+    ]
+  },
+  "local_knowledge": "A distribution county with two landlords: Baltimore water for most of Howard County, WSSC water for North Laurel.",
+  "open_questions": [
+    "Share percents for Baltimore versus WSSC not published in sources read.",
+    "Coordinates left null; checker to add published or GNIS pins for seller features if desired."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

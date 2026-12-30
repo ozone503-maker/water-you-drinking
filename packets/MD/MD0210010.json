@@ -1,0 +1,104 @@
+{
+  "pwsid": "MD0210010",
+  "system_name": "City of Hagerstown",
+  "state": "MD",
+  "city_or_area": "Hagerstown and surrounding Washington County service area",
+  "population_served": 92200,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Potomac River",
+      "what_happens_here": "Current sole raw water source, drawn for the R.C. Willson plant near Williamsport.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "R.C. Willson Water Treatment Plant",
+      "what_happens_here": "Main city plant: filtration, chloramine disinfection, corrosion inhibitor and fluoride addition before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Hagerstown taps",
+      "what_happens_here": "City water serving over 90,000 customers in Hagerstown and its service area.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Edgemont Reservoir and W.M. Breichner Water Treatment Plant",
+      "when_used": "The city's second source and plant near Smithsburg, currently off-line while dam repairs and treatment facility upgrades are made; when in service it supplements Willson plant water. Until then all water is sourced from the Potomac through Willson.",
+      "sources": [
+        "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration",
+      "Chloramine disinfection",
+      "Corrosion inhibitor",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Potomac River water is disinfected by filtration followed by chloramine addition prior to distribution, per the 2025 report.",
+    "sources": [
+      "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to help prevent dental problems with children's teeth.",
+    "sources": [
+      "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse in sources read; supply is Potomac River surface water, with Edgemont Reservoir as the second source when its plant returns.",
+    "sources": [
+      "https://www.hagerstownmd.org/DocumentCenter/View/1928/Consumer-Confidence-Report-CCR"
+    ]
+  },
+  "local_knowledge": "Right now it is a one-plant town: Potomac River water through the Willson plant while Edgemont Reservoir and the Breichner plant are rebuilt.",
+  "open_questions": [
+    "Coordinates left null; checker to add published or GNIS pins.",
+    "Checker to update when Breichner plant returns to service and whether the blend is seasonal or routine."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

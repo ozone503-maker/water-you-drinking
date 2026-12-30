@@ -1,0 +1,152 @@
+{
+  "pwsid": "MD0150005",
+  "system_name": "Washington Suburban Sanitary Commission (WSSC Water)",
+  "state": "MD",
+  "city_or_area": "Montgomery and Prince George's counties",
+  "population_served": 1900000,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.wsscwater.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Patuxent River",
+      "what_happens_here": "One of WSSC Water's two raw water sources; the river feeds the Triadelphia and T. Howard Duckett reservoirs.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.wsscwater.com/waterquality",
+        "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Triadelphia and T. Howard Duckett reservoirs",
+      "what_happens_here": "WSSC operates and maintains both Patuxent River reservoirs; the Patuxent plant draws from Duckett Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.wsscwater.com/waterquality",
+        "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Patuxent Water Filtration Plant",
+      "what_happens_here": "Treats Duckett Reservoir water by coagulation, flocculation, sedimentation and filtration, then chlorine and UV disinfection with orthophosphate, lime and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "river",
+      "name": "Potomac River",
+      "what_happens_here": "The second raw water source, drawn straight from the river by the Potomac plant.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.wsscwater.com/waterquality",
+        "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "treatment_plant",
+      "name": "Potomac Water Filtration Plant",
+      "what_happens_here": "Treats Potomac River water with the same conventional filtration, chlorine and UV disinfection, corrosion control and fluoride addition.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf",
+        "https://www.wsscwater.com/news/2026/april/wssc-water-temporarily-reduces-fluoride-levels-drinking-water-due-nationwide-supply"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Montgomery and Prince George's county taps",
+      "what_happens_here": "Finished water from the two filtration plants is distributed to about 1.9 million customers in the two counties.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.wsscwater.com/waterquality",
+        "https://www.wsscwater.com/news/2026/april/wssc-water-temporarily-reduces-fluoride-levels-drinking-water-due-nationwide-supply"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Two rivers and two filtration plants",
+      "when_used": "Patuxent reservoir water and Potomac River water are treated at separate plants, so either source can carry more of the load when the other is constrained. A regional Secure the Source study is evaluating longer emergency backup for Potomac-dependent systems; it is a study, not a built supply.",
+      "sources": [
+        "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf",
+        "https://www.wsscwater.com/secure-the-source"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Chlorine disinfection and UV light",
+      "Orthophosphate and lime for corrosion control and pH"
+    ],
+    "filtered": "yes",
+    "notes": "Both the Patuxent and Potomac plants filter surface water before distribution.",
+    "sources": [
+      "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at both filtration plants; WSSC temporarily reduced the level from about 0.7 to 0.4 mg/L in April 2026 during a supply shortage, which confirms it is an added chemical, not only natural.",
+    "sources": [
+      "https://www.wsscwater.com/sites/default/files/2024-04/2023%20WQR%20FINAL.pdf",
+      "https://www.wsscwater.com/news/2026/april/wssc-water-temporarily-reduces-fluoride-levels-drinking-water-due-nationwide-supply"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No deliberate potable reuse in WSSC's own supply in the sources read; sources are the Patuxent and Potomac rivers. Advanced reuse is only one alternative being studied regionally for future Potomac backup.",
+    "sources": [
+      "https://www.wsscwater.com/waterquality",
+      "https://www.wsscwater.com/secure-the-source"
+    ]
+  },
+  "local_knowledge": "Two rivers, two plants: Patuxent reservoir water from Laurel and Potomac River water blend across Montgomery and Prince George's counties.",
+  "open_questions": [
+    "Coordinates left null; checker to add published or GNIS pins for reservoirs and plants.",
+    "Confirm whether any emergency interconnection purchases should be recorded as emergency sellers; none documented as normal supply in sources read."
+  ],
+  "review": {
+    "built_by": "Muse builder MD",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
