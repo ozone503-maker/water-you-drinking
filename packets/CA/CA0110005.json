@@ -4,7 +4,7 @@
   "state": "CA",
   "city_or_area": "Oakland and East Bay communities in Alameda and Contra Costa counties",
   "population_served": 1468000,
-  "population_note": "EPA master list count retained exactly as listed. EBMUD describes serving about 1.4 million East Bay customers in its 2024 water quality report.",
+  "population_note": "EPA master list count retained exactly as listed. Checker correction 2026-12-29: EBMUD 2025 annual water quality report describes serving 1.5 million East Bay customers, up from about 1.4 million in the 2024 report.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.ebmud.com",
   "special": "",
@@ -14,10 +14,11 @@
       "name": "Contra Costa Water District",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "California SDWIS lists a Contra Costa Water District purchase connection for EBMUD. Normal supply is EBMUD's own Mokelumne water; outside supplies such as Sacramento River water are drawn on in dry years, so this connection is recorded as emergency or drought supplemental rather than a normal blend. Checker should confirm the exact operating terms.",
+      "notes": "California SDWIS lists a Contra Costa Water District purchase connection for EBMUD and an active CCWD EBMUD untreated water intertie source. Checker confirmation 2026-12-29: EBMUD board memo dated November 6, 2025 says the raw water intertie on Mokelumne Aqueduct No. 2 in Brentwood can deliver up to 60 million gallons a day of raw water from CCWD to EBMUD local reservoirs, in the context of mitigating a temporary loss of Mokelumne River supply, and treated interties supplement supplies during aqueduct repairs. Normal supply is EBMUD Mokelumne water, with Sacramento River water in dry years, so this connection is emergency, not a normal blend. No share percent is published for normal operations.",
       "sources": [
         "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=31&tinwsys_st_code=CA&wsnumber=CA0110005",
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/application/files/7117/6254/4360/Item_01_-_Follow-up_Mokelumne_Aqueduct_Repairs.pdf",
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     }
   ],
@@ -29,9 +30,9 @@
       "what_happens_here": "A 578 square mile Sierra Nevada watershed on the western slope in Alpine, Amador and Calaveras counties collects snowmelt and runoff for EBMUD.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded for this watershed, river, pipeline or service area step; coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     },
     {
@@ -41,9 +42,9 @@
       "what_happens_here": "The river carries watershed runoff down to Pardee Reservoir, EBMUD's main raw water source.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded for this watershed, river, pipeline or service area step; coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     },
     {
@@ -51,13 +52,15 @@
       "kind": "reservoir",
       "name": "Pardee Reservoir",
       "what_happens_here": "Pardee Reservoir near Valley Springs stores Mokelumne River water before it enters the aqueducts to the East Bay.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "lat": 38.26331,
+      "lon": -120.84521,
+      "coords_from": "USGS place names database coordinate for Pardee Reservoir, via TopoQuest map page opened 2026-12-29.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf",
-        "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment"
-      ]
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf",
+        "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment",
+        "https://topoquest.com/map.php?lat=38.26331&lon=-120.84521&datum=nad83&zoom=16&map=coverage_100k&coord=d&mode=zoomout&size=m"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 4,
@@ -66,9 +69,9 @@
       "what_happens_here": "Three aqueducts carry Pardee water about 90 miles west to the East Bay terminal reservoirs and treatment plants.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded for this watershed, river, pipeline or service area step; coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     },
     {
@@ -78,22 +81,22 @@
       "what_happens_here": "Terminal reservoirs in the East Bay hills store aqueduct water, where some of it blends with local East Bay runoff before treatment.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No pin: grouped step covering three terminal reservoirs, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "treatment_plant",
       "name": "EBMUD East Bay treatment plants",
-      "what_happens_here": "Six plants at Orinda, Walnut Creek, Lafayette, Sobrante, San Pablo and Upper San Leandro filter and disinfect the water; San Pablo and Upper San Leandro were out of service in 2024. Every drop delivered is filtered through sand and anthracite.",
+      "what_happens_here": "Six plants at Orinda, Walnut Creek, Lafayette, Sobrante, San Pablo and Upper San Leandro filter and disinfect the water; the San Pablo plant was out of service in 2025. Every drop delivered is filtered through sand and anthracite.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No pin: grouped step covering six treatment plants, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
         "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment",
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     },
     {
@@ -103,18 +106,19 @@
       "what_happens_here": "Treated water moves through EBMUD distribution to Oakland and neighboring East Bay communities.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded for this watershed, river, pipeline or service area step; coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Sacramento River supply through the Freeport Regional Water Project",
-      "when_used": "In dry years EBMUD may draw on other sources such as the Sacramento River. Federal material describes up to 100 million gallons a day of Central Valley Project supply available in dry years only, estimated three years in ten.",
+      "when_used": "In dry years EBMUD may supplement supplies with water from other sources such as the Sacramento River, conveyed in droughts through the Mokelumne aqueducts from the Freeport Regional Water Project. Federal material describes up to 100 million gallons a day of Central Valley Project supply available in dry years only, estimated three years in ten.",
       "sources": [
-        "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf",
+        "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf",
+        "https://www.ebmud.com/application/files/7117/6254/4360/Item_01_-_Follow-up_Mokelumne_Aqueduct_Repairs.pdf",
         "https://www.usbr.gov/watersmart/watermarketing/docs/applications/2017/WMSG-011_EBMUD_Application_Package_508.pdf"
       ]
     }
@@ -127,43 +131,45 @@
       "Sedimentation",
       "Sand and anthracite filtration",
       "Chlorine disinfection, then ammonia to form chloramine",
+      "Ozonation at Sobrante and Upper San Leandro plants",
       "Fluoridation",
       "Corrosion control"
     ],
     "filtered": "yes",
-    "notes": "EBMUD's six treatment plants filter every drop through sand and anthracite and provide disinfection, fluoridation and corrosion control. Inline plants use coagulation and dual media filtration; conventional plants add flocculation, sedimentation and ozonation.",
+    "notes": "EBMUD six treatment plants filter every drop through sand and anthracite and provide disinfection, fluoridation and corrosion control. Checker correction 2026-12-29: the district treatment page lists aeration through corrosion control as the treatment steps and says ozone is used at the Sobrante and Upper San Leandro plants; the earlier inline versus conventional plant description was removed because the opened page does not state it.",
     "sources": [
       "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "EBMUD adds fluoride at its treatment plants before water leaves for distribution, with levels held around 0.6 to 0.8 mg/L. District material dates fluoridation to 1976.",
+    "notes": "EBMUD adds fluoride at its treatment plants before water leaves for distribution. Checker correction 2026-12-29, using the 2025 annual water quality report: state law requires fluoride in treated water be maintained between 0.6 and 1.2 ppm with an optimum dose of 0.7 ppm, and 2025 monitoring averaged 0.7 ppm. The earlier 0.6 to 0.8 mg/L range and 1976 start date were removed, the range conflated plant results with the regulatory range and the date was not in the opened sources.",
     "sources": [
       "https://www.ebmud.com/water/about-your-water/water-quality/water-treatment",
-      "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "EBMUD recycled water projects serve non-potable irrigation, industrial and commercial uses. No potable reuse supply was found in the 2024 report or district pages checked.",
+    "notes": "EBMUD recycled water is used for irrigation, industrial cooling and toilet flushing, travels in separate purple pipes, and the district states it is not added to the drinking water supply. No potable reuse supply was found in the 2025 report or district recycled water page checked 2026-12-29.",
     "sources": [
-      "https://www.ebmud.com/application/files/6017/5138/4560/AWQR-2024-WEB2.pdf"
+      "https://www.ebmud.com/water/recycled-water",
+      "https://www.ebmud.com/download_file/force/58148/751?AWQR-2025-WEB.pdf"
     ]
   },
   "local_knowledge": "East Bay taps drink Sierra snowmelt from the Mokelumne, stored at Pardee, piped 90 miles west, blended with a little local runoff, then filtered in the East Bay hills.",
   "open_questions": [
-    "Exact operating role and terms of the Contra Costa Water District purchase connection in SDWIS were not confirmed from an EBMUD source; recorded as emergency based on dry year supplemental use described in the 2024 report.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packet for emergency seller CA0710003 Contra Costa Water District. Not a validator final blocker while share_type is emergency, but an extra seller packet is still needed for a complete chain. The emergency intertie itself is confirmed, see buys_water_from notes.",
+    "Coordinates: Pardee Reservoir pin added from USGS place names data. All other chain steps remain null, including grouped terminal reservoirs and grouped treatment plants, and are final blockers until Claude decides whether grouped steps should be split for pins. Classification: coordinate pin, needs Claude decision."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened every unique packet URL (5 packet URLs: utility site, California SDWIS detail, 2024 annual water quality report, treatment page, Bureau of Reclamation Freeport material) plus 4 verification pages beyond the packet (2025 annual water quality report, recycled water page, November 6 2025 board memo on aqueduct repairs and interties, TopoQuest USGS place names page for Pardee Reservoir). Identity verified in SDWIS: CA0110005 EAST BAY MUD, surface water, population 1468000 matching the EPA master count, Oakland address. Chain, backup dry year Sacramento River supply, treatment and filtered yes verified against the 2025 report and treatment page. Fluoride added yes confirmed in the 2025 report, optimum and average 0.7 ppm. Recycled potable reuse none confirmed on the district recycled water page, which says recycled water is not added to drinking water. Seller CA0710003 emergency confirmed by SDWIS purchase listing plus the 2025 board memo raw intertie capacity, no share percent published. Fixes: updated 2024 report citations to the 2025 report, San Pablo plant out of service in 2025, corrected fluoride range and removed unsourced 1976 date, removed unsourced inline versus conventional treatment claim, added ozonation step for Sobrante and Upper San Leandro, added Pardee Reservoir GNIS pin 38.26331, -120.84521. Remaining blockers: missing emergency seller packet CA0710003 (not a validator final blocker while emergency), null coordinates on all chain steps except Pardee Reservoir including grouped reservoir and plant steps. Not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

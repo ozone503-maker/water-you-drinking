@@ -14,10 +14,21 @@
       "name": "Metropolitan Water District of Southern California",
       "share_type": "blend",
       "share_percent": 40,
-      "notes": "In 2024 Long Beach supply was 60 percent local groundwater and 40 percent purchased imported surface water from Metropolitan, per the utility's 2024 water quality release. Share percent is that 2024 figure and will move year to year.",
+      "notes": "In 2024 Long Beach supply was 60 percent local groundwater and 40 percent purchased imported surface water from Metropolitan, per the utility 2024 Consumer Confidence Report. Share percent is that 2024 figure and will move year to year. The state SDWIS source confirms seller identity and PWSID CA1910087 only.",
       "sources": [
-        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR",
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf",
         "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=2556&tinwsys_st_code=CA&tinwsf_is_number=28348&tinwsf_st_code=CA&wsf_id=036&wsf_name=LOS%20ANGELES%20AQUEDUCT"
+      ]
+    },
+    {
+      "pwsid": "CA1910239",
+      "name": "Lakewood - City, Water Dept.",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Checker addition 2026-12-29: the Long Beach 2024 Consumer Confidence Report states that at times Long Beach purchases local groundwater from the City of Lakewood. No share percent is published in that report, so share_percent is null, and the emergency share_type is a checker classification of an at-times purchase that Claude should confirm. State SDWIS confirms Lakewood identity and PWSID CA1910239.",
+      "sources": [
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf",
+        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=2630&tinwsys_st_code=CA&wsnumber=CA1910239"
       ]
     }
   ],
@@ -44,7 +55,6 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR",
         "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
       ]
     },
@@ -52,24 +62,25 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Long Beach Groundwater Treatment Plant",
-      "what_happens_here": "Treats about 32 million gallons a day of well water by coagulation, floc formation, sedimentation, chlorine disinfection and filtration through fine coal and silicate sand, finishing with chloramine, fluoride and pH adjustment.",
+      "what_happens_here": "Treats about 32 million gallons a day of well water by coagulation, floc formation, sedimentation, chlorine disinfection and filtration through fine coal and silicate sand, finishing with chloramine, fluoride and pH adjustment. Groundwater and imported water are blended at this plant before distribution to the majority of the service area.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.lbutilities.org/water/water-quality/water-treatment"
+        "https://www.lbutilities.org/water/water-quality/water-treatment",
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "pipeline",
       "name": "Metropolitan imported water connections",
-      "what_happens_here": "Purchased imported surface water from Metropolitan, 40 percent of 2024 supply, blends with treated local groundwater.",
+      "what_happens_here": "Purchased imported surface water from Metropolitan, 40 percent of 2024 supply, blends with treated local groundwater at the groundwater treatment plant.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR"
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
       ]
     },
     {
@@ -103,7 +114,7 @@
       "name": "Imported Metropolitan water and Alamitos Barrier protection",
       "when_used": "Imported connections supplement local groundwater, while advanced treated recycled water injected at the Alamitos Barrier holds back seawater intrusion so the Central Basin stays usable for drinking supply.",
       "sources": [
-        "https://www.lbutilities.org/about-us/news-media/press-releases/2024-CCR",
+        "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf",
         "https://www.wrd.org/lvl"
       ]
     }
@@ -121,37 +132,41 @@
     "filtered": "yes",
     "notes": "The groundwater treatment plant runs full conventional treatment on well water before blending with imported supply and pumping to reservoirs.",
     "sources": [
-      "https://www.lbutilities.org/water/water-quality/water-treatment"
+      "https://www.lbutilities.org/water/water-quality/water-treatment",
+      "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "The utility treatment page states fluoride is added during groundwater treatment, alongside chloramine formation and pH adjustment.",
+    "notes": "Fluoride is added during groundwater treatment, alongside chloramine formation and pH adjustment. The 2024 Consumer Confidence Report states fluoride addition was mandated by the Long Beach City Council in 1971 and the 2024 distribution average was 0.72 mg/L.",
     "sources": [
-      "https://www.lbutilities.org/water/water-quality/water-treatment"
+      "https://www.lbutilities.org/water/water-quality/water-treatment",
+      "https://www.lbutilities.org/files/sharedassets/utilities/v/2/water-quality/documents/wq-reports/2024lbud_ccrdigitalpdf.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "indirect",
-    "notes": "Advanced treated recycled water from the Leo J. Vander Lans facility, purified by microfiltration, reverse osmosis and ultraviolet advanced oxidation, is injected at the Alamitos Barrier into the Central Basin system Long Beach pumps for drinking water. Injected water flows inland as basin replenishment while holding back seawater. Ordinary recycled water in the city is non-potable. Checker should confirm how the project is classified for potable reuse permitting, since injection targets barrier zones rather than the main production aquifer directly.",
+    "notes": "Advanced treated recycled water from the Leo J. Vander Lans facility, purified by microfiltration, reverse osmosis and ultraviolet advanced oxidation, is injected at the Alamitos Barrier into the Central Basin system Long Beach pumps for drinking water. Injected water flows inland as basin replenishment while holding back seawater. Checker 2026-12-29: injection is into the C, B, A and I zones, not the Main aquifer, but the Los Angeles Regional Water Board lists the Alamitos Gap Seawater Intrusion Barrier Project among its current indirect potable reuse projects, so indirect is confirmed.",
     "sources": [
       "https://www.wrd.org/lvl",
-      "https://waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/non-npdes/Leo_J_Vander_Lans_Water_Treatment_Facility_and_Alamitos_Barrier_Recycled_Water_Project/ChangeAcceptedRevisedTentativeOrder.pdf"
+      "https://waterboards.ca.gov/losangeles/board_decisions/tentative_orders/individual/non-npdes/Leo_J_Vander_Lans_Water_Treatment_Facility_and_Alamitos_Barrier_Recycled_Water_Project/ChangeAcceptedRevisedTentativeOrder.pdf",
+      "https://www.waterboards.ca.gov/losangeles/water_issues/programs/watershed_regulatory/recycled_water/index.html"
     ]
   },
   "local_knowledge": "Long Beach is a groundwater city first: Central Basin wells treated locally carry most of the supply, Metropolitan imports fill the rest, and recycled water injected at the coast keeps the sea out of the aquifer.",
   "open_questions": [
-    "Indirect potable reuse classification rests on barrier injection replenishing the basin Long Beach pumps. Board material notes injection into barrier zones, not the main aquifer, so a checker should confirm the right enum.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packets: Metropolitan Water District CA1910087 (normal supply, final blocker) and Lakewood CA1910239 (emergency as classified, not a validator final blocker unless Claude reclassifies it) have no packets in the repo yet.",
+    "Lakewood purchase frequency and share are not published in the 2024 Consumer Confidence Report, which says only at times, so share_percent is null and the emergency classification needs Claude confirmation.",
+    "Coordinates: no clean USGS GNIS or utility map pin was sourced for the groundwater treatment plant, and grouped steps get no pin, so all lat/lon are null. Coordinate pin final blocker."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29 by Muse checker CA 1. Opened all 8 unique URLs in the packet, including the utility website homepage https://www.lbutilities.org, which loaded as Long Beach Utilities after an earlier rate limit failure in this session. A builder link, the 2024 CCR press release page, failed with a rate limit and was removed everywhere, replaced by the 2024 Consumer Confidence Report PDF which supports the same facts. Other sources opened: 2024 CCR, state SDWIS records for CA1910087 and CA1910239, WRD Vander Lans page, utility water treatment page, Regional Water Board tentative order, and Regional Water Board recycled water page. Verified identity and PWS ID 1910065 in the 2024 CCR, population retained at EPA master 466772, chain, Metropolitan blend at the published 2024 share of 40 percent, treatment and filtered yes, fluoride added yes against the 2024 CCR, and indirect potable reuse confirmed by the Regional Water Board current IPR list. Added missing seller Lakewood CA1910239 from the CCR at-times purchase statement, classified emergency pending Claude confirmation. No coordinate pins added: no clean GNIS or utility map pin sourced. Remaining final blockers: missing normal-supply seller packet CA1910087, null coordinates, and Lakewood CA1910239 missing packet plus share and classification confirmation. Not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

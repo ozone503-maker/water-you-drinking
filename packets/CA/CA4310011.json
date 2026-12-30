@@ -14,7 +14,7 @@
       "name": "Santa Clara Valley Water District (Valley Water)",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Purchased treated surface water from Valley Water is over half of San Jose Water's annual supply on average, blended with the company's own mountain surface water and groundwater. No single current exact percent was recorded, so share_percent is null.",
+      "notes": "Purchased treated surface water from Valley Water is over half of San Jose Water's annual supply on average, piped in at 14 turnout locations and blended with the company's own mountain surface water, under 10 percent on average, and groundwater, 30 to 40 percent on average. No single current exact percent for Valley Water was published in the sources checked, so share_percent is null. California SDWIS confirms CA4310027 Santa Clara Valley Water District is an active wholesaler.",
       "sources": [
         "https://san-jose-water.useast01.umbraco.io/media/bkilkjew/2025-uwmp-public-hearing-presentation.pdf",
         "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
@@ -32,38 +32,44 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf"
+        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
+        "https://san-jose-water.useast01.umbraco.io/media/bkilkjew/2025-uwmp-public-hearing-presentation.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "reservoir",
       "name": "Local creek reservoirs including Lake Elsman",
-      "what_happens_here": "Small mountain reservoirs impound creek water before it flows to the Montevina treatment plant.",
+      "what_happens_here": "Small mountain reservoirs, including Lake Elsman, store creek water for release in drier months before treatment at Montevina.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf"
+        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
+        "https://san-jose-water.useast01.umbraco.io/media/bkilkjew/2025-uwmp-public-hearing-presentation.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Montevina Water Treatment Plant",
-      "what_happens_here": "Treats mountain surface water with ultrafiltration membrane technology and disinfection before it enters distribution.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "what_happens_here": "Treats mountain surface water with enhanced coagulation, flocculation and high rate sedimentation ahead of ultrafiltration membrane treatment, then chloramine disinfection before distribution.",
+      "lat": 37.199444,
+      "lon": -121.991944,
+      "coords_from": "NOAA National Weather Service HADS metadata for Montevina station MVNC1, owner SJWATR, latitude N 37 degrees 11 minutes 58 seconds, longitude W 121 degrees 59 minutes 31 seconds, converted to decimal.",
       "sources": [
-        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf"
-      ]
+        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
+        "https://www.sjwater.com/media/oprhonc3/sjwgroup_2018csr_final_web.pdf",
+        "https://www.sjwater.com/notification-treatment-change",
+        "https://hadsqa.ncep.noaa.gov/cgi-bin/hads/interactiveDisplays/displayMetaData.pl?table=dcp&nesdis_id=C21065E0"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 4,
       "kind": "aquifer",
-      "name": "Santa Clara Valley groundwater basin",
-      "what_happens_here": "The valley floor aquifer under San Jose supplies the company's wells and is managed regionally by Valley Water.",
+      "name": "Santa Clara Subbasin groundwater",
+      "what_happens_here": "The Santa Clara Subbasin aquifer under San Jose supplies the company's wells. Valley Water is the designated groundwater sustainability agency and recharges the aquifer through recharge ponds.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -106,7 +112,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf"
+        "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
+        "https://www.sjwater.com/"
       ]
     },
     {
@@ -134,45 +141,51 @@
   ],
   "treatment_local": {
     "steps": [
+      "Enhanced coagulation, flocculation and high rate sedimentation at Montevina",
       "Ultrafiltration membrane treatment at Montevina",
-      "Disinfection",
-      "Groundwater treatment that varies by well",
+      "Chloramine disinfection for Montevina mountain surface water",
+      "Chloramine disinfection for Williams Station wells from July 8, 2024",
       "Blending of purchased, surface and groundwater supplies"
     ],
     "filtered": "yes",
-    "notes": "Montevina treats mountain surface water through ultrafiltration membranes. Purchased Valley Water water arrives already treated by the seller.",
+    "notes": "Montevina treats mountain surface water through ultrafiltration membranes after pretreatment. Purchased Valley Water water arrives already treated by the seller, and seller treatment is not copied into local steps.",
     "sources": [
-      "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf"
+      "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
+      "https://www.sjwater.com/media/oprhonc3/sjwgroup_2018csr_final_web.pdf",
+      "https://www.sjwater.com/notification-treatment-change"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "San Jose Water does not add fluoride to its own well and mountain surface water, which carry low natural fluoride. Valley Water began delivering fluoridated water to San Jose Water in 2016, so the purchased portion arrives fluoridated from the seller.",
+    "notes": "San Jose Water does not currently add fluoride to its own well and mountain surface water, which carry low natural fluoride. The 2024 Consumer Confidence Report footnote states fluoride was not added to the mountain surface and groundwater sources, while Valley Water treated water averaged 0.83 ppm, so the purchased portion arrives fluoridated from the seller since 2016. The company homepage states its McLaughlin fluoridation facility is currently offline and projected to restart in early 2027, so local added stays no for now and needs rechecking if that facility restarts.",
     "sources": [
-      "https://www.sjwater.com/customer-care/help-information/fluoride/"
+      "https://www.sjwater.com/customer-care/help-information/fluoride/",
+      "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf",
+      "https://www.sjwater.com/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "planned",
-    "notes": "Current recycled water from South Bay Water Recycling is non-potable, mainly landscape irrigation. Company planning material identifies a direct potable reuse pilot or conceptual design as a potential long term source, so potable reuse is recorded as planned at pilot stage, not operating.",
+    "notes": "Current recycled water from South Bay Water Recycling is non-potable, mainly landscape irrigation, with agricultural, golf course, commercial flushing and industrial cooling uses. Company 2025 Urban Water Management Plan hearing material dated June 4, 2026 identifies a direct potable reuse pilot demonstration facility, a mobile treatment unit expected to be operational in 2027, as a potential long term source, so potable reuse is planned at pilot stage, not operating.",
     "sources": [
-      "https://san-jose-water.useast01.umbraco.io/media/bkilkjew/2025-uwmp-public-hearing-presentation.pdf",
-      "https://webproda.cpuc.ca.gov/-/media/cpuc-website/divisions/water-division/reports/consumer-confidence-reports/2025/san-jose-2025-ccr.pdf"
+      "https://san-jose-water.useast01.umbraco.io/media/bkilkjew/2025-uwmp-public-hearing-presentation.pdf"
     ]
   },
   "local_knowledge": "San Jose Water blends three supplies: treated water bought from Valley Water, its own Santa Cruz Mountains creek water filtered at Montevina, and valley groundwater from its wells.",
   "open_questions": [
-    "Emergency interties with neighboring retailers appear in older supply assessments; current terms were not confirmed, so no intertie is listed as a backup source.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Emergency interties with neighboring retailers appear in older supply assessments; current terms were not confirmed in official sources checked, so no intertie is listed as a backup source. Classification: honest unknown after official sources checked.",
+    "Missing seller packet for CA4310027 Santa Clara Valley Water District (Valley Water) is a final blocker.",
+    "Coordinates are null except Montevina and are a final blocker for the other steps. Watershed, reservoir, aquifer, well field, turnout and storage steps group multiple places or name unpublished wells and turnouts, so no other pin was added rather than estimating.",
+    "Fluoride needs rechecking if the McLaughlin fluoridation facility restarts as projected in early 2027. Classification: needs Claude or Jessie decision on timing, current local added is no."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened all 4 unique packet source URLs plus the utility website, and 3 verification pages beyond the original packet URLs (San Jose Water 2018 sustainability report for Montevina ultrafiltration, San Jose Water treatment change notice, and NOAA HADS Montevina metadata). Verified identity CA4310011 San Jose Water from the 2024 Consumer Confidence Report header, population 1039920 retained, Surface water, sjwater.com loads and is theirs, service area San Jose and nearby Santa Clara County communities. Verified seller CA4310027 Valley Water as active wholesaler in California SDWIS, blend share over half on average at 14 turnouts per the 2025 Urban Water Management Plan hearing presentation dated June 4, 2026, share percent null. Verified chain: Saratoga and Los Gatos creek watersheds and reservoirs including Lake Elsman, Montevina, Santa Clara Subbasin groundwater, wells, Valley Water turnouts, storage and taps. Fixed Montevina and treatment sourcing, because the report text alone does not name Montevina or ultrafiltration, by adding the company sustainability report and treatment change notice, and added pretreatment and chloramine steps. Filtered yes is proven by ultrafiltration membranes. Fluoride added no locally, confirmed against the 2024 report, CCR year 2024, with Valley Water portion fluoridated by the seller and the McLaughlin facility offline until a projected early 2027 restart. Recycled potable reuse planned, direct potable reuse pilot expected operational in 2027, current recycled supply non-potable. Pin added only for Montevina from NOAA published coordinates. Remaining final blockers: missing seller packet CA4310027, null coordinates on all steps except Montevina, unconfirmed emergency interties, and fluoride recheck at McLaughlin restart.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

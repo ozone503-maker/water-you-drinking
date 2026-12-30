@@ -14,7 +14,7 @@
       "name": "Metropolitan Water District of Southern California",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "LADWP supplements its own aqueduct and groundwater supplies with purchased Metropolitan water, including State Water Project water delivered through the California Aqueduct to the Los Angeles Aqueduct Filtration Plant. No single official share percent was recorded from the 2024 report summary checked, so share_percent is null.",
+      "notes": "LADWP supplements its own aqueduct and groundwater supplies with purchased Metropolitan water, including untreated State Water Project water treated at the Los Angeles Aqueduct Filtration Plant and treated Metropolitan water for the Harbor and Eastern Los Angeles areas. Checker 2026-12-29: the 2025 Public Health Goals Report puts the MWD Purchased Water monitoring category at an average of 55 percent of supply from 2022 to 2024, but untreated Metropolitan water is also counted inside the filtration plant category, so 55 is not a clean total purchased share and share_percent stays null. The state SDWIS source confirms seller identity and PWSID CA1910087 only.",
       "sources": [
         "https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/27604/2024-dwqr-summary-english-final.67e0e17b027a.pdf",
         "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf",
@@ -45,7 +45,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf"
+        "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf",
+        "https://ladwp-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/3/2025/06/24150118/2025_Los_Angeles_Aqueduct_Tour_Book_Rev2_Digital.pdf"
       ]
     },
     {
@@ -57,7 +58,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf"
+        "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf",
+        "https://ladwp-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/3/2025/06/24150118/2025_Los_Angeles_Aqueduct_Tour_Book_Rev2_Digital.pdf"
       ]
     },
     {
@@ -77,7 +79,7 @@
       "step": 5,
       "kind": "well_field",
       "name": "LADWP groundwater wells",
-      "what_happens_here": "City wells pump local groundwater, the second major source after the aqueduct filtration plant, and some of it blends with filtration plant water.",
+      "what_happens_here": "City wells pump local groundwater, an average of 7 percent of city potable supply from 2022 to 2024, from well fields in the San Fernando Valley and Central Los Angeles, and some of it blends with filtration plant water.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -95,7 +97,8 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf"
+        "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf",
+        "https://ladwp-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/3/2025/06/24150118/2025_Los_Angeles_Aqueduct_Tour_Book_Rev2_Digital.pdf"
       ]
     },
     {
@@ -136,39 +139,40 @@
     "notes": "The Los Angeles Aqueduct Filtration Plant screens, ozonates, flocculates, filters and UV-treats aqueduct and State Water Project water, then chloramine is added before distribution. Local well water is treated and blended.",
     "sources": [
       "https://www.ladwp.com/sites/default/files/2025-05/2025%20Drinking%20Water%20Public%20Health%20Goals%20Report.pdf",
-      "https://ladwpnews.com/mayor-garcetti-and-ladwp-celebrate-tap-water-day-with-tours-of-los-angeles-aqueduct-filtration-plant/"
+      "https://ladwpnews.com/mayor-garcetti-and-ladwp-celebrate-tap-water-day-with-tours-of-los-angeles-aqueduct-filtration-plant/",
+      "https://ladwp-jtti.s3.us-west-2.amazonaws.com/wp-content/uploads/sites/3/2025/06/24150118/2025_Los_Angeles_Aqueduct_Tour_Book_Rev2_Digital.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "LADWP runs community fluoridation with a target optimum of 0.7 mg/L inside the state range of 0.6 to 1.2 mg/L, and fluoride is added at the aqueduct filtration plant after screening.",
+    "notes": "LADWP runs community fluoridation with a target optimum of 0.7 mg/L inside the state range of 0.6 to 1.2 mg/L, per the 2024 Drinking Water Quality Report summary, and fluoride is added at the aqueduct filtration plant after screening.",
     "sources": [
       "https://assets.foleon.com/eu-central-1/de-uploads-7e3kk3/27604/2024-dwqr-summary-english-final.67e0e17b027a.pdf",
       "https://ladwpnews.com/mayor-garcetti-and-ladwp-celebrate-tap-water-day-with-tours-of-los-angeles-aqueduct-filtration-plant/"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "planned",
-    "notes": "The Los Angeles Groundwater Replenishment Project at the Tillman plant will produce advanced treated water for spreading in the San Fernando Basin, with construction begun in winter 2024 and completion scheduled for 2027. Pure Water Los Angeles is a longer term planned indirect, and possibly direct, potable reuse program whose first phase could operate by 2040.",
+    "potable_reuse": "indirect",
+    "notes": "Checker correction 2026-12-29: current indirect potable reuse, not only planned. Advanced treated recycled water from the Terminal Island plant is injected into the Dominguez Gap Seawater Intrusion Barrier protecting the West Coast Groundwater Basin, and the Los Angeles Regional Water Board lists the Harbor Water Recycling and Dominguez Gap project among its current indirect potable reuse projects. In addition, the Los Angeles Groundwater Replenishment Project at the Tillman plant will produce advanced treated water for spreading in the San Fernando Basin, construction begun winter 2024 and scheduled complete by 2027, and Pure Water Los Angeles is a planned longer term program with its master plan completed in early 2025.",
     "sources": [
       "https://www.ladwp.com/who-we-are/water-system/recycled-water/recycled-water-projects",
-      "https://www.ladwp.com/strategic-initiatives/pure-water-los-angeles/pure-water-los-angeles-planning-and-implementation",
-      "https://sanitation.lacity.gov/programs/pure-water-los-angeles"
+      "https://www.waterboards.ca.gov/losangeles/water_issues/programs/watershed_regulatory/recycled_water/index.html"
     ]
   },
   "local_knowledge": "Los Angeles drinks eastern Sierra water brought south by aqueduct, blended with purchased Metropolitan imports and local basin groundwater, all filtered or treated before the tap.",
   "open_questions": [
-    "No clean official current share percent for purchased Metropolitan water was found in the 2024 report summary and tables checked, so share_percent is null. Checker could pull the supply mix graphic from the full 2024 report.",
-    "Coordinates for aqueduct and plant steps were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packet: Metropolitan Water District CA1910087 has no packet in the repo yet. Final blocker.",
+    "No clean official total share percent for purchased Metropolitan water: the 2025 Public Health Goals Report 55 percent figure is a monitoring category that overlaps untreated Metropolitan water treated at the filtration plant, so share_percent is null. Classified honest unknown after official sources checked.",
+    "Coordinates: no clean USGS GNIS or utility map pin was sourced for the filtration plant or reservoir steps, and grouped steps get no pin, so all lat/lon are null. Coordinate pin final blocker."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened 9 unique URLs now in the packet, including utility website, 2024 Drinking Water Quality Report summary and tables, 2025 Public Health Goals Report, state SDWIS seller record, LADWP recycled water projects page, Los Angeles Regional Water Board recycled water page, and LADWP 2025 aqueduct tour book. Two builder links, the Pure Water planning page and the LA Sanitation Pure Water page, failed to open with a rate limit error and were removed, replaced by the Regional Water Board page which supports the reuse classification. Verified identity, population retained at EPA master 3875566, chain, seller CA1910087 blend with share_percent null for the overlap reason in open_questions, treatment and filtered yes including crushed coal over gravel from the 2025 tour book, fluoride added yes against the 2024 report, and recycled water corrected from planned to indirect for current Dominguez Gap barrier injection, with planned projects kept in notes. Fixed groundwater step from second major source to the sourced 7 percent average 2022 to 2024. No coordinate pins added: no clean GNIS or utility map pin sourced, grouped steps left null. Remaining final blockers: missing seller packet CA1910087, null coordinates, and null seller share percent. Not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

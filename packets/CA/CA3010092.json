@@ -2,7 +2,7 @@
   "pwsid": "CA3010092",
   "system_name": "Irvine Ranch Water District",
   "state": "CA",
-  "city_or_area": "Irvine and nearby Orange County communities in the IRWD service area",
+  "city_or_area": "Irvine and portions of Tustin, Newport Beach, Costa Mesa, Orange, Lake Forest and unincorporated Orange County",
   "population_served": 450323,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
@@ -10,16 +10,16 @@
   "special": "",
   "buys_water_from": [
     {
-      "pwsid": "CA1910087",
-      "name": "Metropolitan Water District of Southern California",
+      "pwsid": "CA3010007",
+      "name": "Municipal Water District of Orange County",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "IRWD blends local groundwater with a lesser amount of imported Metropolitan surface water, purchased through the Municipal Water District of Orange County. The district reported purchasing 15 percent of total water supply in fiscal 2023-24 from the Municipal Water District of Orange County, which buys from Metropolitan; raw Metropolitan Colorado River water also feeds the Baker plant. Because the 15 percent is an intermediary purchase figure, share_percent for Metropolitan is left null to avoid double counting.",
+      "notes": "Direct seller of record settled 2026-12-29: IRWD reported purchasing 15 percent of total water supply in fiscal 2023-24 from the Municipal Water District of Orange County, the regional wholesaler that purchases imported water from Metropolitan Water District of Southern California CA1910087 and wholesales it to member agencies. Metropolitan is the upstream source, including raw Colorado River water treated at Baker and treated imported water. Share_percent stays null because the published 15 percent is a fiscal 2023-24 purchase category and was not proven to be the total current seller share including Baker raw water allocation.",
       "sources": [
         "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
+        "https://www.mwdoc.com/about-us/about-mwdoc/",
         "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
-        "https://publications.irwd.com/view/98497189/",
-        "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=2556&tinwsys_st_code=CA&tinwsf_is_number=28348&tinwsf_st_code=CA&wsf_id=036&wsf_name=LOS%20ANGELES%20AQUEDUCT"
+        "https://publications.irwd.com/view/967451735/3/"
       ]
     }
   ],
@@ -33,44 +33,51 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://publications.irwd.com/view/98497189/"
+        "https://publications.irwd.com/view/967451735/3/",
+        "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "Dyer Road Well Field and local wells",
-      "what_happens_here": "IRWD wells including the Dyer Road Well Field pump basin groundwater into the drinking system.",
+      "what_happens_here": "IRWD wells including the Dyer Road Well Field pump basin groundwater into the drinking system. IRWD reports 27 wells across the service area.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://publications.irwd.com/view/98497189/"
+        "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
+        "https://publications.irwd.com/view/519659253/2/"
       ]
     },
     {
       "step": 3,
       "kind": "desalination",
-      "name": "Irvine Desalter Project and Wells 21-22 desalter",
-      "what_happens_here": "Desalters treat salty or impaired local groundwater, with Wells 21-22 removing nitrites and other impurities, turning unusable water into supply.",
+      "name": "Irvine Desalter Project, Wells 21-22 desalter and Deep Aquifer Treatment System",
+      "what_happens_here": "Desalters treat salty or impaired local groundwater, with Wells 21-22 removing nitrites and other impurities. The Deep Aquifer Treatment System removes color from local groundwater.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://publications.irwd.com/view/98497189/"
+        "https://publications.irwd.com/view/685100730/212/",
+        "https://publications.irwd.com/view/519659253/2/"
       ]
     },
     {
       "step": 4,
       "kind": "reservoir",
       "name": "Irvine Lake",
-      "what_happens_here": "Local surface water and captured rainwater stored in Irvine Lake feed the Baker treatment plant alongside imported water.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "what_happens_here": "Local surface water and captured rainwater stored in Irvine Lake feed the Baker treatment plant alongside imported water. Irvine Lake can also store imported Metropolitan water.",
+      "lat": 33.785017,
+      "lon": -117.724219,
+      "coords_from": "USGS GNIS via TopoQuest Irvine Lake place page, WGS84/NAD83.",
       "sources": [
-        "https://www.irwd.com/what-we-do/baker-water-treatment-plant"
-      ]
+        "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
+        "https://publications.irwd.com/view/967451735/3/",
+        "https://publications.irwd.com/view/685100730/212/",
+        "https://topoquest.com/place/california/reservoir/irvine-lake/1663533"
+      ],
+      "coords_quality": "gnis"
     },
     {
       "step": 5,
@@ -81,32 +88,35 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.irwd.com/what-we-do/baker-water-treatment-plant"
+        "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
+        "https://publications.irwd.com/view/685100730/212/"
       ]
     },
     {
       "step": 6,
       "kind": "pipeline",
-      "name": "Imported Metropolitan water connections",
-      "what_happens_here": "Treated and raw imported water arrives through regional pipelines via the Municipal Water District of Orange County and blends with local groundwater.",
+      "name": "Imported water connections via Municipal Water District of Orange County",
+      "what_happens_here": "Treated and raw imported Metropolitan water arrives through regional pipelines via the Municipal Water District of Orange County and blends with local groundwater and local surface water.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
-        "https://publications.irwd.com/view/98497189/"
+        "https://publications.irwd.com/view/967451735/3/",
+        "https://publications.irwd.com/view/967451735/11/"
       ]
     },
     {
       "step": 7,
       "kind": "storage",
       "name": "Storage tanks and distribution",
-      "what_happens_here": "Blended local and imported supplies are held in storage tanks and distributed across the service area.",
+      "what_happens_here": "Blended local and imported supplies are held in 37 drinking water storage tanks or reservoirs and distributed across the service area.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://publications.irwd.com/view/98497189/"
+        "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
+        "https://publications.irwd.com/view/519659253/2/"
       ]
     },
     {
@@ -118,17 +128,17 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://publications.irwd.com/view/98497189/"
+        "https://publications.irwd.com/view/967451735/3/"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Baker plant local treatment and groundwater banking",
-      "when_used": "Baker provides local treatment during Metropolitan delivery interruptions or emergencies, and local wells plus groundwater banking reduce dependence on imports.",
+      "when_used": "Baker provides local treatment during Metropolitan delivery interruptions or emergencies. Groundwater banking stores water in wet years for dry years and emergencies, and IRWD states stored water could fulfill 100 percent of imported water needs for three years in a major prolonged interruption.",
       "sources": [
         "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
-        "https://publications.irwd.com/view/98497189/"
+        "https://publications.irwd.com/view/519659253/2/"
       ]
     }
   ],
@@ -136,45 +146,55 @@
     "steps": [
       "Microfiltration at Baker",
       "Ultraviolet disinfection at Baker",
-      "Chlorine contact basin",
+      "Chlorine contact basin at Baker",
       "Groundwater desalting for salty or impaired wells",
-      "Blending of groundwater, desalted and imported supplies"
+      "Deep Aquifer Treatment System color removal",
+      "Chloramine residual disinfection",
+      "Blending of groundwater, desalted, local surface and imported supplies"
     ],
     "filtered": "yes",
-    "notes": "Baker membrane filters and UV disinfects imported raw and Irvine Lake water. Desalters treat salty groundwater. Basin well water blends with imported treated supply.",
+    "notes": "Baker membrane filters and UV disinfects imported raw and Irvine Lake water, then chlorine contact. Desalters treat salty or impaired groundwater, the Deep Aquifer Treatment System removes color, and IRWD uses chloramines in distribution. Filtered yes is proven by Baker microfiltration.",
     "sources": [
       "https://www.irwd.com/what-we-do/baker-water-treatment-plant",
-      "https://publications.irwd.com/view/98497189/"
+      "https://publications.irwd.com/view/685100730/212/",
+      "https://publications.irwd.com/view/519659253/2/",
+      "https://publications.irwd.com/view/967451735/8/"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "IRWD states local groundwater has natural fluoride but the district does not supplement with additional fluoride. Metropolitan adds fluoride to the imported portion on the seller side.",
+    "notes": "IRWD states local groundwater has natural fluoride but the district does not supplement with additional fluoride, per the 2026 Water Quality Report covering 2025 testing. Metropolitan adds fluoride to the imported portion on the seller side.",
     "sources": [
-      "https://publications.irwd.com/view/98497189/"
+      "https://publications.irwd.com/view/967451735/8/",
+      "https://publications.irwd.com/view/967451735/11/"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "IRWD states recycled water is not used for drinking. Tertiary treated recycled water serves irrigation, toilet flushing in large commercial buildings and other non-potable uses, offsetting potable demand.",
+    "potable_reuse": "indirect",
+    "notes": "IRWD own recycled water is not used for drinking. Tertiary treated recycled water serves irrigation, toilet flushing in large commercial buildings, cooling towers and other non-potable uses. Potable reuse is indirect at basin level: Orange County Water District Groundwater Replenishment System purifies wastewater for indirect potable reuse and recharges the Orange County Groundwater Basin that IRWD pumps, per OCWD and the 2026 IRWD report covering 2025.",
     "sources": [
-      "https://irwd.joomla-5.bwmmedia.com/services/recycled-water",
-      "https://publications.irwd.com/view/98497189/"
+      "https://publications.irwd.com/view/967451735/3/",
+      "https://www.irwd.com/wp-content/uploads/2026/05/IRWD_ACFR_FY2024_FINAL_Protected.pdf",
+      "https://www.irwd.com/liquid-news/irwd-drinking-water-and-recycled-water-are-safe",
+      "https://www.ocwd.com/gwrs/frequently-asked-questions/"
     ]
   },
   "local_knowledge": "Irvine Ranch drinks mostly its own basin groundwater, desalts salty wells back into service, and treats a smaller imported stream locally at Baker.",
   "open_questions": [
-    "Direct seller of record needs checker confirmation. Sources show purchases through the Municipal Water District of Orange County, CA3010007, of Metropolitan water, plus raw Metropolitan water at Baker. This packet points buys_water_from at Metropolitan, CA1910087, to avoid double counting the same imported water; SDWIS purchase records for CA3010092 should settle it.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Honest unknown after official sources checked: exact current total seller share percent for Municipal Water District of Orange County CA3010007 is not proven. The published 15 percent is fiscal 2023-24 purchases and may not include Baker raw water allocation, so share_percent stays null. Final blocker: exact share unknown.",
+    "Missing seller packets: Municipal Water District of Orange County CA3010007 and upstream Metropolitan Water District of Southern California CA1910087 have no packets in the repo yet. Final blockers for final, not for checked.",
+    "Coordinate pin: Irvine Lake pin added from USGS GNIS via TopoQuest. Other steps are basin, well field, grouped desalters, pipelines, storage network and taps, or Baker plant with published Lake Forest location but no clean sourced coordinates opened, so those lat/lon stay null. Final blocker: remaining null coordinates.",
+    "Needs Claude decision: Howiler Water Treatment Plant transferred to IRWD in early 2025 and is listed in draft 2025 planning material, but current material describes it backstopping Serrano Water District with a future intertie to IRWD customers, so it was not added as a current IRWD tap chain step. Confirm chain treatment once the intertie is live.",
+    "Needs Claude decision: recycled_water_local was changed from none to indirect because OCWD GWRS recharges the basin IRWD pumps, while IRWD own recycled water remains non-potable only. Confirm this matches the repo local definition."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened all 6 original packet URLs plus 12 verification pages, 18 unique pages total, including state SDWIS identity and facilities pages, draft 2025 UWMP page 212, IRWD overview, MWDOC about page, TopoQuest Irvine Lake, 2026 CCR pages 3, 8 and 11, IRWD recycled page and OCWD GWRS FAQ. Verified identity CA3010092, name, service area cities, EPA population 450323 retained, surface water, utility website loads and is IRWD, special blank. Seller changed from Metropolitan CA1910087 to direct seller Municipal Water District of Orange County CA3010007, share_type blend, share_percent null with 15 percent fiscal 2023-24 figure explained. Removed weak SDWIS Los Angeles Aqueduct facility source and staging recycled URL, replaced with official 2026 CCR, MWDOC, UWMP, overview and OCWD sources. Verified chain, added Deep Aquifer Treatment System, storage count 37, backup Baker plus groundwater banking. Treatment filtered yes by Baker microfiltration, added chloramine residual. Fluoride added no per 2026 CCR covering 2025. Recycled potable_reuse changed none to indirect for OCWD GWRS basin recharge, IRWD own recycled remains non-potable, flagged for Claude definition confirm. Irvine Lake pin added 33.785017, -117.724219, gnis. Remaining final blockers: missing seller packets CA3010007 and CA1910087, exact seller share unknown, remaining null coordinates, Howiler chain timing and recycled local definition need Claude decision.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

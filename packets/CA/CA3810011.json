@@ -14,7 +14,7 @@
       "name": "San Francisco Regional Water System",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "City Distribution buys treated water from the SFPUC Regional Water System, a separate public water system, and blends in a very small amount of local groundwater. Surface water made up almost all of the 2025 city supply. The regional chain, mostly Hetch Hetchy water, belongs in the seller packet.",
+      "notes": "City Distribution buys treated water from the SFPUC Regional Water System, a separate public water system (state record lists CA3810001 as seller), and blends in a very small amount of local groundwater, approximately 0.42 percent of San Francisco supply in 2025. Surface water made up almost all of the 2025 city supply. The regional chain, mostly Hetch Hetchy water, belongs in the seller packet. Share percent is left null because the 2025 city report publishes the groundwater share, not a single seller share.",
       "sources": [
         "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4007&tinwsys_st_code=CA",
         "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf",
@@ -27,10 +27,10 @@
       "step": 1,
       "kind": "pipeline",
       "name": "Regional Water System connection into San Francisco",
-      "what_happens_here": "Treated regional water enters the city distribution system from the SFPUC Regional Water System.",
+      "what_happens_here": "Treated regional water enters the city distribution system from the SFPUC Regional Water System, the wholesale seller. In 2025 the regional system also supplemented supply with 0.38 percent treated Valley Water District water on the seller side.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded for a connection point; coordinates left null rather than estimated.",
       "sources": [
         "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf",
         "https://sdwis.waterboards.ca.gov/PDWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=4007&tinwsys_st_code=CA"
@@ -43,7 +43,7 @@
       "what_happens_here": "A 45 square mile basin of aquifers under western San Francisco, extending south through San Bruno, holds the city's local groundwater.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Basin is a multi place area, no single sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.sfpuc.gov/programs/water-supply/groundwater"
       ]
@@ -52,35 +52,54 @@
       "step": 3,
       "kind": "well_field",
       "name": "San Francisco groundwater wells",
-      "what_happens_here": "Six project wells pump groundwater from 120 to 460 feet below ground on the west side of the city. Pumping began in 2017, with a goal of blending 4 million gallons a day of treated groundwater with regional supplies.",
+      "what_happens_here": "Six project wells pump groundwater from 120 to 460 feet below ground on the west side of the city. Pumping began in 2017, with a goal of blending 4 million gallons a day of treated groundwater with regional supplies. In 2025 only one of the six local wells, Lake Merced Well, delivered groundwater intermittently, about 0.42 percent of city supply.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Grouped well field, no pin for unpublished well locations; coordinates left null rather than estimated.",
       "sources": [
         "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
-        "https://www.sfpuc.gov/programs/water-supply/groundwater"
+        "https://www.sfpuc.gov/programs/water-supply/groundwater",
+        "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
-      "name": "Sunset and Sutro Reservoirs",
-      "what_happens_here": "Pumped groundwater is treated and blended in small quantities with Regional Water System water in the Sunset and Sutro Reservoirs before entering distribution.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "name": "Sunset Reservoir",
+      "what_happens_here": "Pumped groundwater is treated and blended in small quantities with Regional Water System water in Sunset Reservoir before entering distribution. Sunset and Sutro are parallel blending reservoirs, not sequential steps.",
+      "lat": 37.750096,
+      "lon": -122.483605,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names data via TopoQuest place page for Sunset Reservoir, WGS84/NAD83.",
       "sources": [
-        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf"
+        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
+        "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf",
+        "https://topoquest.com/place/california/reservoir/sunset-reservoir/235813"
       ]
     },
     {
       "step": 5,
+      "kind": "storage",
+      "name": "Sutro Reservoir",
+      "what_happens_here": "Groundwater from the Lake Merced well area is mixed and distributed to Sutro Reservoir as well as Sunset Reservoir, blending with regional treated water before distribution. Sunset and Sutro are parallel blending reservoirs, not sequential steps.",
+      "lat": 37.751875,
+      "lon": -122.454971,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names data via TopoQuest place page for Sutro Reservoir, WGS84/NAD83.",
+      "sources": [
+        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
+        "https://www.isa.org/web/acom/article/online-water-quality-and-control-system",
+        "https://topoquest.com/place/california/reservoir/sutro-reservoir/235840"
+      ]
+    },
+    {
+      "step": 6,
       "kind": "service_area",
       "name": "San Francisco taps",
       "what_happens_here": "City distribution delivers the regional and local groundwater blend to San Francisco homes and businesses.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "Service area, no single sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf"
       ]
@@ -89,10 +108,11 @@
   "backup_sources": [
     {
       "name": "Local groundwater wells",
-      "when_used": "Westside Basin wells diversify the city supply and reduce dependence on imported surface water, adding reliability in drought and after earthquakes.",
+      "when_used": "Westside Basin wells are a regular small blend and also diversify the city supply, reducing dependence on imported surface water and adding reliability in drought and after earthquakes. In 2025 groundwater was about 0.42 percent of supply.",
       "sources": [
         "https://www.sfpuc.gov/programs/water-supply/groundwater",
-        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf"
+        "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
+        "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf"
       ]
     }
   ],
@@ -103,7 +123,7 @@
       "Blending groundwater with regional treated water in Sunset and Sutro Reservoirs"
     ],
     "filtered": "no",
-    "notes": "City Distribution does not filter. Regional water arrives already treated by the seller, and local groundwater is chlorinated, pH adjusted and blended in small quantities. Regional treatment, including filtration exempt Hetch Hetchy water with UV and chlorine, belongs in the seller packet.",
+    "notes": "City Distribution does not filter locally. Regional water arrives already treated by the seller, and the six city groundwater wells are treated with chlorination and pH adjustment, then blended. Filtration at Sunol Valley and Harry Tracy, and filtration exempt Hetch Hetchy water with UV and chlorine, are seller side treatment in the regional packet. Checker note 2026-12-29: the ISA article also mentions iron and manganese filters at several of 15 wells across the city and regional groundwater projects combined, but it describes the six city wells specifically as chlorination and pH adjustment, so filtered stays no for this system.",
     "sources": [
       "https://www.isa.org/web/acom/article/online-water-quality-and-control-system",
       "https://www.sfpuc.gov/sites/default/files/programs/GroundwaterOverview_July2023.pdf",
@@ -111,33 +131,36 @@
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "The Regional Water System adds fluoride on the seller side. Whether City Distribution adds any fluoride locally after blending groundwater was not confirmed from a source that separates the two systems, so local addition is unknown rather than copied from the seller.",
+    "added": "no",
+    "notes": "No local fluoride addition found. Fluoride is added on the seller side at Tesla, Sunol Valley and Harry Tracy treatment facilities, and the 2025 city and regional reports describe that fluoridation before delivery. Local groundwater treatment is chlorination and pH adjustment only, with no fluoride step. Treated Sunset Reservoir fluoride averaged 0.7 ppm in 2025, consistent with seller fluoridated blend water, not a local dose.",
     "sources": [
       "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf",
-      "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf"
+      "https://www.sfpuc.gov/tl/sites/default/files/accounts-and-services/water-quality/water-quality-en-SF-2025.pdf",
+      "https://www.sfpuc.gov/water-treatment-process",
+      "https://www.isa.org/web/acom/article/online-water-quality-and-control-system"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "San Francisco recycled water is for non-potable uses such as irrigation and lake fill. The Westside Enhanced Water Recycling Project will serve non-drinking uses to conserve potable supply, with deliveries scheduled to begin at the end of 2026. No potable reuse was found.",
+    "potable_reuse": "planned",
+    "notes": "No potable reuse is in service. San Francisco recycled water today is for non-potable uses such as irrigation and lake fill, and the Westside Enhanced Water Recycling Project will serve non-drinking uses, with deliveries scheduled to begin at the end of 2026. Separately, PureWaterSF is planned purified recycled water for drinking supply, blending in San Francisco drinking water reservoirs, with a demonstration and outreach facility and PureWaterSF East in planning in the 2025-2026 Alternative Water Supply report. That makes potable reuse planned, not none.",
     "sources": [
-      "https://www.sfpuc.gov/ar/sites/default/files/documents/Westside-Enhanced-Water-Recycled-Project-Fact-Sheet-Sept-2024.pdf"
+      "https://www.sfpuc.gov/ar/sites/default/files/documents/Westside-Enhanced-Water-Recycled-Project-Fact-Sheet-Sept-2024.pdf",
+      "https://www.sfpuc.gov/sites/default/files/documents/AWSAnnualProgressReport_2025-26-ADA.pdf"
     ]
   },
-  "local_knowledge": "San Francisco taps drink treated Regional Water System water, mostly Hetch Hetchy supply on the seller side, with a small blend of west side groundwater added in city reservoirs.",
+  "local_knowledge": "San Francisco taps drink treated Regional Water System water, mostly Hetch Hetchy supply on the seller side, with a small blend of west side groundwater added in city reservoirs, 0.42 percent groundwater in 2025.",
   "open_questions": [
-    "Local fluoride addition after groundwater blending is unconfirmed. Tried the 2025 city and regional water quality reports and SFPUC treatment and groundwater pages; none separates a City Distribution fluoride step from the regional one.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Missing seller packet: San Francisco Regional Water System CA3810001 has no packet in the repo yet. Final blocker, not a check blocker.",
+    "Coordinates: Sunset and Sutro Reservoir pins added from USGS place names data. Regional connection, Westside Basin, grouped wells and service area remain null by design, no estimated pins. Coordinate pin final blocker for those steps if Claude requires every step pinned."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened all 9 unique packet URLs including utility website, plus 5 verification pages (SFPUC Alternative Water Supply 2025-2026 report, TopoQuest Sunset map and place, TopoQuest Sutro map and place). Verified identity CA3810011, name, San Francisco, population 848019 retained, surface water, seller CA3810001 in state record, chain, backup, treatment, fluoride and reuse. Fixes: fluoride_local unknown to no, seller side fluoridation at Tesla, Sunol Valley and Harry Tracy, local groundwater chlorination and pH only, 2025 CCRs used. Recycled none to planned, PureWaterSF planned drinking supply, Westside project non-potable only. Added 2025 groundwater 0.42 percent and Lake Merced Well only intermittently. Split Sunset and Sutro into parallel storage steps and added GNIS pins Sunset 37.750096, -122.483605 and Sutro 37.751875, -122.454971. Filtered no retained with ISA filter mention explained. Remaining final blockers: missing seller packet CA3810001, null coordinates on connection, basin, grouped wells and service area steps.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

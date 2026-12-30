@@ -4,7 +4,7 @@
   "state": "CA",
   "city_or_area": "Sacramento",
   "population_served": 527979,
-  "population_note": "EPA master list count retained exactly as listed.",
+  "population_note": "EPA master list count retained exactly as listed. Checker note 2026-12-29: California SDWIS county listing shows CA3410020 CITY OF SACRAMENTO MAIN, community system, Sacramento County, primary source SW (surface water).",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.cityofsacramento.gov/utilities",
   "special": "",
@@ -14,25 +14,26 @@
       "step": 1,
       "kind": "watershed",
       "name": "American River and Sacramento River watersheds",
-      "what_happens_here": "Sierra and northern California watersheds feed the American River and Sacramento River, which together supply about 80 percent of the city's water.",
+      "what_happens_here": "The American River and Sacramento River watersheds feed the two rivers, which together supply about 80 percent of the city water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; grouped or linear step, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
         "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
-        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+        "https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report"
       ]
     },
     {
       "step": 2,
       "kind": "river",
       "name": "American River and Sacramento River",
-      "what_happens_here": "The two rivers meet near downtown Sacramento, and the city draws from both.",
+      "what_happens_here": "The two rivers meet at a confluence in Sacramento, and the city draws from both rivers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; grouped or linear step, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process"
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
+        "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
       ]
     },
     {
@@ -42,7 +43,7 @@
       "what_happens_here": "Intake structures on the Sacramento and American rivers pump raw water into the two treatment plants. The Sacramento River plant intake sits just below the confluence of the two rivers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; grouped or linear step, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
         "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
         "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
@@ -55,7 +56,7 @@
       "what_happens_here": "Fairbairn treats American River water and the Sacramento River plant treats Sacramento River water, both by conventional coagulation, flocculation, sedimentation and filtration with chlorine disinfection, fluoridation and pH adjustment.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No pin: grouped step covering two named treatment plants, coordinates left null rather than estimated. Final blocker: coordinate pin, split step if Claude wants plant pins.",
       "sources": [
         "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
         "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
@@ -68,20 +69,20 @@
       "what_happens_here": "Groundwater wells supply about 20 percent of city water, treated on site at the wells before entering distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; grouped or linear step, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
         "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
-        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+        "https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report"
       ]
     },
     {
       "step": 6,
       "kind": "storage",
       "name": "Treatment plant reservoirs and distribution storage",
-      "what_happens_here": "Treated river water is held in plant reservoirs and clear wells, then pumped into the distribution system alongside well water.",
+      "what_happens_here": "Treatment plant reservoirs store treated river water until it is needed, and the Sacramento River plant holds water in onsite reservoirs and clear wells before pumping into distribution alongside well water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; grouped or linear step, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
         "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
         "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
@@ -91,22 +92,23 @@
       "step": 7,
       "kind": "service_area",
       "name": "Sacramento taps",
-      "what_happens_here": "Blended river and groundwater supplies reach Sacramento homes and businesses.",
+      "what_happens_here": "Treated water travels through about 1,500 miles of pipe to Sacramento homes and businesses, with river and groundwater supplies blended in distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; grouped or linear step, coordinates left null rather than estimated. Final blocker: coordinate pin.",
       "sources": [
-        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+        "https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report",
+        "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Groundwater wells and second river plant",
-      "when_used": "Wells supplement river supply at about 20 percent of the mix, and having two river treatment plants on two rivers gives operational redundancy when one plant or river is constrained.",
+      "when_used": "Groundwater wells are a normal part of the mix at about 20 percent, supplementing the two river plants. The city treatment page does not publish a separate emergency share, so no backup percent beyond the normal 80 and 20 split is recorded.",
       "sources": [
         "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
-        "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+        "https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report"
       ]
     }
   ],
@@ -122,7 +124,7 @@
       "On site treatment at groundwater wells"
     ],
     "filtered": "yes",
-    "notes": "Both river plants run conventional treatment: grit settling, coagulant flocculation, sedimentation removing about 85 percent of suspended matter, then sand and anthracite filters. Groundwater is treated on site at the wells.",
+    "notes": "Both river plants run conventional treatment: grit settling, coagulant flocculation, sedimentation removing about 85 percent of suspended matter, then sand and anthracite filters, per the city treatment page. The State Water Board order for the Sacramento River plant adds chlorine disinfection, fluoridation and pH adjustment after filtration, and states the E. A. Fairbairn plant employs the same treatment processes. Groundwater is treated on site at the wells.",
     "sources": [
       "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
       "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf"
@@ -130,34 +132,37 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "The city fluoridates at its river treatment plants, adding hydrofluosilicic acid with chlorine and lime after filtration for disinfection, pH control and fluoridation.",
+    "notes": "The city fluoridates at its river treatment plants, adding hydrofluosilicic acid with chlorine and lime after filtration for disinfection, pH control and fluoridation, per the State Water Board order. Checker confirmation 2026-12-29: the California American Water Parkway 2025 annual water quality report, which buys City of Sacramento water, lists City of Sacramento fluoride for 2025 at a 0.7 ppm average, range 0.2 to 1.0 ppm, typical source water additive that promotes strong teeth. The city 2025 consumer confidence report page was opened, but its extracted text did not include the fluoride table, so the 2025 fluoride value is cited to the Parkway report table and the 2024 city report remains a source.",
     "sources": [
       "https://www.waterboards.ca.gov/rwqcb5/board_decisions/adopted_orders/sacramento/r5-2007-0086.pdf",
-      "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf"
+      "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf",
+      "https://AMWater.com/ccr/Parkway.pdf",
+      "https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "City drinking water sources are the two rivers and groundwater wells. The regional Harvest Water recycled water program is a SacSewer agricultural project for farmland irrigation and in lieu groundwater recharge in southern Sacramento County, not a City of Sacramento drinking water supply. No city potable reuse was found.",
+    "notes": "City drinking water sources are the two rivers and groundwater wells, about 80 percent surface water and 20 percent groundwater in the 2025 consumer confidence report. The regional Harvest Water recycled water program is a SacSewer agricultural project for farmland irrigation and habitat in southern Sacramento County, with groundwater recovery by in lieu irrigation, not a City of Sacramento drinking water supply. No city potable reuse was found in the 2025 report page or city treatment page checked 2026-12-29.",
     "sources": [
       "https://www.cityofsacramento.gov/utilities/water-quality/water-treatment-process",
-      "https://www.cityofsacramento.gov/content/dam/portal/dou/utilities/water/water-quality/documents/2024%20Consumer%20Confidence%20Report.pdf",
+      "https://www.cityofsacramento.gov/utilities/water-quality/consumer-confidence-report",
       "https://cwc.ca.gov/-/media/CWC-Website/Files/Documents/2025/06_June/June2025_Item_11_Attach_1_HW-General-FactSheet.pdf"
     ]
   },
   "local_knowledge": "Sacramento drinks its two rivers, treated at Fairbairn on the American and the Sacramento River plant below the confluence, with wells carrying about a fifth of the supply.",
   "open_questions": [
-    "The 2024 consumer confidence report text extracted poorly; treatment and fluoride steps were confirmed against the city treatment process page and a State Water Board order instead. Checker could re-read the report tables directly.",
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Interties: California SDWIS detail for CA3410020 lists active intertie connections with neighboring systems, most marked XCLD, while city sources describe normal supply as its own rivers and wells and the city sells water to neighbors such as SCWA Laguna/Vineyard. No normal purchase seller is recorded. Classification: needs Claude decision on whether emergency interties should be recorded as buys_water_from sellers, and if so which PWSIDs. Final blocker until decided.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null, including the grouped two plant step. Classification: coordinate pin, needs Claude decision on splitting grouped steps. Final blocker.",
+    "The city 2025 consumer confidence report page extraction did not include its data tables; fluoride for 2025 was confirmed from the Parkway buyer report table instead. Classification: honest unknown from the city page extraction only, resolved for the fluoride answer by the buyer report."
   ],
   "review": {
     "built_by": "Muse builder CA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CA 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened every unique packet URL (5 packet URLs: utilities page, treatment process page, 2024 consumer confidence report PDF, State Water Board order R5-2007-0086, Harvest Water fact sheet) plus 5 verification pages beyond the packet (city 2025 consumer confidence report page, California SDWIS Sacramento County listing and CA3410020 detail page, CEQAnet Water+ project page, California American Water Parkway 2025 report). One repeat open of the 2024 report at a later line offset failed with a rate limit error and was not repeated; the full report had already opened. Identity verified: CA3410020 CITY OF SACRAMENTO MAIN, surface water, population 527979 retained from the EPA master list, utility website loads and is the city utilities department. Chain 80 percent rivers and 20 percent wells, intakes, both plants, storage and taps verified against the city treatment page, 2025 report page and State Water Board order. Treatment and filtered yes verified, sand and anthracite filters at both river plants. Fluoride added yes confirmed for 2025 by the Parkway buyer report City of Sacramento table, average 0.7 ppm, plus hydrofluosilicic acid in the State Water Board order. Recycled potable reuse none: Harvest Water is SacSewer agricultural irrigation and habitat, not city drinking supply. Sellers: no normal purchase seller found in city sources; SDWIS interties classified in open_questions for Claude. Fixes: removed unsourced Sierra and northern California watershed geography and downtown confluence wording, updated 2024 report citations to the 2025 report page where it supports the fact, corrected backup wording so wells are a normal 20 percent supplement with no invented redundancy claim, added Parkway 2025 fluoride source. Pins added: none, every step is grouped, linear or unpublished, CEQAnet Fairbairn work area coordinates were not used because the plant step groups two plants. Remaining final blockers: null coordinates on all steps, intertie seller classification decision for Claude. Not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
