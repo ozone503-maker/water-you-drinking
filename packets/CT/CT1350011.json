@@ -1,0 +1,128 @@
+{
+  "pwsid": "CT1350011",
+  "system_name": "Aquarion Water Company, Stamford System",
+  "state": "CT",
+  "city_or_area": "Stamford and parts of Darien and Greenwich",
+  "population_served": 119214,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.aquarionwater.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "CT0150011",
+      "name": "Aquarion Water Company, Eastern Fairfield County System",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Stamford also draws from Aquarion's Southwest Regional Pipeline, supplied from the Canal Street and Coleytown well fields in Westport and Hemlocks Reservoir in Fairfield, which are Eastern Fairfield County system sources. The reservoirs supply more than 99.4 percent, so the pipeline share is small and no exact percent is recorded.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2020/stamford-2020.pdf?sfvrsn=23341e19_12"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Laurel, North Stamford, Mill, Trinity and Siscowit reservoirs",
+      "what_happens_here": "Five reservoirs, two in Connecticut and three across the New York line, supply more than 99.4 percent of the water used on an average day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/stamford_ct_wqr_final.pdf?sfvrsn=9681eaec_4",
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2020/stamford-2020.pdf?sfvrsn=23341e19_12"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Southwest Regional Pipeline",
+      "what_happens_here": "A small share also arrives by pipeline from the Canal Street and Coleytown well fields in Westport and Hemlocks Reservoir in Fairfield, in the Eastern Fairfield County system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2020/stamford-2020.pdf?sfvrsn=23341e19_12"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "North Stamford, Hemlocks and Mianus treatment facilities",
+      "what_happens_here": "Reservoir water is filtered at the North Stamford, Hemlocks and Mianus facilities; well water is filtered naturally underground.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2020/stamford-2020.pdf?sfvrsn=23341e19_12"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Stamford taps",
+      "what_happens_here": "Treated water serves Stamford and parts of Darien and Greenwich.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/stamford_ct_wqr_final.pdf?sfvrsn=9681eaec_4"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Greenwich Mianus supply",
+      "when_used": "Occasional help from the Greenwich system surface supply; recorded as backup, not as a normal-supply seller, so the seller chain does not loop between the Stamford and Greenwich systems.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/stamford_ct_wqr_final.pdf?sfvrsn=9681eaec_4"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Filtration of reservoir water",
+      "Natural underground filtration of well water",
+      "Disinfection",
+      "Fluoridation",
+      "Corrosion protection treatment"
+    ],
+    "filtered": "yes",
+    "notes": "Reservoir water is filtered at North Stamford, Hemlocks and Mianus; all water is disinfected and fluoridated.",
+    "sources": [
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2020/stamford-2020.pdf?sfvrsn=23341e19_12"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Aquarion states all the water is disinfected and fluoridated; the 2025 report lists fluoride averaging 0.71 ppm.",
+    "sources": [
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/stamford_ct_wqr_final.pdf?sfvrsn=9681eaec_4",
+      "https://portal.ct.gov/dph/knowledge-base/articles/oral-health/fluoridation"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse program is described for this system in the utility report checked; Connecticut prohibits wastewater discharges in public water supply watersheds, so treated wastewater is not returned to these drinking water sources.",
+    "sources": [
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/stamford_ct_wqr_final.pdf?sfvrsn=9681eaec_4",
+      "https://portal.ct.gov/-/media/departments-and-agencies/dph/dph/drinking_water/pdf/swapworkplanpdf.pdf"
+    ]
+  },
+  "local_knowledge": "Stamford drinks from five reservoirs straddling the New York line, topped up by a regional pipeline from the east.",
+  "open_questions": [
+    "Checker to confirm the current Southwest Regional Pipeline share and whether the occasional Greenwich Mianus help should also be listed as an emergency seller; it is kept in backup_sources here to avoid a Stamford-Greenwich seller loop.",
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder CT",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
