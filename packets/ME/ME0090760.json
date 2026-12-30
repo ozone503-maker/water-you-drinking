@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
       ]
@@ -44,7 +44,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
       ]
@@ -57,7 +57,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
       ]
@@ -70,7 +70,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
       ]
@@ -81,7 +81,8 @@
       "name": "Mutual-aid interconnections with Maine Water Biddeford-Saco Division and York Water District",
       "when_used": "Emergency mutual aid agreements only; the district reports meeting demand from its own brook and wells and at times providing water to neighbors. Not normal supply, so no seller link is recorded.",
       "sources": [
-        "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
+        "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf",
+        "https://ct-and-maine-water.useast01.umbraco.io/media/3ljlkwz0/2025-biddeford-saco-me0090170.pdf"
       ]
     }
   ],
@@ -95,16 +96,15 @@
       "Ortho-polyphosphate corrosion control",
       "Chloramine secondary disinfection"
     ],
-    "filtered": "yes",
-    "notes": "Branch Brook surface water and Merriland and Kennebunk River well water are filtered; Plant and Harriseckett Road well water receives corrosion control and chloramine disinfection without a filtration step in the 2024 report.",
+    "filtered": "partly",
+    "notes": "Partly: Branch Brook surface water gets dual media sand and anthracite filtration, Merriland River well water is filtered for iron and manganese, and Kennebunk River well water passes GAC and resin PFAS filters; Plant and Harriseckett Road well water gets corrosion control and chloramine disinfection at the PTR facility with no filtration step in the 2024 CCR.",
     "sources": [
-      "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf",
-      "https://fluoridealert.org/news/year-in-review-fluoride-removed-from-kkwwd-water-supply/"
+      "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Voters ended fluoridation in November 2016 by about two to one; feed pumps were turned off the next day and only naturally occurring fluoride remains, about 0.31 ppm in 2023 testing.",
+    "notes": "Voters ended fluoridation 2016-11-08 by 13,385 to 6,918; feed pumps were turned off the next day and only naturally occurring fluoride remains, 0.31 ppm in July 2023 testing in the 2024 CCR. No fluoride step in the 2024 CCR treatment description.",
     "sources": [
       "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf",
       "https://fluoridealert.org/news/year-in-review-fluoride-removed-from-kkwwd-water-supply/"
@@ -112,25 +112,23 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named in the utility report are the natural sources in the chain only. No potable reuse in sources used.",
+    "notes": "Branch Brook surface water and four gravel well sites only in the 2024 CCR; no potable reuse. The PTR facility name includes recycling of process water, not wastewater reuse. Reuse none.",
     "sources": [
-      "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf",
-      "https://fluoridealert.org/news/year-in-review-fluoride-removed-from-kkwwd-water-supply/"
+      "https://www.kkw.org/sites/default/files/2025-06/summer-2025-kkw-water-district-newsletter.pdf"
     ]
   },
   "local_knowledge": "This coast drinks a spring-fed brook blended with gravel wells, and its voters threw fluoride out in 2016 after the district itself campaigned against it.",
   "open_questions": [
-    "Confirm whether any mutual-aid water was actually taken from Biddeford-Saco or York in recent years; interconnections are recorded as backup only to avoid reciprocal seller loops.",
-    "Add GNIS or published pins for public named places; keep intakes and wells unpinned unless the utility publishes them."
+    "Mutual-aid interconnections with Biddeford-Saco and York are backup only; confirm no normal-supply purchases before final."
   ],
   "review": {
     "built_by": "Muse builder ME",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ME 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened summer 2025 newsletter containing the full 2024 CCR and the 2016 fluoride vote reporting. Filtered corrected yes to partly: Plant and Harriseckett Road wells bypass filtration. Fluoride no verified: 2016 vote, pumps off next day, 0.31 ppm natural in 2024 CCR; FluorideAlert kept only on the fluoride block. Mutual-aid interconnections with Biddeford-Saco and York confirmed in CCR, backup only, no seller loop. Branch Brook over 60 percent claim in chain was not in the CCR text opened and should be treated as builder context; parallel surface and groundwater legs verified. EPA population kept, seasonal 30,000 to 100,000 in population_note. Null pins do not block final. No final blockers found.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

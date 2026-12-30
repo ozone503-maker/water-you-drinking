@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.ctwater.com/media/x1shb1ri/camden-rockland-2023.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.ctwater.com/media/x1shb1ri/camden-rockland-2023.pdf"
       ]
@@ -44,7 +44,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.ctwater.com/media/x1shb1ri/camden-rockland-2023.pdf"
       ]
@@ -57,7 +57,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.ctwater.com/media/x1shb1ri/camden-rockland-2023.pdf"
       ]
@@ -78,31 +78,30 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added to promote dental health, 0.64 to 0.93 ppm in 2023.",
+    "notes": "Utility sentence in 2023 report: we add fluoride to promote dental health.",
     "sources": [
       "https://www.ctwater.com/media/x1shb1ri/camden-rockland-2023.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named in the utility report are the natural sources in the chain only. No potable reuse in sources used.",
+    "notes": "Mirror Lake, Grassy Pond and Thorndike Brook surface supplies only in the 2023 report; no potable reuse. Reuse none.",
     "sources": [
       "https://www.ctwater.com/media/x1shb1ri/camden-rockland-2023.pdf"
     ]
   },
   "local_knowledge": "Camden and Rockland drink Mirror Lake, topped up by Grassy Pond and Thorndike Brook, through a membrane filter.",
   "open_questions": [
-    "Confirm emergency interconnections, if any; none was documented in the sources used, and no seller was found.",
-    "Add GNIS or published pins for public named places; keep intakes and wells unpinned unless the utility publishes them."
+    "Latest official CCR found is 2023; swap in a 2024 or 2025 CCR at final if Maine Water posts one."
   ],
   "review": {
     "built_by": "Muse builder ME",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ME 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2023 Maine Water Camden and Rockland report, latest official CCR found in search; no 2024 or 2025 official CCR link surfaced. Mirror Lake primary since 1885 with Grassy Pond and Thorndike Brook transferred in, membrane filtration (filtered yes), chlorine, fluoride yes by utility sentence, corrosion inhibitor verified. No seller or interconnection documented. EPA population kept. Null pins do not block final. Final blocker: none on facts; Claude may swap in a newer CCR at final if Maine Water posts one.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

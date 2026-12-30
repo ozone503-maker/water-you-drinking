@@ -2,7 +2,7 @@
   "pwsid": "ME0090110",
   "system_name": "Bangor Water District",
   "state": "ME",
-  "city_or_area": "Bangor, Maine",
+  "city_or_area": "Bangor, Eddington, Hampden, Hermon, Orrington and small parts of Clifton and Veazie, Maine",
   "population_served": 27298,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
@@ -14,14 +14,13 @@
       "step": 1,
       "kind": "watershed",
       "name": "Floods Pond watershed, Otis",
-      "what_happens_here": "The district protects over 98 percent of the roughly 8.7 square mile watershed through direct ownership and restrictions; no boating, fishing or swimming in the pond.",
+      "what_happens_here": "The district protects 99 percent of the watershed land through direct ownership and conservation easements; no boating or swimming in the pond.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-        "https://www.bangorwater.org/water-quality",
         "https://www.bangorwater.org/faq"
       ]
     },
@@ -33,10 +32,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-        "https://www.bangorwater.org/water-quality",
         "https://www.bangorwater.org/faq"
       ]
     },
@@ -48,10 +46,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-        "https://www.bangorwater.org/water-quality",
         "https://www.bangorwater.org/faq"
       ]
     },
@@ -63,10 +60,9 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-        "https://www.bangorwater.org/water-quality",
         "https://www.bangorwater.org/faq"
       ]
     },
@@ -78,15 +74,22 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-        "https://www.bangorwater.org/water-quality",
         "https://www.bangorwater.org/faq"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnection with Brewer Water District",
+      "when_used": "Emergency use only; Bangor has supplied Brewer in tests and a reciprocal emergency interconnect was planned. Not normal supply, so no seller link is recorded.",
+      "sources": [
+        "https://records.bangormaine.gov/Public/DocView.aspx?id=102869&dbid=0&repo=CityOfBangorRecords"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Ozone disinfection",
@@ -98,41 +101,38 @@
     "notes": "Exempt from filtration for over 25 years; one of fewer than 60 unfiltered systems in the United States, eight of them in Maine.",
     "sources": [
       "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-      "https://www.bangorwater.org/water-quality",
       "https://www.bangorwater.org/faq"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added for dental health at 0.70 mg/L, mandated by a 1967 Bangor referendum.",
+    "notes": "Utility sentence: treatment includes fluoride addition for dental health (2025 CCR); FAQ says mandated by 1967 referendum, dosed at 0.70 mg/L. District stocked up in the 2026 shortage.",
     "sources": [
       "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-      "https://www.bangorwater.org/water-quality",
-      "https://www.bangorwater.org/faq"
+      "https://www.bangorwater.org/faq",
+      "https://fluoridealert.org/news/how-a-global-fluoride-shortage-is-affecting-maines-water-systems/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named in the utility report are the natural sources in the chain only. No potable reuse in sources used.",
+    "notes": "Floods Pond watershed source only in the 2025 CCR; no wastewater discharge in the protected watershed and no potable reuse. Reuse none.",
     "sources": [
       "https://www.bangorwater.org/files/363b336ab/BWD2025CCR.pdf",
-      "https://www.bangorwater.org/water-quality",
       "https://www.bangorwater.org/faq"
     ]
   },
   "local_knowledge": "Bangor does not drink its river. It drinks a guarded pond 15 miles east, piped under the Penobscot, unfiltered by exemption.",
   "open_questions": [
-    "Confirm emergency interconnections, if any; none was documented in the sources used, and no seller was found.",
-    "Add GNIS or published pins for public named places; keep intakes and wells unpinned unless the utility publishes them."
+    "Confirm current status of the reciprocal Brewer emergency interconnect; recorded as emergency backup only, not a seller."
   ],
   "review": {
     "built_by": "Muse builder ME",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ME 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2025 CCR and FAQ; the packet water-quality URL failed to fetch and was removed, CCR and FAQ support every fact. Floods Pond since 1959, unfiltered by exemption (filtered no), ozone/UV/chloramine, fluoride yes by utility sentence, transmission under Penobscot River verified. Watershed protection corrected 98 to 99 percent per 2025 CCR. Service area expanded to seven communities and Hampden wholesale noted from district history. Brewer emergency interconnect added as backup, no seller. EPA population kept. Null pins do not block final. No final blockers found.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
