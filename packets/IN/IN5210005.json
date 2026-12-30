@@ -1,0 +1,106 @@
+{
+  "pwsid": "IN5210005",
+  "system_name": "Indiana American Water - S. Indiana",
+  "state": "IN",
+  "city_or_area": "Jeffersonville, Clarksville, New Albany and surrounding southern Indiana communities",
+  "population_served": 104445,
+  "population_note": "EPA and master-list number kept.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.amwater.com/inaw/water-quality/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Groundwater aquifer in the Jeffersonville area",
+      "what_happens_here": "The raw supply is groundwater. Earlier utility reporting placed the well fields in Jeffersonville serving Jeffersonville, Clarksville, New Albany and surrounding communities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf",
+        "https://amwater.com/inaw/resources/pdf/greaterjeffersonvillearea-2016.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Two well fields, 17 wells",
+      "what_happens_here": "The 2025 report says groundwater is obtained from 17 wells in two well fields. No pins: well locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Southern Indiana Operations Water Treatment Plant",
+      "what_happens_here": "Well water is treated at the Southern Indiana Operations plant. The report's general treatment note says groundwater supplies are disinfected with chlorine.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Jeffersonville, Clarksville and New Albany area taps",
+      "what_happens_here": "Treated groundwater is distributed to the Southern Indiana Operations service area across the river from Louisville.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf",
+        "https://amwater.com/inaw/resources/pdf/greaterjeffersonvillearea-2016.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection for groundwater",
+      "Fluoride addition as required by local ordinance"
+    ],
+    "filtered": "unknown",
+    "notes": "Unknown in this build. The 2025 report names the treatment plant and chlorine disinfection but does not describe a filtration step for this groundwater system in the text used.",
+    "sources": [
+      "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Indiana American Water says it adds fluoride to the Southern Indiana Operations supply as required by local ordinance; the report lists 0.69 ppm for 2024.",
+    "sources": [
+      "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "The utility report describes groundwater wells as the raw supply and does not describe a potable reuse source for this system.",
+    "sources": [
+      "https://amwater-prod.awapps.com/ccr/clarkfloyd.pdf"
+    ]
+  },
+  "local_knowledge": "The Indiana side of the Louisville metro drinks well water, not Ohio River water: 17 wells in two Jeffersonville-area well fields feed one Southern Indiana plant.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Confirm whether the Southern Indiana plant filters the groundwater, and what iron, manganese or softening steps it runs.",
+    "Backup or emergency source beyond the two well fields was not named in the 2025 report; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

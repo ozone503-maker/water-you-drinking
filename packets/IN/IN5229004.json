@@ -1,0 +1,107 @@
+{
+  "pwsid": "IN5229004",
+  "system_name": "Carmel Water Department",
+  "state": "IN",
+  "city_or_area": "Carmel, Indiana",
+  "population_served": 99927,
+  "population_note": "EPA and master-list number kept. Master list calls the source surface water; Carmel's own report calls it groundwater under the direct influence of a surface water source.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.carmel.in.gov",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Upper White River Basin Watershed aquifer",
+      "what_happens_here": "Carmel's supply comes from groundwater under the direct influence of a surface water source, an aquifer commonly called the Upper White River Basin Watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "20 production wells across Carmel",
+      "what_happens_here": "Twenty wells located throughout the city pump water from the aquifer to five water plants. Wells range from 49 to 108 feet deep. No pins: well locations not published in the source used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Five Carmel water plants",
+      "what_happens_here": "Plants aerate well water to oxidize iron, filter the oxidized iron out, soften the water toward eight grains hardness, then add chlorine and fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Carmel taps",
+      "what_happens_here": "After chlorine and fluoride injection, water enters distribution for Carmel homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Aeration to oxidize soluble iron",
+      "Iron filtration",
+      "Softening toward eight grains hardness",
+      "Chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Carmel describes iron filters as step one of its three-step treatment process.",
+    "sources": [
+      "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to help strengthen resistance to cavities in teeth; the 2025 report lists a 0.69 ppm system average.",
+    "sources": [
+      "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. Carmel's report describes an aquifer under direct surface-water influence and does not describe a planned potable reuse program. Whether that surface influence should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://carmelutilities.com/wp-content/uploads/2026/04/Water-report-2026-pdf-version-for-website.pdf"
+    ]
+  },
+  "local_knowledge": "Carmel is a well city with softened water: 20 shallow wells in the Upper White River aquifer, iron-filtered and softened at five plants. The separate small Carmel Clay system that buys Citizens water is a different PWSID, not this one.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Confirm no normal-supply purchased water enters IN5229004; Carmel Clay Water is a separate purchased-water system and should not be merged into this packet."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

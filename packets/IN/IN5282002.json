@@ -1,0 +1,122 @@
+{
+  "pwsid": "IN5282002",
+  "system_name": "Evansville Water Utility",
+  "state": "IN",
+  "city_or_area": "Evansville, Indiana",
+  "population_served": 182444,
+  "population_note": "EPA and master-list number kept. The utility reported average daily demand of about 21.1 million gallons in 2025.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://ewsu.com/water-sewer/water-resource-recovery/water-quality/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River",
+      "what_happens_here": "Evansville's drinking water comes from the Ohio River. The filtration plant is at Ohio River mile marker 791.5 in the Highland-Pigeon Watershed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Ohio River intake structure",
+      "what_happens_here": "River water is pumped in at the intake using vertical turbine pumps a few feet from the bottom of the Ohio River. An in-line gas chromatograph monitors incoming water for petroleum compounds and volatile organics. No pin: intake coordinates not published in the source used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Evansville Filtration Plant",
+      "what_happens_here": "Coagulation and flocculation, settling, chlorine contact in a second settling basin, pH control, fluoride and ammonia addition, then dual-media filtration beds.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Underground clear wells",
+      "what_happens_here": "After filtration, finished water is stored in underground reservoirs called clear wells before pumping to distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Evansville taps",
+      "what_happens_here": "Clear-well water is pumped into the distribution system to meet customer demand.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Potassium permanganate seasonally for zebra mussels and iron and manganese oxidation",
+      "Powdered activated carbon when incoming-water monitoring detects contamination",
+      "Polyaluminum coagulation and flocculation",
+      "Two-stage settling",
+      "Chlorine disinfection, then ammonia to form chloramine residual",
+      "Caustic soda pH control as needed",
+      "Fluoride addition",
+      "Dual-media filtration"
+    ],
+    "filtered": "yes",
+    "notes": "The utility describes dual-media filtration beds after settling and chemical addition.",
+    "sources": [
+      "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added to protect teeth; the 2025 report lists a 0.69 ppm average.",
+    "sources": [
+      "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The utility sources used name the Ohio River and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
+    ]
+  },
+  "local_knowledge": "Evansville drinks the Ohio River at mile 791.5, with a gas chromatograph watching the raw river water for petroleum and volatile organics before treatment.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Backup or emergency source beyond the Ohio River intake and clear-well storage was not found in the 2025 report; checker to confirm."
+  ],
+  "review": {
+    "built_by": "Muse builder IN",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
