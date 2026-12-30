@@ -1,0 +1,163 @@
+{
+  "pwsid": "PA5020038",
+  "system_name": "Pittsburgh Water",
+  "state": "PA",
+  "city_or_area": "City of Pittsburgh and surrounding areas, plus bulk sales to Reserve Township, Fox Chapel Borough and Aspinwall Borough",
+  "population_served": 520000,
+  "population_note": "EPA and master-list number kept. Pittsburgh Water describes serving more than 500,000 neighbors and also makes bulk sales to nearby boroughs and townships.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.pgh2o.com",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "PA5020039",
+      "name": "Pennsylvania American Water Pittsburgh System",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Emergency and small-amount purchase only, not the normal glass. Pittsburgh Water's report says it is interconnected to several regional systems for emergency purposes and that a small amount of water was purchased from Pennsylvania American Water. The normal supply is its own Allegheny River plant, so this keeps only one direction in buys_water_from and avoids a mutual normal-supply loop.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Allegheny River",
+      "what_happens_here": "Pittsburgh Water draws its water from the Allegheny River and does not use ground or well water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Allegheny River intake at Aspinwall",
+      "what_happens_here": "River water enters the primary treatment plant near Aspinwall on the Allegheny River. No pin: intake coordinates were not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Aspinwall Water Treatment Plant",
+      "what_happens_here": "Clarification with coagulants and powdered activated carbon, sedimentation, anthracite and sand filtration, then chlorine disinfection with pH adjustment, fluoride and orthophosphate corrosion control. Average production has been reported around 65 to 75 million gallons a day in recent reporting on the 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+        "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Highland Park Microfiltration Plant",
+      "what_happens_here": "A secondary plant in Highland Park microfilters and chlorinates water stored in the open-air Highland Reservoir before it re-enters distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Reservoirs, tanks and pumping stations",
+      "what_happens_here": "The distribution system includes reservoirs and tanks, including Highland Reservoir and Lanpher Reservoir, with pumping stations moving treated water across the city.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+        "https://www.pgh2o.com/about-us/year-review/2025-year-review/water-reliability-plan-progress-abc-project"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Pittsburgh taps",
+      "what_happens_here": "Treated Allegheny River water is delivered through about 965 miles of water lines reported in 2019 to Pittsburgh customers and bulk-sale communities.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Regional emergency interconnections",
+      "when_used": "Emergency purposes, per Pittsburgh Water's own report wording; the Pennsylvania American Water purchase is listed once as an emergency seller above.",
+      "sources": [
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Clarification with coagulants",
+      "Powdered activated carbon for taste",
+      "Sedimentation",
+      "Anthracite and sand filtration",
+      "Chlorine disinfection",
+      "Sodium carbonate pH adjustment",
+      "Fluoride addition",
+      "Orthophosphate corrosion control since 2019",
+      "Highland Park microfiltration for reservoir water"
+    ],
+    "filtered": "yes",
+    "notes": "The three-stage clarification, filtration and disinfection process is described in Pittsburgh Water reports; orthophosphate was introduced in 2019 for lead corrosion control.",
+    "sources": [
+      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+      "https://www.pgh2o.com/news-events/news/newsletter/2025-11-24-ceo-briefing-pittsburgh-water-achieves-record-low-lead"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Treatment adds fluoride to prevent cavities; a bulk customer report of Pittsburgh Water data listed fluoride at 0.834 ppm in 2024.",
+    "sources": [
+      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf",
+      "https://reservetwp.com/wp-content/uploads/2025/11/Reserve-CCR-2024.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "sources": [
+      "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+    ]
+  },
+  "local_knowledge": "Lead service line replacement and orthophosphate corrosion control are the local story: Pittsburgh Water reported a 2 ppb lead 90th percentile in 2025, described as its lowest recorded level.",
+  "open_questions": [
+    "Latest full CCR text was hard to open from search results, so several process facts rely on the 2019 CCR plus 2024 bulk-customer and 2025 utility pages. Checker to open the current Pittsburgh Water CCR and confirm production, storage counts and fluoride level.",
+    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder PA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

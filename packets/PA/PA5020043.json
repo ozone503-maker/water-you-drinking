@@ -1,0 +1,163 @@
+{
+  "pwsid": "PA5020043",
+  "system_name": "West View Water Authority",
+  "state": "PA",
+  "city_or_area": "West View and 32 municipalities in portions of Allegheny, Beaver and Butler counties",
+  "population_served": 200000,
+  "population_note": "EPA and master-list number kept. West View supplies 32 municipalities and over 200,000 people in portions of Allegheny, Beaver and Butler counties.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://westviewwater.org/news-alerts/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "PA5020038",
+      "name": "Pittsburgh Water",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Emergency interconnect purchase only in this build, not the normal glass. EPA-derived wholesale records list Pittsburgh Water as a seller to West View, while West View's normal source is its own Ohio River plant on Neville Island.",
+      "sources": [
+        "https://www.checkclearwater.com/report/PA5020043",
+        "https://www.mwaat.com/where-your-water-comes"
+      ]
+    },
+    {
+      "pwsid": "PA5020045",
+      "name": "Municipal Authority of the Township of Robinson",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Emergency interconnect only in this build. Robinson's CCR lists an interconnect to provide water to West View Water Authority and says interconnections are used if enough potable water is not available.",
+      "sources": [
+        "https://www.robinsonwater.com/sites/default/files/2024-05/ccr.pdf",
+        "https://www.checkclearwater.com/report/PA5020043"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Ohio River",
+      "what_happens_here": "The main source of West View Water Authority is the Ohio River.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwaat.com/where-your-water-comes",
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Neville Island raw water intake",
+      "what_happens_here": "Ohio River water enters the treatment plant on the northern tip of Neville Island. No pin: intake coordinates were not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwaat.com/where-your-water-comes"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "West View Neville Island Water Treatment Plant",
+      "what_happens_here": "Screening, chemical mixing and coagulation, clarifiers for settling, granular activated carbon filtration, ultraviolet disinfection with chlorine, fluoride addition and pH stabilization with sodium hydroxide. Plant capacity is about 40 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwaat.com/where-your-water-comes",
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Clearwell, reservoirs and distribution tanks",
+      "what_happens_here": "Clean water is stored in the plant clearwell until pumped to distribution pipes and tanks; the authority owns 10 reservoirs with about 39.85 million gallons maximum storage.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://www.mwaat.com/where-your-water-comes",
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "West View Water Authority taps",
+      "what_happens_here": "Treated Ohio River water is delivered to 32 municipalities in Allegheny, Beaver and Butler counties, and sold wholesale to neighboring systems.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency wells on Neville Island and Davis Island",
+      "when_used": "Emergency augmentation of the Ohio River supply.",
+      "sources": [
+        "https://www.mwaat.com/where-your-water-comes",
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Screening",
+      "Chemical mixing and coagulation",
+      "Clarifier settling",
+      "Granular activated carbon filtration",
+      "Ultraviolet disinfection",
+      "Chlorine disinfection",
+      "Fluoride addition",
+      "Sodium hydroxide pH stabilization"
+    ],
+    "filtered": "yes",
+    "notes": "A wholesale customer description of West View water lists this Neville Island plant sequence in order.",
+    "sources": [
+      "https://www.mwaat.com/where-your-water-comes"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at the Neville Island plant to aid prevention of tooth decay.",
+    "sources": [
+      "https://www.mwaat.com/where-your-water-comes"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "sources": [
+      "https://www.mwaat.com/where-your-water-comes",
+      "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+    ]
+  },
+  "local_knowledge": "West View is an Ohio River system on Neville Island, upstream of the Pittsburgh confluence story most people assume, with emergency island wells behind the river intake.",
+  "open_questions": [
+    "West View's own current CCR PDF was not opened from its news and alerts page in this build; checker to open it and confirm treatment, fluoride level, purchased-water use and whether Pittsburgh and Robinson interconnects are emergency only.",
+    "Island name spelling differs by source, Davies versus Davis Island; checker to confirm from West View.",
+    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder PA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "pwsid": "PA1510001",
+  "system_name": "Philadelphia Water Department",
+  "state": "PA",
+  "city_or_area": "Philadelphia, Pennsylvania, plus wholesale water contract service to Aqua Pennsylvania",
+  "population_served": 1600000,
+  "population_note": "EPA and master-list number kept. Philadelphia also sells wholesale water to Aqua Pennsylvania under contract, so its treated-water reach extends beyond the retail count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://water.phila.gov/quality/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Delaware River and Schuylkill River",
+      "what_happens_here": "Philadelphia's two drinking water sources. Baxter treats Delaware River water; Queen Lane and Belmont treat Schuylkill River water, and some areas receive a mix.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://water.phila.gov/quality/",
+        "https://water.phila.gov/drinking-water"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "River intakes at Baxter, Queen Lane and Belmont",
+      "what_happens_here": "River water is pumped from the Delaware and Schuylkill into the three treatment plants. No pin: intake coordinates were not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://water.phila.gov/drinking-water"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Raw water reservoirs and settling basins",
+      "what_happens_here": "After pumping, water is stored in reservoirs or basins so sediment settles naturally before chemical treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://water.phila.gov/drinking-water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Baxter, Queen Lane and Belmont Water Treatment Plants",
+      "what_happens_here": "Disinfection, coagulation, flocculation, sedimentation and filtration, then final treatment with fluoride, zinc orthophosphate for corrosion control and ammonia to maintain the disinfectant residual.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://water.phila.gov/drinking-water",
+        "https://water.phila.gov/drinking-water/faq/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Finished water storage and distribution pumping",
+      "what_happens_here": "Treated water moves from the plants into city storage, pumping and mains. Plant service areas differ and some neighborhoods get a blend of plant water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://water.phila.gov/quality/",
+        "https://water.phila.gov/drinking-water"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Philadelphia taps",
+      "what_happens_here": "Treated Delaware and Schuylkill river water is delivered to Philadelphia homes and businesses, with wholesale water also supplied to Aqua Pennsylvania.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://water.phila.gov/quality/",
+        "https://www.phila.gov/media/20250311105746/PA-SET-IV-Responses.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Natural settling in reservoirs or basins",
+      "Sodium hypochlorite disinfection",
+      "Coagulation and flocculation",
+      "Sedimentation",
+      "Filtration",
+      "Fluoride addition",
+      "Zinc orthophosphate corrosion control",
+      "Ammonia addition for chloramine residual"
+    ],
+    "filtered": "yes",
+    "notes": "Philadelphia lists this sequence on its drinking water treatment page and in its water quality reports.",
+    "sources": [
+      "https://water.phila.gov/drinking-water",
+      "https://water.phila.gov/drinking-water/faq/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Philadelphia adds fluoride at about 0.7 mg/L for prevention of tooth decay, under the city health code and health department direction.",
+    "sources": [
+      "https://water.phila.gov/drinking-water/faq/",
+      "https://water.phila.gov/drinking-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "sources": [
+      "https://water.phila.gov/quality/",
+      "https://water.phila.gov/drinking-water"
+    ]
+  },
+  "local_knowledge": "Three plants on two rivers feed different parts of the city, so hardness and source mix vary by neighborhood; Center City and South Philadelphia can receive blended plant water.",
+  "open_questions": [
+    "Coordinates for river, plant and storage steps were not recorded from a sourced pin, so all lat and lon are null. Checker to add GNIS or published pins.",
+    "Emergency interconnections with neighboring systems were not confirmed from the Philadelphia quality, treatment and FAQ pages tried. Checker to confirm from PA DEP or EPA SDWIS facility records; no normal purchased-water seller was found, and Aqua Pennsylvania is a wholesale customer, not a seller to Philadelphia."
+  ],
+  "review": {
+    "built_by": "Muse builder PA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

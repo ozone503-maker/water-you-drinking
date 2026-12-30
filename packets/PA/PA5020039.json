@@ -1,0 +1,149 @@
+{
+  "pwsid": "PA5020039",
+  "system_name": "Pennsylvania American Water Pittsburgh System",
+  "state": "PA",
+  "city_or_area": "Southern Pittsburgh, Mon Valley, McMurray, Washington, Canonsburg and other areas in Washington County",
+  "population_served": 686000,
+  "population_note": "EPA and master-list number kept. The utility describes the service area as Southern Pittsburgh, the Mon Valley, McMurray, Washington, Canonsburg and other Washington County areas.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.amwater.com/paaw",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Monongahela River watershed",
+      "what_happens_here": "The Monongahela watershed covers about 7,400 square miles across counties in Pennsylvania, Maryland and West Virginia and drains to the Ohio River.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Monongahela River",
+      "what_happens_here": "The source of supply is surface water from the Monongahela River for both Pittsburgh system treatment plants.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+        "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Hays Mine and Aldrich raw water intakes",
+      "what_happens_here": "Both plants pull raw water from the Monongahela River. No pin: intake coordinates were not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Hays Mine and Aldrich Water Treatment Plants",
+      "what_happens_here": "The two plants filter and disinfect the river water. In 2024 Aldrich supplied about 31.2 million gallons a day and Hays Mine about 29.4 million gallons a day; disinfection residual is maintained with chloramine.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+        "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Finished water storage and distribution pumping",
+      "what_happens_here": "Treated water is stored and pumped into the Pittsburgh system distribution network south of the Monongahela and into Washington County communities.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Pennsylvania American Water Pittsburgh taps",
+      "what_happens_here": "Treated Monongahela River water reaches homes and businesses in Southern Pittsburgh, the Mon Valley, McMurray, Washington and Canonsburg areas.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "sources": [
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnections with neighboring regional systems, including Pittsburgh Water",
+      "when_used": "Emergency or brief supply support only in this build. EPA-derived records list purchases and sales in both directions between this system and Pittsburgh Water, so the normal glass is its own Monongahela River plants and the reverse direction is kept as backup and notes here, not a second normal seller loop.",
+      "sources": [
+        "https://taprecordatlas.com/pennsylvania/pa-amer-water-co-pittsburgh-pa5020039/",
+        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface water filtration",
+      "Chloramine disinfection residual",
+      "Fluoride addition",
+      "Corrosion control treatment"
+    ],
+    "filtered": "yes",
+    "notes": "The CCR reports filtered water turbidity performance at Hays Mine and Aldrich and chloramine disinfection for the Pittsburgh surface water supply.",
+    "sources": [
+      "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+      "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Pennsylvania American Water says it does add fluoride to the Pittsburgh water supply, with EPA's optimal level given as 0.7 ppm. Note an older 2020 report said the opposite, so checker should confirm the current practice stayed in place after the 2024 and 2025 reports.",
+    "sources": [
+      "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+      "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "sources": [
+      "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+      "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+    ]
+  },
+  "local_knowledge": "Pittsburgh is split by river and utility: this system drinks the Monongahela from the south side and Mon Valley, while Pittsburgh Water across the river drinks the Allegheny.",
+  "open_questions": [
+    "Emergency interconnect details and any small normal purchases from Tri County, Pittsburgh Water or West County systems were not confirmed from the Pennsylvania American CCRs tried; EPA-derived records list both buying and selling, so no normal seller is listed here to avoid a loop. Checker to confirm from PA DEP or EPA SDWIS facility records.",
+    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder PA",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
