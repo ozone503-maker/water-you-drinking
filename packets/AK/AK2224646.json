@@ -26,7 +26,7 @@
       "step": 2,
       "kind": "well_field",
       "name": "Wasilla active wells at four locations",
-      "what_happens_here": "Groundwater wells comprise the whole system. The report names Spruce Avenue, Bumpus, Mission Hills, Ranch and Susitna wells and publishes their coordinates, so well pins are utility published.",
+      "what_happens_here": "Groundwater wells comprise the whole system. The 2025 CCR lists active wells WL001, WL011, WL004, WL005, WL006, WL007, WL009 and WL010 at four active locations, and publishes coordinates for them; two entries are malformed in the report, so no well pin is added here.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
@@ -73,8 +73,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Honor Garden standby well",
-      "when_used": "Standby well listed in the report alongside the active wells.",
+      "name": "Standby well WL003",
+      "when_used": "Listed as a stand-by well in the 2025 CCR alongside the active wells.",
       "sources": [
         "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
       ]
@@ -92,7 +92,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Treatment is chlorine disinfection only and measured fluoride was 0.05 to 0.4 ppm in 2023, consistent with natural groundwater fluoride and no feed named in the report.",
+    "notes": "Treatment is disinfection only (chlorine) in the 2025 CCR, with no fluoride feed named, and measured fluoride was 0.05 to 0.4 ppm in 2023, consistent with natural groundwater fluoride. No utility sentence saying fluoride is or is not added was found; the disinfection-only treatment description is the evidence.",
     "sources": [
       "https://www.cityofwasilla.gov/DocumentCenter/View/8796"
     ]
@@ -106,17 +106,17 @@
   },
   "local_knowledge": "All groundwater, deep wells, chlorine only, storage tanks and boosters.",
   "open_questions": [
-    "Add the utility published well coordinates as published pins, checking the two malformed longitude entries in the report first.",
-    "Confirm which named wells are active versus standby in the current year."
+    "Utility-published well coordinates in the 2025 CCR include malformed entries (WL001 longitude and WL010 latitude/longitude); no well pin added until the city publishes clean coordinates (coordinate still needing a sourced pin).",
+    "Confirm which named wells are active versus standby in the current year beyond the 2025 CCR list (honest unknown)."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity (PWSID AK2224646 in report) and EPA population 18492 against master list; chain, treatment, fluoride and reuse against City of Wasilla 2025 CCR: deep aquifers 150 to 250 feet, four active locations, four atmospheric storage tanks, two booster stations, disinfection-only treatment. Fixed well names: removed Spruce Avenue/Bumpus/Mission Hills/Ranch/Susitna and Honor Garden standby, which are not in the 2025 CCR, and replaced them with the report's WL well IDs and standby WL003. Filtered no and fluoride no kept on disinfection-only treatment plus 0.05 to 0.4 ppm measured fluoride (2023); no explicit utility fluoride sentence found, flagged in notes. Reuse none: deep aquifer wells are the whole supply. Remaining final blockers: none for table answers; malformed published well coordinates classified in open questions, no pin invented.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

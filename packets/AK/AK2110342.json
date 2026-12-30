@@ -83,24 +83,17 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Either source can carry more of the load",
-      "when_used": "Last Chance Basin is primary and Salmon Creek secondary in the normal split of about two-thirds to one-third.",
-      "sources": [
-        "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Chlorination of both sources",
       "Filtration unit on Salmon Creek surface water"
     ],
-    "filtered": "yes",
-    "notes": "Filtered yes for the Salmon Creek surface share, about one-third. The Last Chance Basin groundwater share, about two-thirds, is chlorinated only, so the glass is partly filtered.",
+    "filtered": "partly",
+    "notes": "Filtered partly: the Salmon Creek surface share, about one-third, runs through an additional filtration unit. The Last Chance Basin groundwater share, about two-thirds, is chlorinated only.",
     "sources": [
-      "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf"
+      "https://juneau.org/wp-content/uploads/2025/06/2024-Annual-Water-Quality-Report-FINAL.pdf",
+      "https://juneau.org/water-quality-report"
     ]
   },
   "fluoride_local": {
@@ -119,17 +112,17 @@
   },
   "local_knowledge": "Two-thirds Gold Creek groundwater, one-third Salmon Creek snowmelt and rain, light chlorination, no added fluoride since 2007.",
   "open_questions": [
-    "Pin Salmon Creek Reservoir from USGS GNIS for the checker.",
-    "Confirm the Salmon Creek filtration unit type and whether any Last Chance Basin water passes it."
+    "Pin Salmon Creek Reservoir from a sourced USGS GNIS record (coordinate still needing a sourced pin; no pin added).",
+    "Confirm the Salmon Creek filtration unit type in a current utility source; the 2024 CCR and 2025 report page name an additional filtration unit for surface water only, not its type, and say all surface water runs through it."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity and EPA population 38526 against master list; chain, treatment, fluoride and reuse against CBJ 2024 CCR and the utility 2025 water quality report page. Fixed filtered yes to partly: Salmon Creek surface share (about one-third) is filtered, Last Chance Basin groundwater (about two-thirds) is chlorinated only. Fluoride no confirmed by utility sentence: CBJ has not added fluoride since Jan 2007, measured under 0.1 mg/L in both sources. Reuse none: two named sources only. Removed unsupported backup entry (both sources are normal supply in a two-thirds/one-third split, no backup trigger sourced). Remaining final blockers: none for table answers; open questions classified in packet (GNIS pin still needed, filtration unit type unnamed in current utility sources).",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
