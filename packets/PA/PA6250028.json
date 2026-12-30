@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "City of Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships",
   "population_served": 220001,
-  "population_note": "EPA and master-list number kept. Erie Water Works lists its service communities as Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships.",
+  "population_note": "EPA and master-list number kept (220001). Erie Water Works lists its service communities as Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships, and its Winter 2026 operations article says approximately 220,000 people in Erie County rely on the system.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.eriewater.org",
   "special": "",
@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
       "sources": [
         "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
       "sources": [
         "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
       ]
@@ -44,7 +44,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
       "sources": [
         "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf",
         "https://viewer.joomag.com/in-millcreek-winter-2026/0558067001794940622/p41"
@@ -54,11 +54,11 @@
       "step": 4,
       "kind": "storage",
       "name": "Reservoirs, storage tanks and pump stations",
-      "what_happens_here": "Operators monitor pump stations, reservoirs and water storage tanks across the distribution system to maintain pressure and storage.",
+      "what_happens_here": "Operators monitor 24 pump stations, six reservoirs and 13 water-storage tanks across the 784-mile distribution system to maintain pressure, storage and water quality.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: grouped or area feature, or intake, and no single sourced public named place point was recorded at check. Intakes are not pinned.",
       "sources": [
         "https://viewer.joomag.com/in-millcreek-winter-2026/0558067001794940622/p41",
         "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
@@ -69,12 +69,13 @@
       "kind": "service_area",
       "name": "Erie area taps",
       "what_happens_here": "Treated Lake Erie water is delivered to Erie and the surrounding townships and boroughs listed in the water quality report.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 42.1167,
+      "lon": -80.07315,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS civil point for City of Erie, Erie County, via USGS place names data on TopoQuest, opened 2026-12-30. Service area point only, not a plant or intake.",
       "sources": [
-        "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf"
+        "https://www.eriewater.org/wp-content/uploads/2026/04/ERIE-2025-Water-Quality-Report.pdf",
+        "https://topoquest.com/map.php?lat=42.11670&lon=-80.07315&datum=nad83&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
       ]
     }
   ],
@@ -117,17 +118,17 @@
   },
   "local_knowledge": "Every glass is Lake Erie water, but it may have been filtered two different ways depending on which of Erie's two plants produced it.",
   "open_questions": [
-    "Current storage tank, reservoir and pump station counts from a utility source should replace the magazine summary used for the storage step. Checker to confirm from Erie Water Works.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+    "Checker classification 2026-12-30: storage counts 24 pump stations, six reservoirs and 13 tanks are from the Erie Water Works operations article in IN Millcreek Winter 2026, opened at check. A utility-site count page (TAP 814) failed to open with a browser 429 at check and was not cited. Confirm counts on eriewater.org before final if Claude wants a utility-domain source.",
+    "Checker classification 2026-12-30: City of Erie GNIS civil pin added for service area. Lake Erie, grouped intakes, grouped two plants and grouped storage stay null, intakes not pinned. Final blocker only if Claude requires every step pinned or grouped steps split."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker 2026-12-30, Muse checker PA 1. Opened every packet URL: eriewater.org home, 2025 Water Quality Report PDF (latest CCR, PWSID 6250028, monitoring Jan 1 to Dec 31 2025), and IN Millcreek Winter 2026 page 41, plus TopoQuest GNIS City of Erie page. One extra utility page, TAP 814, failed to open with browser 429 and is not cited. Verified identity Erie City Water Authority operating as Erie Water Works, service area Erie, Lawrence Park, Wesleyville, Harborcreek, Millcreek and portions of Summit and Greene townships, EPA population 220001 kept and corroborated by approximately 220,000 in the operations article, exclusive Lake Erie surface source, two intakes and two filtration plants, Chestnut conventional sand filtration, Wasielewski ultrafiltration membranes, sodium hypochlorite disinfection, fluoride added since 2002, no seller, buys_water_from empty, backup is second plant redundancy. Fixes: storage step now states 24 pump stations, six reservoirs, 13 tanks and 784-mile system from the opened operations article; population note clarified; City of Erie GNIS civil pin 42.11670, -80.07315 added to service area with source at that step. Treatment filtered yes, fluoride_local added yes, potable_reuse none, all unchanged and sourced. Builder notes preserved in packet fields. Final blockers: none on facts; grouped and intake steps stay null pin, and utility-domain storage count confirmation is listed in open_questions for Claude at final. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

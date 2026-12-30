@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "West View and 32 municipalities in portions of Allegheny, Beaver and Butler counties",
   "population_served": 200000,
-  "population_note": "EPA and master-list number kept. West View supplies 32 municipalities and over 200,000 people in portions of Allegheny, Beaver and Butler counties.",
+  "population_note": "EPA and master list number kept at 200000. West View profile says 32 municipalities and over 200,000 people in portions of Allegheny, Beaver and Butler counties. Older DEP fact sheet said over 175,000 in 27 municipalities, not used to replace the EPA number.",
   "epa_source_type": "Surface water",
   "utility_website": "https://westviewwater.org/news-alerts/",
   "special": "",
@@ -14,10 +14,10 @@
       "name": "Pittsburgh Water",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Emergency interconnect purchase only in this build, not the normal glass. EPA-derived wholesale records list Pittsburgh Water as a seller to West View, while West View's normal source is its own Ohio River plant on Neville Island.",
+      "notes": "Emergency interconnect only, not the normal glass and no share percent published. EPA derived wholesale records list Pittsburgh Water PA5020038 as a seller to West View. Pittsburgh Water describes interconnections to several regional systems for emergency purposes. West View normal supply is its own two Ohio River plants. Seller packet PA5020038 is present in the PA set.",
       "sources": [
         "https://www.checkclearwater.com/report/PA5020043",
-        "https://www.mwaat.com/where-your-water-comes"
+        "https://www.pgh2obonds.com/pittsburgh-water-sewer-authority-pa/about/i6172"
       ]
     },
     {
@@ -25,7 +25,7 @@
       "name": "Municipal Authority of the Township of Robinson",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "Emergency interconnect only in this build. Robinson's CCR lists an interconnect to provide water to West View Water Authority and says interconnections are used if enough potable water is not available.",
+      "notes": "Emergency interconnect only, no share percent published. Robinson 2023 CCR, PWSID 5020045, lists an interconnect to provide water to West View Water Authority and says interconnections are used if enough potable water is not available. Final blocker: seller packet PA5020045 is missing from the PA set and must be built as an extra seller packet before final.",
       "sources": [
         "https://www.robinsonwater.com/sites/default/files/2024-05/ccr.pdf",
         "https://www.checkclearwater.com/report/PA5020043"
@@ -37,25 +37,26 @@
       "step": 1,
       "kind": "river",
       "name": "Ohio River",
-      "what_happens_here": "The main source of West View Water Authority is the Ohio River.",
+      "what_happens_here": "The Ohio River is the main source for both West View treatment plants, the Joseph A. Berkley plant on Neville Island and the Beaver County plant at Baden. The two plants are parallel branches feeding one distribution system.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
       "sources": [
         "https://www.mwaat.com/where-your-water-comes",
-        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+        "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+        "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
       ]
     },
     {
       "step": 2,
       "kind": "intake",
       "name": "Neville Island raw water intake",
-      "what_happens_here": "Ohio River water enters the treatment plant on the northern tip of Neville Island. No pin: intake coordinates were not published in the sources used.",
+      "what_happens_here": "Ohio River water enters the Neville Island plant on the northern tip of Neville Island. No pin: intake coordinates were not published in the sources used.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
       "sources": [
         "https://www.mwaat.com/where-your-water-comes"
       ]
@@ -63,49 +64,81 @@
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "West View Neville Island Water Treatment Plant",
-      "what_happens_here": "Screening, chemical mixing and coagulation, clarifiers for settling, granular activated carbon filtration, ultraviolet disinfection with chlorine, fluoride addition and pH stabilization with sodium hydroxide. Plant capacity is about 40 million gallons a day.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "name": "Joseph A. Berkley Water Treatment Plant, Neville Island",
+      "what_happens_here": "Majority supply plant, about 40 million gallons a day. Screening, chemical mixing and coagulation, clarifiers, granular activated carbon filtration, ultraviolet disinfection with chlorine, fluoride addition and pH stabilization with sodium hydroxide. Pin is the published Neville Township and Neville Island named place point, not the plant building.",
+      "lat": 40.50583,
+      "lon": -80.10917,
+      "coords_quality": "published",
+      "coords_from": "Published Neville Township coordinates, land area entirely Neville Island. Approximate named place pin only, not a plant or intake point.",
       "sources": [
         "https://www.mwaat.com/where-your-water-comes",
-        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/",
+        "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+        "https://en.wikipedia.org/wiki/Neville_Township,_Pennsylvania"
       ]
     },
     {
       "step": 4,
-      "kind": "storage",
-      "name": "Clearwell, reservoirs and distribution tanks",
-      "what_happens_here": "Clean water is stored in the plant clearwell until pumped to distribution pipes and tanks; the authority owns 10 reservoirs with about 39.85 million gallons maximum storage.",
+      "kind": "intake",
+      "name": "Baden River Water Intake Facility",
+      "what_happens_here": "Ohio River intake for the Beaver County plant at Baden, just upstream of the Tevebau Run confluence. No pin: intake coordinates were not published in the sources used, and the DEP outfall coordinates in the fact sheet are for wastewater discharge, not this intake, so they were not used.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
       "sources": [
-        "https://www.mwaat.com/where-your-water-comes",
-        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+        "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf"
       ]
     },
     {
       "step": 5,
-      "kind": "service_area",
-      "name": "West View Water Authority taps",
-      "what_happens_here": "Treated Ohio River water is delivered to 32 municipalities in Allegheny, Beaver and Butler counties, and sold wholesale to neighboring systems.",
+      "kind": "treatment_plant",
+      "name": "Beaver County Water Treatment Plant, Baden",
+      "what_happens_here": "Second West View plant, rated 15 million gallons a day, in full operation since January 7, 2020, supplementing the Neville Island plant. Screening and intake pumping, inline static mixer chemical feed, flocculation, plate settler clarification, six dual media gravity filters, ultraviolet disinfection, clearwells, corrosion control, fluoridation and chlorine. Pin is the Borough of Baden named place point, not the plant building.",
+      "lat": 40.63966,
+      "lon": -80.22284,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names data via TopoQuest place page for Borough of Baden, NAD83. Approximate named place pin only, not a plant or intake point.",
+      "sources": [
+        "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+        "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564",
+        "https://topoquest.com/map.php?lat=40.63964&lon=-80.22306&datum=nad27&zoom=64&map=auto&coord=d&mode=zoomin&size=m"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "storage",
+      "name": "Clearwells, reservoirs and distribution tanks",
+      "what_happens_here": "Clean water is stored in plant clearwells until pumped to distribution pipes and tanks. West View profile lists 10 reservoirs with about 39.85 million gallons maximum storage.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
       "sources": [
-        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+        "https://www.mwaat.com/where-your-water-comes",
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/",
+        "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "West View Water Authority taps",
+      "what_happens_here": "Treated Ohio River water from the Neville Island and Baden plants is delivered to 32 municipalities in portions of Allegheny, Beaver and Butler counties, including wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area.",
+      "sources": [
+        "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/",
+        "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Emergency wells on Neville Island and Davis Island",
-      "when_used": "Emergency augmentation of the Ohio River supply.",
+      "name": "Emergency wells on Neville Island and Davies Island",
+      "when_used": "Emergency augmentation of the Ohio River supply. Spelling conflict classified, not a blocker: the wholesale customer page spells Davies Island, the AWWA West View profile spells Davis Island. Packet keeps Davies with the variant named here because West View own site returned a robot screen and its CCR page could not be opened in this check.",
       "sources": [
         "https://www.mwaat.com/where-your-water-comes",
         "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
@@ -114,50 +147,53 @@
   ],
   "treatment_local": {
     "steps": [
-      "Screening",
-      "Chemical mixing and coagulation",
-      "Clarifier settling",
-      "Granular activated carbon filtration",
-      "Ultraviolet disinfection",
-      "Chlorine disinfection",
-      "Fluoride addition",
-      "Sodium hydroxide pH stabilization"
+      "Screening at both Ohio River intakes",
+      "Chemical mixing, coagulation and inline static mixer chemical feed",
+      "Clarifier settling at Neville Island and flocculation with plate settler clarification at Baden",
+      "Granular activated carbon filtration at Neville Island",
+      "Dual media and multimedia gravity filtration at Baden",
+      "Ultraviolet disinfection at both plants",
+      "Chlorine disinfection at both plants",
+      "Fluoride addition at both plants",
+      "pH stabilization and corrosion control"
     ],
     "filtered": "yes",
-    "notes": "A wholesale customer description of West View water lists this Neville Island plant sequence in order.",
+    "notes": "Local treatment at West View own two plants, not copied from sellers. Neville Island sequence from the wholesale customer description. Baden sequence from the Pennsylvania DEP Beaver County plant fact sheet and Cranberry Township 2025 report, which states West View operates two plants, Neville Island and Baden, both using Ohio River water. Filtered yes at both plants.",
     "sources": [
-      "https://www.mwaat.com/where-your-water-comes"
+      "https://www.mwaat.com/where-your-water-comes",
+      "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+      "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added at the Neville Island plant to aid prevention of tooth decay.",
+    "notes": "Fluoride is added locally at both West View plants. Neville Island fluoride addition is stated in the wholesale customer description, Baden fluoridation is listed by DEP, and Cranberry 2025 report lists fluoride 0.441 ppm for the Neville plant and 0.424 ppm for the Baden plant. Seven Fields 2024 report lists 0.376 ppm Neville and 0.461 ppm Baden.",
     "sources": [
-      "https://www.mwaat.com/where-your-water-comes"
+      "https://www.mwaat.com/where-your-water-comes",
+      "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+      "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564",
+      "https://www.sevenfields.org/DocumentCenter/View/289/Consumer-Confidence-Report-CCR-2024"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "No reclaimed water or potable reuse is listed in West View own supply in the sources opened. Supply described is Ohio River surface water at two plants, emergency island wells, and emergency interconnects. Potable reuse none.",
     "sources": [
       "https://www.mwaat.com/where-your-water-comes",
-      "https://careercenter.awwa.org/profile/west-view-water-authority/1293288/"
+      "https://files.dep.state.pa.us/Water/Wastewater%20Management/EDMRPortalFiles/Permits/PA0254843_FACT_SHEET_20220316_DRAFT_V2.pdf",
+      "http://www.cranberrylibrary.org/ArchiveCenter/ViewFile/Item/2564"
     ]
   },
-  "local_knowledge": "West View is an Ohio River system on Neville Island, upstream of the Pittsburgh confluence story most people assume, with emergency island wells behind the river intake.",
-  "open_questions": [
-    "West View's own current CCR PDF was not opened from its news and alerts page in this build; checker to open it and confirm treatment, fluoride level, purchased-water use and whether Pittsburgh and Robinson interconnects are emergency only.",
-    "Island name spelling differs by source, Davies versus Davis Island; checker to confirm from West View.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
-  ],
+  "local_knowledge": "West View is a two plant Ohio River system, Neville Island and Baden, upstream of the Pittsburgh confluence story most people assume, with emergency island wells behind the river intakes.",
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker PA 1 opened every packet URL. West View own news alerts page returned a robot challenge screen and the confidence report page attempt failed with an upstream 429 and was not repeated, so West View own current CCR was not opened. That gap is classified non blocking for checked status because identity and plants were verified in official and customer CCR sources: Pennsylvania DEP Beaver County fact sheet, Cranberry Township 2025 report, Seven Fields 2024 report, wholesale customer page and AWWA profile. Major fix: packet omitted the second plant. Added Baden River intake and Beaver County Water Treatment Plant at Baden, rated 15 MGD, full operation January 7, 2020, parallel to the 40 MGD Joseph A. Berkley Neville Island plant, both Ohio River. EPA population 200000 kept. Treatment local to both plants, filtered yes unchanged, fluoride yes unchanged and now sourced at both plants with 2025 levels 0.441 ppm Neville and 0.424 ppm Baden. Potable reuse none. Sellers kept emergency only with no percent: PA5020038 Pittsburgh Water, EPA derived seller listing plus Pittsburgh emergency interconnection description, seller packet present. PA5020045 Robinson, interconnect to provide water to West View in Robinson 2023 CCR. Final blocker: seller packet PA5020045 is missing and must be built as an extra seller packet before final. Davies versus Davis Island spelling conflict classified in backup_sources, not a blocker. Pins: Neville Island named place published point and Borough of Baden gnis named place point only, both labeled approximate and not plant or intake points. DEP wastewater outfall coordinates were not used as an intake pin. Builder notes preserved in built_by and built_on. Never final, Claude final still required after the missing seller packet is built.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

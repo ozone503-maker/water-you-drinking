@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "Philadelphia, Pennsylvania, plus wholesale water contract service to Aqua Pennsylvania",
   "population_served": 1600000,
-  "population_note": "EPA and master-list number kept. Philadelphia also sells wholesale water to Aqua Pennsylvania under contract, so its treated-water reach extends beyond the retail count.",
+  "population_note": "EPA and master-list number kept. PWD strategic plan says about 1.58 million people in a 130 square mile service area, with one wholesale water contract; the March 2025 rate filing identifies Aqua PA as the wholesale water customer, so treated water reach extends beyond the retail count.",
   "epa_source_type": "Surface water",
   "utility_website": "https://water.phila.gov/quality/",
   "special": "",
@@ -14,14 +14,15 @@
       "step": 1,
       "kind": "river",
       "name": "Delaware River and Schuylkill River",
-      "what_happens_here": "Philadelphia's two drinking water sources. Baxter treats Delaware River water; Queen Lane and Belmont treat Schuylkill River water, and some areas receive a mix.",
+      "what_happens_here": "Philadelphia's two drinking water sources, with no groundwater used. PWD sources about 58 percent from the Delaware River and 42 percent from the Schuylkill River. Baxter treats Delaware River water; Queen Lane and Belmont treat Schuylkill River water, and some areas receive a mix.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://water.phila.gov/quality/",
-        "https://water.phila.gov/drinking-water"
+        "https://water.phila.gov/drinking-water",
+        "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf"
       ]
     },
     {
@@ -53,29 +54,31 @@
     {
       "step": 4,
       "kind": "treatment_plant",
-      "name": "Baxter, Queen Lane and Belmont Water Treatment Plants",
-      "what_happens_here": "Disinfection, coagulation, flocculation, sedimentation and filtration, then final treatment with fluoride, zinc orthophosphate for corrosion control and ammonia to maintain the disinfectant residual.",
+      "name": "Samuel S. Baxter, Queen Lane and Belmont Water Treatment Plants",
+      "what_happens_here": "Three plants with combined rated treatment capacity of 546 million gallons per day: natural sedimentation, chemical addition, flocculation, sedimentation and filtration, then final fluoride, zinc orthophosphate, ammonia and sodium hypochlorite.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://water.phila.gov/drinking-water",
-        "https://water.phila.gov/drinking-water/faq/"
+        "https://water.phila.gov/drops/2025-drinking-water-quality-report-wholesale-customer-excerpt/",
+        "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "storage",
       "name": "Finished water storage and distribution pumping",
-      "what_happens_here": "Treated water moves from the plants into city storage, pumping and mains. Plant service areas differ and some neighborhoods get a blend of plant water.",
+      "what_happens_here": "Treated water moves from the plants into city storage, pumping and more than 3,100 miles of water mains. PWD reports 950 million gallons of storage for treated and untreated water combined. Plant service areas differ and some neighborhoods get a blend of plant water.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://water.phila.gov/quality/",
-        "https://water.phila.gov/drinking-water"
+        "https://water.phila.gov/drinking-water",
+        "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf"
       ]
     },
     {
@@ -96,51 +99,52 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Natural settling in reservoirs or basins",
-      "Sodium hypochlorite disinfection",
-      "Coagulation and flocculation",
+      "Natural sedimentation with potassium permanganate",
+      "Chemical addition: ferric chloride, lime and sodium hypochlorite",
+      "Flocculation",
       "Sedimentation",
+      "Sodium hypochlorite addition",
       "Filtration",
-      "Fluoride addition",
-      "Zinc orthophosphate corrosion control",
-      "Ammonia addition for chloramine residual"
+      "Final chemical treatment: fluoride, zinc orthophosphate, ammonia and sodium hypochlorite for chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "Philadelphia lists this sequence on its drinking water treatment page and in its water quality reports.",
+    "notes": "Steps corrected to the six stage typical treatment process in the 2025 Drinking Water Quality Report wholesale excerpt, consistent with the PWD drinking water treatment page. Filtered yes at all three plants.",
     "sources": [
+      "https://water.phila.gov/drops/2025-drinking-water-quality-report-wholesale-customer-excerpt/",
       "https://water.phila.gov/drinking-water",
       "https://water.phila.gov/drinking-water/faq/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Philadelphia adds fluoride at about 0.7 mg/L for prevention of tooth decay, under the city health code and health department direction.",
+    "notes": "Yes, added locally at all plants in final treatment. PWD FAQ says fluoride is added to 0.7 mg/L, maintained at 0.6 to 0.8 mg/L total, boosting natural river fluoride of about 0.1 to 0.2 mg/L, under Philadelphia health code and health department guidance.",
     "sources": [
       "https://water.phila.gov/drinking-water/faq/",
-      "https://water.phila.gov/drinking-water"
+      "https://water.phila.gov/drops/2025-drinking-water-quality-report-wholesale-customer-excerpt/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "None found. PWD describes drinking water as Delaware and Schuylkill river water only, with no groundwater and no reclaimed water or planned potable reuse listed as a source. Treated wastewater returned to rivers upstream is not counted as indirect potable reuse for this system.",
     "sources": [
+      "https://water.phila.gov/wp-content/uploads/files/pwd-strategic-plan.pdf",
       "https://water.phila.gov/quality/",
       "https://water.phila.gov/drinking-water"
     ]
   },
   "local_knowledge": "Three plants on two rivers feed different parts of the city, so hardness and source mix vary by neighborhood; Center City and South Philadelphia can receive blended plant water.",
   "open_questions": [
-    "Coordinates for river, plant and storage steps were not recorded from a sourced pin, so all lat and lon are null. Checker to add GNIS or published pins.",
-    "Emergency interconnections with neighboring systems were not confirmed from the Philadelphia quality, treatment and FAQ pages tried. Checker to confirm from PA DEP or EPA SDWIS facility records; no normal purchased-water seller was found, and Aqua Pennsylvania is a wholesale customer, not a seller to Philadelphia."
+    "Coordinates: no GNIS or published coordinate was opened for the named plants in this check, so all lat and lon remain null. Final pass may add published plant pins; do not pin intakes.",
+    "Emergency interconnections: honest unknown. No normal purchased water seller was found and Aqua Pennsylvania is a wholesale customer, not a seller to Philadelphia. Whether emergency-only interconnections exist was not confirmed in the PWD quality, treatment, FAQ, strategic plan or 2025 report pages opened; Claude final to decide if PA DEP or SDWIS facility records must be checked before final."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened every packet URL plus the 2025 Drinking Water Quality Report wholesale excerpt (published 2026, PWSID PA1510001), the 2024 wholesale excerpt, and the PWD 2026 to 2030 strategic plan. CCR year used: 2025. Verified identity, Delaware and Schuylkill sources at about 58 and 42 percent, no groundwater, Baxter on Delaware and Queen Lane and Belmont on Schuylkill, filtered yes, fluoride added yes to 0.7 mg/L, chloramine residual, potable reuse none, no buys_water_from seller, Aqua PA is wholesale customer. Fixed treatment steps to the 2025 six stage process including potassium permanganate, ferric chloride and lime, added plant capacity, storage and mains figures, and population note. Remaining final blockers: coords, and emergency interconnection honest unknown for Claude final decision. No other blocker for checked status.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

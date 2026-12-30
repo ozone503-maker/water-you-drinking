@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "Southern Pittsburgh, Mon Valley, McMurray, Washington, Canonsburg and other areas in Washington County",
   "population_served": 686000,
-  "population_note": "EPA and master-list number kept. The utility describes the service area as Southern Pittsburgh, the Mon Valley, McMurray, Washington, Canonsburg and other Washington County areas.",
+  "population_note": "EPA and master-list number kept at 686,000. The 2024 CCR lists communities served as Southern Pittsburgh, Mon Valley, McMurray, Washington, Canonsburg and other areas in Washington County.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.amwater.com/paaw",
   "special": "",
@@ -28,20 +28,21 @@
       "kind": "river",
       "name": "Monongahela River",
       "what_happens_here": "The source of supply is surface water from the Monongahela River for both Pittsburgh system treatment plants.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 40.44174,
+      "lon": -80.01616,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names database coordinate for Monongahela River via TopoQuest, NAD83. This is the named river point near its Pittsburgh mouth, not an intake location.",
       "sources": [
         "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
-        "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
+        "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf",
+        "https://topoquest.com/map.php?lat=40.44174&lon=-80.01616&datum=nad83&zoom=4&cross=on"
       ]
     },
     {
       "step": 3,
       "kind": "intake",
-      "name": "Hays Mine and Aldrich raw water intakes",
-      "what_happens_here": "Both plants pull raw water from the Monongahela River. No pin: intake coordinates were not published in the sources used.",
+      "name": "Monongahela River intakes for Hays Mine and Aldrich",
+      "what_happens_here": "Raw surface water from the Monongahela River supplies the Hays Mine and Aldrich treatment plants. No pin: intake coordinates were not published in the sources used and intakes are not pinned.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -67,14 +68,15 @@
     {
       "step": 5,
       "kind": "storage",
-      "name": "Finished water storage and distribution pumping",
-      "what_happens_here": "Treated water is stored and pumped into the Pittsburgh system distribution network south of the Monongahela and into Washington County communities.",
+      "name": "Finished water distribution",
+      "what_happens_here": "Treated water enters the Pittsburgh system distribution network, where chloramine residual is maintained, serving Southern Pittsburgh, the Mon Valley and Washington County communities. No specific finished water storage facility was named in the CCRs opened.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf"
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+        "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
       ]
     },
     {
@@ -93,23 +95,25 @@
   ],
   "backup_sources": [
     {
-      "name": "Emergency interconnections with neighboring regional systems, including Pittsburgh Water",
-      "when_used": "Emergency or brief supply support only in this build. EPA-derived records list purchases and sales in both directions between this system and Pittsburgh Water, so the normal glass is its own Monongahela River plants and the reverse direction is kept as backup and notes here, not a second normal seller loop.",
+      "name": "Interconnections with Tri County Joint Municipal Authority, Pittsburgh Water and West County Municipal Authority McKeesport, as listed in EPA-derived records",
+      "when_used": "Trigger and share not published in the 2024 or 2025 Pennsylvania American CCRs opened. Those CCRs describe the normal supply as 100 percent Monongahela River surface water in 2024 and surface water from the Monongahela River in 2025, so no normal seller is listed in buys_water_from and no share percent is claimed. Final blocker: confirm from PA DEP or EPA SDWIS facility records whether each listed purchase connection is emergency only, small normal purchase, or inactive, and its trigger.",
       "sources": [
         "https://taprecordatlas.com/pennsylvania/pa-amer-water-co-pittsburgh-pa5020039/",
-        "http://www.pgh2o.com/sites/default/files/2020-06/2019CCR%20-%20FINAL.pdf"
+        "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
+        "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
       "Surface water filtration",
-      "Chloramine disinfection residual",
+      "Chlorine disinfection",
+      "Chloramine disinfection residual in distribution",
       "Fluoride addition",
-      "Corrosion control treatment"
+      "pH adjustment to maintain optimal corrosion control"
     ],
     "filtered": "yes",
-    "notes": "The CCR reports filtered water turbidity performance at Hays Mine and Aldrich and chloramine disinfection for the Pittsburgh surface water supply.",
+    "notes": "Filtered yes. The 2024 and 2025 CCRs report filtered water turbidity treatment technique results at Hays Mine and Aldrich. The 2024 CCR says the Pittsburgh surface water supply is treated with chloramine to maintain quality in distribution and pH is adjusted to maintain optimal corrosion control.",
     "sources": [
       "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
       "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
@@ -117,7 +121,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Pennsylvania American Water says it does add fluoride to the Pittsburgh water supply, with EPA's optimal level given as 0.7 ppm. Note an older 2020 report said the opposite, so checker should confirm the current practice stayed in place after the 2024 and 2025 reports.",
+    "notes": "Added yes, local treatment. The 2024 CCR says Pennsylvania American Water does add fluoride to the Pittsburgh water supply and gives the optimal level as 0.7 ppm. The 2025 CCR repeats that Pennsylvania American Water adds fluoride to the Pittsburgh water supply, with 2025 fluoride highest levels of 0.80 ppm at Hays Mine and 0.97 ppm at Aldrich.",
     "sources": [
       "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
       "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
@@ -125,7 +129,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "None. No reclaimed water or potable reuse is listed as a source in the 2024 or 2025 CCRs opened. The source described is Monongahela River surface water only. Upstream wastewater influences in the watershed are not counted as potable reuse.",
     "sources": [
       "https://amwater.com/paaw/resources/pdf/ccr/greaterpgh_2024.pdf",
       "https://amwater.com/paaw/resources/PDF/ccr/greaterpgh_2025.pdf"
@@ -133,17 +137,17 @@
   },
   "local_knowledge": "Pittsburgh is split by river and utility: this system drinks the Monongahela from the south side and Mon Valley, while Pittsburgh Water across the river drinks the Allegheny.",
   "open_questions": [
-    "Emergency interconnect details and any small normal purchases from Tri County, Pittsburgh Water or West County systems were not confirmed from the Pennsylvania American CCRs tried; EPA-derived records list both buying and selling, so no normal seller is listed here to avoid a loop. Checker to confirm from PA DEP or EPA SDWIS facility records.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+    "Final blocker: confirm from PA DEP or EPA SDWIS facility records whether the EPA-derived purchase connections to Tri County Joint Municipal Authority, Pittsburgh Water and West County Municipal Authority McKeesport are emergency only, small normal purchases, or inactive, with triggers and any published share. No normal seller or share percent is claimed from the CCRs opened.",
+    "Final blocker: confirm current finished water storage facilities and any published public pins beyond the GNIS river point. Intake pins are not to be added."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30, seller first. Builder notes preserved in built_by and built_on. Verified identity PWS ID 5020039, service area, EPA population 686000 kept, Monongahela River surface water, watershed about 7400 square miles, Hays Mine and Aldrich plants, 2024 average supply Aldrich 31.2 MGD and Hays Mine 29.4 MGD, chloramine residual, filtered yes, fluoride added yes in both 2024 and 2025 CCRs, potable reuse none. Latest CCR opened is 2025, with 2024 CCR for service area and plant flows. Fixed: intake step renamed so plant names are not presented as published intake names, unsourced finished water storage claim replaced with distribution wording sourced to the CCRs, treatment steps expanded to chlorine, chloramine, fluoride and pH corrosion control as published, backup interconnects rewritten to name all three EPA-derived purchase connections without claiming an emergency trigger or share that the CCRs do not publish, fluoride note updated with 2025 confirmation and levels, reuse note clarified. Pins: added GNIS Monongahela River point 40.44174, -80.01616 via TopoQuest, labeled as river mouth point and not an intake. All other lat and lon remain null. Open questions classified as final blockers in open_questions. Status checked, never final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

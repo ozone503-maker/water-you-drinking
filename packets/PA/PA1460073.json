@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "Southeastern Pennsylvania suburbs around Philadelphia, including parts of Bucks, Chester, Delaware and Montgomery counties",
   "population_served": 822600,
-  "population_note": "EPA and master-list number kept. Aqua's southeastern Pennsylvania region is a contiguous distribution system in portions of Bucks, Chester, Delaware and Montgomery counties, with separate smaller Aqua systems nearby that are not this PWSID.",
+  "population_note": "EPA and master-list number kept at 822600. Aqua southeastern Pennsylvania service is parts of Bucks, Chester, Delaware and Montgomery counties for this Main System, with separate smaller Aqua divisions nearby that are not this PWSID. The 2025 CCR identifies this as Main System, PWSID PA1460073.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.aquawater.com/about-aqua/states-we-serve/aqua-pennsylvania",
   "special": "",
@@ -14,7 +14,7 @@
       "name": "Philadelphia Water Department",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Normal wholesale purchase mixed into the Main System. Philadelphia rate filings list Aqua PA Water as a wholesale customer with annual volumes in FY2022 to FY2024; share percent is not published in the sources used.",
+      "notes": "Normal wholesale blend purchase. Philadelphia March 2025 rate filing lists Aqua PA Water as a wholesale water customer, 84249 MCF in FY2022, 71955 in FY2023 and 53752 in FY2024. Share percent of Main System supply is not published in sources opened, so share_percent stays null.",
       "sources": [
         "https://tapwaterresults.com/pennsylvania/middletown/",
         "https://www.phila.gov/media/20250311105746/PA-SET-IV-Responses.pdf"
@@ -25,10 +25,11 @@
       "name": "Chester Water Authority",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Treated water through metered interconnection, mixed with Aqua's own sources. Share percent is not published in the sources used. This is the one normal direction in this build: Chester's packet lists no normal purchase from Aqua.",
+      "notes": "Normal treated water blend through metered interconnections. Chester Water Authority SRBC application says it provides potable water through metered interconnections including Aqua Pennsylvania, and the DRBC Pickering docket lists regular Chester interconnections plus emergency Chester interconnections. Share percent is not published in sources opened.",
       "sources": [
         "https://tapwaterresults.com/pennsylvania/middletown/",
-        "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False"
+        "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False",
+        "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
       ]
     },
     {
@@ -36,7 +37,7 @@
       "name": "Aqua Pennsylvania West Chester Division",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Integrated Aqua division supply listed by EPA-derived wholesale records as a seller to the Main System; normal versus emergency use by interconnect was not separated in the sources used.",
+      "notes": "EPA-derived wholesale records list West Chester as a seller to Main, kept as blend. Its 2025 CCR verifies PA1150098, Brandywine Creek and two wells, and primarily fluoridated supply, but does not itself state the sale direction to Main. Share percent and normal versus emergency split are not published in sources opened. Final blocker: missing seller packet PA1150098 and direction confirmation.",
       "sources": [
         "https://tapwaterresults.com/pennsylvania/middletown/",
         "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1150098.pdf"
@@ -47,9 +48,10 @@
       "name": "Aqua Pennsylvania Bensalem Division",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Integrated Aqua division supply listed by EPA-derived wholesale records as a seller to the Main System; Bensalem itself also buys through Aqua divisions and BCWSA, so checker must confirm the normal direction and avoid a seller loop.",
+      "notes": "EPA-derived wholesale records list Bensalem as a seller to Main, kept as blend per the EPA seller list, but direction is not clean. Bensalem 2025 CCR verifies PA1090078 and says its water is supplied through connections with Aqua Bristol and Main divisions and BCWSA, which is also Main selling into Bensalem. Share percent is not published. Final blocker: missing seller packet PA1090078 and confirm which interconnect direction is normal, emergency, or both, so no seller loop is created at final.",
       "sources": [
-        "https://tapwaterresults.com/pennsylvania/middletown/"
+        "https://tapwaterresults.com/pennsylvania/middletown/",
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
       ]
     },
     {
@@ -57,7 +59,7 @@
       "name": "Phoenixville Water Department",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Borough of Phoenixville Schuylkill River supply listed by EPA-derived wholesale records as a seller to the Main System; share and normal versus emergency use were not published in the sources used.",
+      "notes": "EPA-derived wholesale records list Phoenixville as a seller to Main, kept as blend. Phoenixville 2026 report with 2025 data verifies PWSID 1150077 and Schuylkill River surface supply through two intakes, but does not itself state a sale to Aqua Main in the pages opened. Share percent and normal versus emergency split are not published. Final blocker: missing seller packet PA1150077 and direction confirmation.",
       "sources": [
         "https://tapwaterresults.com/pennsylvania/middletown/",
         "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
@@ -68,7 +70,7 @@
       "name": "Aqua Pennsylvania Uwchlan Division",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Uwchlan is integrated with the Main Division and some customers may receive a blended supply; EPA-derived wholesale records list Uwchlan as a seller to Main.",
+      "notes": "EPA-derived wholesale records list Uwchlan as a seller to Main, kept as blend, but direction is integrated both ways in the sources. Uwchlan 2024 CCR verifies PA1150035, ten wells at six stations, and says Uwchlan is integrated with Main PA1460073 and some Uwchlan customers may receive blended Main supply. Share percent is not published. Final blocker: missing seller packet PA1150035 and confirm normal direction by interconnect at final.",
       "sources": [
         "https://tapwaterresults.com/pennsylvania/middletown/",
         "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
@@ -79,10 +81,11 @@
       "name": "BCWSA Main Lower South System",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Bucks County Water and Sewer Authority supply listed by EPA-derived wholesale records as a seller to the Main System. BCWSA's own CCR names North Wales and Lower Bucks as its suppliers, and other EPA-derived records also list Aqua Main selling to BCWSA, so this interconnect may be mutual or emergency in one direction; checker must keep only one normal direction.",
+      "notes": "EPA-derived wholesale records list BCWSA Main Lower South as a seller to Main, kept as blend. Its 2025 CCR verifies ID 1090079 and says BCWSA itself is supplied by North Wales PA1460048 and Lower Bucks PA1090026. The DRBC Pickering docket lists regular and emergency BCWSA interconnections with Aqua Main without stating flow direction in the table opened. Share percent is not published. Final blocker: missing seller packet PA1090079 and confirm normal direction so only one normal direction remains at final.",
       "sources": [
         "https://tapwaterresults.com/pennsylvania/middletown/",
-        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf",
+        "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
       ]
     }
   ],
@@ -91,7 +94,7 @@
       "step": 1,
       "kind": "watershed",
       "name": "Southeastern Pennsylvania creek and river watersheds",
-      "what_happens_here": "Aqua's Main System drinking water comes from eight surface water sources and several groundwater well sites. Source water assessments cover Chester, Ridley, Crum, Pickering, Perkiomen and Neshaminy creeks, the Schuylkill River and Main System wells.",
+      "what_happens_here": "Aqua Main drinking water comes from eight surface water sources and several groundwater well sites in the 2025 CCR. Source water assessments named Chester, Ridley, Crum, Pickering, Perkiomen and Neshaminy creeks, the Schuylkill River and Main System wells.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -105,7 +108,7 @@
       "step": 2,
       "kind": "river",
       "name": "Chester, Ridley, Crum, Pickering, Perkiomen and Neshaminy creeks and the Schuylkill River",
-      "what_happens_here": "Creek and river water is withdrawn at Aqua surface water intakes, including the Pickering plant intakes on Pickering and Perkiomen creeks. No pins: intake coordinates were not published in the sources used.",
+      "what_happens_here": "Creek and river water is withdrawn at Aqua surface water intakes, including Pickering Plant intakes on Pickering Creek and the Perkiomen Creek Wetherill Dam intake in Lower Providence Township. No intake pin: DRBC withheld specific location information for security.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -132,7 +135,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Aqua Pennsylvania Main System treatment plants",
-      "what_happens_here": "Surface water is filtered and disinfected with chloramines; the 2025 report tracks turbidity as an indicator of filtration effectiveness. Plant by plant chemical steps vary across this large multi-plant system.",
+      "what_happens_here": "Surface water is filtered and disinfected, mainly with chloramines in the 2025 CCR, with free chlorine and chlorine dioxide at some entry points. Pickering West and East plants in the DRBC docket used lime, alum, carbon, chlorine, ammonia, polymer and phosphate in varying order. Turbidity is reported as a filtration effectiveness indicator.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -151,14 +154,16 @@
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://tapwaterresults.com/pennsylvania/middletown/"
+        "https://tapwaterresults.com/pennsylvania/middletown/",
+        "https://www.phila.gov/media/20250311105746/PA-SET-IV-Responses.pdf",
+        "https://www.srbc.gov/waav/Search/getpending?projectnumber=2019-061&documenttype=Application&isabre=False"
       ]
     },
     {
       "step": 6,
       "kind": "storage",
       "name": "Finished water storage tanks and distribution pumping",
-      "what_happens_here": "Treated and purchased water is stored and pumped through the southeastern Pennsylvania distribution network.",
+      "what_happens_here": "Treated and purchased water is stored and pumped through the southeastern Pennsylvania distribution network. No storage count is claimed here because the Aqua Pennsylvania page opened does not publish a Main System tank count.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -171,41 +176,54 @@
       "step": 7,
       "kind": "service_area",
       "name": "Aqua Main System taps",
-      "what_happens_here": "Water is delivered to customers in the Philadelphia suburbs across portions of Bucks, Chester, Delaware and Montgomery counties; the exact source mix varies by area.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "what_happens_here": "Water is delivered to customers in the Philadelphia suburbs across portions of Bucks, Chester, Delaware and Montgomery counties, including King of Prussia in the DRBC Main Division area served list. Exact source mix varies by area.",
+      "lat": 40.08927,
+      "lon": -75.39602,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS populated place point for King of Prussia, Montgomery County, via USGS place names data on TopoQuest, opened 2026-12-30. Service area point only, not a plant, intake or well.",
       "sources": [
         "https://www.aquawater.com/about-aqua/states-we-serve/aqua-pennsylvania",
-        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf"
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
+        "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf",
+        "https://topoquest.com/map.php?lat=40.08927&lon=-75.39602&datum=nad83&zoom=32&map=auto&coord=d&mode=zoomin&size=m"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnections",
+      "when_used": "Emergency supply only where the DRBC Pickering docket marks status Emergency, including some Chester Water Authority and BCWSA interconnects, Lower Bucks County Joint Municipal Authority, North Wales Water Authority, Downingtown Municipal Authority and Pennsylvania American Water Norristown District. Regular interconnects are in buys_water_from or notes, not backup.",
+      "sources": [
+        "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Surface water filtration at multiple Aqua treatment plants",
-      "Groundwater well treatment",
-      "Chloramine disinfection"
+      "Pickering plant chemical treatment with lime, alum, carbon, chlorine, ammonia, polymer and phosphate as listed by DRBC",
+      "Groundwater well supply disinfection",
+      "Chloramine disinfection in distribution, with free chlorine and chlorine dioxide at some entry points in the 2025 CCR"
     ],
     "filtered": "yes",
-    "notes": "The 2025 Main System report says water is disinfected using chloramines and reports turbidity performance as a filtration indicator. A single plant sequence does not describe every Main System plant, so checker should add plant-specific steps if a current Aqua process summary is found.",
+    "notes": "Filtered yes for the surface water plants: the 2025 Main CCR reports turbidity percent meeting plant performance and calls turbidity an indicator of filtration effectiveness. It also says water is disinfected using chloramines, while entry point tables show free chlorine at some points and chlorine dioxide used to supplement disinfection. Plant by plant steps vary across this multi-plant system, so no single sequence is claimed for every plant.",
     "sources": [
-      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf"
+      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
+      "https://www.nj.gov/drbc/library/documents/dockets/061015/2015-001CP-1.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Aqua says Main System customers receive water mostly from unfluoridated supplies, but some areas receive fluoridated water up to about 0.7 ppm, consistent with purchased fluoridated water from sellers such as Philadelphia and Chester rather than Aqua adding fluoride across the Main System. Checker to confirm no Main System plant adds fluoride locally.",
+    "notes": "Local added kept no. The 2025 Main CCR fluoride note says Main customers receive water mostly from unfluoridated supplies, but some areas receive fluoridated water up to about 0.7 ppm. Chester County lists Aqua Pennsylvania among systems providing some portion fluoridated water and lists Chester Water Authority and Phoenixville as fluoridated, consistent with purchased fluoridated water entering parts of Main rather than a systemwide local addition claim. No source opened states a Main System plant adds fluoride locally. Final blocker: confirm plant level local addition at final, because the Pennsylvania DEP fluoridated list includes PA1460073 under systems that treat with or purchase fluoridated water, which does not separate local treatment from purchase.",
     "sources": [
       "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
-      "https://www.chesco.org/869/Fluoridated-Public-Water"
+      "https://www.chesco.org/869/Fluoridated-Public-Water",
+      "https://files.dep.state.pa.us/water/bsdw/DrinkingWaterManagement/PublicDrinkingWater/PA_Water_Systems_That_Treat_with_or_purchase_fluridated_water.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "No reclaimed water or potable reuse is listed as a Main System source in the 2025 CCR or Aqua Pennsylvania page opened. Supply described is creek and river surface water, groundwater wells and purchased treated water. Upstream wastewater in source watersheds is not counted as potable reuse here.",
     "sources": [
       "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1460073.pdf",
       "https://www.aquawater.com/about-aqua/states-we-serve/aqua-pennsylvania"
@@ -213,19 +231,20 @@
   },
   "local_knowledge": "This is not one plant or one river: it is a large interconnected suburban system where the glass can be creek water, well water, or purchased Philadelphia or Chester water depending on the tap.",
   "open_questions": [
-    "Share percent for each purchased-water seller was not published in the Aqua 2025 CCR, Philadelphia wholesale filing or EPA-derived seller list tried, so all share_percent values are null.",
-    "Checker must verify, seller by seller, which interconnections are normal blend supply and which are emergency only, especially BCWSA and Bensalem where EPA-derived records show possible mutual supply. Keep only one normal direction and move the reverse to emergency, backup or notes.",
-    "Seller packets for PA1150098, PA1090078, PA1150077, PA1150035 and PA1090079 are outside the PA core 10 and were not built in this push, so they are missing-seller blockers for final.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+    "Final blockers, missing normal seller packets: PA1150098, PA1090078, PA1150077, PA1150035 and PA1090079. PA1510001 and PA1230004 are the core sellers in this packet.",
+    "Final blocker, seller direction: confirm normal versus emergency direction for PA1090078, PA1150035 and PA1090079, and sale confirmation for PA1150098 and PA1150077, because Aqua division CCRs also show Main supplying Bensalem and Uwchlan customers and BCWSA naming other suppliers. Keep only one normal direction at final.",
+    "Share percent for every seller is null because no opened source publishes a Main System share percent. Philadelphia volumes are in seller notes only and are not converted to a percent.",
+    "Final blocker, fluoride: confirm no Main System plant adds fluoride locally. Current encoding is added no, based on mostly unfluoridated supply in the 2025 CCR and fluoridated purchased water, with the DEP treat-or-purchase list not separating the two.",
+    "Pins: King of Prussia service area GNIS point added. Watershed, river, well, plant, pipeline and storage steps stay null because they are grouped, linear, or intake and well locations are not published in sources opened."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Builder Muse builder PA 2026-12-29 preserved. Opened every packet URL, 11 unique, plus Bensalem 2025 CCR, Pennsylvania DEP fluoridated list and TopoQuest King of Prussia, 14 opened, no failures after retry. Latest CCR opened is Aqua Main 2025, PWSID PA1460073. Verified identity, EPA population 822600 kept, southeastern Pennsylvania service counties, eight surface sources and wells, named creeks and Schuylkill River, Pickering and Perkiomen intakes without pinning intakes, filtered yes, chloramine with free chlorine and chlorine dioxide at some entry points, fluoride_local added no with mostly unfluoridated note, potable_reuse none. Sellers kept blend with share_percent null: PA1510001 Philadelphia wholesale volumes verified, PA1230004 Chester metered interconnection verified, missing sellers PA1150098 PA1090078 PA1150077 PA1150035 PA1090079 named as final blockers. Fixed seller notes with direction conflicts for Bensalem, Uwchlan and BCWSA, added emergency interconnect backup from DRBC, expanded treatment steps from DRBC and CCR, added King of Prussia GNIS service pin 40.08927, -75.39602. Status checked, never final. Final blockers are missing seller packets, seller direction confirmation, fluoride plant level confirmation and grouped step pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

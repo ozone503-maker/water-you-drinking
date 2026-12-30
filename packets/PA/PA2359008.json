@@ -4,7 +4,7 @@
   "state": "PA",
   "city_or_area": "Scranton and surrounding boroughs and townships, including the Abington District",
   "population_served": 137142,
-  "population_note": "EPA and master-list number kept. The system serves Scranton City and all or parts of Archbald, Blakely, Dickson City, Dunmore, Jessup, Moosic, Old Forge, Olyphant, Taylor, Throop, North Abington, South Abington and Scott.",
+  "population_note": "EPA and master-list number kept at 137142. The 2024 CCR, latest official CCR opened in this check, says Lake Scranton plant serves Scranton City and all or parts of Archbald, Blakely, Dickson City, Dunmore, Jessup, Moosic, Old Forge, Olyphant, Taylor and Throop boroughs and North Abington, South Abington and Scott townships. Abington District wells also serve all or parts of Clarks Summit, Clarks Green and Dalton boroughs and Abington, South Abington, Scott, Glenburn and Newton townships.",
   "epa_source_type": "Surface water",
   "utility_website": "https://www.amwater.com/paaw",
   "special": "",
@@ -14,12 +14,13 @@
       "step": 1,
       "kind": "watershed",
       "name": "Roaring Brook and Lackawanna area reservoir watersheds",
-      "what_happens_here": "Upland reservoirs northwest and east of Scranton collect surface water for the Lake Scranton system.",
+      "what_happens_here": "Reservoir watersheds east and northeast of Scranton and Abington groundwater collect surface and ground water for the Lake Scranton system. The 2024 CCR source split is 97 percent surface water and 3 percent groundwater.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
         "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
       ]
     },
@@ -27,99 +28,102 @@
       "step": 2,
       "kind": "reservoir",
       "name": "Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister Reservoirs",
-      "what_happens_here": "The raw supply is a combination of surface water from Lake Scranton, Williams Bridge, Elmhurst, Dunmore and Marshbrook reservoirs in older reports, with the current named supply reservoirs listed as Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "what_happens_here": "Current named supply reservoirs in the 2024 CCR are Williams Bridge, Lake Scranton, Elmhurst, Hollister and Curtis. Older 2022 CCR text also named Dunmore number 1, 3, 4 and 7 and Marshbrook in its where water comes from paragraph, while its quick facts already listed Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister. Pin is Lake Scranton reservoir only, not an intake.",
+      "lat": 41.388997,
+      "lon": -75.629204,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS reservoir point for Lake Scranton, Lackawanna County, via TopoQuest place page, WGS84 NAD83, opened 2026-12-30. Reservoir point only, not intake, dam or plant.",
       "sources": [
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
         "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
-        "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
+        "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf",
+        "https://topoquest.com/place/pennsylvania/reservoir/lake-scranton/1199500"
       ]
     },
     {
       "step": 3,
       "kind": "well_field",
       "name": "Abington District groundwater wells",
-      "what_happens_here": "Groundwater wells supplement the surface supply; older utility material describes nine active groundwater supplies in the Abington District and wells several miles northwest of the treatment plant in Roaring Brook Township. No pin: well locations were not published in the sources used.",
+      "what_happens_here": "Nine groundwater wells in the 2024 CCR supplement the surface supply, several miles northwest of the treatment plant in Roaring Brook Township, serving the Abington District. Typical water quality material lists 8 Abington wells and about 60 percent plant water and 40 percent well water for the Abington District, so well count varies by document vintage. No pin: well locations are not published in sources opened.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
+        "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
       "name": "Lake Scranton Water Treatment Plant",
-      "what_happens_here": "Surface water is treated at the Lake Scranton plant, about 19 million gallons a day in 2022 reporting, while Abington groundwater adds about 0.48 million gallons a day. Disinfection is chlorine based.",
+      "what_happens_here": "Surface water is treated at the Lake Scranton plant, about 17.5 million gallons a day in the 2024 CCR, with about 0.4 million gallons a day from Abington District groundwater. Chlorine disinfection is used for surface and groundwater supplies.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
-        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "storage",
       "name": "Finished water storage and distribution pumping",
-      "what_happens_here": "Treated reservoir water and chlorinated well water enter storage and distribution for Scranton and the Abington District.",
+      "what_happens_here": "Treated reservoir water and chlorinated well water enter distribution storage and pumping for Scranton and the Abington District. No tank count is claimed because the CCRs opened do not publish a finished storage count for this system.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "service_area",
       "name": "Lake Scranton system taps",
-      "what_happens_here": "Water reaches Scranton and surrounding boroughs and townships; Abington District customers can receive a mix of Lake Scranton plant water and local well water.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "what_happens_here": "Water reaches Scranton and surrounding boroughs and townships. Abington District customers can receive a mix of Lake Scranton plant water and local well water.",
+      "lat": 41.404373,
+      "lon": -75.664913,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS civil point for City of Scranton listed on the TopoQuest Lake Scranton place page, opened 2026-12-30. Service area point only.",
       "sources": [
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
         "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf",
-        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+        "https://topoquest.com/place/pennsylvania/reservoir/lake-scranton/1199500"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Standby reservoirs and supplemental wells",
-      "when_used": "Standby and supplemental supply. Utility material describes additional sources on standby beyond the main reservoirs, plus Abington wells supplementing the plant supply.",
+      "name": "Standby sources",
+      "when_used": "Standby supply. Typical water quality material says there are 6 other sources on standby beyond Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister reservoirs. Abington wells are normal supplemental supply in the chain, not only backup.",
       "sources": [
         "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf",
-        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
+        "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
       "Surface water filtration at Lake Scranton Water Treatment Plant",
-      "Chlorine disinfection",
-      "Phosphate corrosion control",
-      "Chlorination of Abington District well water"
+      "Chlorine disinfection of surface water and groundwater",
+      "Phosphate addition for Abington wells to keep manganese soluble and water clear, per typical water quality material",
+      "pH adjusted for optimal corrosion control"
     ],
     "filtered": "yes",
-    "notes": "The Lake Scranton plant is a surface water treatment plant with chlorine disinfection; groundwater wells are chlorinated before entering distribution. Checker to confirm current filtration media and chemical steps from the latest CCR.",
+    "notes": "Filtered yes for the Lake Scranton surface water plant. The 2024 CCR reports turbidity at the surface water treatment facility and cryptosporidium text stating filtration removes cryptosporidium. Groundwater wells are chlorinated and are the 3 percent source share in the 2024 CCR. No filtration media sequence is claimed because the CCRs opened do not publish it.",
     "sources": [
-      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
       "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
       "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Pennsylvania American Water does not add fluoride to the Lake Scranton water supply; naturally occurring fluoride in raw water was reported at less than 0.1 to 0.11 mg/L in utility water quality material.",
+    "notes": "Pennsylvania American Water does not add fluoride to the Lake Scranton supply in the 2024 CCR. Typical water quality material lists fluoride added as Not Added and naturally occurring fluoride less than 0.1 to 0.11 mg/L in untreated raw water.",
     "sources": [
       "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
       "http://amwater.com/paaw/resources/PDF/scranton_twq.pdf"
@@ -127,25 +131,26 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "No reclaimed water or potable reuse is listed as a source in the 2024 or 2022 CCRs opened. Supply described is reservoir surface water and Abington groundwater wells. Wastewater service elsewhere in Scranton is not counted as potable reuse for this drinking water system.",
     "sources": [
-      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf",
-      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf"
+      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2024.pdf",
+      "https://amwater.com/paaw/resources/PDF/ccr/scranton_2022.pdf"
     ]
   },
-  "local_knowledge": "Scranton's glass is soft upland reservoir water with a well-water blend in the Abingtons, and unlike the Pittsburgh American Water system it is not fluoridated.",
+  "local_knowledge": "Scranton water is soft upland reservoir water, with a harder well water blend in the Abingtons, and it is not fluoridated.",
   "open_questions": [
-    "Reservoir list differs between older and newer utility material, Dunmore and Marshbrook versus Curtis and Hollister naming; checker to confirm the current active and standby reservoir roster from the latest CCR.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
+    "Reservoir roster resolved for checked: current named supply is Lake Scranton, Elmhurst, Williams Bridge, Curtis and Hollister in the 2024 CCR. Dunmore and Marshbrook names are older 2022 text and standby sources are not named in sources opened, final confirmation only if Claude wants standby names.",
+    "Latest official CCR opened is 2024. A 2025 Lake Scranton report is referenced by secondary pages, but no official 2025 CCR URL was returned in search in this check. Final blocker: open official 2025 CCR before final and confirm no source, treatment, fluoride or service area change.",
+    "Pins: Lake Scranton GNIS reservoir pin and City of Scranton service pin added. Watershed, well, plant and storage steps stay null because grouped or well and plant locations are not published as public named place pins in sources opened."
   ],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Builder Muse builder PA 2026-12-29 preserved. Opened every packet URL, 4 unique, plus TopoQuest Lake Scranton place and map pages, 6 opened. First parallel opens hit browser 429, then succeeded after wait, no packet URL left unopened. Latest official CCR opened is 2024 Lake Scranton, PWS ID 2359008, with 2022 CCR and typical water quality material for comparison. Verified identity, EPA population 137142 kept, Scranton and Abington service communities, 97 percent surface and 3 percent groundwater, current reservoirs Lake Scranton Elmhurst Williams Bridge Curtis Hollister, nine wells in 2024 CCR, 17.5 MGD plant and about 0.4 MGD wells, filtered yes, chlorine disinfection, fluoride_local added no, potable_reuse none, no seller, buys_water_from empty. Fixed reservoir roster wording, well count vintage, plant flow from 2022 19 MGD to 2024 17.5 MGD, backup standby wording, treatment steps, and added Lake Scranton GNIS pin 41.388997, -75.629204 and City of Scranton service pin 41.404373, -75.664913. Status checked, never final. Final blocker: open official 2025 CCR before final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

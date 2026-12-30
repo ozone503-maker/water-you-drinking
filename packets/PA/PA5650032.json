@@ -2,7 +2,7 @@
   "pwsid": "PA5650032",
   "system_name": "Municipal Authority of Westmoreland County Sweeney Plant",
   "state": "PA",
-  "city_or_area": "Westmoreland County and neighboring MAWC service areas served by the Beaver Run and Sweeney system",
+  "city_or_area": "Northern portion of the MAWC service territory, served by the Beaver Run and George R. Sweeney system",
   "population_served": 143000,
   "population_note": "EPA and master-list number kept. MAWC source water material describes the George R. Sweeney plant serving more than 140,000 customers from Beaver Run Reservoir.",
   "epa_source_type": "Surface water",
@@ -29,19 +29,20 @@
       "kind": "reservoir",
       "name": "Beaver Run Reservoir",
       "what_happens_here": "Beaver Run Reservoir, capacity about 11 billion gallons, is the source of water for the George R. Sweeney treatment plant.",
-      "lat": null,
-      "lon": null,
-      "coords_quality": "",
-      "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 40.48347,
+      "lon": -79.55937,
+      "coords_quality": "gnis",
+      "coords_from": "USGS place names data via TopoQuest place page for Beaver Run Reservoir, NAD83. Reservoir named place pin, not intake or dam.",
       "sources": [
-        "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
+        "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
+        "https://topoquest.com/map.php?lat=40.48347&lon=-79.55937&datum=nad27&zoom=16&map=auto&coord=d&mode=zoomin&size=m"
       ]
     },
     {
       "step": 3,
       "kind": "intake",
       "name": "Beaver Run Reservoir intake at the dam",
-      "what_happens_here": "Raw reservoir water is pumped to the Sweeney plant. No pin: intake coordinates were not published in the sources used.",
+      "what_happens_here": "Water flows from Beaver Run Reservoir to the intake building through gates at three depths, with the shallow and middle gates blended, then raw water pumps with traveling screens send it to the Sweeney plant. No pin: intake coordinates were not published in the sources used.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -55,7 +56,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "George R. Sweeney Water Treatment Plant",
-      "what_happens_here": "Treatment plant capacity 24 million gallons a day, with 2025 average production 19.4 million gallons a day. Clarification and rapid sand filtration treat reservoir water, with chloramine residual in warmer months and a seasonal switch to free chlorine from mid-October to mid-April.",
+      "what_happens_here": "George R. Sweeney plant at Beaver Run Reservoir in Bell Township, rated 24 million gallons a day, with 2025 average production 19.4 million gallons a day, serving the northern MAWC territory. Adsorption clarification and multimedia rapid sand filtration treat reservoir water, with chloramine residual in warmer months and a seasonal switch to free chlorine from mid-October to mid-April.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
@@ -81,14 +82,14 @@
     {
       "step": 6,
       "kind": "storage",
-      "name": "Finished water storage tanks and pumping stations",
-      "what_happens_here": "Treated water moves through MAWC storage and pumping into the Westmoreland County distribution network.",
+      "name": "Clearwell, Truxel and Adamsburg tanks, and high service pumping",
+      "what_happens_here": "Filtered water passes through the clearwell and high service pumps toward storage including the Truxel and Adamsburg tanks, then into the northern MAWC distribution network.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.mawc.org/history",
+        "https://www.mawc.org/sites/default/files/pages/george_r_sweeney_fppe_2018_excerpt.pdf",
         "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
       ]
     },
@@ -96,20 +97,21 @@
       "step": 7,
       "kind": "service_area",
       "name": "MAWC Sweeney system taps",
-      "what_happens_here": "Treated Beaver Run Reservoir water reaches Sweeney system customers, with some MAWC areas receiving blended Sweeney and Indian Creek water.",
+      "what_happens_here": "Treated Beaver Run Reservoir water reaches customers in the northern portion of the MAWC service territory. The Indian Creek interconnection is described by MAWC as support during a brief issue at either plant, not as a quantified normal blended supply for this PWSID.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
       "coords_from": "No pin in this build: coordinates were not published in the utility, CCR, state or EPA sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
+        "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
+        "https://www.mawc.org/history"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "MAWC Indian Creek plant, Youghiogheny River system PA5260036",
-      "when_used": "Brief plant issues and blended supply areas through the 19-mile 48-inch interconnection. Kept as backup and notes here rather than a normal buys_water_from entry, so the Sweeney and Yough systems do not form a mutual normal-supply loop.",
+      "when_used": "Support during a brief issue at either the Sweeney or Indian Creek plant through the 19-mile 48-inch interconnection. MAWC history describes brief issue support only, with no normal share published, so no buys_water_from entry is added and no mutual normal supply loop is created.",
       "sources": [
         "https://www.mawc.org/history",
         "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
@@ -118,14 +120,15 @@
   ],
   "treatment_local": {
     "steps": [
-      "Coagulation and clarification",
-      "Rapid sand and multimedia filtration",
+      "Coagulation with alum or polyaluminum chloride and polymer",
+      "Adsorption clarification",
+      "Multimedia rapid sand filtration",
       "Chlorine and ammonia chloramination in warmer months",
       "Seasonal free chlorine residual mid-October to mid-April",
-      "Corrosion control treatment"
+      "Polyphosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "MAWC reports the seasonal chloramine to free chlorine switch for the Sweeney and Indian Creek plants; the state filter plant evaluation schematic shows clarifiers and rapid sand filters at Sweeney.",
+    "notes": "2025 CCR confirms the seasonal chloramine to free chlorine switch at Sweeney and Indian Creek. The state filter plant evaluation schematic and text show adsorption clarifiers, multimedia rapid sand filters, gas chlorine, anhydrous ammonia and polyphosphate corrosion control at Sweeney. Filtered yes, local plant only.",
     "sources": [
       "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
       "https://www.mawc.org/sites/default/files/pages/george_r_sweeney_fppe_2018_excerpt.pdf"
@@ -133,32 +136,29 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "MAWC states plainly that it does not fluoridate any of the water supplied from its treatment facilities.",
+    "notes": "MAWC 2025 CCR states plainly that it does not fluoridate any of the water supplied from its treatment facilities. Local Sweeney answer no, not copied from any seller.",
     "sources": [
       "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No reclaimed water or potable reuse is listed in this system's own source supply in the utility and CCR sources used; the supply described is the surface water, reservoir and or well sources in the chain.",
+    "notes": "No reclaimed water or potable reuse is listed in this system own source supply in the 2025 CCR and MAWC history opened. The supply described is Beaver Run Reservoir surface water, with Indian Creek brief issue support. Potable reuse none.",
     "sources": [
       "https://www.mawc.org/sites/default/files/2026-04/2025ccr_icgrs.pdf",
       "https://www.mawc.org/history"
     ]
   },
-  "local_knowledge": "Beaver Run is a protected reservoir system with MAWC-owned watershed land, and the disinfectant itself changes with the season, chloramine in warm months and free chlorine in winter.",
-  "open_questions": [
-    "How much of the Sweeney PWSID service area normally receives blended Indian Creek water, versus emergency-only support, was not quantified in the CCR and history pages tried. Checker to confirm before any normal seller entry is added.",
-    "Coordinates were not recorded from sourced pins, so all lat and lon are null."
-  ],
+  "local_knowledge": "Beaver Run is a protected reservoir system with MAWC owned watershed land over 4,800 acres, and the disinfectant itself changes with the season, chloramine in warm months and free chlorine in winter.",
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder PA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker PA 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checker PA 1 opened every packet URL plus MAWC home. Identity confirmed: 2025 CCR lists George R. Sweeney plant PWSID 5650032, Beaver Run Reservoir 11 billion gallons, plant capacity 24 MGD, 2025 average 19.4 MGD. EPA population 143000 kept, source water report says Sweeney serves over 140,000 customers and MAWC owns over 4,800 acres. Service area corrected to northern MAWC territory per MAWC history. Open question resolved: history describes the 19 mile 48 inch Indian Creek interconnection as support in a brief issue at either plant, with no normal blended share published, so unsupported blended supply wording was removed, backup kept, and no buys_water_from seller added. Treatment verified local: adsorption clarifiers and multimedia rapid sand filters in the state filter plant evaluation, filtered yes unchanged, seasonal chloramine and free chlorine confirmed in 2025 CCR. Fluoride local no confirmed by CCR statement that MAWC does not fluoridate. Potable reuse none, no reuse in CCR or history supply description. Pin added only for Beaver Run Reservoir named place from USGS place names via TopoQuest, 40.48347 -79.55937, gnis. All other steps remain null, lines areas and unpublished intake plant and tank points. Builder notes preserved in built_by and built_on. Final blockers: none found for this packet. Never final, Claude final still required.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
