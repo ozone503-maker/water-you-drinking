@@ -1,0 +1,117 @@
+{
+  "pwsid": "NJ0238001",
+  "system_name": "Veolia Water New Jersey Hackensack",
+  "state": "NJ",
+  "city_or_area": "Parts of Bergen and Hudson counties",
+  "population_served": 792713,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://mywater.veolia.us",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Hackensack River and Pascack Brook watersheds",
+      "what_happens_here": "Rainfall and runoff in the Hackensack River and Pascack Brook watersheds feed the reservoir system, with Lake DeForest adding supply from Rockland County, New York.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Oradell, Woodcliff Lake, Lake Tappan and Lake DeForest reservoirs",
+      "what_happens_here": "Customers in parts of Bergen and Hudson counties receive water primarily from these four reservoirs; Oradell is fed by the Hackensack River and Pascack Brook, and Woodcliff Lake sits on Pascack Brook.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Haworth Water Treatment Plant",
+      "what_happens_here": "Surface water from the reservoirs is treated at Haworth with ozone and high-rate dissolved air flotation, filtration, pH adjustment, zinc orthophosphate corrosion control and chloramine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Bergen and Hudson county taps",
+      "what_happens_here": "Treated water, plus any supplemental interconnection water disinfected with chlorine, moves through distribution to homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Jersey City MUA and other supplier interconnections",
+      "when_used": "Supplemental purchased water through interconnections, including Jersey City MUA water purchased in 2025 to supplement Veolia's own reservoir supply; recorded as backup rather than a normal seller so the mutual Veolia and Jersey City interconnection does not form a seller loop.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ozone purification",
+      "High-rate dissolved air flotation clarification",
+      "Filtration",
+      "pH adjustment with sulfuric acid and sodium hydroxide",
+      "Zinc orthophosphate corrosion control",
+      "Chloramine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "The Haworth plant treatment sequence is listed in the utility consumer confidence report.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride addition is listed in the Haworth treatment process in the report checked, and no Bergen County system appears on NJDEP's fluoride-adjusted supplies list. Checker to confirm against the current report table.",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf",
+      "https://www.nj.gov/dep/watersupply/pdf/fluoride_pws.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "sources": [
+      "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf",
+      "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
+    ]
+  },
+  "local_knowledge": "North Jersey's biggest system drinks from four reservoirs straddling the New York line, treated at Haworth with ozone and dissolved air flotation.",
+  "open_questions": [
+    "Supplemental purchase share from Jersey City MUA and other interconnections is not published as a clean percent in the report checked, so no normal-supply seller or share_percent is recorded; checker to settle blend versus emergency from NJDEP Drinking Water Viewer purchase records.",
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder NJ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "pwsid": "NJ2004002",
+  "system_name": "NJ American Water - Raritan",
+  "state": "NJ",
+  "city_or_area": "Central New Jersey, including Somerville, Bridgewater and Princeton area communities",
+  "population_served": 615430,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.amwater.com/njaw",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Raritan River, Millstone River and Delaware and Raritan Canal",
+      "what_happens_here": "Seven surface water intakes draw from the Raritan and Millstone rivers and the Delaware and Raritan Canal.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Brunswick, Stockton, Basalt, Passaic and Glacial Drift aquifers",
+      "what_happens_here": "About 98 wells draw groundwater from these aquifers, blended with treated surface water depending on area and demand.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Raritan system wells",
+      "what_happens_here": "Groundwater supplies are disinfected with chlorine before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Raritan-Millstone Water Treatment Plant and system plants",
+      "what_happens_here": "Surface water supplies are treated and finished with chloramines to maintain water quality in distribution; the Raritan-Millstone plant is the named main surface plant in the fluoride notice.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/resources/ccr/raritan.pdf",
+        "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Raritan system taps",
+      "what_happens_here": "Blended river, canal and well water is delivered across the central New Jersey service area, with added fluoride listed for named communities in the report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "One purchased surface water source",
+      "when_used": "The report counts one purchased surface water source alongside its own intakes and wells; the seller is not named in the pages checked, so it is recorded here pending checker identification rather than as a guessed seller.",
+      "sources": [
+        "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Surface water treatment and filtration",
+      "Chloramine disinfection for surface supplies",
+      "Chlorine disinfection for groundwater supplies",
+      "Fluoride addition in certain areas"
+    ],
+    "filtered": "yes",
+    "notes": "Surface supplies are treated with chloramines and groundwater disinfected with chlorine, per the report; filtration is part of surface treatment, checker to confirm plant by plant steps.",
+    "sources": [
+      "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "In certain areas fluoride is added at 0.6 to 0.8 ppm at the treatment plant, but fluoridation at the Raritan-Millstone plant has been suspended since 2022 plant upgrades, so added fluoride is area and plant dependent right now. Checker must settle current status before final.",
+    "sources": [
+      "http://amwater.com/resources/ccr/raritan.pdf",
+      "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "sources": [
+      "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf",
+      "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
+    ]
+  },
+  "local_knowledge": "A river, a canal and 98 wells blended across central Jersey, with fluoride added in some areas and paused at the main plant.",
+  "open_questions": [
+    "Current fluoride status after the Raritan-Millstone suspension needs a dated utility confirmation; enum is yes because the system adds fluoride in certain areas.",
+    "The one purchased surface water source is unnamed in the report pages checked; checker to identify the seller and PWSID from NJDEP records.",
+    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder NJ",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
