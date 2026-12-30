@@ -1,0 +1,99 @@
+{
+  "pwsid": "SC0820002",
+  "system_name": "BCWSA Sangaree Water District",
+  "state": "SC",
+  "city_or_area": "Sangaree and Berkeley County",
+  "population_served": 95345,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water (purchased)",
+  "utility_website": "https://bcws.berkeleycountysc.gov/customers/water-quality/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "SC0820008",
+      "name": "Lake Moultrie Regional Water System (Santee Cooper)",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "State detail lists Santee Cooper Regional Water as the active source and seller SC0820008; primary source type is purchased surface water.",
+      "sources": [
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=698&tinwsys_st_code=SC&wsnumber=SC0820002",
+        "https://bcws.berkeleycountysc.gov/customers/water-quality/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Santee Cooper Regional Water System transmission pipeline",
+      "what_happens_here": "Berkeley County Water and Sanitation receives treated Lake Moultrie water through the regional system's transmission pipeline; the seller packet traces the lake and plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://bcws.berkeleycountysc.gov/customers/water-quality/",
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=698&tinwsys_st_code=SC&wsnumber=SC0820002"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "service_area",
+      "name": "Sangaree taps",
+      "what_happens_here": "BCWSA distributes the purchased treated water to Sangaree customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://bcws.berkeleycountysc.gov/customers/water-quality/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Charleston Water System connection",
+      "when_used": "State system detail lists a Charleston Water System connection as inactive; former wells are also listed inactive. Checker to confirm emergency status.",
+      "sources": [
+        "https://dww.des.sc.gov/DWW/JSP/WaterSystemDetail.jsp?tinwsys_is_number=698&tinwsys_st_code=SC&wsnumber=SC0820002"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Sangaree does not treat its own supply; it distributes treated water bought from the Santee Cooper Lake Moultrie Regional system, with chloramines maintained in distribution.",
+    "sources": [
+      "https://bcws.berkeleycountysc.gov/customers/water-quality/",
+      "https://BCWS.b-cdn.net/wp-content/uploads/docs/2022-Sangaree-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Sangaree adds no fluoride itself. The seller maintains fluoride concentrations; the app picks that up from the seller packet.",
+    "sources": [
+      "https://BCWS.b-cdn.net/wp-content/uploads/docs/2022-Sangaree-CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
+    "sources": [
+      "https://bcws.berkeleycountysc.gov/customers/water-quality/",
+      "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
+    ]
+  },
+  "local_knowledge": "Sangaree's glass is Lake Moultrie water treated by Santee Cooper and bought wholesale.",
+  "open_questions": [
+    "Checker: confirm whether the inactive Charleston connection and old wells are usable emergency backups before final.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder SC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

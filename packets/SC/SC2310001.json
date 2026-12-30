@@ -1,0 +1,129 @@
+{
+  "pwsid": "SC2310001",
+  "system_name": "Greenville Water",
+  "state": "SC",
+  "city_or_area": "Greenville and northern Greenville County",
+  "population_served": 426057,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.greenvillewater.com/documents/CCR-2025.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Table Rock Reservoir and North Saluda Reservoir",
+      "what_happens_here": "Protected Blue Ridge foothill reservoirs in northern Greenville County supply the Stovall plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Keowee",
+      "what_happens_here": "Lake Keowee supplies the Adkins plant under a state surface water withdrawal permit.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "L.B. Stovall Treatment Plant",
+      "what_happens_here": "75 MGD plant filtering Table Rock and North Saluda water, using dissolved air flotation for particle removal.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Witty Adkins Treatment Plant",
+      "what_happens_here": "90 MGD conventional filtration plant treating Lake Keowee water with coagulation, sedimentation, filtration and disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Greenville Water taps",
+      "what_happens_here": "Treated water from the two plants serves Greenville Water customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Three-source, two-plant supply",
+      "when_used": "Table Rock, North Saluda and Lake Keowee feed two separate plants, so no single reservoir or plant is the whole supply.",
+      "sources": [
+        "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation",
+      "Dissolved air flotation at Stovall",
+      "Sedimentation at Adkins",
+      "Filtration",
+      "Chloramine disinfection",
+      "Fluoride addition",
+      "Corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Stovall uses dissolved air flotation instead of sedimentation; Adkins is conventional filtration. Both filter and disinfect.",
+    "sources": [
+      "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is provided to prevent tooth decay; 2025 report lists about 0.6 ppm at both plants.",
+    "sources": [
+      "https://www.greenvillewater.com/documents/CCR-2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
+    "sources": [
+      "https://www.greenvillewater.com/documents/CCR-2025.pdf",
+      "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
+    ]
+  },
+  "local_knowledge": "Greenville drinks protected mountain reservoir water from Table Rock and North Saluda, plus Lake Keowee water.",
+  "open_questions": [
+    "Checker: confirm current Stovall and Adkins capacity figures against the latest CCR before final.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder SC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

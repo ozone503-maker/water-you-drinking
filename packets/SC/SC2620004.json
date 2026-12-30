@@ -1,0 +1,98 @@
+{
+  "pwsid": "SC2620004",
+  "system_name": "Grand Strand Water & Sewer Authority, Bull Creek",
+  "state": "SC",
+  "city_or_area": "Horry County and the Grand Strand",
+  "population_served": 252840,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Bull Creek, branch of the Great Pee Dee River",
+      "what_happens_here": "Bull Creek, north of the confluence of the Waccamaw and Pee Dee rivers, is the raw water source.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
+        "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Bull Creek Regional Water Treatment Plant",
+      "what_happens_here": "Regional surface water plant treating Bull Creek water for GSWSA customers and wholesale buyers including Conway, Little River and Loris.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
+        "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Grand Strand Bull Creek taps",
+      "what_happens_here": "Treated Bull Creek water serves GSWSA retail and wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Surface water treatment",
+      "Filtration",
+      "Chloramine and chlorine disinfection",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Bull Creek is a surface water treatment plant; buyer reports list chloramine and chlorine disinfectants and treated surface water from the Great Pee Dee watershed.",
+    "sources": [
+      "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report",
+      "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is listed as a drinking water additive to prevent tooth decay in Bull Creek water in buyer reports.",
+    "sources": [
+      "http://afc.nmb.us/DocumentCenter/View/6207/2025-Annual-Water-Quality-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
+    "sources": [
+      "https://cms1files.revize.com/conway/SC2610008_SC2620001_Conway_Conway%20Rural%20CCR%20CY2024_20250414.pdf",
+      "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
+    ]
+  },
+  "local_knowledge": "Bull Creek water is Great Pee Dee watershed water, not Waccamaw River water; the Waccamaw feeds the separate Myrtle Beach plant via the Intracoastal Waterway.",
+  "open_questions": [
+    "Checker: pull GSWSA's own current Bull Creek CCR to confirm treatment steps, fluoride level and any groundwater blending in this system before final.",
+    "No backup source was confirmed in the sources checked.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder SC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

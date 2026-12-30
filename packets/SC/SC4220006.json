@@ -1,0 +1,126 @@
+{
+  "pwsid": "SC4220006",
+  "system_name": "SJWD Water District, Middle Tyger",
+  "state": "SC",
+  "city_or_area": "Startex, Jackson, Wellford, Duncan, Lyman and western Spartanburg County",
+  "population_served": 89531,
+  "population_note": "EPA master list count retained exactly as listed.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "SC4210001",
+      "name": "Spartanburg Water System",
+      "share_type": "blend",
+      "share_percent": 1.13,
+      "notes": "SJWD purchased 32,635,000 gallons from Spartanburg Water in 2025, about 1.13 percent of total volume produced.",
+      "sources": [
+        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Lyman Lake on the Middle Tyger River",
+      "what_happens_here": "Middle Tyger River source water originating in northern Greenville and Spartanburg counties.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "lake",
+      "name": "Lake Cooley and North Tyger Reservoir",
+      "what_happens_here": "North Tyger River sources feeding the same treatment facilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "SJWD treatment facilities, Groce Road, Lyman",
+      "what_happens_here": "Two plants: a conventional facility with sedimentation and multi-media filtration, and a membrane filtration plant. Corrosion inhibitor is added.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "SJWD taps",
+      "what_happens_here": "Treated Tyger River water, plus a small wholesale blend, serves SJWD customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "sources": [
+        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Spartanburg Water wholesale purchase",
+      "when_used": "Wholesale supplement, about 1.13 percent of 2025 volume; recorded as a blend seller so the glass answer includes Spartanburg fluoride.",
+      "sources": [
+        "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Sedimentation",
+      "Multi-media filtration",
+      "Membrane filtration",
+      "Disinfection",
+      "Corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Conventional plus membrane filtration plants on Groce Road in Lyman.",
+    "sources": [
+      "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "SJWD does not add fluoride; fluoride was not detected in its finished water in 2025. The small Spartanburg blend carries seller fluoride, picked up from the seller packet.",
+    "sources": [
+      "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse supply was found in the sources checked. The 2025 SC State Water Plan says South Carolina has no statutes or regulations for direct or indirect potable reuse; reclaimed water use described is non-potable such as golf course irrigation.",
+    "sources": [
+      "https://www.sjwd.com/wp-content/uploads/2026/05/2025-CCR.pdf",
+      "http://des.sc.gov/sites/des/files/Documents/BOW/WaterSC/SWP/Chapter6.pdf"
+    ]
+  },
+  "local_knowledge": "SJWD drinks Tyger River water from Lyman Lake, Lake Cooley and North Tyger Reservoir, with no fluoride added locally.",
+  "open_questions": [
+    "Checker: state detail also lists active Greer CPW and Blue Ridge Water connections; confirm whether they are normal supply, emergency, or sales connections before final. Only the CCR-documented Spartanburg blend is recorded as a seller.",
+    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+  ],
+  "review": {
+    "built_by": "Muse builder SC",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
