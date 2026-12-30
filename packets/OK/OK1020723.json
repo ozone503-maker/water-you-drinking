@@ -1,0 +1,132 @@
+{
+  "pwsid": "OK1020723",
+  "system_name": "Edmond PWA",
+  "state": "OK",
+  "city_or_area": "Edmond, Oklahoma County",
+  "population_served": 79408,
+  "population_note": "EPA and master-list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.edmondok.gov/698/Water-Quality-Report",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OK1020902",
+      "name": "Oklahoma City",
+      "share_type": "seasonal",
+      "share_percent": null,
+      "notes": "Edmond's third, secondary source is treated water purchased from Oklahoma City, used during summer months when needed and blended into distribution. No published share percent was found in the sources used.",
+      "sources": [
+        "https://www.edmondok.gov/DocumentCenter/View/10922/",
+        "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Lake Arcadia",
+      "what_happens_here": "Surface-water source on the Deep Fork River, treated at the Arcadia Lake Water Treatment Plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.edmondok.gov/698/Water-Quality-Report",
+        "https://www.edmondok.gov/DocumentCenter/View/10922/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Garber-Wellington aquifer wells",
+      "what_happens_here": "About 60 city wells in the Garber-Wellington aquifer are the second primary source. No well pins: locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.edmondok.gov/698/Water-Quality-Report",
+        "https://www.edmondok.gov/DocumentCenter/View/10922/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Arcadia Lake Water Treatment Plant",
+      "what_happens_here": "Built in 1987 and designed for 12 million gallons a day, with screening, flocculation and clarification, lime softening and granular activated carbon filtration in the process description. Expansion toward 30 million gallons a day is under way.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.edmondok.gov/DocumentCenter/View/10922/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Edmond taps",
+      "what_happens_here": "Treated lake water and well water, plus seasonal purchased Oklahoma City water when used, reach Edmond customers through pumping stations, towers and tanks.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.edmondok.gov/DocumentCenter/View/10922/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Purchased Oklahoma City water",
+      "when_used": "Secondary source used in summer months when needed, blended at a ground storage tank, listed as a seasonal seller in buys_water_from.",
+      "sources": [
+        "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm",
+        "https://www.edmondok.gov/DocumentCenter/View/10922/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Screening, flocculation and clarification of Arcadia Lake water",
+      "Lime softening and granular activated carbon filtration",
+      "Free chlorine disinfection in Edmond's own system",
+      "Well water pumping and blending"
+    ],
+    "filtered": "yes",
+    "notes": "The city annual report describes the Arcadia plant process including screens, flocculation, clarifiers and new granular activated carbon filters. Edmond uses free chlorine, unlike Oklahoma City chloramine, which is why dialysis notices go out before a purchase.",
+    "sources": [
+      "https://www.edmondok.gov/DocumentCenter/View/10922/",
+      "https://edmondlifeandleisure.com/edmond-and-a-possible-okc-water-purchase-p25431-87.htm"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Edmond does not fluoridate its own supply. The city said the Arcadia plant was designed for fluoridation in the 1980s but it was never implemented because dosing at the plant plus every well was too large an operational task. The 2025 report shows fluoride 0.20 to 0.22 ppm, and seasonal Oklahoma City water brings its own fluoride when purchased.",
+    "sources": [
+      "https://fluoridealert.org/news/edmond-city-chooses-not-to-fluoridate-its-water-supply/",
+      "https://www.edmondok.gov/698/Water-Quality-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The city sources used name Arcadia Lake, Garber-Wellington wells and purchased Oklahoma City water and do not describe a potable reuse program. Whether upstream treated wastewater discharges to Arcadia Lake should count as indirect reuse was not settled from a utility, state or EPA source.",
+    "sources": [
+      "https://www.edmondok.gov/698/Water-Quality-Report",
+      "https://www.edmondok.gov/DocumentCenter/View/10922/"
+    ]
+  },
+  "local_knowledge": "Edmond is half lake, half aquifer, with Oklahoma City as the summer relief valve. It never turned on fluoridation, so the only added fluoride in an Edmond glass arrives inside purchased Oklahoma City water.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Confirm whether the Oklahoma City purchase happened in the most recent summer and any utility-published volume, to keep seasonal versus blend accurate."
+  ],
+  "review": {
+    "built_by": "Muse builder OK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

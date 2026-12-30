@@ -1,0 +1,126 @@
+{
+  "pwsid": "OK2001412",
+  "system_name": "Moore Public Works Authority",
+  "state": "OK",
+  "city_or_area": "Moore, Cleveland County",
+  "population_served": 55083,
+  "population_note": "EPA and master-list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OK1020902",
+      "name": "Oklahoma City",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Moore buys treated water from Oklahoma City through a consecutive connection, blended with its own groundwater well supply. No published share percent was found in the sources used.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Garber-Wellington aquifer, Central Oklahoma aquifer",
+      "what_happens_here": "Groundwater under Moore and central Oklahoma, the source for the city's wells and the reason arsenic and other natural minerals appear in its report.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://plumber-oklahomacity-ok-plumbers-plumbing.com/moore-ok/",
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Moore groundwater wells",
+      "what_happens_here": "23 groundwater wells in the 2025 report supply the city's own water. No well pins: locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Water towers and distribution storage",
+      "what_happens_here": "Well water and purchased Oklahoma City water are stored and blended before distribution. Older city descriptions cite five water towers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://mollmanswater.com/water-quality-in-moore-ok",
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Moore taps",
+      "what_happens_here": "Blended well water and purchased Oklahoma City treated water reach Moore customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Purchased Oklahoma City water",
+      "when_used": "Treated water bought from Oklahoma City alongside the well supply, listed as a blend seller in buys_water_from.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Groundwater well production and storage, with local disinfection and any filtration not described in the sources used",
+      "Purchased Oklahoma City water arrives already treated by Oklahoma City"
+    ],
+    "filtered": "unknown",
+    "notes": "Unknown whether Moore filters its own well water. The report sources used name wells and purchased water but do not describe local filtration or disinfection steps, so no local treatment step is claimed beyond production and storage.",
+    "sources": [
+      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown whether Moore itself adds fluoride. The 2025 report shows fluoride 0.18 to 0.64 ppm in Moore water and fluoridated purchased Oklahoma City water in the seller table, but the sources used did not settle local addition versus natural aquifer fluoride plus the Oklahoma City blend.",
+    "sources": [
+      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "unknown",
+    "notes": "Unknown in this build. The report sources used name groundwater wells and purchased Oklahoma City water and do not describe a potable reuse program.",
+    "sources": [
+      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK2001412.pdf"
+    ]
+  },
+  "local_knowledge": "Moore sits on the Garber-Wellington aquifer and pumps its own wells, then tops up with finished Oklahoma City water, so one tap can carry both aquifer minerals and reservoir water from the far side of the state.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
+    "Settle treatment_local and fluoride_local from a utility source: how are Moore wells disinfected or filtered, and does Moore add fluoride?",
+    "Find a utility-published share for purchased Oklahoma City water versus well production."
+  ],
+  "review": {
+    "built_by": "Muse builder OK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

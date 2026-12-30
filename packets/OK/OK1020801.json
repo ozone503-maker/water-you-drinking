@@ -1,0 +1,131 @@
+{
+  "pwsid": "OK1020801",
+  "system_name": "Norman Utilities Authority",
+  "state": "OK",
+  "city_or_area": "Norman, Cleveland County",
+  "population_served": 104868,
+  "population_note": "EPA and master-list number kept as population_served.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "OK1020902",
+      "name": "Oklahoma City",
+      "share_type": "blend",
+      "share_percent": 8,
+      "notes": "Norman regularly purchases treated Oklahoma City water, about 1 million gallons a day and roughly 8 percent of supply in the sources used, blended with Lake Thunderbird and well water. The connection can deliver more in emergencies.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
+        "https://water360.com.au/case-study/draft-norman-lake-thunderbird-water-reuse-field-research-project-for-inland-indirect-potable-reuse/"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Lake Thunderbird",
+      "what_happens_here": "Surface-water source treated at the city's Vernon Campbell Water Treatment Plant. The 2025 report lists Thunderbird Lake alongside 43 groundwater wells.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
+        "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Garber-Wellington aquifer wells",
+      "what_happens_here": "About 40 to 43 municipal wells supply groundwater. No well pins: locations not published in the sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
+        "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Vernon Campbell Water Treatment Plant",
+      "what_happens_here": "Lake water is treated with a coagulant, softened, and stored at the plant and in water towers. A future groundwater treatment facility will add disinfectant residual to well water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality",
+        "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Norman taps",
+      "what_happens_here": "Lake, well and purchased Oklahoma City water blend in Norman's distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
+        "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Oklahoma City emergency capacity",
+      "when_used": "Beyond the regular roughly 1 million gallon a day purchase, the Oklahoma City connection provides emergency supply at higher delivery rates during extreme demand or system emergency.",
+      "sources": [
+        "https://mccmeetingspublic.blob.core.usgovcloudapi.net/normanok-meet-b7af1c73f9cc40859539dae8eb3c2406/ITEM-Attachment-001-925319ad703c4ca98c063fefa95bfaab.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Coagulation and softening of Lake Thunderbird water at the Vernon Campbell plant",
+      "Filtration and disinfection at the surface-water plant, with chloramine reported in finished water",
+      "Well water blending, with a planned groundwater facility to add disinfectant residual"
+    ],
+    "filtered": "yes",
+    "notes": "The city water-quality page describes coagulant treatment and softening of lake water at the plant. Well water treatment is thinner in the sources used, and a groundwater disinfectant facility is planned for construction starting in 2027.",
+    "sources": [
+      "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality",
+      "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Unknown whether Norman itself adds fluoride. The report shows fluoride up to 0.67 ppm and the city page averages 0.51 mg/L leaving the plant and 0.37 mg/L in well water, while purchased Oklahoma City water is fluoridated by Oklahoma City. Sources used did not settle local addition versus natural fluoride plus the Oklahoma City blend.",
+    "sources": [
+      "http://sdwis.deq.state.ok.us/DWW/CCReports/OK1020801.pdf",
+      "https://www.normanok.gov/your-government/departments/utilities/water-treatment/water-quality"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "planned",
+    "notes": "Planned, not current supply. Norman ran an indirect potable reuse pilot from 2020 to 2022 with no water discharged, exploring returning highly treated reclamation water to Lake Thunderbird. The city said in October 2026 that route is not being immediately pursued because of cost, with future movement in the AIM Norman water master plan.",
+    "sources": [
+      "https://www.normanok.gov/news/final-plat-normans-groundwater-treatment-facility-approved"
+    ]
+  },
+  "local_knowledge": "Norman runs on three legs: Lake Thunderbird, Garber-Wellington wells, and a steady purchase from Oklahoma City that started as an emergency connection. Its reuse pilot would have closed the loop back into Thunderbird, but cost parked it.",
+  "open_questions": [
+    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
+    "Settle fluoride_local: does Norman add fluoride at the Campbell plant or wells, or is the level natural plus purchased Oklahoma City water?",
+    "Confirm the current Oklahoma City share percent from a utility-published figure; 8 percent here is approximate from the sources used."
+  ],
+  "review": {
+    "built_by": "Muse builder OK",
+    "built_on": "2026-12-29",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
