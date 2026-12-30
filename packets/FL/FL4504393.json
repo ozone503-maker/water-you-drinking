@@ -2,7 +2,7 @@
   "pwsid": "FL4504393",
   "system_name": "Palm Beach County Water Utilities",
   "state": "FL",
-  "city_or_area": "Eastern Palm Beach County service area, unincorporated county plus Royal Palm Beach, Greenacres and Haverhill",
+  "city_or_area": "Palm Beach County, eastern region plus western Glades region of Belle Glade, Pahokee and South Bay, one PWSID with two regions",
   "population_served": 671114,
   "population_note": "EPA population from the master list for this PWSID, kept exact. Any different utility or regional count is noted in local_knowledge or open_questions, not substituted here.",
   "epa_source_type": "Groundwater",
@@ -13,129 +13,157 @@
     {
       "step": 1,
       "kind": "aquifer",
-      "name": "Biscayne Aquifer (eastern system)",
-      "what_happens_here": "Eastern source water is the surficial Biscayne Aquifer, collected about 150 feet underground. The county CCR also describes a western Floridan system for Belle Glade, Pahokee and South Bay; see open question on system split.",
+      "name": "Biscayne Aquifer, eastern region",
+      "what_happens_here": "Eastern source water is the surficial Biscayne Aquifer, collected about 150 feet underground.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx"
       ]
     },
     {
       "step": 2,
-      "kind": "well_field",
-      "name": "Eastern wellfields",
-      "what_happens_here": "Pumps draw from the most permeable layer of the Biscayne Aquifer to four eastern drinking water plants.",
+      "kind": "aquifer",
+      "name": "Floridan Aquifer, western region",
+      "what_happens_here": "Western source water is the deeper Floridan Aquifer, collected between 1,000 and 1,200 feet underground. It is brackish at the western plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
+        "http://www.pbcgov.com/pubInf/Agenda/20210608/3K5.pdf"
       ]
     },
     {
       "step": 3,
-      "kind": "treatment_plant",
-      "name": "Four eastern water treatment plants",
-      "what_happens_here": "Five county plants in total use lime softening with ion exchange, nanofiltration, or reverse osmosis matched to source water.",
+      "kind": "well_field",
+      "name": "Eastern and western wellfields",
+      "what_happens_here": "Eastern pumps draw from the most permeable layer of the Biscayne Aquifer to four eastern plants. Western wells pump Floridan water to the western plant.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
       ]
     },
     {
       "step": 4,
-      "kind": "storage",
-      "name": "Plant reservoirs",
-      "what_happens_here": "Treated water leaves plant reservoirs after disinfection.",
+      "kind": "treatment_plant",
+      "name": "Four eastern water treatment plants",
+      "what_happens_here": "Eastern plants use lime softening with ion exchange, nanofiltration, or reverse osmosis matched to source water, with granular filtration after lime softening and ion exchange. Chloramine is added in the east.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
+        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx"
       ]
     },
     {
       "step": 5,
-      "kind": "pipeline",
-      "name": "County distribution grid",
-      "what_happens_here": "More than 2,500 miles of water lines.",
+      "kind": "desalination",
+      "name": "Water Treatment Plant No. 11, Lake Region, Belle Glade",
+      "what_happens_here": "Sole drinking water source for Belle Glade, Pahokee and South Bay. Reverse osmosis membranes treat brackish Floridan Aquifer raw water. Chlorine is added in the west.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf"
+        "http://www.pbcgov.com/pubInf/Agenda/20210608/3K5.pdf",
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
       ]
     },
     {
       "step": 6,
-      "kind": "service_area",
-      "name": "Eastern Palm Beach County taps",
-      "what_happens_here": "Unincorporated Palm Beach County plus Royal Palm Beach, Greenacres and Haverhill in the eastern service area described in the report summaries.",
+      "kind": "storage",
+      "name": "Plant reservoirs and storage",
+      "what_happens_here": "Treated water leaves plant reservoirs after disinfection. The 2025 CCR lists 60 million gallons of storage capacity.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
       "sources": [
-        "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-        "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf",
-        "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter"
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "pipeline",
+      "name": "County distribution grid",
+      "what_happens_here": "More than 2,500 miles of water lines, with pump stations and ground and elevated storage tanks.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
+      "sources": [
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
+      ]
+    },
+    {
+      "step": 8,
+      "kind": "service_area",
+      "name": "Eastern and western Palm Beach County taps",
+      "what_happens_here": "East, unincorporated Palm Beach County plus Royal Palm Beach, Greenacres and Haverhill. West, Belle Glade, Pahokee and South Bay. Other county cities have their own utilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Grouped or regional step, no single sourced pin used.",
+      "sources": [
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Stored treated water",
+      "when_used": "60 million gallons of storage capacity in case of emergency, per 2025 CCR. No normal bought-water seller was found. Checker searched the 2025 CCR and county water quality and reclaimed pages for interconnect supply and found no normal seller to list.",
+      "sources": [
+        "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
-      "Lime softening and ion exchange at some plants",
-      "Nanofiltration or reverse osmosis membrane treatment at others",
-      "Granular filtration after lime softening and ion exchange",
-      "Chloramine disinfection in the eastern area; chlorine in the western area"
+      "Lime softening and ion exchange at some eastern plants, then granular filtration",
+      "Nanofiltration or reverse osmosis membrane treatment at other plants",
+      "Reverse osmosis of brackish Floridan water at western WTP 11",
+      "Chloramine disinfection in the eastern area, chlorine in the western area"
     ],
     "filtered": "yes",
-    "notes": "Eastern plants filter or membrane-treat groundwater before chloramine disinfection.",
+    "notes": "All five plants filter or membrane-treat groundwater before disinfection.",
     "sources": [
+      "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf",
       "https://discover.pbc.gov/waterutilities/Pages/Water-Quality.aspx",
-      "https://discover.pbc.gov:443/waterutilities/PubDoc/CCR_2024.pdf",
-      "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter"
+      "http://www.pbcgov.com/pubInf/Agenda/20210608/3K5.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "County discontinued fluoride as an additive before July 1, 2025, ahead of the statewide requirement. Older triennial fluoride results predate the stop.",
+    "notes": "PBCWUD discontinued fluoride as an additive before July 1, 2025, ahead of the statewide requirement, per footnote in the 2025 CCR. Fluoride results in that report are triennial 2023 sampling from when fluoride was still added, eastern 0.898 ppm and western 0.716 ppm, and do not show current natural levels.",
     "sources": [
-      "https://flowwaterfl.com/post/pbcwud-whole-house-water-filter",
-      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+      "https://discover.pbcgov.org/waterutilities/PubDoc/CCR_2025.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "planned",
-    "notes": "Reclaimed water is used for irrigation, wetlands and cooling. The Green Cay Phase 2 project is described as a 2 MGD indirect potable reuse project to purify reclaimed water, convey it to park lakes and recharge the aquifer; operating potable supply was not confirmed, so planned.",
+    "notes": "Current reclaimed water is used for irrigation and constructed wetlands, separate from drinking distribution. Green Cay Phase II is a planned 2 million gallon a day indirect potable reuse project. The county page says it is slated to open in early 2027, will purify reclaimed water, flow to lakes and recharge groundwater. It was under construction at check, so planned, not indirect yet.",
     "sources": [
+      "https://discover.pbc.gov/waterutilities/Pages/Green-Cay-Phase-II.aspx",
       "https://discover.pbc.gov/waterutilities/Pages/Reclaimed-Water.aspx",
       "http://www.pbcgov.com/pubInf/Agenda/20230822/3K5.pdf"
     ]
   },
-  "local_knowledge": "Glass story: shallow Biscayne wells in the east, softened or membrane-treated, chloramine in the pipes. Green Cay purified reclaimed water is the planned indirect reuse chapter.",
+  "local_knowledge": "Glass story: two regions under one system. East, shallow Biscayne wells, softened or membrane-treated, chloramine in the pipes. West, deep brackish Floridan wells at Belle Glade, reverse osmosis, chlorine. Green Cay purified reclaimed water is the planned indirect reuse chapter, opening early 2027.",
   "open_questions": [
-    "Verify whether FL4504393 is eastern system only and the western Glades system is a separate PWSID; CCR covers eastern and western regions, and a secondary source listed the western plant under a different PWSID. Packet chain is eastern to match the large population.",
-    "Confirm Green Cay indirect potable reuse operating status and whether purified water reaches drinking wells; found project funding and objectives, not routine supply confirmation.",
-    "No backup source listed; checker to confirm emergency interconnects with neighboring utilities."
+    "Green Cay Phase II indirect potable reuse is slated to open early 2027. Recheck operating status before final, and change planned to indirect only when purified water routinely reaches lakes and recharges the pumped aquifer.",
+    "No normal bought-water seller found. Emergency interconnects with neighboring utilities were not confirmed in the 2025 CCR or county pages searched."
   ],
   "review": {
     "built_by": "Muse builder FL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker FL 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checker 2026-12-29, Muse checker FL 1. Opened all 6 unique packet links, plus official 2025 CCR, WTP 11 agenda and Green Cay Phase II page. Major fix, packet was eastern only. FL4504393 is one system with eastern Biscayne and western Floridan regions, so added western aquifer, WTP 11 reverse osmosis in Belle Glade, chlorine in west and Glades service area. Replaced flowwater and pureharbor with 2025 CCR. Fluoride no, discontinued before July 1, 2025, 2023 triennial results noted as pre-stop. Filtered yes. Reuse planned, Green Cay opens early 2027. Grouped steps, no pins. Checked, not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

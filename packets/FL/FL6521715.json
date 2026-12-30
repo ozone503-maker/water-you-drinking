@@ -13,15 +13,12 @@
       "pwsid": "FL6296139",
       "name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
       "share_type": "all",
-      "share_percent": null,
-      "notes": "St. Petersburg buys every drop from Tampa Bay Water and treats it at its own Cosme plant. Share is all bought raw regional supply, locally treated. Seller packet is not in the FL core 10 and was not built in this only-10 push, so this is a missing-seller blocker for check/final.",
+      "share_percent": 100,
+      "notes": "All. City 2024 CCR states Tampa Bay Water supplies all our drinking water, dynamic blend of groundwater, surface water and desalinated water. City has no own drinking water source, Cosme wellfield is Tampa Bay Water controlled. City treats bought supply at Cosme. Seller packet FL6296139 missing, final blocker.",
       "sources": [
         "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-        "https://www.stpete.org/news_detail_T30_R1426.php",
-        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
         "https://www.tampabaywater.org/water-quality-report-2025/",
-        "https://public-inspection.federalregister.gov/2021-22830.pdf",
-        "https://www.clearquestwater.com/post/st-petersburg-water-quality-guide-hardness-source"
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
       ]
     }
   ],
@@ -30,15 +27,13 @@
       "step": 1,
       "kind": "aquifer",
       "name": "Floridan Aquifer regional wellfields",
-      "what_happens_here": "Groundwater portion of the Tampa Bay Water blend comes from regional wellfields pumping the Floridan Aquifer.",
+      "what_happens_here": "Groundwater portion supplied by Tampa Bay Water wellfields pumping Floridan Aquifer. City owns no wellfield supply for drinking water.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-        "https://www.tampabaywater.org/water-quality-report-2025/",
-        "https://public-inspection.federalregister.gov/2021-22830.pdf",
-        "https://www.clearquestwater.com/post/st-petersburg-water-quality-guide-hardness-source"
+        "https://www.tampabaywater.org/water-quality-report-2025/"
       ]
     },
     {
@@ -48,11 +43,10 @@
       "what_happens_here": "Surface portion of the regional blend.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-        "https://www.tampabaywater.org/water-quality-report-2025/",
-        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+        "https://www.tampabaywater.org/water-quality-report-2025/"
       ]
     },
     {
@@ -60,14 +54,15 @@
       "kind": "reservoir",
       "name": "C.W. Bill Young Regional Reservoir",
       "what_happens_here": "Stored surplus river and canal water supplies the regional plant in dry times.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "lat": 27.80278,
+      "lon": -82.17778,
+      "coords_from": "Published map coordinates for C.W. Bill Young Regional Reservoir, 27 degrees 48 minutes 10 seconds N, 82 degrees 10 minutes 40 seconds W.",
       "sources": [
         "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
         "https://www.tampabaywater.org/water-quality-report-2025/",
-        "https://public-inspection.federalregister.gov/2021-22830.pdf"
-      ]
+        "https://en.wikipedia.org/wiki/C._W._Bill_Young_Regional_Reservoir"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 4,
@@ -76,38 +71,36 @@
       "what_happens_here": "Desalinated seawater is the third source in the regional blend.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-        "https://www.tampabaywater.org/water-quality-report-2025/",
-        "https://public-inspection.federalregister.gov/2021-22830.pdf"
+        "https://www.tampabaywater.org/water-quality-report-2025/"
       ]
     },
     {
       "step": 5,
       "kind": "pipeline",
       "name": "Tampa Bay Water delivery to Cosme",
-      "what_happens_here": "Regional blend is delivered to the city Cosme plant in northwest Hillsborough County, about 26 to 30 miles from St. Petersburg in report summaries.",
+      "what_happens_here": "Regional blend delivered to city Cosme plant in northwest Hillsborough County. About 10.3 billion gallons treated at Cosme in 2024.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-        "https://www.stpete.org/news_detail_T30_R1426.php",
-        "https://aquapro.services/st-petersburg-water-treatment/"
+        "https://www.stpete.org/news_detail_T30_R1426.php"
       ]
     },
     {
       "step": 6,
       "kind": "treatment_plant",
       "name": "Cosme Water Treatment Plant",
-      "what_happens_here": "City treatment includes aeration, lime softening to help corrosion control, disinfection with chloramines, and filtration. Sodium hydroxide maintains stable pH.",
+      "what_happens_here": "Normal Cosme treatment: aeration, lime softening for corrosion control, filtration, chloramine disinfection, sodium hydroxide pH stabilization. Temporary change from September 8, 2026: softening equipment offline for rehabilitation during drought, city adds orthophosphate and polyphosphate blend. Packet describes normal process with temporary note.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-        "https://www.stpete.org/news_detail_T30_R1426.php"
+        "https://www.stpete.org/news_detail_T30_R1718.php"
       ]
     },
     {
@@ -117,7 +110,7 @@
       "what_happens_here": "City of St. Petersburg Water Resources customers, separate from Pinellas County Utilities.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced coordinates used in this build; add EPA service-area or GNIS pins at check stage.",
+      "coords_from": "Grouped or areal step, no single public point pinned.",
       "sources": [
         "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
         "https://www.stpete.org/news_detail_T30_R1426.php"
@@ -142,45 +135,41 @@
       "Sodium hydroxide pH stabilization"
     ],
     "filtered": "yes",
-    "notes": "Cosme filters the bought regional blend locally, so filtered is yes even though share_type is all.",
+    "notes": "Cosme filters bought regional blend locally, filtered yes even though share is all bought. Lime softening temporarily offline from September 2026 rehabilitation, filtration remains in normal process description.",
     "sources": [
       "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-      "https://www.stpete.org/news_detail_T30_R1426.php"
+      "https://www.stpete.org/news_detail_T30_R1718.php"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "City ceased adding fluoride the week of June 16, 2025 to comply with Senate Bill 700 by July 1, 2025. Naturally occurring fluoride remains and is monitored.",
+    "notes": "No longer added. City ceased adding fluoride week of June 16, 2025 as supplies depleted, to comply with Senate Bill 700 by July 1, 2025. History: St. Petersburg continued fluoridating during Pinellas County 2011 to 2013 county pause, city adjusted fluoride for decades. Naturally occurring fluoride remains and is monitored. 2024 CCR said fluoride is added, superseded by June 2025 city notice.",
     "sources": [
-      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
       "https://www.stpete.org/news_detail_T30_R1426.php",
-      "https://pureharborwater.com/blog/fluoride-in-florida-tap-water"
+      "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Supply is Tampa Bay Water groundwater, surface water and desalinated seawater treated at Cosme. No reclaimed water is listed in the drinking blend.",
+    "notes": "Supply is Tampa Bay Water groundwater, surface water and desalinated seawater treated at Cosme. No reclaimed water listed in drinking blend. City reclaimed water is nonpotable irrigation supply.",
     "sources": [
       "https://cms5.revize.com/revize/stpete/Residents/utility_services/water_services/docs/Water%20Quality%20Report%202024-25%20Web_v07.pdf?t=202505021214560&t=202505021214560",
-      "https://www.stpete.org/news_detail_T30_R1426.php",
-      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources",
-      "https://www.tampabaywater.org/water-quality-report-2025/",
-      "https://public-inspection.federalregister.gov/2021-22830.pdf"
+      "https://www.tampabaywater.org/water-quality-report-2025/"
     ]
   },
   "local_knowledge": "Glass story: no city-owned source; Tampa Bay Water blend piped to Cosme in Hillsborough County, lime-softened and filtered, then south to St. Pete taps.",
   "open_questions": [
-    "Confirm whether Cosme softening rehabilitation noted in 2026 city updates affects the normal treatment description at final check; packet describes the normal CCR process.",
-    "Seller packet FL6296139 is outside the core 10 and is a missing-seller blocker."
+    "Final blocker: seller packet FL6296139 Tampa Bay Water missing, share all, 100 percent.",
+    "Recheck Cosme softening rehabilitation end date at final. September 2026 city update says softening temporarily offline and orthophosphate and polyphosphate added, packet keeps normal CCR process plus temporary note."
   ],
   "review": {
     "built_by": "Muse builder FL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker FL 1",
+    "checked_on": "2026-12-29",
+    "checker_notes": "Checked 2026-12-29. Opened St. Petersburg 2024 CCR PDF, June 10 2025 fluoride notice, September 4 2026 treatment change notice, Tampa Bay Water 2025 CCR and sources page. Report years 2024 city, 2025 Tampa Bay Water. Fixes: share all set 100 percent from CCR supplies all wording, no city own wells, fluoride continued through county 2011 to 2013 pause then ceased week of June 16 2025, Cosme temporary softening offline noted, removed weak commercial sources, pinned Young Reservoir. Two builder URLs, AquaPro and ClearQuest St. Petersburg pages, returned browser 429 and were removed. Final blocker: missing seller FL6296139. Filtered yes, fluoride no, reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
