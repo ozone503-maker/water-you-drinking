@@ -64,7 +64,7 @@
       "step": 5,
       "kind": "service_area",
       "name": "North central Connecticut taps",
-      "what_happens_here": "The system serves East Granby, East Windsor, Ellington, Enfield, Mansfield, Somers, South Windsor, Stafford, Suffield, Tolland, Vernon and Windsor Locks.",
+      "what_happens_here": "The system serves East Granby, East Windsor, Ellington, Enfield, Mansfield, Somers, South Windsor, Stafford, Suffield, Tolland, Unionville, Vernon and Windsor Locks.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -83,8 +83,8 @@
       "Fluoride addition",
       "Corrosion control and pH adjustment"
     ],
-    "filtered": "yes",
-    "notes": "Surface water is filtered at the Rockville treatment facility and groundwater is treated at the well fields; the 2025 report lists a chlorine disinfectant residual.",
+    "filtered": "partly",
+    "notes": "Shenipsit Lake surface water is filtered at Rockville; groundwater is treated at the well fields and the 2025 CCR does not describe well-water filtration, so filtered is partly (surface leg filtered, well leg not proven filtered).",
     "sources": [
       "https://www.ctwater.com/media/zymljqob/2025-northern-western-ct0473011.pdf",
       "https://www.sjwater.com/media/meajtmsi/connecticut-water-2018-corporate-sustainabilty-report.pdf"
@@ -92,7 +92,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Connecticut law requires systems serving 20,000 or more people to add fluoride; the 2025 report lists fluoride as a water additive for dental health, detected up to 0.56 ppm across its sources.",
+    "notes": "Connecticut law requires systems over 20,000 to add fluoride to about 0.7 mg/L; 2025 CCR lists fluoride as water additive for dental health, ND to 0.56 ppm across sources/sample years, so entry-point coverage is flagged for Claude final.",
     "sources": [
       "https://www.ctwater.com/media/zymljqob/2025-northern-western-ct0473011.pdf",
       "https://portal.ct.gov/dph/knowledge-base/articles/oral-health/fluoridation"
@@ -114,11 +114,11 @@
   "review": {
     "built_by": "Muse builder CT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity/population, Shenipsit Lake plus Hunt/Powder Hollow/Spring Lots/Pine Knob/West Suffield/Vernon wells from 2025 CCR SWAP table, Rockville plant (2017). FIXED: added Unionville to service towns per 2025 CCR; filtered yes to partly because well-leg filtration is not described. Fluoride yes per CT law and CCR additive listing; ND-0.56 range classified as final-pass entry-point question, not unknown. Reuse none per CT Class A prohibition. Coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

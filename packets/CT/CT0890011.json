@@ -2,7 +2,7 @@
   "pwsid": "CT0890011",
   "system_name": "New Britain Water Department",
   "state": "CT",
-  "city_or_area": "New Britain",
+  "city_or_area": "New Britain and parts of Berlin, Farmington, Newington, Plainville and West Hartford",
   "population_served": 73534,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
@@ -48,8 +48,8 @@
     {
       "step": 3,
       "kind": "well_field",
-      "name": "Upper and lower White Bridge well fields",
-      "what_happens_here": "Two well fields also replenish the supply.",
+      "name": "Upper and lower White Bridge well fields and Patton Brook well",
+      "what_happens_here": "Two White Bridge well fields and the Patton Brook well also replenish the supply.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -61,7 +61,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Shuttle Meadow Water Treatment Plant",
-      "what_happens_here": "After settling, water is filtered through granular activated carbon and fine sand, disinfected again, adjusted for corrosion control and fluoridated, then held in a large tank before distribution.",
+      "what_happens_here": "Raw water is disinfected by ozone, clarified with coagulant and settling, filtered through granular activated carbon and fine sand, disinfected again, adjusted for corrosion control and fluoridated, then held in a large tank before distribution.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -73,7 +73,7 @@
       "step": 5,
       "kind": "service_area",
       "name": "New Britain taps",
-      "what_happens_here": "Treated water is sent out to New Britain customers.",
+      "what_happens_here": "Treated water is sent to customers in New Britain and parts of Berlin, Farmington, Newington, Plainville and West Hartford (state schedule towns served).",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -93,7 +93,8 @@
   ],
   "treatment_local": {
     "steps": [
-      "Settling",
+      "Ozone disinfection",
+      "Coagulation and clarification/settling",
       "Granular activated carbon filtration",
       "Sand filtration",
       "Disinfection",
@@ -129,11 +130,11 @@
   "review": {
     "built_by": "Muse builder CT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity/population, Shuttle Meadow/Wassel terminal reservoirs replenished by Whigville/Wolcott/White Bridge/Hart Ponds, MDC Nepaug drought withdrawal as emergency seller CT0640011 (not usual glass). FIXED: added ozone and coagulation steps, Patton Brook well, and broader towns served from state schedule. Fluoride yes: added to promote dental health (2025 CCR). Filtered yes GAC plus sand. Reuse none per CT Class A prohibition. Coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

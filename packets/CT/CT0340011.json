@@ -39,13 +39,14 @@
       "step": 3,
       "kind": "well_field",
       "name": "Kenosia well field",
-      "what_happens_here": "Wells near Lake Kenosia can be used in prolonged dry periods and were approved for year round use, increasing safe yield.",
+      "what_happens_here": "Kenosia wells are currently inactive due to TCE/PCE and PFAS above CT DPH action levels (2026 DEEP scoping); a proposed treatment facility would aerate and carbon-treat well water and convey it to West Lake Reservoir for further treatment. Not a current normal source.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://danburyct.qscend.com/filestorage/21015/21087/21129/23057/CCR2015.pdf",
-        "https://danburyct.qscend.com/content/21015/21087/21129/23057/default.aspx"
+        "https://danburyct.qscend.com/content/21015/21087/21129/23057/default.aspx",
+        "https://portal.ct.gov/-/media/departments-and-agencies/dph/dph/drinking_water/ceq/deep-review-kenosia-wells-water-treatment-facility-dph-feb2026.pdf"
       ]
     },
     {
@@ -85,7 +86,15 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Kenosia well field (inactive)",
+      "when_used": "Currently inactive for contamination; proposed treatment would return it as a dry-period supplement via West Lake Reservoir.",
+      "sources": [
+        "https://portal.ct.gov/-/media/departments-and-agencies/dph/dph/drinking_water/ceq/deep-review-kenosia-wells-water-treatment-facility-dph-feb2026.pdf"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Aluminum sulfate coagulation",
@@ -102,10 +111,11 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Connecticut law requires systems serving 20,000 or more people to add fluoride to about 0.7 mg/L; Danbury fluoride has been reported at about that level. Checker to confirm in the latest Danbury report.",
+    "notes": "Connecticut law (CGS 19a-38) requires systems over 20,000 to maintain about 0.7 mg/L; Aquarion satellite systems buying Danbury water report fluoride highest level detected by Danbury Water Department 0.73 ppm in 2025, confirming Danbury fluoridates.",
     "sources": [
       "https://portal.ct.gov/dph/knowledge-base/articles/oral-health/fluoridation",
-      "https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/drinking_water/pdf_schedules/schedules_danbury_c.pdf"
+      "https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/drinking_water/pdf_schedules/schedules_danbury_c.pdf",
+      "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/barnum_ct_wqr_final-a.pdf?sfvrsn=3a82fa39_5"
     ]
   },
   "recycled_water_local": {
@@ -118,17 +128,17 @@
   },
   "local_knowledge": "Danbury runs its own eight-reservoir system, with Lake Kenosia wells held for dry years.",
   "open_questions": [
-    "A current Danbury consumer confidence report was not located on the city site in this build; source and treatment facts rest on the city 2015 report, city public utilities page and the state schedule, checker to replace with the latest report.",
+    "Latest Danbury CCR (2025) exists but its direct city URL was not located in checker search; facts verified against city 2015 CCR, city utilities page, state schedule, 2026 DEEP Kenosia scoping, and 2025 Aquarion satellite report. Claude final may swap in 2025 CCR URL.",
     "Coordinates were not recorded from sourced pins, so all lat/lon are null."
   ],
   "review": {
     "built_by": "Muse builder CT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity/population (62055 kept), Margerie/West Lake main reservoirs, secondary reservoirs for dry periods, two plants alum coagulation/settling-flotation/sand filtration, fluoride yes (CT law plus 2025 Aquarion satellite report citing Danbury-detected 0.73 ppm). FIXED: Kenosia wells are currently inactive (TCE/PCE/PFAS, 2026 DEEP scoping), not approved year-round supply; moved to backup with proposed treatment via West Lake Reservoir. Reuse none per CT Class A prohibition. CCR years used: 2015 city, 2025 satellite. Final blocker: swap in direct 2025 Danbury CCR URL if Claude finds it.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

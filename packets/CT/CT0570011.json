@@ -2,7 +2,7 @@
   "pwsid": "CT0570011",
   "system_name": "Aquarion Water Company, Greenwich System",
   "state": "CT",
-  "city_or_area": "Greenwich",
+  "city_or_area": "Greenwich and part of Stamford",
   "population_served": 53297,
   "population_note": "EPA master list count retained exactly as listed; Aquarion's 2025 report says the system serves about 55,000 people.",
   "epa_source_type": "Surface water",
@@ -37,8 +37,8 @@
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "Putnam and Mianus treatment plants",
-      "what_happens_here": "Reservoir water is collected, treated and delivered through an extensive underground piping system; the state schedule lists Putnam and Mianus treatment plant entry points.",
+      "name": "Mianus, Putnam and Stamford treatment plants",
+      "what_happens_here": "Water is filtered at the Mianus, Putnam and Stamford treatment plants, then disinfected, fluoridated and further treated (2025 CCR); state schedule lists Putnam and Mianus entry points for this PWSID.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -69,7 +69,7 @@
       "Corrosion protection treatment"
     ],
     "filtered": "yes",
-    "notes": "Reservoir water is treated at the Putnam and Mianus plants before delivery through underground piping.",
+    "notes": "Reservoir water is filtered at Mianus, Putnam and Stamford plants, then disinfected and fluoridated (2025 CCR sentence).",
     "sources": [
       "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4",
       "https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/dph/drinking_water/pdf_schedules/schedules_greenwich_c.pdf"
@@ -77,7 +77,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "The 2025 report lists fluoride averaging 0.70 ppm as a water additive that promotes strong teeth, and Connecticut law requires fluoridation at this system size.",
+    "notes": "2025 CCR: water is filtered, then disinfected, fluoridated; fluoride averages 0.70 ppm. CT law also requires fluoridation at this size.",
     "sources": [
       "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/ct/2025/greenwich_ct_wqr_final.pdf?sfvrsn=79cae6d2_4",
       "https://portal.ct.gov/dph/knowledge-base/articles/oral-health/fluoridation"
@@ -99,11 +99,11 @@
   "review": {
     "built_by": "Muse builder CT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity/population (53297 kept, about 55000 in note), Putnam/Rockwood/Bargh/Brush plus Mianus River and Laurel/North Stamford reservoirs from 2025 CCR. FIXED: treatment plants are Mianus, Putnam and Stamford (builder omitted Stamford plant); city_or_area adds part of Stamford per state schedule towns served. Laurel/North Stamford traced as named shared Aquarion sources, not a seller purchase, to avoid Stamford-Greenwich loop; classified for Claude final. Fluoride yes with utility sentence, avg 0.70. Reuse none per CT Class A prohibition. Coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
