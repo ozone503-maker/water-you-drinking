@@ -8,7 +8,18 @@
   "epa_source_type": "Surface water",
   "utility_website": "https://mywater.veolia.us",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "NJ0906001",
+      "name": "Jersey City MUA",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Checker 2026-12-30: 2025 CCR says this system purchases water from Jersey City MUA and may receive treated Jersey City water through interconnections to supplement supply. Normal supplemental blend, share percent not published. Builder had recorded it as backup to avoid a loop; Jersey City packet records no normal seller back, so no loop.",
+      "sources": [
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -61,8 +72,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Jersey City MUA and other supplier interconnections",
-      "when_used": "Supplemental purchased water through interconnections, including Jersey City MUA water purchased in 2025 to supplement Veolia's own reservoir supply; recorded as backup rather than a normal seller so the mutual Veolia and Jersey City interconnection does not form a seller loop.",
+      "name": "Other interconnections: Boonton and Monksville reservoirs, Veolia New York Rockland, Park Ridge, Passaic Valley Water Commission, Ridgewood, Wanaque South regional network",
+      "when_used": "Supplemental interconnection water to meet customer needs, per 2025 CCR. Not recorded as normal sellers without normal-flow share evidence; PVWC and NJDWSC links are mutual or regional backup in this packet.",
       "sources": [
         "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf"
       ]
@@ -85,7 +96,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride addition is listed in the Haworth treatment process in the report checked, and no Bergen County system appears on NJDEP's fluoride-adjusted supplies list. Checker to confirm against the current report table.",
+    "notes": "Checker 2026-12-30: 2025 CCR Haworth treatment list has no fluoride addition and fluoride table is 0.3 ppm naturally occurring element. Builder note: no Bergen County system on NJDEP fluoride-adjusted list, old list supporting only.",
     "sources": [
       "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf",
       "https://www.nj.gov/dep/watersupply/pdf/fluoride_pws.pdf"
@@ -93,7 +104,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none.  Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
       "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/Hackensack%20Released%20for%20Production%20Rev1.docx%20-%20Google%20Docs.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
@@ -101,17 +112,16 @@
   },
   "local_knowledge": "North Jersey's biggest system drinks from four reservoirs straddling the New York line, treated at Haworth with ozone and dissolved air flotation.",
   "open_questions": [
-    "Supplemental purchase share from Jersey City MUA and other interconnections is not published as a clean percent in the report checked, so no normal-supply seller or share_percent is recorded; checker to settle blend versus emergency from NJDEP Drinking Water Viewer purchase records.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+    "Jersey City supplemental share percent is not published, share_percent null. Final blocker: seller NJ0906001 must be final."
   ],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population, chain and Haworth treatment against 2025 CCR. Fixed: added Jersey City NJ0906001 blend seller, expanded other interconnections as backup, fluoride no from treatment list plus natural 0.3 ppm. Final blockers: seller NJ0906001 not final until Claude finals it; share percent unpublished. Null coords do not block final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -14,9 +14,9 @@
       "name": "Passaic Valley Water Commission",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "One of the named systems Short Hills purchases water from, blended with its own wells and Canoe Brook surface supply. No share percent published in the report checked.",
+      "notes": "One of the named systems Short Hills purchases water from, blended with its own wells and Canoe Brook surface supply. No share percent published in the report checked. Checker 2026-12-30: confirmed in 2025 CCR purchase list.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
@@ -24,9 +24,9 @@
       "name": "Newark Water Department",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Named purchased supply from Newark, blended into the Short Hills system. No share percent published in the report checked.",
+      "notes": "Named purchased supply from Newark, blended into the Short Hills system. No share percent published in the report checked. Checker 2026-12-30: confirmed in 2025 CCR purchase list.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
@@ -34,10 +34,31 @@
       "name": "NJ American Water - Raritan",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Named purchased supply from the Raritan system; a small section of Short Hills receives purchased fluoridated water. No share percent published in the report checked.",
+      "notes": "Named purchased supply from the Raritan system; a small section of Short Hills receives purchased fluoridated water. No share percent published in the report checked. Checker 2026-12-30: confirmed in 2025 CCR purchase list.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf",
         "https://amwater.com/ccr/shorthills.pdf"
+      ]
+    },
+    {
+      "pwsid": "NJ1424001",
+      "name": "Southeast Morris County MUA",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Checker 2026-12-30: named in 2025 CCR purchase list; PWSID NJ1424001 from NJDEP Morris County list. Share percent not published. Missing seller packet is a final blocker.",
+      "sources": [
+        "https://amwater.com/ccr/shorthills.pdf",
+        "https://www.nj.gov/cgi-bin/dep/watersupply/pwsproc.pl?county=Morris"
+      ]
+    },
+    {
+      "pwsid": "NJ0713001",
+      "name": "Montclair Water Department",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Checker 2026-12-30: named Montclair in 2025 CCR purchase list; PWSID NJ0713001 from NJDEP Essex County list. Share percent not published. Missing seller packet is a final blocker.",
+      "sources": [
+        "https://amwater.com/ccr/shorthills.pdf",
+        "https://www.nj.gov/cgi-bin/dep/watersupply/pwsproc.pl?county=Essex"
       ]
     }
   ],
@@ -51,7 +72,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
@@ -63,7 +84,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
@@ -75,7 +96,7 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
@@ -87,19 +108,19 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "treatment_plant",
       "name": "Canoe Brook Water Treatment Plant",
-      "what_happens_here": "Surface water is treated at Canoe Brook and finished with chlorine or chloramines; purchased treated water joins from Passaic Valley, Newark and Raritan.",
+      "what_happens_here": "Surface water is treated at Canoe Brook and finished with chlorine or chloramines; purchased treated water joins from Southeast Morris, Newark, Montclair, Raritan and Passaic Valley.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     },
     {
@@ -111,16 +132,16 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Additional purchased groundwater and surface sources",
-      "when_used": "The system counts 12 purchased groundwater sources and 3 purchased surface sources, and also names Southeast Morris County Utilities Authority and Montclair among sellers; those PWSIDs were not confirmed in this build, so they are recorded here pending checker identification.",
+      "name": "Purchased source counts",
+      "when_used": "2025 CCR counts 12 purchased groundwater sources and 3 purchased surface sources; the five named seller systems are recorded in buys_water_from. No direct NJDWSC purchase is named, NJDWSC water arrives inside PVWC blend.",
       "sources": [
-        "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+        "https://amwater.com/ccr/shorthills.pdf"
       ]
     }
   ],
@@ -130,41 +151,39 @@
       "Chlorine disinfection of groundwater",
       "Chlorine or chloramine disinfection of surface supplies"
     ],
-    "filtered": "yes",
-    "notes": "Groundwater is chlorine disinfected and surface water treated with chlorine or chloramines.",
+    "filtered": "partly",
+    "notes": "Checker 2026-12-30: filtered partly. Canoe Brook surface supply is filtered; own groundwater wells are chlorine disinfected only. Purchased water filtration is counted in seller packets. Builder had filtered yes.",
     "sources": [
-      "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf"
+      "https://amwater.com/ccr/shorthills.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Many areas do not receive fluoridated water; some areas have low naturally occurring fluoride and a small section receives purchased fluoridated water. No local addition is described.",
+    "notes": "Checker 2026-12-30: 2025 CCR says many areas do not receive fluoridated water, some low natural fluoride in groundwater, small section receives purchased fluoridated water. Local added no; purchased fluoride is seller inheritance at tap.",
     "sources": [
       "https://amwater.com/ccr/shorthills.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none. Passaic River upstream discharge is de facto. Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
-      "http://amwater.com/njaw/resources/PDF/ccr/shorthills_2024.pdf",
+      "https://amwater.com/ccr/shorthills.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
     ]
   },
   "local_knowledge": "A patchwork system: Canoe Brook reservoirs, 25 wells, and bought water from Passaic Valley, Newark and Raritan, so the glass depends on the neighborhood.",
   "open_questions": [
-    "Southeast Morris County Utilities Authority and Montclair seller PWSIDs and share types need NJDEP confirmation; only the three core-listed sellers are recorded as normal sellers.",
-    "Seller share percents are not published in the report checked, so all are null.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
+    "Missing seller packets NJ1424001 and NJ0713001 block final. Seller share percents are not published, all null."
   ],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against 2025 CCR: 25 wells, 4 intakes, 12 purchased groundwater and 3 purchased surface sources, five named sellers, mix 54 percent surface, 25 percent purchased, 21 percent groundwater. Fixed: added Southeast Morris NJ1424001 and Montclair NJ0713001 blend sellers, filtered yes to partly, fluoride local no. Final blockers: missing seller packets NJ1424001 and NJ0713001; core sellers NJ1605002, NJ0714001, NJ2004002 not final until Claude finals them; share percents unpublished.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

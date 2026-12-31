@@ -2,7 +2,7 @@
   "pwsid": "NJ0906001",
   "system_name": "Jersey City MUA",
   "state": "NJ",
-  "city_or_area": "Jersey City and Hoboken",
+  "city_or_area": "Jersey City",
   "population_served": 262000,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
@@ -50,20 +50,19 @@
       "step": 4,
       "kind": "pipeline",
       "name": "Boonton to Jersey City aqueduct",
-      "what_happens_here": "Gravity carries treated water through a 23 mile aqueduct toward Jersey City and Hoboken.",
+      "what_happens_here": "Gravity carries treated water through a 23 mile aqueduct toward Jersey City.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/JerseyCityCCR2025.pdf",
-        "https://waterqualitylookup.com/water-systems/nj/nj0906001-jersey-city-mua/"
+        "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/JerseyCityCCR2025.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "service_area",
-      "name": "Jersey City and Hoboken taps",
-      "what_happens_here": "Treated reservoir water moves through about 300 miles of mains to Jersey City and Hoboken customers; the system is operated for the MUA by Veolia.",
+      "name": "Jersey City taps",
+      "what_happens_here": "Treated reservoir water moves through about 300 miles of mains to Jersey City customers; system operated for the MUA by Veolia. Hoboken NJ0905001 is a separate buyer system supplied through interconnection, not part of NJ0906001 service area.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
@@ -74,8 +73,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Passaic Valley Water Commission finished water",
-      "when_used": "Supplemental finished water has been used during maintenance periods when Boonton supply is constrained; recorded as backup to avoid mutual seller loops with systems Jersey City also supplements.",
+      "name": "Maintenance interconnections: North Jersey District Water Supply Commission, Passaic Valley Water Commission, City of Newark",
+      "when_used": "From time to time during routine maintenance on plant, aqueduct and mains, per 2018 CCR. Backup only, not normal sellers, avoids mutual loops.",
       "sources": [
         "https://cms9files.revize.com/jcmua/Document%20Center/News%20&%20Info/JerseyCityCCR2018.pdf"
       ]
@@ -96,7 +95,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride addition is listed in the Boonton treatment process, reported fluoride is attributed to erosion of natural deposits, and no Hudson County system appears on NJDEP's fluoride-adjusted list. Checker to confirm from the current table.",
+    "notes": "Checker 2026-12-30: 2025 CCR Boonton treatment list is coagulants, filtration, chlorine and corrosion control with no fluoride addition; fluoride table 0.30 ppm erosion of natural deposits. Builder NJDEP list supporting only.",
     "sources": [
       "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/JerseyCityCCR2025.pdf",
       "https://www.nj.gov/dep/watersupply/pdf/fluoride_pws.pdf"
@@ -104,25 +103,22 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse program is described for this system in the utility report checked; New Jersey reclaimed water for beneficial reuse is framed by NJDEP as non-potable use in place of, or as a supplement to, potable water. Upstream wastewater discharge to source rivers, where present, is not counted here as this system's own reuse program; checker to confirm the enum. ",
+    "notes": "Checker 2026-12-30: no planned potable reuse project for this system in the CCR checked; NJDEP reclaimed water for beneficial reuse is non-potable use. Upstream wastewater discharge, where present, is de facto only and counts as none.  Builder note preserved in checker_notes history: no potable reuse program was described in the utility report checked.",
     "sources": [
       "https://mywater.veolia.us/sites/cpaccounts/files/2026-05/JerseyCityCCR2025.pdf",
       "https://dep.nj.gov/dwq/wastewater/surface-water-discharge/reclaimed-water-for-beneficial-reuse-rwbr/"
     ]
   },
   "local_knowledge": "Jersey City drinks from its own Boonton and Split Rock reservoirs 23 miles away, gravity fed to the Hudson waterfront.",
-  "open_questions": [
-    "Emergency supplement terms with Passaic Valley and Veolia Hackensack are mutual interconnections; checker to settle share types from NJDEP purchase records without creating a seller loop.",
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NJ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NJ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified against 2025 CCR issued April 2026: Boonton and Split Rock reservoirs, 120 square mile watershed, 11.3 billion gallons, about 45 MGD average up to 80 peak, 23 mile aqueduct, 300 miles mains. Fixed city_or_area Jersey City and Hoboken to Jersey City only, Hoboken NJ0905001 separate buyer, removed weak lookup source, backup interconnections expanded from 2018 CCR. Filtered yes, fluoride no. Final blockers: none local; null coords do not block.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
