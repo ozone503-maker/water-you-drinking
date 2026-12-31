@@ -2,9 +2,9 @@
   "pwsid": "AR0000360",
   "system_name": "Texarkana Water Utilities",
   "state": "AR",
-  "city_or_area": "Texarkana, Arkansas and Texarkana, Texas",
+  "city_or_area": "Texarkana, Arkansas (Arkansas PWSID AR0000360; wider Texarkana Water Utilities also operates Texas system TX0190004)",
   "population_served": 50815,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population kept exact for Arkansas system AR0000360. Arkansas Department of Health lists Texarkana Water Utilities PWS ID 360, retail population 50815, surface source, retail service in Miller County.",
   "epa_source_type": "Surface water",
   "utility_website": "https://twu.txkusa.org/",
   "special": "",
@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "lake",
       "name": "Wright Patman Lake",
-      "what_happens_here": "Surface-water source in northeast Texas on the Sulphur River.",
+      "what_happens_here": "Parallel surface-water source in northeast Texas; it does not flow through Millwood Lake.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
@@ -26,19 +26,20 @@
       "step": 2,
       "kind": "lake",
       "name": "Millwood Lake",
-      "what_happens_here": "Surface-water source in southwest Arkansas near Ashdown.",
+      "what_happens_here": "Parallel surface-water source in southwest Arkansas; Arkansas Department of Health lists Lake Millwood and the SWWD Canal as the Arkansas system source. It does not flow through Wright Patman Lake.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "http://cityofmaudtexas.com/files/2026/06/2025_CCR.pdf"
+        "http://cityofmaudtexas.com/files/2026/06/2025_CCR.pdf",
+        "https://health.arkansas.gov/Eng/WS.aspx?ID=360"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Wright Patman and Millwood water treatment plants",
-      "what_happens_here": "Texarkana Water Utilities treats water from both lakes at its two surface-water treatment plants; turbidity and total organic carbon removal are reported for each.",
+      "what_happens_here": "Texarkana Water Utilities treats water from both lakes at its two surface-water treatment plants in parallel; turbidity and total organic carbon removal are reported for each, and disinfectant residual is chloramine.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
@@ -64,17 +65,17 @@
     "steps": [
       "Conventional surface-water treatment",
       "Filtration",
-      "Chlorine disinfection"
+      "Chloramine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Both lake plants report turbidity performance and total organic carbon removal, the conventional filtration indicators.",
+    "notes": "Both lake plants report turbidity performance and total organic carbon removal, the conventional filtration indicators. Disinfectant residual reported in 2025 is chloramine, not chlorine.",
     "sources": [
       "http://cityofmaudtexas.com/files/2026/06/2025_CCR.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Reported fluoride is near zero, about 0.02 ppm or less at both plants in 2025, and CDC My Water's Fluoride does not list Texarkana Water Utilities as fluoridating. Arkansas fluoridation law also exempts a city receiving its supply from a community in another state until that state has a similar program.",
+    "notes": "Reported fluoride is trace only, 0.0193 ppm at Wright Patman and 0 at Millwood in the 2025 downstream report, consistent with natural trace fluoride and no fluoridation. Arkansas fluoridation law exemption language is supplementary only and is not the sole basis for the no answer.",
     "sources": [
       "http://cityofmaudtexas.com/files/2026/06/2025_CCR.pdf",
       "https://mytapwater.us/water-system/TX0190004",
@@ -83,24 +84,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "Wright Patman Lake and Millwood Lake are the named surface-water sources, with no reclaimed-water source or potable reuse project named in the 2025 downstream report or Arkansas Department of Health system listing.",
     "sources": [
-      "http://cityofmaudtexas.com/files/2026/06/2025_CCR.pdf"
+      "http://cityofmaudtexas.com/files/2026/06/2025_CCR.pdf",
+      "https://health.arkansas.gov/Eng/WS.aspx?ID=360"
     ]
   },
   "local_knowledge": "Two-state system: Wright Patman Lake in Texas and Millwood Lake in Arkansas, treated by Texarkana Water Utilities. No fluoride added, unlike the Arkansas-produced systems in this state.",
   "open_questions": [
-    "Confirm the Arkansas-side and Texas-side PWSID relationship and whether a separate Texas packet should carry the same chain.",
-    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+    "Map pins remain null in this pass: no sourced GNIS or published pin was added, and no coordinate was invented. Null pins are a non-blocking map gap, not a checked-status blocker."
   ],
   "review": {
     "built_by": "Muse builder AR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked Arkansas identity AR0000360 against master list and Arkansas Department of Health PWS ID 360 listing, parallel Wright Patman and Millwood legs, filtration, fluoride and reuse. CCR year: 2025 downstream City of Maud report carrying Texarkana Water Utilities supplied data, plus Arkansas Department of Health system page. Fixes: changed chlorine disinfection to chloramine disinfection, clarified Arkansas and Texas PWSID relationship without creating a Texas packet in the Arkansas PR, clarified parallel lakes, and strengthened fluoride no as trace natural levels rather than added fluoride. Final blockers: none for Arkansas table answers; Texas packet, if needed, belongs to Texas QC. Map pins null as classified.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

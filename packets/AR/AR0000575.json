@@ -2,7 +2,7 @@
   "pwsid": "AR0000575",
   "system_name": "Springdale Water Utilities",
   "state": "AR",
-  "city_or_area": "Springdale and portions of Lowell and Johnson, Arkansas",
+  "city_or_area": "Springdale and portions of Lowell and Johnson, Arkansas; water also supplied to Elm Springs",
   "population_served": 100795,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
@@ -73,7 +73,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "This system does not add fluoride locally; the purchased treated water is fluoridated by Beaver Water District, whose packet carries that answer.",
+    "notes": "This system does not add fluoride locally; Beaver Water District adds fluoride to the purchased treated water, and that seller answer is inherited rather than copied as a local addition.",
     "sources": [
       "https://springdalewaterar.gov/wp-content/uploads/2025-CCR.pdf",
       "https://www.bwdh2o.org/wp-content/uploads/2025/08/080625-BWD-Fluoride-Fact-Sheet.pdf"
@@ -81,23 +81,23 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "The Springdale 2025 CCR and About page names purchased treated Beaver Lake water from Beaver Water District as the supply and names no local reclaimed-water source or potable reuse project. Local reuse is none; seller reuse is inherited from Beaver Water District and is also none.",
     "sources": [
       "https://springdalewaterar.gov/wp-content/uploads/2025-CCR.pdf"
     ]
   },
   "local_knowledge": "All purchased treated Beaver Lake water from Beaver Water District, distributed locally.",
   "open_questions": [
-    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+    "Map pins remain null in this pass: no sourced GNIS or published pin was added, and no coordinate was invented. Null pins are a non-blocking map gap, not a checked-status blocker."
   ],
   "review": {
     "built_by": "Muse builder AR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked identity, master population, all-supply purchase from Beaver Water District AR0000038, distribution-only local treatment, local fluoride no with seller fluoridation inherited, and reuse none. CCR year: 2025 (Springdale 2025 CCR and About page). Share percent left null because no published percent was sourced; share_type all is supported by the purchase statement and no local source named. No normal-supply seller correction. Emergency mutual aid, where reported between customer cities, is not a standing normal-supply seller and was not added. Final blockers: seller packet AR0000038 must reach final before this packet can be final; map pins null as classified.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -19,19 +19,21 @@
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://ark.org/health/eng/ccr/124.pdf"
+        "https://ark.org/health/eng/ccr/124.pdf",
+        "https://health.arkansas.gov/eng/130"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "City Water and Light wells",
-      "what_happens_here": "37 wells in the 2023 report: 13 pumping from the Alluvial aquifer and 24 from the Memphis aquifer; no pin for individual wells.",
+      "what_happens_here": "37 wells: 13 pumping from the Alluvial aquifer and 24 from the Memphis aquifer in the 2023 Jonesboro report, with 37 wells still named as the Jonesboro source in the 2025 Cash Water Works report; no pin for individual wells.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://ark.org/health/eng/ccr/124.pdf"
+        "https://ark.org/health/eng/ccr/124.pdf",
+        "https://health.arkansas.gov/eng/130"
       ]
     },
     {
@@ -67,7 +69,8 @@
       "lon": null,
       "coords_from": "no pin: named public place, coordinates to be pinned from GNIS or utility map by checker",
       "sources": [
-        "https://ark.org/health/eng/ccr/124.pdf"
+        "https://ark.org/health/eng/ccr/124.pdf",
+        "https://health.arkansas.gov/eng/130"
       ]
     }
   ],
@@ -87,31 +90,33 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoridation is listed in the utility treatment method, finished water is about 0.81 mg/L fluoride, and Arkansas rules require producing systems serving 5,000 or more to maintain optimum fluoride.",
+    "notes": "Fluoridation is listed in the utility treatment method, finished water is about 0.81 mg/L fluoride, and Arkansas rules require producing systems serving 5,000 or more to maintain optimum fluoride. The 2025 Cash report, supplied by Jonesboro City Water and Light, records fluoride highest running 12-month average 0.9 ppm as a water additive.",
     "sources": [
       "https://www.jonesborounlimited.com/utilities",
-      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20"
+      "https://codeofarrules.arkansas.gov/Rules/Rule?chapterID=32&levelType=section&partID=459&sectionID=25340&subChapterID=125&subPartID=4097&titleID=20",
+      "https://health.arkansas.gov/eng/130"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The utility report names only the source or seller in this packet and lists no reclaimed-water source, so no direct or indirect potable reuse is recorded for this system.",
+    "notes": "Groundwater wells in the Alluvial and Memphis aquifers are the named source, with no reclaimed-water source or potable reuse project named in the Jonesboro or downstream 2025 report.",
     "sources": [
-      "https://ark.org/health/eng/ccr/124.pdf"
+      "https://ark.org/health/eng/ccr/124.pdf",
+      "https://health.arkansas.gov/eng/130"
     ]
   },
   "local_knowledge": "Well water from the Alluvial and Memphis aquifers, aerated, chlorinated and fluoridated by City Water and Light.",
   "open_questions": [
-    "Pin public named places from GNIS or a utility map and confirm any emergency interconnections not named in the annual report."
+    "Map pins remain null in this pass: no sourced GNIS or published pin was added, and no coordinate was invented. Null pins are a non-blocking map gap, not a checked-status blocker."
   ],
   "review": {
     "built_by": "Muse builder AR",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AR 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked identity, groundwater source type, aquifer and well chain, treatment, fluoride and reuse. CCR years: Jonesboro 2023 report and downstream Cash Water Works 2025 report supplied by Jonesboro City Water and Light. Fixes: updated well-count evidence to 2025, resolving the 37-well figure against a March 2026 economic-development page listing 29 deep wells; the CCR source count is kept and the conflict is noted here rather than changing the chain on a capacity table. Filtered no is correct because listed treatment is aeration, chlorination, corrosion control and fluoridation. Utility website domain was corroborated through Jonesboro Unlimited, though the site returned 403 to the checker fetch. Final blockers: none for table answers; map pins null as classified.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
