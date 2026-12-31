@@ -97,26 +97,22 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Ohio River and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. Ohio River is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose.  Builder unknown note superseded by that rule.",
     "sources": [
       "https://ewsu.com/media/12dpim3f/2025-ccr.pdf"
     ]
   },
   "local_knowledge": "Evansville drinks the Ohio River at mile 791.5, with a gas chromatograph watching the raw river water for petroleum and volatile organics before treatment.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Backup or emergency source beyond the Ohio River intake and clear-well storage was not found in the 2025 report; checker to confirm."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA surface-water match master IN5282002 (182,444 kept). Opened all packet links; 2025 CCR verifies Ohio River at mile 791.5, intake pumps and gas chromatograph, permanganate, powdered activated carbon on detection, polyaluminum coagulation/flocculation, two-stage settling, chlorine then ammonia/chloramine, caustic soda, explicit fluoride added to protect teeth (0.69 ppm average), dual-media filtration and clear wells. No seller and no backup/emergency source named in 2025 CCR beyond intake/clear-well storage. Reuse unknown changed to none under de facto Ohio River rule. Coordinates null, intake unpinned. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

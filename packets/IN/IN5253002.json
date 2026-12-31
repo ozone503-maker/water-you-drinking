@@ -20,7 +20,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://bloomington.in.gov/utilities/water-quality",
-        "https://bloomington.in.gov/locations/lake-monroe"
+        "https://bloomington.in.gov/locations/lake-monroe",
+        "http://www.in.gov/dnr/static/nrc/nrc-Agenda-4-Contract-Bloomington.pdf"
       ]
     },
     {
@@ -63,15 +64,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Griffy Lake",
-      "when_used": "Historical and potential emergency source only in the sources found. The city deactivated the Griffy plant in 1996 and began relying on Lake Monroe, so checker must confirm whether Griffy is a current emergency supply or retired.",
-      "sources": [
-        "https://bloomington.in.gov/locations/lake-monroe"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Conventional settling",
@@ -94,26 +87,22 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name Lake Monroe and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. Lake Monroe is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose. City wastewater plants discharge to Clear Creek and Bean Blossom Creek, not described as a planned potable reuse project feeding Lake Monroe supply. Builder unknown note superseded by that rule.",
     "sources": [
       "https://bloomington.in.gov/utilities/water-quality"
     ]
   },
   "local_knowledge": "Bloomington drinks Lake Monroe, Indiana's biggest man-made lake, and its fluoride story is recent: feed failed for years, then came back in January 2026.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm current backup status of Griffy Lake and Lake Lemon; city sources say Griffy plant was deactivated in 1996 and Lake Monroe is the relied-on source."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA surface-water match master IN5253002 (83,000 kept; Monroe plant over 145,000 people wider count in population_note). Opened all packet links plus Indiana DNR 2026 Monroe contract memo. City sources verify Lake Monroe sole relied-on source, Monroe conventional rapid sand filtration plant, 15 MGD average. Fluoride yes: restored 2026-01-28 after intermittent supplementation since late 2019, naturally occurring fluoride during interruption noted. Builder Griffy backup removed: Griffy plant deactivated 1996, DNR memo says Monroe is only viable source, alternatives including Lake Lemon cannot meet demand and city has no feasible contingency plan. No seller. Reuse unknown changed to none. Coordinates null, intake unpinned. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

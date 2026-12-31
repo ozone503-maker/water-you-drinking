@@ -72,7 +72,7 @@
     "steps": [
       "Filtration at Borman Park and Ogden Dunes plants",
       "Chloramine disinfection for surface water in distribution",
-      "Fluoride addition as required by local ordinance"
+      "Fluoride feed status unresolved, see fluoride_local"
     ],
     "filtered": "yes",
     "notes": "The utility calls Borman Park and Ogden Dunes water filtration plants and reports filtered-water turbidity for both.",
@@ -81,33 +81,31 @@
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Indiana American Water says it adds fluoride to the Northwest Indiana Operations supply as required by local ordinance. Checker note: the same 2025 report lists 2025 fluoride as not detected at Borman Park and 0.14 ppm at Ogden Dunes, so current feed practice needs confirmation.",
+    "added": "unknown",
+    "notes": "Checker 2026-12-30: changed yes to unknown, conflicting official evidence in same 2025 CCR and final blocker. CCR text says Indiana American Water adds fluoride to Northwest Indiana supply as required by local ordinance, but 2025 plant results list fluoride not detected at Borman Park and 0.14 ppm at Ogden Dunes, far below 0.7 ppm optimal and consistent with natural Lake Michigan levels. Targeted search found no utility notice explaining a feed interruption, restart or ordinance change. Do not claim yes until utility/IDEM confirms current feed practice at both plants.",
     "sources": [
       "https://www.amwater.com/ccr/lakeporter.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name Lake Michigan and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. Lake Michigan is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose.  Builder unknown note superseded by that rule.",
     "sources": [
       "https://www.amwater.com/ccr/lakeporter.pdf"
     ]
   },
   "local_knowledge": "Gary's glass starts in Lake Michigan and is split between two lakefront filtration plants, Borman Park and Ogden Dunes, with a six-well Lake Station plant held as backup.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Resolve the fluoride conflict: the 2025 report says fluoride is added by ordinance, but lists not detected at Borman Park and 0.14 ppm at Ogden Dunes for 2025. Confirm whether feed was interrupted or changed."
+    "Final blocker: fluoride unknown/conflicting. 2025 CCR says fluoride is added by ordinance but reports ND at Borman Park and 0.14 ppm at Ogden Dunes for 2025; confirm current feed at both plants, any interruption/restart dates, from utility or IDEM before final."
   ],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA surface-water match master IN5245015 (210,510 kept). Opened all packet links; 2025 CCR verifies Lake Michigan, Borman Park and Ogden Dunes filtration plants (turbidity/filtered-water readings), chloramines, and Lake Station six-well groundwater backup. No seller. Reuse unknown changed to none under de facto Lake Michigan rule. Fluoride yes changed to unknown due CCR sentence versus ND/0.14 ppm 2025 results; remaining final blocker named. Coordinates null, intakes/wells unpinned.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

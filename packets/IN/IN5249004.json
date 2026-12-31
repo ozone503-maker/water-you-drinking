@@ -115,26 +115,22 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the White River, Fall Creek, reservoirs and wells and do not describe a planned potable reuse program. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Checker 2026-12-30: none. West Fork White River, Fall Creek, Morse/Geist/Citizens/Eagle Creek reservoirs and wells is the raw supply and no planned potable reuse project aimed at this drinking supply was found in the utility sources opened. Upstream treated wastewater discharge to a river, lake or aquifer that also feeds this supply is de facto reuse, classified none under DECISIONS.md Dec 30 rule; indirect is only for a planned project putting reclaimed water into a drinking source on purpose.  Builder unknown note superseded by that rule.",
     "sources": [
       "https://info.citizensenergygroup.com/hubfs/site/water/2025%20Citizens%20Water%20Quality%20Report.pdf"
     ]
   },
   "local_knowledge": "Indianapolis is not one river and one plant: it is the White River, Fall Creek and Eagle Creek held back by Morse, Geist and Citizens reservoirs, with well fields filling in around the edges.",
-  "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Settle recycled_water_local: is there a sourced indirect-reuse finding for this source, or is the answer none?",
-    "Confirm whether any normal-supply purchased water enters this PWSID; the 2025 report describes Citizens' own surface and groundwater sources for Indianapolis and Morgan County, so no seller is listed."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity/population/EPA surface-water match master IN5249004 (880,345 kept; Citizens about 900,000 regional consumers in population_note). Opened all packet links; 2025 Citizens report verifies Indianapolis/Morgan County sources, four surface plants, six groundwater plants, intermittent supplemental wells, surface coagulation/flocculation/sedimentation/filtration, groundwater aeration/filtration, chlorine/ammonia, UV, orthophosphate and explicit fluoride added sentence. No seller into this PWSID in report; Westfield purchases from Citizens Indianapolis, outward flow, not a seller here. Reuse unknown changed to none. Coordinates null, wells unpinned. No remaining final blockers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
