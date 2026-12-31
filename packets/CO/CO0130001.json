@@ -48,13 +48,14 @@
     {
       "step": 3,
       "kind": "river",
-      "name": "Clear Creek canals to Arvada Reservoir",
-      "what_happens_here": "The remaining 25 percent of Arvada supply is diverted from Clear Creek through canals to Arvada Reservoir.",
+      "name": "Clear Creek and Ralston Creek canals to Arvada Reservoir",
+      "what_happens_here": "The remaining 25 percent of Arvada supply is diverted from Clear Creek through canals to Arvada Reservoir; city water quality page also names Ralston Creek filling Arvada Reservoir.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin: coordinates not sourced in this build; checker to add GNIS or published coordinates or leave null.",
       "sources": [
-        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123"
+        "https://www.arvadaco.gov/ArchiveCenter/ViewFile/Item/123",
+        "https://www.arvadaco.gov/459/Water-Quality"
       ]
     },
     {
@@ -119,15 +120,18 @@
   ],
   "treatment_local": {
     "steps": [
-      "Treatment at Ralston and Arvada water treatment plants to federal and state standards",
+      "Coagulation, flocculation and sedimentation at Ralston and Arvada plants",
+      "Rapid sand filtration",
+      "Powdered activated carbon for taste and odor",
       "Free chlorine disinfection, maintained around 1.0 mg/L in the system",
       "Fluoride addition to about 0.7 mg/L"
     ],
     "filtered": "yes",
-    "notes": "City water quality page names two treatment plants; FAQ documents free chlorine and fluoride addition. Checker to add plant filtration process details from current report.",
+    "notes": "EPA SDWIS treatment processes for Ralston and Arvada plants list coagulation, flocculation, sedimentation, rapid sand filtration, powdered activated carbon, fluoridation and hypochlorination. City page names two plants, Ralston primary, Arvada May-October higher demand. FAQ documents free chlorine and fluoride addition.",
     "sources": [
       "https://www.arvadaco.gov/459/Water-Quality",
-      "https://www.arvadaco.gov/m/faq?cat=75"
+      "https://www.arvadaco.gov/m/faq?cat=75",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:CO0130001"
     ]
   },
   "fluoride_local": {
@@ -146,17 +150,16 @@
   },
   "local_knowledge": "Mostly Denver's mountain water, but Arvada's own treatment: Fraser and South Boulder Creek snowmelt through Gross and Ralston, plus a Clear Creek quarter, finished with free chlorine and fluoride in Arvada plants.",
   "open_questions": [
-    "Checker: confirm buys_water_from treatment for raw water seller: Denver packet fluoride and treatment should not be inherited as finished water because Arvada treats raw North System water itself. Flag for Claude final rules.",
-    "Checker: add filtration process steps and GNIS coordinates for Gross, Ralston and Arvada reservoirs."
+    "Claude decision: raw-water seller Denver Water CO0116001 inheritance classification; Arvada treats North System raw water itself, local fluoride/filtered already yes."
   ],
   "review": {
     "built_by": "Muse builder CO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Buyer check. Verified PWSID CO0130001 in 2026 Annual Water Quality Report (2025 data), EPA population 171,610 surface water matches master. Opened all links plus EPA SDWIS. Report confirms Denver Water North System primary year-round, delivered from Ralston Reservoir, Fraser/South Boulder Creek snowmelt via Gross to Ralston, remaining 25% Clear Creek canals to Arvada Reservoir; seller Denver Water Board CO0116001 blend 75% stands as published complement. This is raw water: Arvada treats it itself, so Denver fluoride/treatment are NOT copied into Arvada _local fields; Arvada local fluoride yes (1967 referendum, maintain about 0.7 mg/L, FAQ) and filtered yes (EPA rapid sand filtration both plants, added process steps and EPA source). Added Ralston Creek to chain step 3 per city page. Reuse none. FINAL/CLASSIFICATION BLOCKER for Claude: confirm raw-water seller inheritance handling in app rules, since seller link would otherwise imply finished Denver water; local answers already yes/yes/none so table answer unchanged. Coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

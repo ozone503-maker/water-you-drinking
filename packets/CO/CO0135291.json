@@ -14,10 +14,11 @@
       "name": "Fort Collins-Loveland Water District",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Fort Collins treatment facility produces nearly all water it distributes; customers may occasionally receive a blend of Fort Collins Utilities water and Soldier Canyon Filter Plant water associated with Fort Collins-Loveland Water District. Both use Horsetooth Reservoir and Cache la Poudre River sources.",
+      "notes": "Fort Collins treatment facility produces nearly all water it distributes; customers may occasionally receive a blend of Fort Collins Utilities water and Fort Collins-Loveland Water District water (2025 CCR appended to CSU report). Soldier Canyon Filter Plant water associated with FCLWD; both use Horsetooth Reservoir and Cache la Poudre River sources. Occasional normal-operation blend, not emergency-only, share_percent not published.",
       "sources": [
         "https://westfortcollinswd.colorado.gov/sites/westfortcollinswd/files/documents/CCR%202024%20Final.pdf",
-        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+        "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins",
+        "https://spl.cde.state.co.us/artemis/ucsuserials/ucsu24210internet/ucsu242102024internet.pdf"
       ]
     }
   ],
@@ -126,16 +127,18 @@
       "Calcium and corrosion control management"
     ],
     "filtered": "yes",
-    "notes": "City records describe filters, chlorine, fluoride addition and corrosion control. Checker to replace with current plant process list from latest report.",
+    "notes": "City records describe filters, chlorine, fluoride addition and corrosion control. 2025 Water Commission packet (July 17, 2025) confirms Utilities adds fluoride resulting in 0.60-0.75 mg/L. Builder 2018 report source retained for plant/source detail, current fluoride confirmed 2025.",
     "sources": [
-      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins",
+      "https://records.fcgov.com/BoardsCommissions/DocView.aspx?id=21736536&dbid=0&repo=FortCollins"
     ]
   },
   "fluoride_local": {
     "added": "yes",
     "notes": "Utilities adds fluoride as directed by City Council and customers, resulting in 0.60 to 0.75 mg/L in treated water in city reports; natural level cited as 0.15 mg/L.",
     "sources": [
-      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins"
+      "https://records.fcgov.com/WebLink/DocView.aspx?id=3129713&dbid=0&repo=FortCollins",
+      "https://records.fcgov.com/BoardsCommissions/DocView.aspx?id=21736536&dbid=0&repo=FortCollins"
     ]
   },
   "recycled_water_local": {
@@ -148,17 +151,16 @@
   },
   "local_knowledge": "Half local river, half imported Western Slope water: Poudre River snowmelt plus Horsetooth Reservoir, treated at the city plant with fluoride added.",
   "open_questions": [
-    "Checker: Fort Collins-Loveland Water District CO0135292 needs its own extra seller packet before final; task scope was 10 core only. Confirm whether occasional blend is blend or emergency share_type.",
-    "Checker: get current Fort Collins report directly from fcgov.com and confirm treatment steps and fluoride range for latest year."
+    "Missing normal-supply seller packet: Fort Collins-Loveland Water District CO0135292 needs its own extra seller packet before final."
   ],
   "review": {
     "built_by": "Muse builder CO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker CO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Buyer check. Verified master population 179,901 surface water, PWSID CO0135291 in 2025 CCR (2024 data, appended to CSU campus report). Opened all links plus 2025 CCR copy and July 17 2025 Water Commission packet. Sources confirm upper Cache la Poudre River and Horsetooth Reservoir (Colorado-Big Thompson), intakes named, city plant produces nearly all distributed water, customers may occasionally receive blend with Fort Collins-Loveland Water District CO0135292. Seller share_type blend stands (occasional normal operation, not emergency), share_percent null. Fluoride yes current: 2025 packet says Utilities adds fluoride, 0.60-0.75 mg/L, natural about 0.15 mg/L in older report. Filtered yes. Reuse none (no potable reuse source named). West Fort Collins CCR source is a consecutive-system report with Fort Collins data appended; retained but seller now also sourced to 2025 CCR. FINAL BLOCKER: missing extra seller packet Fort Collins-Loveland Water District CO0135292 before final. Coordinates null, intakes unpublished.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
