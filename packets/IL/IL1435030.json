@@ -6,7 +6,7 @@
   "population_served": 137575,
   "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf",
+  "utility_website": "https://amwater.com/ilaw/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -15,12 +15,15 @@
       "kind": "river",
       "name": "Illinois River",
       "what_happens_here": "One of four major sources for the Peoria district. The river is influenced by municipal, agricultural and some industrial activity, and farm chemicals may be seasonally elevated. Water from the river facility serves central Peoria.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 40.702222,
+      "lon": -89.564444,
+      "coords_from": "USGS station 05560000 Illinois River at Peoria published location, at foot of Grant Street in Peoria. Public river gage place, not the intake.",
       "sources": [
-        "http://amwater.com/resources/ccr/peoria_2020.pdf"
-      ]
+        "http://amwater.com/resources/ccr/peoria_2020.pdf",
+        "https://pubs.usgs.gov/wdr/2005/wdr-il-05/data/manuipts/05560000.htm",
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
+      ],
+      "coords_quality": "published"
     },
     {
       "step": 2,
@@ -31,7 +34,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://amwater.com/resources/ccr/peoria_2020.pdf"
+        "http://amwater.com/resources/ccr/peoria_2020.pdf",
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
       ]
     },
     {
@@ -43,20 +47,24 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://amwater.com/resources/ccr/peoria_2020.pdf"
+        "http://amwater.com/resources/ccr/peoria_2020.pdf",
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
-      "name": "Illinois American Water Peoria treatment plant",
-      "what_happens_here": "Illinois requires mandatory treatment for surface water supplies: coagulation, sedimentation, filtration and disinfection. The Peoria plant was nationally recognized by the EPA Partnership for Safe Drinking Water Program.",
+      "name": "Illinois American Water Peoria treatment plants",
+      "what_happens_here": "Illinois requires mandatory treatment for surface water supplies: coagulation, sedimentation, filtration and disinfection. Illinois EPA facility records list TP 01-IL River Treatment Plant, TP 02-San Koty Treatment Plant, and TP13 Griswold St Treatment Plant for IL1435030. The Peoria treatment plant was nationally recognized by the EPA Partnership for Safe Drinking Water Program.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "http://amwater.com/resources/ccr/peoria_2020.pdf",
-        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf",
+        "https://iepasdwis.illinois.gov/dww/JSP/MDBPSummaryList.jsp?wsf_id=TP01&wsf_name=TP%2001-IL%20RIVER%20TREATMENT%20PLANT&tinwsys_is_number=717550&tinwsys_st_code=IL&tinwsf_is_number=2540612&tinwsf_st_code=IL&begin_date=&end_date=&counter=0",
+        "https://iepasdwis.illinois.gov/dww/JSP/FANLList.jsp?wsf_id=TP02&wsf_name=TP%2002-SAN%20KOTY%20TREATMENT%20PLANT&tinwsys_is_number=717550&tinwsys_st_code=IL&tinwsf_is_number=2540613&tinwsf_st_code=IL&counter=0",
+        "https://iepasdwis.illinois.gov/dww/JSP/MDBPSummaryList.jsp?wsf_id=TP13&wsf_name=TP13%20-%20GRISWOLD%20ST%20TREATMENT%20PLANT&tinwsys_is_number=717550&tinwsys_st_code=IL&tinwsf_is_number=2563951&tinwsf_st_code=IL&begin_date=&end_date=&counter=0"
       ]
     },
     {
@@ -64,12 +72,15 @@
       "kind": "service_area",
       "name": "Peoria district taps",
       "what_happens_here": "River water and well water are distributed across the Peoria district, river water generally to central Peoria and groundwater to the north and south.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 40.69365,
+      "lon": -89.58899,
+      "coords_from": "USGS place names database coordinate for Peoria, Illinois, via TopoQuest map page opened 2026-12-30.",
       "sources": [
-        "http://amwater.com/resources/ccr/peoria_2020.pdf"
-      ]
+        "http://amwater.com/resources/ccr/peoria_2020.pdf",
+        "https://topoquest.com/map.php?lat=40.69365&lon=-89.58899&datum=nad83&zoom=4&map=auto&coord=d&mode=zoomin&size=m&cross=on",
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
+      ],
+      "coords_quality": "gnis"
     }
   ],
   "backup_sources": [],
@@ -82,7 +93,7 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Mandatory Illinois surface-water treatment includes coagulation, sedimentation, filtration and disinfection for the Illinois River supply; well sites serve the north and south of the district.",
+    "notes": "Mandatory Illinois surface-water treatment includes coagulation, sedimentation, filtration and disinfection for the Illinois River supply, so filtered is yes. The 2025 CCR does not state whether San Koty well water is filtered at the well sites; well sites generally serve the north and south of the district.",
     "sources": [
       "http://amwater.com/resources/ccr/peoria_2020.pdf",
       "https://amwater-web.matrix.squiz.cloud/resources/ccr/peoria.pdf"
@@ -96,8 +107,8 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "indirect",
-    "notes": "De facto indirect reuse for the river portion: treated wastewater from the Chicago area is discharged to the Illinois River system and a large component of river flow is treated wastewater, especially at low flow, before the river reaches Peoria's intake. The well portion is groundwater. No direct reuse program is described.",
+    "potable_reuse": "none",
+    "notes": "De facto reuse only, coded none under repo rules: treated wastewater from the Chicago area is discharged to the Illinois River system and affects river quality downstream to Peoria, before the river is used as a drinking water source. No planned indirect potable reuse project was found. The well portion is groundwater.",
     "sources": [
       "https://geoapps.geosociety.org/abstracts/paper/131270",
       "http://amwater.com/resources/ccr/peoria_2020.pdf"
@@ -105,18 +116,18 @@
   },
   "local_knowledge": "Two waters in one system: Illinois River water for central Peoria and San Koty Aquifer well water for the north and south ends of the district.",
   "open_questions": [
-    "River versus groundwater share percent was not published in the reports used; checker to look for a current split.",
-    "Confirm treatment steps at the three well sites, and whether well water is filtered.",
-    "Pin the river intake area and treatment plant from published sources; wells stay unpinned."
+    "Current river versus groundwater share percent was not published in the 2025 CCR; an old 2003 interview figure was not used as current.",
+    "Well site treatment steps and whether well water is filtered were not stated in the 2025 CCR.",
+    "Sourced pins still needed for treatment plants; wells and intake stay unpinned unless a public named place coordinate is sourced."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 by Muse checker IL 1. Opened all 3 unique packet links, 0 failed. Verified Peoria PWS ID IL1435030 in 2025 CCR, no normal seller inflow, Illinois River plus three San Koty well sites, central Peoria river water and north and south groundwater, mandatory surface treatment with filtration, fluoride yes from utility sentence in 2025 CCR, filtered yes. Fixed reuse indirect to none because Chicago treated wastewater influence on the Illinois River is de facto only, renamed treatment step to plural plants with Illinois EPA TP01, TP02, and TP13, pinned Illinois River USGS Peoria gage published and Peoria taps GNIS. CCR year 2025, with 2020 CCR corroborating source description. Final blockers: none on fluoride, filtered, or reuse. Open non-blocking: current source share, well filtration, plant pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

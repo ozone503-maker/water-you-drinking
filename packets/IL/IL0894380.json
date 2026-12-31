@@ -27,42 +27,68 @@
       "step": 2,
       "kind": "well_field",
       "name": "Elgin deep wells",
-      "what_happens_here": "About 25 percent of raw water is drawn from deep wells. The city drilled its first deep well in 1901 and returned to the Fox River as the main source with the Riverside plant in 1982. No pins: well locations not published on the pages used.",
+      "what_happens_here": "About 25 percent of raw water is drawn from deep wells. The city has ten deep wells: five at Slade Avenue serve the Leo Nelson Riverside Water Treatment Plant and five serve the Airlite Water Treatment Plant. No pins: well locations are not pinned from published sources in this check.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://elginil.gov/2273/Water-Treatment-Plant",
-        "https://elginil.gov/196/History"
+        "https://elginil.gov/196/History",
+        "https://elginil.gov/ArchiveCenter/ViewFile/Item/8219"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Leo Nelson Riverside Water Treatment Plant",
-      "what_happens_here": "On the west bank of the Fox River, expanded to 32 million gallons a day. Raw water undergoes coagulation and sedimentation, lime softening, chlorination and filtration, softening river hardness from 260 to 400 mg/L down to 135 mg/L.",
+      "what_happens_here": "On the west bank of the Fox River, expanded to 32 million gallons a day. It treats Fox River water and water from the five Slade Avenue wells. Raw water undergoes coagulation and sedimentation, lime softening, chlorination and filtration, softening river hardness from 260 to 400 mg/L down to 135 mg/L.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://elginil.gov/2273/Water-Treatment-Plant",
-        "https://elginil.gov/196/History"
+        "https://elginil.gov/196/History",
+        "https://elginil.gov/ArchiveCenter/ViewFile/Item/8219"
       ]
     },
     {
       "step": 4,
+      "kind": "treatment_plant",
+      "name": "Airlite Street Water Treatment Plant",
+      "what_happens_here": "Treats water from five Airlite deep wells. Illinois EPA lists TP 02-AIRLITE WATER TREATMENT PLANT as active for IL0894380, and a 2021 outage note references a filter influent piping project.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No sourced pin recorded for this treatment plant step; coordinates left null rather than estimated.",
+      "sources": [
+        "https://iepasdwis.illinois.gov/dww/JSP/WaterSystemFacility.jsp?tinwsys_is_number=716816&tinwsys_st_code=IL&tinwsf_is_number=2539535&tinwsf_st_code=IL&wsf_id=TP02&wsf_name=TP%2002-AIRLITE%20WATER%20TREATMENT%20PLANT",
+        "https://elginil.gov/ArchiveCenter/ViewFile/Item/8219"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "Elgin taps",
       "what_happens_here": "Treated water with a total combined chlorine residual of 3.0 mg/L is distributed to Elgin taps. Fluoride is mandated and added.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 42.03725,
+      "lon": -88.28119,
+      "coords_from": "Published coordinate for Elgin, Illinois, a public named place, opened 2026-12-30.",
       "sources": [
-        "https://elginil.gov/196/History"
+        "https://elginil.gov/196/History",
+        "https://latlong.info/united-states/illinois/elgin"
+      ],
+      "coords_quality": "published"
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Deep wells as alternative supply",
+      "when_used": "City council material says deep wells offer an alternative source when Fox River quality deteriorates, in addition to their normal blended share.",
+      "sources": [
+        "https://elginil.gov/ArchiveCenter/ViewFile/Item/8219"
       ]
     }
   ],
-  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Coagulation and sedimentation",
@@ -72,22 +98,24 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Elgin lists coagulation and sedimentation, lime softening, chlorination and filtration at the Riverside plant.",
+    "notes": "Elgin lists coagulation and sedimentation, lime softening, chlorination and filtration at the Riverside plant. Airlite treats five deep wells and Illinois EPA records a filter influent piping project there, so filtered is yes for the system.",
     "sources": [
       "https://elginil.gov/2273/Water-Treatment-Plant",
-      "https://elginil.gov/196/History"
+      "https://elginil.gov/196/History",
+      "https://iepasdwis.illinois.gov/dww/JSP/WaterSystemFacility.jsp?tinwsys_is_number=716816&tinwsys_st_code=IL&tinwsf_is_number=2539535&tinwsf_st_code=IL&wsf_id=TP02&wsf_name=TP%2002-AIRLITE%20WATER%20TREATMENT%20PLANT"
     ]
   },
   "fluoride_local": {
     "added": "yes",
     "notes": "Elgin says fluoride is mandated and added for the prevention of tooth decay.",
     "sources": [
-      "https://elginil.gov/196/History"
+      "https://elginil.gov/196/History",
+      "https://elginil.gov/2273/Water-Treatment-Plant"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "indirect",
-    "notes": "De facto indirect reuse for the river portion: the Fox River and its tributaries are receptors of effluents from numerous wastewater treatment plants upstream of Elgin's intake, and the river is a public water supply source. The deep well portion is groundwater. No direct reuse program is described.",
+    "potable_reuse": "none",
+    "notes": "De facto reuse only, coded none under repo rules: the Fox River is a public water supply source and the river and tributaries receive effluents from numerous wastewater treatment plants upstream. No planned indirect potable reuse project was found. The deep well portion is groundwater.",
     "sources": [
       "http://ilrdss.sws.uiuc.edu/fox/fox_descrip.asp",
       "https://elginil.gov/2273/Water-Treatment-Plant"
@@ -95,18 +123,17 @@
   },
   "local_knowledge": "Three parts Fox River to one part deep well water, lime-softened at the Riverside plant on the west bank, in a city that has switched between river and wells for over a century.",
   "open_questions": [
-    "Confirm the current role of the Airlite Street plant and Slade Avenue pumping station in the chain.",
-    "Backup source beyond the river and well blend was not described on the city pages used; checker to confirm.",
-    "Pin the Riverside plant and Fox River intake area from published city or GNIS coordinates; wells stay unpinned."
+    "Sourced pins still needed for Fox River step, Riverside plant, and Airlite plant; wells and intake stay unpinned unless a public named place coordinate is sourced.",
+    "Official latest Elgin CCR was not located in this check; utility treatment and history pages were used for source, treatment, and fluoride."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 by Muse checker IL 1. Opened all 3 unique packet links, 0 failed. Verified Elgin identity IL0894380, no normal seller, 75 percent Fox River and 25 percent deep wells, ten wells split five Slade Avenue to Riverside and five to Airlite, Riverside treatment with filtration, Airlite active TP02 with filter project, fluoride yes from utility sentence, filtered yes. Fixed reuse indirect to none because Fox River wastewater effluent influence is de facto only, added Airlite plant step, added deep well backup, pinned Elgin taps published. CCR year: official latest CCR not located in this check. Final blockers: none on fluoride, filtered, or reuse; sourced plant pins still open non-blocking.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

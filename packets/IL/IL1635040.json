@@ -2,11 +2,11 @@
   "pwsid": "IL1635040",
   "system_name": "Illinois American Water - East St. Louis",
   "state": "IL",
-  "city_or_area": "East St. Louis and Metro East area, Illinois",
+  "city_or_area": "East St. Louis and Metro East communities including Belleville, Caseyville, Columbia, Cahokia Heights, O'Fallon, Scott Air Force Base, Millstadt, Swansea and Shiloh, Illinois",
   "population_served": 131368,
-  "population_note": "EPA/master-list number kept as population_served. No different utility retail count was sourced in this build.",
+  "population_note": "EPA/master-list number kept as population_served. Conflict flagged: EPA 2022 inspection reported about 139,879 people; Illinois American Water Dec 2025 release reported about 75,000 direct metered customers and population of more than 350,000 in the Metro East including wholesale. Master number kept, not replaced.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf",
+  "utility_website": "https://www.amwater.com/ilaw/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -38,13 +38,14 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "East St. Louis Water Treatment Facility",
-      "what_happens_here": "Illinois mandatory surface-water treatment: coagulation, sedimentation, filtration and disinfection. The plant was nationally recognized by the EPA Partnership for Safe Drinking Water Program, and chloramines maintain disinfection in distribution.",
+      "what_happens_here": "Illinois mandatory surface-water treatment: coagulation, sedimentation, filtration and disinfection, with ultraviolet treatment added in recent plant upgrades and chloramines in distribution. The plant was nationally recognized by the EPA Partnership for Safe Drinking Water Program.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf",
-        "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf",
+        "https://amwater.com/ilaw/water-quality/cahokia-heights"
       ]
     },
     {
@@ -52,12 +53,14 @@
       "kind": "service_area",
       "name": "East St. Louis district taps",
       "what_happens_here": "Treated Mississippi River water is distributed to East St. Louis district customers.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "lat": 38.6245,
+      "lon": -90.15094,
+      "coords_from": "GNIS populated place point for East St. Louis, Illinois (38.62450, -90.15094, NAD83). Service area pin only, not plant or intake.",
       "sources": [
-        "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
-      ]
+        "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf",
+        "https://topoquest.com/map.php?lat=38.62450&lon=-90.15094&datum=nad83&zoom=4&cross=on"
+      ],
+      "coords_quality": "gnis"
     }
   ],
   "backup_sources": [],
@@ -66,14 +69,17 @@
       "Coagulation",
       "Sedimentation",
       "Filtration",
+      "Ultraviolet disinfection",
       "Disinfection with chloramines in distribution",
-      "Fluoride addition"
+      "Fluoride addition",
+      "Phosphate and pH corrosion control"
     ],
     "filtered": "yes",
     "notes": "Illinois mandatory treatment for surface water supplies includes coagulation, sedimentation, filtration and disinfection.",
     "sources": [
       "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf",
-      "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf"
+      "https://amwater-web.matrix.squiz.cloud/resources/ccr/esl.pdf",
+      "https://amwater.com/ilaw/water-quality/cahokia-heights"
     ]
   },
   "fluoride_local": {
@@ -84,8 +90,8 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "indirect",
-    "notes": "De facto indirect reuse: the Mississippi River at East St. Louis is downstream of the Illinois River confluence, and treated wastewater from the Chicago area is a large component of Illinois River flow at low flow, with effects measured to the Mississippi confluence. No direct reuse program is described.",
+    "potable_reuse": "none",
+    "notes": "No direct or planned indirect potable reuse project described. De facto only: the Mississippi River at East St. Louis is downstream of the Illinois River confluence, and treated wastewater from the Chicago area is a large component of Illinois River flow at low flow, with effects measured to the Mississippi confluence. Counted as none under the de facto rule, upstream discharge noted here.",
     "sources": [
       "https://geoapps.geosociety.org/abstracts/paper/131270",
       "http://amwater.com/ilaw/resources/PDF/ccr/esl_2023.pdf"
@@ -93,18 +99,16 @@
   },
   "local_knowledge": "Mississippi River water, fully treated at the East St. Louis plant, for the Metro East taps in this district.",
   "open_questions": [
-    "Pin the treatment plant from a published address or GNIS; intake stays unpinned unless published.",
-    "Backup source or emergency interconnection was not described in the reports used; checker to confirm.",
-    "Confirm the full list of communities served by this district for city_or_area."
+    "Treatment plant pin still needs a published lat/lon. Address 800 North Front Street, East St. Louis is published by Illinois EPA, but no coordinates were sourced. Intake stays unpinned."
   ],
   "review": {
     "built_by": "Muse builder IL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IL 1",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 by Muse checker IL 1. Opened all 3 unique packet links, 0 failed, plus utility Cahokia Heights page. Latest CCR is 2025, 2023 CCR also opened. Verified Mississippi River source, East St. Louis plant, mandatory coagulation, sedimentation, filtration, disinfection, chloramines, fluoride added per utility sentence in 2025 CCR. Fixed: added UV disinfection and phosphate and pH corrosion control, expanded communities served, utility_website corrected from CCR PDF to utility site, population conflict flagged (master kept vs EPA 2022 about 139879 and utility 2025 more than 350000 including wholesale), service area GNIS pin added, intake and plant unpinned. Reuse changed indirect to none: de facto upstream Chicago treated wastewater via Illinois River only, no planned indirect project. Final blockers: none. Remaining non-blocking: plant published lat/lon.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
