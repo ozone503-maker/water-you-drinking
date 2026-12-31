@@ -50,26 +50,28 @@
     {
       "step": 4,
       "kind": "treatment_plant",
-      "name": "Greenway, Pyramid Peak and Quintero water treatment plants",
-      "what_happens_here": "Greenway treats SRP water. Pyramid Peak, joint ownership with Glendale, treats CAP water. Quintero treats CAP water. The strategic plan lists three plants treating up to about 40 million gallons per day.",
+      "name": "Greenway and Pyramid Peak water treatment plants",
+      "what_happens_here": "Greenway treats SRP water. Pyramid Peak, joint ownership with Glendale, treats CAP water. Quintero is not part of this main system packet: Peoria reports list Quintero as a separate water system, PWS 04-07-513, and Vistancia as 04-07-520, distinct from main Peoria 04-07-096.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000"
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000",
+        "https://www.peoriaaz.gov/home/showpublisheddocument/26171/637599756278870000"
       ]
     },
     {
       "step": 5,
       "kind": "well_field",
       "name": "Peoria groundwater and recovery wells",
-      "what_happens_here": "Well pumping was 7.8 percent in the 2025 table. City says well pumping includes CAP, SRP or reclaimed water recharged underground and recovered for potable use, as well as groundwater pumping. Strategic plan describes about 30 wells and a later rate study found 37 wells, so count needs checker confirmation.",
+      "what_happens_here": "Well pumping was 7.8 percent in the 2025 table. City says well pumping includes CAP, SRP or reclaimed water recharged underground and recovered for potable use, as well as groundwater pumping. Counts are dated and inconsistent in sources opened: ADEQ assessed 24 wells in the 2020 report context and the strategic plan describes about 30 wells, so no single current active count is claimed.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
         "https://www.peoriaaz.gov/government/departments/water-services/water-supply",
-        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000"
+        "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000",
+        "https://www.peoriaaz.gov/home/showpublisheddocument/26171/637599756278870000"
       ]
     },
     {
@@ -110,23 +112,22 @@
   ],
   "treatment_local": {
     "steps": [
-      "Surface water treatment at Greenway, Pyramid Peak and Quintero",
+      "Surface water treatment and filtration at Greenway and Pyramid Peak",
       "Chlorine disinfection, with chlorine residual reported in the 2025 water quality report",
-      "Fluoridation of treatment plant water"
+      "Recovered groundwater and recharge water pumped from wells for potable use"
     ],
-    "filtered": "yes",
-    "notes": "This system treats surface water at three plants. Checker to confirm unit processes plant by plant from city pages.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: main system surface water is treated at Greenway and Pyramid Peak, with filtration effectiveness and turbidity reported. Quintero was removed because it is a separate PWS. Recovered well water enters potable supply without a stated surface plant filtration step, so filtered is partly.",
     "sources": [
       "https://www.peoriaaz.gov/home/showpublisheddocument/27176/637767962335070000",
       "https://www.peoriaaz.gov/home/showpublisheddocument/36790/639288829301670000",
-      "https://nowisensors.com/pages/water-hardness-peoria-az"
+      "https://www.peoriaaz.gov/home/showpublisheddocument/26171/637599756278870000"
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Treatment plant water is fluoridated and well water is not, per a summary of Peoria city water FAQ and 2025 report. ADHS also listed Peoria among fluoridating Arizona communities. Checker must confirm with a current city source before final.",
+    "added": "unknown",
+    "notes": "Checker correction 2026-12-30: unknown whether Peoria currently adds fluoride to main system water. ADHS listed Peoria among fluoridating communities in old material, and a secondary summary claimed treatment plant water is fluoridated and well water is not, but checker removed that weak source. The Peoria 2025 CCR and supply page opened report fluoride levels and sources without a current city sentence stating addition, addition point or target. Unknown fluoride blocks final.",
     "sources": [
-      "https://nowisensors.com/pages/water-hardness-peoria-az",
       "https://directorsblog.health.azdhs.gov/the-scoop-on-fluoride/",
       "https://www.peoriaaz.gov/home/showpublisheddocument/36790/639288829301670000"
     ]
@@ -140,18 +141,17 @@
   },
   "local_knowledge": "Local knowledge: Peoria is CAP first on the west side, SRP second, and its wells are not just native groundwater, they recover river and reclaimed water banked underground.",
   "open_questions": [
-    "Checker: confirm fluoride with a current Peoria city page. Builder found ADHS listing and a secondary summary of the city FAQ, not the FAQ text itself in search results.",
-    "Checker: confirm Pyramid Peak joint ownership versus wholesale purchase from Glendale and whether Glendale should be listed as a blend seller.",
-    "Checker: confirm current well count and Quintero service area and source."
+    "Current fluoride addition remains unknown after Peoria 2025 CCR, supply page, strategic plan and old ADHS list were checked, with weak secondary summary removed. Honest unknown and final blocker.",
+    "Current active well count remains unresolved. Sources opened give dated counts, including 24 wells assessed in the 2020 report context and about 30 wells in the strategic plan. Honest unknown for a single current count."
   ],
   "review": {
     "built_by": "Muse builder AZ",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AZ 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population and source type match the master list. Opened Peoria supply page, strategic plan, 2025 CCR, 2020 water quality report and old ADHS fluoride page. Fixes: Quintero removed from AZ0407096 because Peoria reports list it as separate PWS 04-07-513; Pyramid Peak treated as joint ownership with Glendale, not a seller; filtered changed yes to partly; fluoride changed yes to unknown and NOWi secondary source removed because current city sources opened do not state addition; reuse kept indirect because city supply page says reclaimed water is stored underground and recovered with wells for potable use. Remaining blockers for final: unknown fluoride, current well count unresolved, coordinates null with no sourced pin added.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
