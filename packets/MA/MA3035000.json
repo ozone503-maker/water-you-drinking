@@ -28,7 +28,8 @@
       "what_happens_here": "Treated MWRA water enters the Boston Water and Sewer Commission distribution system; BWSC purchases water from MWRA for distribution to homes and businesses within Boston.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
       ]
@@ -40,7 +41,8 @@
       "what_happens_here": "BWSC distributes the bought MWRA water through Boston mains to homes and businesses.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
       ]
@@ -73,16 +75,17 @@
   },
   "local_knowledge": "Boston does not treat its own drinking water. It buys finished MWRA water wholesale and runs the city distribution pipes, lead service line work and sampling.",
   "open_questions": [
-    "Checker to confirm any emergency interconnection or backup source beyond MWRA wholesale supply; none was found in the sources used."
+    "Final blocker: seller MA6000000 MWRA is checked but not final, including the Carroll versus Brutsch branch split decision. Boston receives Carroll branch water.",
+    "Honest unknown: no emergency interconnection or backup source beyond MWRA wholesale supply was found in BWSC or MWRA sources checked; normal supply is all MWRA."
   ],
   "review": {
     "built_by": "Muse builder MA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened BWSC homepage, MWRA Boston 2025 report with 2024 test results and MWRA Carroll plant page listing Boston as served. Seller MWRA all 100 percent confirmed. Local treatment filtered n/a pass-through, local fluoride no with MWRA Carroll fluoride inherited, local reuse none. Null pins do not block final. Final blocker: seller not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

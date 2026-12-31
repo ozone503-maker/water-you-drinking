@@ -28,7 +28,8 @@
       "what_happens_here": "Withdrawals from Furnace Pond in Pembroke and Monponsett Pond in Hanson and Halifax are diverted by gravity to Silver Lake between October and May.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf"
       ]
@@ -40,7 +41,8 @@
       "what_happens_here": "Primary supply reservoir in Pembroke, Kingston, Plympton and Halifax, serving Brockton since the early 1900s; watershed area 11.07 square miles.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf"
       ]
@@ -52,7 +54,8 @@
       "what_happens_here": "24 million gallon per day plant treating Silver Lake water with activated carbon filtration, coagulation, flocculation and sedimentation, and chlorine disinfection before pumping to distribution.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
         "https://www.whitman-ma.gov/DocumentCenter/View/4107/Whitman-2025-Water-Quality-Report-"
@@ -65,7 +68,8 @@
       "what_happens_here": "Treated water travels through two 24-inch mains to Brown's Crossing, then one 36-inch and two 24-inch transmission mains to the Brockton and Whitman systems.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.whitman-ma.gov/DocumentCenter/View/4107/Whitman-2025-Water-Quality-Report-"
       ]
@@ -77,7 +81,8 @@
       "what_happens_here": "City distribution to Brockton homes and businesses, plus wholesale water to Whitman.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
         "https://www.whitman-ma.gov/DocumentCenter/View/4107/Whitman-2025-Water-Quality-Report-"
@@ -123,10 +128,11 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Brockton does not add fluoride. Its report lists detected substances with no fluoride additive, a 2015 board of health fluoridation vote was put to voters, and Brockton is listed among non-fluoridated Massachusetts towns in the sources used.",
+    "notes": "Brockton does not add fluoride locally. Brockton 2025 CCR lists detected substances with no fluoride additive in its treatment description, Massachusetts Fluoridation Update 2014 Table 3 lists Brockton among large cities not fluoridated, and the 2015 Board of Health vote to fluoridate was subject to a petition and ballot question; no later implementation was found in sources checked.",
     "sources": [
       "https://brockton.gov/wp-content/uploads/2026/05/Brockton-2025-Consumer-Confidence-Report.pdf",
-      "http://brockton.ma.us/wp-content/uploads/2018/08/boh-water-fluoridation.pdf"
+      "http://brockton.ma.us/wp-content/uploads/2018/08/boh-water-fluoridation.pdf",
+      "https://www.mass.gov/doc/massachusetts-fluoridation-update-2014/download"
     ]
   },
   "recycled_water_local": {
@@ -138,17 +144,17 @@
   },
   "local_knowledge": "Brockton drinks from Silver Lake most of the year and buys desalinated Taunton River water in summer. Its second reservoir plant has sat idle since 2021 over PFAS.",
   "open_questions": [
-    "Pin Silver Lake, Furnace Pond and Monponsett Pond from GNIS or published coordinates.",
-    "Confirm current Aquaria purchase share if the city publishes a percentage; share_percent left null."
+    "Final blocker: seller MA4076004 Aquaria is checked but not final because its fluoride_local is unknown.",
+    "Aquaria seasonal share percent is not published in Brockton 2025 CCR, which gives typically 1 to 2 million gallons per day in summer; share_percent stays null."
   ],
   "review": {
     "built_by": "Muse builder MA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened Brockton 2025 CCR, Whitman 2025 report, Brockton PFAS public education, Brockton Board of Health fluoridation notice and Massachusetts Fluoridation Update 2014. Silver Lake supply with Furnace and Monponsett diversions, activated carbon filtration filtered yes, Aquaria seasonal seller 1 to 2 MGD summer to Pearl Street meter vault, inactive Brockton Reservoir and Hubbard Avenue Well backups confirmed. Fluoride local no. Reuse local none, Aquaria traced in seller packet. Null pins do not block final. Final blocker: Aquaria fluoride unknown and seller not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

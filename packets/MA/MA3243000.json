@@ -6,7 +6,7 @@
   "population_served": 106000,
   "population_note": "EPA/master-list number kept.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.mwra.com/media/file/quincy2025pdf",
+  "utility_website": "https://www.quincyma.gov/departments/public_works/water_sewer_operations/index.php",
   "special": "",
   "buys_water_from": [
     {
@@ -28,7 +28,8 @@
       "what_happens_here": "MWRA water is delivered through five master meters into Quincy's distribution system of about 238 miles of water mains.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.mwra.com/media/file/quincy2025pdf"
       ]
@@ -40,7 +41,8 @@
       "what_happens_here": "City pipes, valves, hydrants and service lines deliver bought MWRA water to homes, businesses and other facilities.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.mwra.com/media/file/quincy2025pdf"
       ]
@@ -73,17 +75,17 @@
   },
   "local_knowledge": "Quincy buys every gallon from MWRA through five master meters and runs about 238 miles of its own mains from there to the tap.",
   "open_questions": [
-    "Checker to confirm any emergency interconnection or backup source beyond MWRA wholesale supply; none was found in the sources used.",
-    "Replace utility_website with the City of Quincy water page if checker finds the current official page."
+    "Final blocker: seller MA6000000 MWRA is checked but not final, including the Carroll versus Brutsch branch split decision. Quincy receives Carroll branch water.",
+    "Honest unknown: no emergency interconnection or backup source beyond MWRA wholesale supply was found in City of Quincy or MWRA sources checked; normal supply is all MWRA."
   ],
   "review": {
     "built_by": "Muse builder MA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened MWRA Quincy 2025 report with 2024 test results, MWRA Carroll plant page and City of Quincy Water, Sewer and Drain Division page. Seller MWRA all 100 percent through five master meters confirmed. Local treatment filtered n/a pass-through, local fluoride no with MWRA Carroll fluoride inherited, local reuse none. Utility website replaced with official city division page. Null pins do not block final. Final blocker: seller not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

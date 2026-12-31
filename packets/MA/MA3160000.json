@@ -17,7 +17,8 @@
       "what_happens_here": "The only water supply for Lowell's treatment plant is surface water from the Merrimack River, which rises in the White Mountains of New Hampshire. MassDEP assigned the source a high susceptibility ranking.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
       ]
@@ -29,7 +30,8 @@
       "what_happens_here": "Intake station on the riverbank north of the city; water is pumped one half mile to the treatment plant. No pin: intake location not published in the sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
       ]
@@ -41,7 +43,8 @@
       "what_happens_here": "Chlorine dioxide pre-disinfection, sodium hydroxide pH adjustment, polyaluminum chloride coagulation, settling, dual media filtration, carbon filters, sodium hypochlorite terminal disinfection, fluoride addition, sodium bicarbonate alkalinity and zinc orthophosphate corrosion inhibitor. Average about 11 million gallons per day.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.ahperformance.com/media/case-study-lowell-ma/"
       ]
@@ -53,7 +56,8 @@
       "what_happens_here": "Finished water is delivered to Lowell and to Dracut, Tewksbury, Tyngsboro and Chelmsford through interconnections that supply those towns.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
+      "coords_quality": null,
+      "coords_from": "No pin: null pins do not block final; no sourced GNIS or published pin was added in this check, and unpublished intakes or wells stay unpinned.",
       "sources": [
         "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
       ]
@@ -80,34 +84,30 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added after filtration at the Lowell plant; Lowell finished water fluoride is reported around 0.7 to 0.86 ppm in the reports used, as a water additive to promote strong teeth.",
+    "notes": "Fluoride is added after filtration at the Lowell plant. Lowell 2024 annual water quality report lists finished water fluoride 0.69 ppm, range 0.63 to 0.69, as a water additive; the 2022 plant tour case study states fluoride is added.",
     "sources": [
       "https://www.ahperformance.com/media/case-study-lowell-ma/",
-      "https://tyngsboroughwater.org/images/twd-CCR-2021.pdf"
+      "https://www.lowellma.gov/DocumentCenter/View/3179/CCR_2019_Report?bidId="
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "indirect",
-    "notes": "Indirect: treated wastewater and combined sewer discharges enter the Merrimack River upstream of drinking water plants including Lowell. EPA describes Lowell-area sewage discharges to the Merrimack, a drinking water source for downstream communities, and the Merrimack River Watershed Council notes nearly all CSO sewage is discharged upstream of the Merrimack drinking water plants. Lowell itself runs no reuse program; the river it drinks from receives treated wastewater upstream.",
+    "potable_reuse": "none",
+    "notes": "None: Lowell drinks Merrimack River surface water and runs no potable reuse program. The Merrimack receives upstream treated wastewater and combined sewer discharges, including Lowell-area discharges described by EPA and the Merrimack River Watershed Council, but no planned project aims that wastewater at Lowell drinking supply, so this is de facto reuse and counts as none under the Dec 30 decision.",
     "sources": [
       "https://www.epa.gov/newsreleases/united-states-and-commonwealth-massachusetts-announce-settlement-city-lowell-address",
       "http://Merrimack.org/cso"
     ]
   },
   "local_knowledge": "Lowell has one source and no fallback: the Merrimack River. Its interconnections run outward to neighboring towns, which cannot supply Lowell back.",
-  "open_questions": [
-    "Pin the treatment plant from a published or GNIS source; intake stays unpinned unless published.",
-    "Checker: confirm the indirect reuse call for a river source receiving upstream treated wastewater and CSO discharges.",
-    "No backup source found: Lowell reports interconnections cannot supply water back to Lowell. Confirm no emergency source exists."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder MA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened Lowell Water Utility page, Lowell report document which is the 2024 annual water quality report, 2022 plant tour case study, EPA Lowell Merrimack settlement and Merrimack.org CSO page. Merrimack only supply, intake north of city, dual media plus carbon filtration filtered yes, fluoride yes at 0.69 ppm in 2024 report. Reuse changed indirect to none under de facto reuse decision, upstream wastewater and CSO noted. No backup: 2024 report says interconnections supply surrounding communities and cannot supply Lowell back. EPA population kept, about 115,000 in 2024 only in population_note. Null pins do not block final, intake unpinned.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
