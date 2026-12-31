@@ -4,7 +4,7 @@
   "state": "MS",
   "city_or_area": "Meridian",
   "population_served": 34466,
-  "population_note": "EPA master list number kept exactly.",
+  "population_note": "EPA master list number kept exactly. 2025 CCR city population 33,370 and about 13,726 water services noted, not used as population_served.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://meridianms.org",
   "special": "",
@@ -13,26 +13,25 @@
     {
       "step": 1,
       "kind": "aquifer",
-      "name": "Groundwater aquifers under Lauderdale County",
-      "what_happens_here": "City supply is groundwater; source water carries about 3 ppm iron, which the plants are built to remove. Aquifer name not confirmed in sources used.",
+      "name": "Lower Wilcox Aquifer",
+      "what_happens_here": "Eight wells pump from the Lower Wilcox Aquifer, depths 747 to 948 feet, per 2025 CCR.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail",
-        "https://www.tapwaterdata.com/ms/meridian"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
-      "name": "North Plant and South Plant wells",
-      "what_happens_here": "North Plant has three wells on the property and produces about 65 percent of the water; five wells on or near the South Plant supply about 8.5 million gallons a day. Well pins are not published here.",
+      "name": "Eight city wells, North and South Plant well fields",
+      "what_happens_here": "Eight wells supply the North and South freshwater treatment plants.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf"
       ]
     },
     {
@@ -44,6 +43,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
+        "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf",
         "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail"
       ]
     },
@@ -56,15 +56,16 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Bonita Lakes reservoir",
-      "when_used": "Former source for the downtown plant, now the South Plant. Not the current well supply; checker to confirm whether any emergency intake remains usable.",
+      "when_used": "Former source, intake pipes still in place per TPO 2019. Return to surface supply would need money and Class A upgrade; not current supply and not proven emergency-ready.",
       "sources": [
+        "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf",
         "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail"
       ]
     }
@@ -79,36 +80,34 @@
     "filtered": "yes",
     "notes": "Both plants are iron-removal plants with aeration, chemical injection, settling and sand-anthracite filters.",
     "sources": [
+      "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf",
       "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "Fluoride reported about 0.814 mg/L in EPA-derived summaries, in the optimal range, but no explicit local addition statement was found in this build. Checker to confirm from current CCR.",
+    "added": "yes",
+    "notes": "2025 CCR fluoridation reporting: MS0380005 required to report fluoridation results, 6 months average in 0.6 to 1.2 ppm optimal range, 100 percent samples in range; fluoride 869 to 934 ppb. Added yes.",
     "sources": [
-      "https://www.tapwaterdata.com/ms/meridian"
+      "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "Source named is groundwater wells only. No potable reuse source is named.",
     "sources": [
-      "https://www.tpomag.com/editorial/2019/06/a-mississippi-system-succeeds-with-a-quality-team-paying-constant-attention-to-detail",
-      "https://www.tapwaterdata.com/ms/meridian"
+      "https://msdh.ms.gov/resources/media/ccr-2025-285378.pdf"
     ]
   },
   "local_knowledge": "Glass story: iron-rich well water aerated and sand-filtered at the North and South plants.",
-  "open_questions": [
-    "Checker: name the aquifer or aquifers, confirm current well count, fluoride addition, and Bonita Lakes backup status from current CCR or MSDH inspection."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder MS",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MS 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 34466 kept, CCR city population 33,370 in population_note. Aquifer fixed generic to Lower Wilcox, eight wells 747 to 948 feet, 2025 CCR. Filtered yes iron-removal plants aeration, alum/chlorine/lime, plate settling, gravity sand-anthracite filtration. Fluoride changed unknown to yes, 2025 reporting 6 optimal months 100 percent samples. Reuse none. Bonita Lakes former source only.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

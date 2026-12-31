@@ -14,9 +14,9 @@
       "name": "Harrison County Utility Authority - West (HCUA-West)",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "City also purchases water from HCUA-West, blended with its own well water. No published share found in this build. Seller packet not in the MS core 10; missing seller blocks final.",
+      "notes": "2025 Gulfport CCR: wells Pascagoula and Graham Ferry aquifers, city also purchases water from HCUA-West, blended with own well water. No published share found, share_percent null. Seller packet MS0240270 missing, final blocker. HCUA-West 2025 CCR confirms seller PWS 0240270, Miocene and Graham Ferry wells.",
       "sources": [
-        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010",
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf",
         "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
       ]
     }
@@ -31,7 +31,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
       ]
     },
     {
@@ -43,7 +43,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
       ]
     },
     {
@@ -55,7 +55,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://windowwashingguide.com/states/mississippi/gulfport"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
       ]
     },
     {
@@ -67,8 +67,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010",
-        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
       ]
     },
     {
@@ -80,7 +79,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
       ]
     }
   ],
@@ -91,38 +90,38 @@
       "Polyphosphate sequestrant at several facilities"
     ],
     "filtered": "no",
-    "notes": "Groundwater wellhead treatment only in sources used; no filtration plant named.",
+    "notes": "Filtered no: SDWIS summary opened lists post-chlorination at each well, polyphosphate sequestrant at several facilities, 4-log at others, SDWIS records no filtration or softening. 2025 CCR confirms chlorine. Secondary SDWIS summary noted for Claude.",
     "sources": [
+      "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf",
       "https://windowwashingguide.com/states/mississippi/gulfport"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "No explicit fluoride addition statement found for the city system in this build; reported fluoride is low, about 0.218 mg/L in EPA-derived summaries. Checker to confirm from current CCR whether fluoride is added locally or by HCUA-West.",
+    "added": "no",
+    "notes": "2025 CCR has no fluoridation reporting section and fluoride 0.167 to 0.455 ppm, below optimal range; 2018 CCR also no fluoridation section. Local added no, natural fluoride. Seller fluoride not copied into local.",
     "sources": [
-      "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010",
-      "https://www.tapwaterdata.com/ms/gulfport"
+      "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "Sources named are city aquifer wells and purchased HCUA-West groundwater. No potable reuse source is named.",
     "sources": [
-      "https://www.gulfport-ms.gov/Documents/Community%20&%20Services/Water%20Quality%20Report/2018CCRReport.pdf?t=202606111705010"
+      "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf"
     ]
   },
   "local_knowledge": "Glass story: deep Gulf Coast aquifer well water, chlorinated at the wellhead, blended with HCUA-West purchased groundwater.",
   "open_questions": [
-    "Checker: confirm current well count, HCUA-West share, and fluoride addition from the current city CCR. Seller packet MS0240270 needed before final."
+    "Final blocker: seller packet MS0240270 Harrison County Utility Authority - West missing; build and finalize seller before Gulfport final. Share percent unpublished."
   ],
   "review": {
     "built_by": "Muse builder MS",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MS 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 75056, Pascagoula/Graham Ferry wells plus purchased HCUA-West blend against 2025 CCR. Seller MS0240270 blend confirmed, share null unpublished. Fluoride local changed unknown to no: no fluoridation section, 0.167 to 0.455 ppm. Filtered no from SDWIS summary. Reuse none. Final blocker: missing seller packet MS0240270.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
