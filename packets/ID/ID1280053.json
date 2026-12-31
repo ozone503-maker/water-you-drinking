@@ -4,7 +4,7 @@
   "state": "ID",
   "city_or_area": "Coeur d'Alene, Idaho",
   "population_served": 54115,
-  "population_note": "54,115 is the EPA master list number.",
+  "population_note": "54,115 is the EPA master list number. The city water page reports over 20,000 active accounts.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.cdaid.org/water",
   "special": "",
@@ -17,6 +17,7 @@
       "what_happens_here": "The Rathdrum Prairie Aquifer begins at Pend Oreille Lake and flows southwesterly toward Spokane, Washington. It is an underground river 150 to 280 feet below the surface.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cdaid.org/water"
@@ -26,9 +27,10 @@
       "step": 2,
       "kind": "aquifer",
       "name": "Rathdrum Prairie Aquifer",
-      "what_happens_here": "The city's sole source is the Rathdrum Prairie Aquifer. Idaho DEQ describes groundwater flow to the wells from the aquifer edge defined by Lake Coeur d'Alene and the Spokane River.",
+      "what_happens_here": "The city's sole source is the Rathdrum Prairie Aquifer.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cdaid.org/water",
@@ -39,9 +41,10 @@
       "step": 3,
       "kind": "well_field",
       "name": "11 city wells",
-      "what_happens_here": "The city has 11 wells that can pump a total of 49.0 million gallons a day per the 2025 report. Winter demand is about 7 million gallons a day on two wells; peak summer days run 35 to 38 million gallons with all wells on.",
+      "what_happens_here": "The city has 11 wells that can pump a total of 49.0 million gallons a day per the 2026 report on 2025 data; the city water page says more than 42 million gallons a day. Winter demand is about 7 million gallons a day on two wells; peak summer days run 35 to 38 million gallons with all wells on.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cdaid.org/media/qi1fcbzg/ccr2025.pdf",
@@ -55,6 +58,7 @@
       "what_happens_here": "The system has approximately 6 million gallons of storage and over 20,000 active accounts. Chlorine is added at each well, leaving a residual of 0.20 to 0.30 ppm in distribution.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cdaid.org/water",
@@ -68,6 +72,7 @@
       "what_happens_here": "Aquifer water is distributed across Coeur d'Alene. Wells are not tied to specific neighborhoods; the source at a house depends on which wells are running.",
       "lat": null,
       "lon": null,
+      "coords_quality": "",
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.cdaid.org/government/departments/water/faq/"
@@ -111,17 +116,17 @@
   },
   "local_knowledge": "An underground river from Lake Pend Oreille under the Rathdrum Prairie, tapped by 11 wells, chlorinated at the wellhead. Summer irrigation demand is the whole story: 7 million gallons a day in winter, up to 38 million on peak summer days.",
   "open_questions": [
-    "Checker: reconcile pump capacity figures (49.0 million gallons a day in the 2025 report, more than 42 million on the water page) and confirm storage facility count.",
-    "Checker: confirm the Tubbs Hill emergency lake facility status and whether it would need treatment before any emergency use."
+    "Checker: confirm storage facility count; the sources opened give about 6 million gallons total but no facility count.",
+    "Checker: confirm whether the Tubbs Hill emergency lake facility would need treatment before any emergency use."
   ],
   "review": {
     "built_by": "Muse builder ID",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ID 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Report year used: 2026 Consumer Confidence Report on 2025 data, plus city water and FAQ pages, all opened. Verified identity and EPA population kept, sole-source Rathdrum Prairie Aquifer, 11 wells, chlorine at wells, filtered no, fluoride added no in the city's own words in both FAQ and report, potable reuse none, Tubbs Hill lake facility emergency only and unused since the mid-1980s. Fixes dated 2026-12-30: removed an unsourced aquifer-edge sentence, reconciled pump capacity as 49.0 mgd in the newer report versus more than 42 mgd on the water page, added account count to population_note. Remaining open items are honest unknowns after official sources were checked: storage facility count and emergency lake treatment. No final blockers on table answers; pins stay null, no unpublished well pins.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
