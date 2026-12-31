@@ -8,7 +8,19 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf",
   "special": "military",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "HI0000357",
+      "name": "NCTAMS EASTPAC (Naval Computer Telecommunications Area Master Station water system)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Helemano Military Reservation drinking water is a combination of Schofield Barracks water and NCTAMS water in normal operation. NCTAMS water is pumped from an aquifer, disinfected and fluoridated, then piped to Helemano distribution. No share percent is published. Seller packet HI0000357 does not exist yet and blocks final.",
+      "sources": [
+        "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf",
+        "http://health.hawaii.gov/sdwb/files/2017/10/RegulatedPWS.pdf"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -90,15 +102,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "NCTAMS water system blend at Helemano",
-      "when_used": "Helemano drinking water is combination of Schofield system and Naval Computer Telecommunications Area Master Station (NCTAMS) system, disinfected and fluoridated. Share and NCTAMS PWSID not in sources checked, so not in buys_water_from yet.",
-      "sources": [
-        "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Chlorination before treatment",
@@ -120,25 +124,26 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown: no potable reuse found in Army CCR/news checked.",
+    "potable_reuse": "none",
+    "notes": "None for Schofield local sources. The 2026 CCR for 2025 water quality describes four deep wells under the Schofield plant plus NCTAMS aquifer water blended at Helemano, with no potable reuse stream or project. Seller reuse remains untraced until HI0000357 packet exists.",
     "sources": [
       "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf"
     ]
   },
   "local_knowledge": "Local knowledge: Schofield sits on Central Oahu plateau; its wells need air stripping for historic solvent contamination (TCE/PCE) even though water is marketed as some of cleanest in Hawaii.",
   "open_questions": [
-    "NCTAMS PWSID, blend share at Helemano, and whether that counts as buys_water_from. Tried Schofield CCR and Army news.",
-    "Well names/depths, storage tanks, coordinates: not in CCR excerpt checked."
+    "Final blocker: missing normal-supply seller packet HI0000357 NCTAMS EASTPAC. A builder session must build it; this checker did not build and check it in the same session.",
+    "NCTAMS blend share at Helemano is not published in the opened CCR, so share_percent stays null.",
+    "Well names and depths, storage tanks and coordinates are not published in opened CCR; coordinates stay null and wells under the plant are not pinned."
   ],
   "review": {
     "built_by": "Muse builder HI",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker HI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population, groundwater type and military special against master list. Opened 2026 Army CCR for 2025 water quality: four deep wells, air stripping for TCE/PCE, chlorination and fluoride added after treatment. Filtered no verified, air stripping is not filtration. Fluoride yes verified locally. Reuse changed unknown to none for local sources. Seller correction: added NCTAMS EASTPAC HI0000357 as blend seller for Helemano normal operation, share null, and removed it from backup-only framing. Remaining final blocker: missing seller packet HI0000357. Coordinates null.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
