@@ -12,11 +12,12 @@
     {
       "pwsid": "MO6010715",
       "name": "St. Louis City PWS",
-      "share_type": "blend",
+      "share_type": "emergency",
       "share_percent": null,
-      "notes": "Occasionally purchases a small amount of treated water from the City of St. Louis Water Division, which also uses the Missouri River. No share percent published in the report used.",
+      "notes": "The 2020 utility report says it occasionally purchases a small amount of treated water from the City of St. Louis Water Division. EPA SDWIS lists the St. Louis City consecutive connection availability as Emergency, active. Checker changed share_type from blend to emergency so the usual glass is not credited to the seller. No share percent published.",
       "sources": [
-        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf",
+        "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3AMO6010716"
       ]
     }
   ],
@@ -54,7 +55,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+        "http://amwater.com/resources/ccr/stlouisregion_2020.pdf",
+        "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3AMO6010716"
       ]
     },
     {
@@ -82,7 +84,15 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency wells",
+      "when_used": "EPA SDWIS lists six active emergency wells for this system. They are backup only, not the usual river supply. No well pins or street addresses are published in this packet.",
+      "sources": [
+        "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3AMO6010716"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Conventional surface water treatment",
@@ -91,16 +101,18 @@
       "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "Surface water plants with filtration, lime softening and chloramines.",
+    "notes": "EPA SDWIS lists rapid sand filtration and filtered status at South, North, Meramec and Central plants, chloramines and fluoridation at the river plants. The 2020 report credits lime softening for pH and hardness results.",
     "sources": [
-      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf",
+      "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3AMO6010716"
     ]
   },
   "fluoride_local": {
     "added": "yes",
     "notes": "Fluoride is added to meet a St. Louis County ordinance, adjusted to an optimal 0.7 ppm with a 0.6 to 0.8 ppm control range.",
     "sources": [
-      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf"
+      "http://amwater.com/resources/ccr/stlouisregion_2020.pdf",
+      "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3AMO6010716"
     ]
   },
   "recycled_water_local": {
@@ -112,17 +124,17 @@
   },
   "local_knowledge": "Two rivers, one tap: most of the glass is Missouri River water, about a fifth is Meramec River water, and which plant treated it depends on where in the county you are.",
   "open_questions": [
-    "Checker: confirm the current share and timing of the occasional St. Louis City purchase, and whether blend is the right share_type or it is emergency only.",
-    "Checker: map which of the four plants draw on which river for the chain pins."
+    "Resolved share_type: EPA SDWIS lists the St. Louis City connection as Emergency availability, while the 2020 report says occasionally purchases a small amount. Emergency is used, percent null. Honest unknown remains for how often emergency purchases actually flow.",
+    "Honest unknown after official sources checked: exact plant to river mapping for Central, North and South plants was not settled by the 2020 report or EPA facility list opened. Meramec plant name alone was not treated as proof. Chain keeps four plants grouped, coordinates null."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources plus EPA SDWIS for MO6010716. Identity, EPA population 1,111,000, surface water type, Missouri and Meramec river split, plants, treatment, fluoride yes and reuse none verified against the 2020 utility report and EPA SDWIS. Fixes: seller share_type changed from blend to emergency based on EPA availability, added EPA source for filtration and fluoridation at all river plants, added emergency wells as backup only with no addresses or pins. Coordinates remain null. Remaining final blockers: none known for normal supply, emergency seller does not block the usual glass. CCR year used: 2020 utility report, EPA SDWIS current facility list for treatment and connection availability.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "lake",
       "name": "Stockton Lake",
-      "what_happens_here": "Additional water is pumped from Stockton Lake to Fellows Lake to supplement the local lakes.",
+      "what_happens_here": "Additional water from Stockton Lake can supplement Fellows Lake and McDaniel Lake. The utility About Water page describes Stockton water pumped to Fellows Lake, and the 2025 report says both local lakes can be supplemented with Stockton Lake water.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -89,10 +89,11 @@
   ],
   "backup_sources": [
     {
-      "name": "Distribution system deep well",
-      "when_used": "An additional deep well in the distribution system is used as an extra source when needed, on top of the regular lake, river, spring and well supply.",
+      "name": "Distribution system deep well, Well No. 12",
+      "when_used": "An additional deep well in the distribution system is used as an extra source when needed. The Source Water Protection Plan says Well No. 12 supplies water directly to distribution after on-site chlorine and fluoride treatment only, so that leg is not filtered at a plant.",
       "sources": [
-        "https://www.cityutilities.net/345/Water-Quality-Report-PDF"
+        "https://www.cityutilities.net/345/Water-Quality-Report-PDF",
+        "https://www.cityutilities.net/413/Source-Water-Protection-Plan"
       ]
     }
   ],
@@ -107,15 +108,15 @@
       "Fluoride addition",
       "Soda ash pH adjustment"
     ],
-    "filtered": "yes",
-    "notes": "Conventional treatment with filtration at both plants.",
+    "filtered": "partly",
+    "notes": "Blackman and Fulbright plant water gets conventional treatment with filtration. Well No. 12, the distribution deep well used when needed, supplies water directly to distribution after on-site chlorine and fluoride only, so local filtered is partly, not yes for every leg.",
     "sources": [
       "https://www.cityutilities.net/413/Source-Water-Protection-Plan"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added at the treatment plants to help prevent tooth decay.",
+    "notes": "The Source Water Protection Plan says fluoride is added to help prevent tooth decay. Plant water and the Well No. 12 distribution leg both receive fluoride, the well leg on site with chlorine.",
     "sources": [
       "https://www.cityutilities.net/413/Source-Water-Protection-Plan",
       "https://www.cityutilities.net/345/Water-Quality-Report-PDF"
@@ -131,16 +132,16 @@
   },
   "local_knowledge": "An Ozark mix: two local lakes, Stockton Lake pumped in behind them, the James River when it runs high, and a spring the city has used since 1883.",
   "open_questions": [
-    "Checker: confirm current source percentages and whether Stockton Lake water is routine supply or drought supplement."
+    "Resolved in part: 2025 report says about 74 percent surface water and the rest groundwater, and Stockton Lake can supplement both Fellows and McDaniel lakes. Honest unknown remains for exact routine Stockton share or drought-only timing, not published in sources checked."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources. Identity, EPA population 210,898, surface water type, lakes, James River, Fulbright Spring, wells, plants, fluoride yes and reuse none verified against About Water, the 2025 Water Quality Report and the June 2024 Source Water Protection Plan. Fixes: Stockton step now supplements both Fellows and McDaniel per the 2025 report, backup well identified as Well No. 12 with chlorine and fluoride only, treatment filtered changed from yes to partly because that distribution well leg is not plant filtered. Coordinates remain null. Remaining final blockers: none known. CCR year used: 2025.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -19,16 +19,6 @@
         "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf",
         "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
       ]
-    },
-    {
-      "pwsid": "MO6079507",
-      "name": "St. Charles County Water Dept",
-      "share_type": "blend",
-      "share_percent": null,
-      "notes": "Wells A5 and A7 are listed as purchased from MO6079507, a small county water department system. No share percent published. This seller has no packet yet and was not built as an extra in this core-10 wave, so it stands as a missing-seller final blocker.",
-      "sources": [
-        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
-      ]
     }
   ],
   "chain": [
@@ -36,19 +26,7 @@
       "step": 1,
       "kind": "well_field",
       "name": "District groundwater wells",
-      "what_happens_here": "The district's own wells, including wells near Defiance on Highway 94 and wells at Highway N and Z and Laura Hills, supply groundwater. No pins: well locations beyond the road names in the report are not published in the sources used.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
-      "sources": [
-        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
-      ]
-    },
-    {
-      "step": 2,
-      "kind": "pipeline",
-      "name": "St. Louis City consecutive connection",
-      "what_happens_here": "Purchased treated surface water from St. Louis City enters the district system and blends with district well water. This runs in parallel with the wells, not after them.",
+      "what_happens_here": "Active district wells include Highway 94 Defiance area wells and wells at Highway N and Z and Laura Hills. Wells A5 and A7 are listed by EPA as purchased from MO6079507, meaning assets bought into this system, not a current seller flow. No pins: well locations beyond road names in reports are not published here.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -58,22 +36,48 @@
       ]
     },
     {
-      "step": 3,
-      "kind": "storage",
-      "name": "District storage and distribution",
-      "what_happens_here": "Blended water is stored and distributed across the district. The district also sells water on to Wentzville and O'Fallon systems.",
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "District treatment plant bought from MO6079507",
+      "what_happens_here": "EPA lists the treatment plant bought from MO6079507 with aeration, lime and soda ash softening, rapid mix, rapid sand filtration, fluoridation and hypochlorination. Remote active wells W5 and W6 list hypochlorination, with sequestration at W5, and no filtration or fluoridation at those entry points.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "St. Louis City consecutive connection",
+      "what_happens_here": "Purchased treated surface water from St. Louis City, Howard Bend, enters the district system and blends with district well water. This runs in parallel with the wells, not after them.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
       ]
     },
     {
       "step": 4,
+      "kind": "storage",
+      "name": "District storage and distribution",
+      "what_happens_here": "Blended water is stored in district tanks and distributed through booster pump stations across the district.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin: named place or facility, coordinates not published in sources used",
+      "sources": [
+        "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "service_area",
       "name": "St. Charles County PWSD 2 taps",
-      "what_happens_here": "Homes and businesses across the district's part of St. Charles County.",
+      "what_happens_here": "Homes and businesses across the district part of St. Charles County. The glass is part district well water, part St. Louis City river water.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -82,46 +86,61 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "Emergency wells",
+      "when_used": "EPA SDWIS lists two active emergency wells for this system, backup only and not the usual supply. No well pins are published in this packet.",
+      "sources": [
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
-      "Chlorine disinfection monitoring for groundwater",
-      "Storage and distribution of blended well and purchased water"
+      "Aeration",
+      "Lime and soda ash softening",
+      "Rapid mix",
+      "Rapid sand filtration at district treatment plant",
+      "Fluoridation at district treatment plant",
+      "Hypochlorination",
+      "Sequestration at W5 well"
     ],
-    "filtered": "unknown",
-    "notes": "No local filtration step found in the district report used. Purchased St. Louis City water is filtered by the seller. Checker to confirm what treatment the district itself applies to its well water.",
+    "filtered": "partly",
+    "notes": "EPA SDWIS lists rapid sand filtration at the district treatment plant bought from MO6079507. Active remote wells W5 and W6 list hypochlorination only, plus sequestration at W5, with no filtration at those entry points, so local filtered is partly. Purchased St. Louis City water is filtered by the seller and is not counted in the local answer.",
     "sources": [
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530",
       "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "unknown",
-    "notes": "Whether the district itself adds fluoride was not found in the report used. The purchased St. Louis City share is fluoridated by the seller, so the glass is partly fluoridated either way.",
+    "added": "partly",
+    "notes": "EPA SDWIS lists fluoridation at the district treatment plant bought from MO6079507. Active remote wells W5 and W6 list hypochlorination, and sequestration at W5, with no fluoridation at those entry points, so local fluoride added is partly. The purchased St. Louis City share is fluoridated by the seller and is not counted in the local answer. District 2025 report fluoride was 0.66 ppm highest, range 0.61 to 0.66.",
     "sources": [
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530",
       "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Local sources named are groundwater wells and purchased St. Louis City river water. No local potable reuse.",
+    "notes": "Local sources named are groundwater wells and purchased St. Louis City river water. No planned potable reuse project was found, so reuse is none.",
     "sources": [
-      "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf"
+      "https://www.waterdistrict2.com/sites/default/files/2026-05/mo6024530-main_system.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MO6024530"
     ]
   },
-  "local_knowledge": "A blend district: its own Missouri River bottom wells mixed with treated St. Louis City river water, then sold on to neighboring towns.",
+  "local_knowledge": "A blend district: its own groundwater wells, part treated at its plant and part chlorinated at remote wells, mixed with treated St. Louis City river water.",
   "open_questions": [
-    "Checker: find the share split between district wells, St. Louis City water and the MO6079507 wells.",
-    "Checker: confirm local treatment and whether the district adds fluoride. Fluoride unknown blocks final.",
-    "MO6079507 needs an extra seller packet before this packet can go final."
+    "Honest unknown after official sources checked: share split between district wells and St. Louis City water is not published in the 2025 report or EPA record opened, so share_percent stays null.",
+    "Resolved seller question: MO6079507 is not a current seller. EPA lists wells A5 and A7 and the treatment plant as purchased from MO6079507, the consecutive connection to MO6079507 is inactive, and the 2025 report lists only St. Louis City as seller. Seller entry removed, no extra packet needed for MO6079507 on this evidence."
   ],
   "review": {
     "built_by": "Muse builder MO",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MO 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened all packet sources, district 2025 report and EPA SDWIS for MO6024530. Identity, EPA population 100,587, EPA surface water purchased label kept while chain explains district wells plus purchased river water, seller, treatment, fluoride and reuse verified. Major fixes: removed MO6079507 as seller because EPA shows purchased assets and an inactive connection, 2025 report lists only St. Louis City as seller; added district treatment plant chain step; filtered changed from unknown to partly and fluoride from unknown to partly, naming plant versus W5 and W6 remote well legs; added emergency wells backup; removed unsupported sells on to Wentzville and O'Fallon claim. Coordinates remain null, no well pins. Remaining final blockers: seller St. Louis City not final yet. CCR year used: 2025.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
