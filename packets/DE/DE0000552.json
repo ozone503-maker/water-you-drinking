@@ -49,7 +49,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
       ]
@@ -62,7 +62,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
       ]
@@ -75,7 +75,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
       ]
@@ -88,7 +88,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
       ]
@@ -101,7 +101,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
       ]
@@ -124,22 +124,24 @@
       "Corrosion control as needed"
     ],
     "filtered": "yes",
-    "notes": "Artesian 2025 report lists disinfection, various filtration processes, pH adjustment and corrosion control as needed at its treatment stations.",
+    "notes": "Artesian 2025 report lists disinfection, various filtration processes, pH adjustment and corrosion control as needed at its treatment stations. Filtration type varies by station in EPA SDWIS treatment records.",
     "sources": [
-      "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf"
+      "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf",
+      "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3ADE0000552"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "2025 fluoride range was not detected to 1.14 ppm, with likely source including a water additive. Delaware fluoridated systems list names Artesian Water Co. Checker to confirm a direct Artesian statement that it adds fluoride at its own stations.",
+    "notes": "EPA SDWIS treatment records list fluoridation at many Artesian plants, including Airport Industrial Park, Collins Park, Caravel Farms, Castle Hills and Hockessin Old. Artesian 2025 fluoride range was not detected to 1.14 ppm. Delaware fluoridated systems list also names Artesian Water Co.",
     "sources": [
+      "https://ofmpub.epa.gov/apex/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC%3APWS_SEARCH%3A%3A%3A%3A%3APWSID%3ADE0000552",
       "https://www.artesianwater.com/wp-content/uploads/2026/10/wqawc2025-1.pdf",
       "https://fluoridealert.org/researchers/states/delaware/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No intentional potable reuse in this system supply. Delaware reclaimed water use found is spray irrigation of fields, golf courses, parks and medians, not drinking water.",
+    "notes": "No intentional potable reuse in this system supply. Delaware reclaimed water use found is spray irrigation of fields, golf courses, parks and medians, not drinking water. Purchased Chester and Wilmington surface water can carry upstream treated wastewater in the de facto sense; no planned potable reuse project aimed at this supply was found, so local reuse is none and seller answers are inherited through the seller links.",
     "sources": [
       "https://dnrec.delaware.gov/water/commercial-government/spray-irrigation-systems/",
       "https://www.epa.gov/waterreuse/summary-delawares-water-reuse-guideline-or-regulation-landscaping"
@@ -147,17 +149,16 @@
   },
   "local_knowledge": "Largest Delaware system by EPA population, but mostly well water. The bought surface water is a small average daily volume next to 68 wells.",
   "open_questions": [
-    "Confirm Artesian itself adds fluoride at its treatment stations, not only through purchased water.",
-    "Checker to add published or GNIS coordinates for named public places only."
+    "Final blocker: missing normal seller packet for Chester Water Authority PA1230004. Do not build it in the DE folder; PA extra needed."
   ],
   "review": {
     "built_by": "Muse builder DE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker DE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and source type against master list, 68 wells and four formations, and Chester 0.55, Wilmington 0.06 and New Castle MSC 0.02 million gallons per day average purchases against Artesian 2025 report. Fixed fluoride proof to EPA SDWIS fluoridation plant records. CCR year used: 2025. Remaining final blockers: normal seller Chester Water Authority PA1230004 has no packet yet; Wilmington and MSC sellers are not final. Share percents are not published and were not calculated.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

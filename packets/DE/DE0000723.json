@@ -8,7 +8,19 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "DE0000251",
+      "name": "Town of Henlopen Acres",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Henlopen Acres town page: recently completed interconnect with City of Rehoboth allows both parties access to water from the other system in an emergency or shutdown; interconnect is backup only and Henlopen Acres runs its own system daily. PWSID from Henlopen Acres 2026 report. Percent not published.",
+      "sources": [
+        "https://henlopenacres.delaware.gov/information/water-quality/",
+        "https://henlopenacres.delaware.gov/files/2026/06/Henlopen-Acres-Consumer-Confidence-Report-2026.pdf"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -18,7 +30,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81"
       ]
@@ -27,39 +39,39 @@
       "step": 2,
       "kind": "well_field",
       "name": "Rehoboth Beach wells, including Lynch well field and Wells 6, 7 and 8",
-      "what_happens_here": "City wells pump aquifer water. Older county report counted 8 wells. Checker to confirm current count.",
+      "what_happens_here": "City wells pump aquifer water, including the Lynch well field and satellite Wells 6, 7 and 8 named in the 2006 fluoridation resolution. Current exact well count was not confirmed in current city sources.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81",
-        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
+        "https://cityofrehoboth.civicweb.net/document/4774/"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "Lynch Water Treatment Facility and well site treatment",
-      "what_happens_here": "Aeration, clear well, carbon filters for organic compound and lindane removal, chlorine disinfection, corrosion control and fluoridation.",
+      "what_happens_here": "Lynch facility: aeration, clear wells, granular activated carbon filters, chlorine, caustic, polyphosphate and fluoride chemical feed in the 2006 upgrade resolution. Satellite Wells 6, 7 and 8 have fluoridation equipment, with no carbon filtration named for them.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
-        "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81",
-        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
+        "https://cityofrehoboth.civicweb.net/document/4774/",
+        "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
       "name": "Clear wells and city distribution storage",
-      "what_happens_here": "Treated water held in clear wells and distribution storage before taps and bulk delivery. Tank specifics not sourced in this build.",
+      "what_happens_here": "Treated water is held in clear wells and city distribution storage before taps and bulk delivery to Dewey Beach. Tank specifics were not confirmed in current city sources.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81"
       ]
@@ -72,7 +84,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81",
         "https://cityofrehoboth.civicweb.net/document/260556/FY2025%20Auditor_s%20Report.pdf?handle=4D07A6F00C094849BB9B00733080E5CE"
@@ -81,33 +93,34 @@
   ],
   "backup_sources": [
     {
-      "name": "Multiple wells and two aquifer zones",
-      "when_used": "Lynch facility plus satellite well sites across semiconfined and unconfined Columbia zones carry supply when one well is down.",
+      "name": "Multiple wells, two aquifer zones and Henlopen Acres interconnect",
+      "when_used": "Lynch facility plus satellite well sites across semiconfined and unconfined Columbia zones carry supply when one well is down. Henlopen Acres interconnect is emergency or shutdown backup for both towns.",
       "sources": [
         "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81",
-        "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
+        "https://cityofrehoboth.civicweb.net/document/4774/",
+        "https://henlopenacres.delaware.gov/information/water-quality/"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Aeration",
-      "Granular activated carbon filtration",
+      "Lynch facility: aeration and granular activated carbon filtration",
       "Chlorine disinfection",
       "Corrosion control",
-      "Fluoridation"
+      "Fluoridation at Lynch and Wells 6, 7 and 8"
     ],
-    "filtered": "yes",
-    "notes": "Lynch facility upgrade design: aeration, clear well, carbon filters, chlorine and fluoridation. Older report: treatment to remove organic compounds, corrosion control, chlorine.",
+    "filtered": "partly",
+    "notes": "Filtered partly: granular activated carbon filtration is at the Lynch Water Treatment Facility. Wells 6, 7 and 8 were retrofitted with fluoridation equipment in the 2006 city resolution, with no carbon filtration named for those satellite wells. Builder yes flattened that split.",
     "sources": [
-      "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81",
-      "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
+      "https://cityofrehoboth.civicweb.net/document/4774/",
+      "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "City 2025 report: fluoride highest 1 ppm, range 0.1 to 1, likely source includes water additive which promotes strong teeth. Wells 6, 7 and 8 retrofitted with fluoridation.",
+    "notes": "City resolution 0906-02 adopted September 18, 2006: Lynch facility chemical feed includes fluoride and Wells 6, 7 and 8 were retrofitted with fluoridation equipment. City 2025 report covering 2024: fluoride highest 1 ppm, range 0.1 to 1 ppm.",
     "sources": [
+      "https://cityofrehoboth.civicweb.net/document/4774/",
       "https://www.rehobothbeachde.gov/Archive.aspx?ADID=81"
     ]
   },
@@ -119,20 +132,19 @@
       "https://www.epa.gov/waterreuse/summary-delawares-water-reuse-guideline-or-regulation-landscaping"
     ]
   },
-  "local_knowledge": "Rehoboth Beach is a seller, not a buyer: Dewey Beach and Henlopen Acres area systems buy its well water. Aggregator claims it buys from Henlopen Acres look inverted.",
+  "local_knowledge": "Rehoboth Beach sells bulk water to Dewey Beach and provides and bills North Shores water and wastewater in the FY2025 auditor report. Henlopen Acres is not a normal buyer: it runs its own wells daily and shares an emergency interconnect with Rehoboth.",
   "open_questions": [
-    "Confirm current well count, treatment configuration and storage tanks.",
-    "Confirm Henlopen Acres and North Shores service wording.",
-    "Checker to add published or GNIS coordinates for named public places only."
+    "Classified: current well count and storage tank specifics not confirmed in current city sources found; chain avoids an exact current count.",
+    "Final blocker: emergency seller Town of Henlopen Acres DE0000251 has no packet. Emergency sellers stay out of the table answer."
   ],
   "review": {
     "built_by": "Muse builder DE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker DE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population, aquifers and fluoride range against city 2025 report covering 2024, Lynch carbon and Wells 6, 7 and 8 fluoridation against city resolution 0906-02, Dewey bulk and North Shores billing against FY2025 auditor report, and Henlopen Acres emergency interconnect against the town water quality page and its 2026 report PWSID. Fixed filtered from yes to partly, added Henlopen Acres DE0000251 emergency seller, and corrected local knowledge. CCR year used: 2024 data in the 2025 report. Remaining final blockers: current well count and storage specifics were not confirmed in current city sources; emergency seller Henlopen Acres has no packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

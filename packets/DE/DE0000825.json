@@ -6,7 +6,7 @@
   "population_served": 31000,
   "population_note": "EPA number kept as listed. Master list notes population likely includes summer visitors. EPA primary source is purchased groundwater.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf",
+  "utility_website": "https://sussexcountyde.gov/dewey-beach-consumer-confidence-reports",
   "special": "seasonal_population",
   "buys_water_from": [
     {
@@ -14,7 +14,7 @@
       "name": "Rehoboth Beach Water Department",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Sussex County supplies Dewey Beach Water District users with drinking water purchased in bulk from the City of Rehoboth Beach. Rehoboth Beach audit confirms bulk delivery charges to Sussex County for Dewey Beach.",
+      "notes": "Sussex County supplies Dewey Beach Water District with drinking water purchased from City of Rehoboth Beach. County packet amendment term ran January 1, 2021 through December 31, 2025; Rehoboth FY2025 auditor report shows bulk sales to Dewey and Sussex County 2026 tank project shows the district system operating. Every normal glass is bought water. Percent is all by definition and no separate percent is published.",
       "sources": [
         "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
         "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf",
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
         "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf"
@@ -39,13 +39,26 @@
     },
     {
       "step": 2,
+      "kind": "storage",
+      "name": "Dewey Beach elevated storage tank",
+      "what_happens_here": "Sussex County engineering page lists repairs and recoating of the 1,000,000 gallon spheroidal elevated tank known as the Dewey Beach Tower at 1713 Bayard Ave. No county chlorine addition was confirmed.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": "",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
+      "sources": [
+        "https://sussexcountyde.gov/taxonomy/term/15"
+      ]
+    },
+    {
+      "step": 3,
       "kind": "service_area",
       "name": "Dewey Beach taps",
       "what_happens_here": "County distributes Rehoboth Beach water to Dewey Beach customers, year round and summer visitors.",
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf"
       ]
@@ -57,7 +70,8 @@
       "when_used": "No independent Dewey Beach source found in county reports. Backup is the seller system wells, treatment and storage, traced in the Rehoboth Beach packet.",
       "sources": [
         "http://www.sussexcountyde.gov/sites/default/files/PDFs/2010_Dewey_Drinking_Water_Quality_Report.pdf",
-        "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf"
+        "https://sussexcountyde.gov/sites/default/files/packets/SCC.Public.Packet.012621.pdf",
+        "https://sussexcountyde.gov/taxonomy/term/15"
       ]
     }
   ],
@@ -89,18 +103,17 @@
   },
   "local_knowledge": "Dewey Beach water is Rehoboth Beach well water, bought in bulk by Sussex County. Summer visitors drive the EPA population.",
   "open_questions": [
-    "Find current Dewey Beach report URL.",
-    "Confirm any county local storage, booster pumping or chlorine addition.",
-    "Checker to add published or GNIS coordinates for named public places only."
+    "Classified: Sussex County bulk agreement amendment term ended December 31, 2025; renewal document not found, though FY2025 bulk sales and the 2026 county tank project show the district operating.",
+    "Classified: county local chlorine addition or booster pumping not confirmed in official sources found; no local treatment is claimed."
   ],
   "review": {
     "built_by": "Muse builder DE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker DE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and seasonal tag against master list, all bought water from Rehoboth Beach against Sussex County report and packet plus Rehoboth FY2025 auditor bulk sales. Fixed website to Sussex County Dewey Beach reports page and added the county 1,000,000 gallon elevated tank storage step from the county engineering page. Local fluoride no and filtered n/a are pass through answers; seller answers inherit from Rehoboth Beach. CCR year used: seller 2024 data in Rehoboth 2025 report; current Dewey report year was not retrieved from the county reports page text. Remaining final blockers: bulk agreement renewal after December 31, 2025 and any county chlorine addition were not confirmed; seller Rehoboth Beach is not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

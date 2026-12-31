@@ -8,18 +8,7 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.middlesexwater.com/tidewater-utilities/",
   "special": "seasonal_population",
-  "buys_water_from": [
-    {
-      "pwsid": "DE0000602",
-      "name": "Lewes Board of Public Works",
-      "share_type": "emergency",
-      "share_percent": null,
-      "notes": "EPA and Delaware records list a reciprocal connection between the Rehoboth district and Lewes. Tidewater says it relies exclusively on groundwater wells and no transfer volume was found, so treated as emergency only. Checker to verify.",
-      "sources": [
-        "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
-      ]
-    }
-  ],
+  "buys_water_from": [],
   "chain": [
     {
       "step": 1,
@@ -29,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
       ]
@@ -42,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
       ]
@@ -55,7 +44,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
       ]
@@ -68,7 +57,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
       ]
@@ -81,7 +70,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": "",
-      "coords_from": "No pin in this build. Checker to add published or GNIS pins for named public places only, never unpublished wells or intakes.",
+      "coords_from": "No pin. Checker added no coordinates: no sourced public or GNIS pin was verified for this step, and unpublished wells and intakes get no pin. Null pin does not block final.",
       "sources": [
         "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
       ]
@@ -89,8 +78,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Interconnected Tidewater districts and Lewes tie",
-      "when_used": "Multiple wells and aquifers, interconnected Tidewater systems, and a Lewes Board of Public Works connection carry supply when one source is down.",
+      "name": "Interconnected Tidewater districts",
+      "when_used": "Multiple wells and aquifers and interconnected Tidewater systems carry supply when one source is down. A Lewes Board of Public Works connection is reported in EPA summaries, but no official report was found showing flow into this district, so no seller entry is listed under the seller direction rule.",
       "sources": [
         "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
       ]
@@ -102,16 +91,17 @@
       "pH correction and filtration in some Tidewater cases, district use unconfirmed"
     ],
     "filtered": "unknown",
-    "notes": "Tidewater 2025 report: groundwater passes through soil, sand and gravel natural filter, is disinfected with chlorine, and in some cases pH correction and filtration are used. Rehoboth district specific filtration not confirmed.",
+    "notes": "Tidewater 2025 report: groundwater is disinfected with chlorine, and in some cases pH correction and filtration are used across Tidewater districts. Rehoboth district specific filtration was not confirmed in official sources searched, so filtered stays unknown and blocks final.",
     "sources": [
       "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Tidewater district table lists chlorine with no fluoride addition, and Tidewater supplied Ocean View report says Tidewater water does not currently have fluoride added. Checker to confirm for this district specifically.",
+    "notes": "Tidewater 2025 Rehoboth Pump District table lists chlorine with no fluoride row, Delaware fluoridated list names Rehoboth District as non fluoridated, and Tidewater supplied Ocean View report says Tidewater does not add fluoride. Lewes town fluoridation does not change this district local answer.",
     "sources": [
       "https://www.middlesexwater.com/wp-content/uploads/2026/06/Tidewater_CCR_26_E-copy.pdf",
+      "https://fluoridealert.org/researchers/states/delaware/",
       "https://www.oceanviewde.gov/media/Public_Notices/2021%20Town%20of%20Ocean%20View%20Water%20Quality%20Report.pdf"
     ]
   },
@@ -125,19 +115,17 @@
   },
   "local_knowledge": "This is the Tidewater pump district around Rehoboth and Lewes, not the City of Rehoboth Beach system. Summer population is the story here.",
   "open_questions": [
-    "Confirm whether this district filters, beyond chlorine disinfection.",
-    "Verify Lewes tie use: emergency only or normal transfers.",
-    "Confirm fluoride is not added in this district.",
-    "Checker to add published or GNIS coordinates for named public places only."
+    "Final blocker: filtered unknown. Tidewater report says filtration is used in some cases across districts, but Rehoboth Pump District specific filtration was not confirmed in official sources searched.",
+    "Classified: Lewes Board of Public Works DE0000602 connection is reported in EPA summaries, but direction and volume into this district were not confirmed in an official report."
   ],
   "review": {
     "built_by": "Muse builder DE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker DE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population, seasonal tag, Columbia Manokin Pocomoke aquifers and district table against Tidewater 2025 report. Fixed seller list: removed Lewes DE0000602 emergency entry because no official report shows flow into this district; connection is classified in backup and open questions. Fluoride no is supported by the district table and non fluoridated listing. CCR year used: 2025. Remaining final blocker: filtered unknown for this district after searching Tidewater report and official summaries; district specific filtration could not be settled.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
