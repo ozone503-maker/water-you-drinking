@@ -20,19 +20,20 @@
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.shreveportlawater.gov/WQReport",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx"
+        "https://www.shreveportlawater.gov/198/Water-Purification"
       ]
     },
     {
       "step": 2,
       "kind": "lake",
       "name": "Cross Lake",
-      "what_happens_here": "Primary source of Shreveport water, a surface reservoir on the west side of the city.",
+      "what_happens_here": "Primary source of Shreveport water, a surface reservoir on the west side of the city. In dry seasons Twelve Mile Bayou water is pumped into Cross Lake to supplement supply.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.shreveportlawater.gov/WQReport",
+        "https://www.shreveportlawater.gov/198/Water-Purification",
         "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx"
       ]
     },
@@ -40,27 +41,27 @@
       "step": 3,
       "kind": "intake",
       "name": "Cross Lake surface water intake",
-      "what_happens_here": "Raw water intake for the Amiss plant; an old intake at McNeil is also listed in the state CCR.",
+      "what_happens_here": "Raw water intake for the Amiss plant. State CCR also lists an old intake at McNeil; city purification page describes McNeill Street station as historic, operated 1897 to 1980 and now a museum, so it is not recorded as a normal current source.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.shreveportlawater.gov/WQReport",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx"
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx",
+        "https://www.shreveportlawater.gov/198/Water-Purification"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
       "name": "Thomas L. Amiss Water Purification Plant",
-      "what_happens_here": "Class IV plant, 78 million gallon per day capacity, treating Cross Lake water for the whole city with coagulation, sedimentation, filtration, powdered activated carbon as needed, chloramine disinfection and fluoridation.",
+      "what_happens_here": "Class IV plant, 78 million gallon per day capacity, treating Cross Lake water with coagulation, sedimentation, filtration, chloramine disinfection and fluoridation.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://www.shreveportlawater.gov/198/Water-Purification",
         "https://www.shreveportlawater.gov/WQReport",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx",
-        "https://www.shreveportlawater.gov/198/Water-Purification"
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx"
       ]
     },
     {
@@ -80,9 +81,10 @@
   "backup_sources": [
     {
       "name": "Twelve Mile Bayou supplement",
-      "when_used": "Water from Twelve Mile Bayou is pumped into Cross Lake to supplement supply during dry seasons.",
+      "when_used": "Water from Twelve Mile Bayou is pumped into Cross Lake to supplement supply during dry seasons. It is a raw-water supplement to the lake, not a seller.",
       "sources": [
-        "https://www.shreveportlawater.gov/198/Water-Purification"
+        "https://www.shreveportlawater.gov/198/Water-Purification",
+        "https://www.shreveportlawater.gov/WQReport"
       ]
     }
   ],
@@ -90,11 +92,10 @@
     "steps": [
       "Coagulation and sedimentation",
       "Filtration",
-      "Powdered activated carbon for taste, odor and organics as needed",
       "Chloramine disinfection"
     ],
     "filtered": "yes",
-    "notes": "What this system itself does, per sources cited.",
+    "notes": "City 2025 report turbidity and filtration-effectiveness language and purification page support filtered yes. Builder powdered activated carbon step was removed because it was not verified in the official sources opened. 2025 chloramine about 2.7 to 2.9 ppm RAA depending on report.",
     "sources": [
       "https://www.shreveportlawater.gov/WQReport",
       "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx",
@@ -103,32 +104,31 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride listed as a water additive promoting strong teeth, 1 ppm in the 2025 state CCR; city report ranges show added fluoride.",
+    "notes": "City adds fluoride to treated water for dental health. 2025 state CCR fluoride 1 ppm on 2025-02-17; city 2025 report range 0.42 to 2.74 ppm, highest 2.74, a different sample set. In 2026 the city reported a fluoride supply shortage, exhaustion, then reintroduction at a reduced level; recorded as added yes with temporary reduced feed, not as a permanent stop.",
     "sources": [
-      "https://www.shreveportlawater.gov/WQReport",
-      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx"
+      "https://fluoridealert.org/news/city-receives-additional-supply-of-fluoride/",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx",
+      "https://www.shreveportlawater.gov/WQReport"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in this system's own supply found in utility, state CCR, or EPA sources read. Upstream wastewater discharge into a river source is not counted as a reuse project.",
+    "notes": "No deliberate potable reuse project found in city or state reports read. Any upstream wastewater influence in the Cross Lake watershed is de facto only, not a planned indirect reuse project.",
     "sources": [
       "https://www.shreveportlawater.gov/WQReport",
       "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Caddo/LA1017031.docx"
     ]
   },
   "local_knowledge": "Shreveport drinks Cross Lake, topped up from Twelve Mile Bayou in dry seasons, treated at the Amiss plant since 1930.",
-  "open_questions": [
-    "Fluoride values differ between city report table and state CCR; checker reconcile. Coordinates left null."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder LA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker LA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 192378 and surface-water type match master list. Chain clarified Twelve Mile Bayou dry-season supplement into Cross Lake and McNeil old intake as historic listing, not normal current treatment. Removed unverified powdered activated carbon step. Fluoride yes verified by city added-fluoride statement; builder value conflict resolved as different sample sets, and 2026 shortage plus reduced reintroduction dated in notes. Filtered yes. Reuse none. Coordinates null. No final blockers known except Claude final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

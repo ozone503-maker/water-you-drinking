@@ -14,53 +14,54 @@
       "step": 1,
       "kind": "river",
       "name": "Red River",
-      "what_happens_here": "City water source is the Red River, treated on a continuous basis.",
+      "what_happens_here": "City water source is the Red River; 2025 city and state reports list Red River intake and raw water storage reservoir as the two sources.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx"
+        "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Bossier/LA1015004.docx",
+        "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId="
       ]
     },
     {
       "step": 2,
       "kind": "intake",
       "name": "Red River surface water intake",
-      "what_happens_here": "Raw water pumped from the Red River to storage and the treatment plant; pin not recorded.",
+      "what_happens_here": "Raw water can be pumped directly from the Red River through screens to the treatment plant; intake pin not recorded.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx"
+        "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024"
       ]
     },
     {
       "step": 3,
       "kind": "reservoir",
       "name": "Raw water storage reservoir",
-      "what_happens_here": "Large raw water storage reservoir, reported at 700 million gallons, buffers river supply before treatment.",
+      "what_happens_here": "700 million gallon raw water reservoir is a system redundancy and an alternate raw-water feed: the plant draws from the reservoir or directly from the Red River depending on conditions, not always river then reservoir in series.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
+        "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024",
         "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx",
-        "https://waterqualitylookup.com/water-systems/la/la1015004-city-of-bossier-city-water-system/"
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Bossier/LA1015004.docx"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
       "name": "Bossier City Water Treatment Plant",
-      "what_happens_here": "Three treatment schemes up to 50 MGD: ozone, coagulation and clarification, conventional filtration, low pressure membrane microfiltration, granular activated carbon and chloramine disinfection.",
+      "what_happens_here": "Three treatment schemes up to 50 MGD can run together or separately depending on source quality and demand: ozone, coagulation/flocculation/clarification, conventional dual-media filtration, membrane micro/ultrafiltration, granular activated carbon, then chlorine plus ammonia chloramine and fluoride addition.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
         "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx"
+        "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024"
       ]
     },
     {
@@ -72,64 +73,65 @@
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-        "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx"
+        "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Bossier/LA1015004.docx"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "700 million gallon raw water reservoir",
-      "when_used": "Stored raw Red River water carries the plant through river quality or intake interruptions.",
+      "when_used": "Stored raw Red River water provides redundancy against source-water susceptibility and can feed the plant when direct river feed is not used.",
       "sources": [
-        "https://waterqualitylookup.com/water-systems/la/la1015004-city-of-bossier-city-water-system/"
+        "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024",
+        "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId="
       ]
     }
   ],
   "treatment_local": {
     "steps": [
       "Ozone oxidation and disinfection",
-      "Coagulation, flocculation and clarification",
-      "Conventional and membrane microfiltration",
-      "Granular activated carbon",
-      "Chloramine residual"
+      "Coagulation, flocculation and solids-contact clarification",
+      "Conventional dual-media filtration in Plants 1 and 2",
+      "Membrane micro/ultrafiltration and granular activated carbon in Plant 3",
+      "Chlorine plus ammonia for chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "What this system itself does, per sources cited.",
+    "notes": "2019 city process summary describes three schemes that can run together or separately by source quality and demand. Filtered yes by conventional, membrane and GAC steps. 2025 CCR chloramine highest RAA 3.1 ppm.",
     "sources": [
       "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-      "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx"
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Bossier/LA1015004.docx",
+      "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "City report states fluoride is added to assist prevention of dental decay; fluoride 0.7 ppm in 2021 CCR and 0.96 ppm reported for 2025.",
+    "notes": "City process summary states fluoride is then added for dental health, and 2012 city report states fluoride is added to assist prevention of dental decay. 2025 LDH CCR fluoride 0.6 ppm on 2025-02-18. Builder secondary 0.96 ppm 2025 figure was not used because it conflicts with the state CCR value for the same date.",
     "sources": [
       "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-      "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx",
-      "https://bossiercity.org/ArchiveCenter/ViewFile/Item/67"
+      "https://bossiercity.org/ArchiveCenter/ViewFile/Item/67",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Bossier/LA1015004.docx",
+      "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in this system's own supply found in utility, state CCR, or EPA sources read. Upstream wastewater discharge into a river source is not counted as a reuse project.",
+    "notes": "No deliberate potable reuse project found in city or state reports read. Upstream wastewater discharge into the Red River is de facto only, not indirect reuse.",
     "sources": [
-      "https://www.bossiercity.org/DocumentCenter/View/503/Bossier-City-Water-Treatment-Plant---Current-Process-Summary--2019?bidId=",
-      "http://ldh.new.awsdev.covalentspace.com/assets/oph/Center-EH/engineering/CCR/2021/Bossier/LA1015004.docx"
+      "https://www.bossiercity.org/DocumentCenter/View/1799/Annual-Water-Quality-Report--Year-2024",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Bossier/LA1015004.docx"
     ]
   },
   "local_knowledge": "Bossier City treats Red River water behind a huge raw water reservoir, with ozone, membranes and carbon that Shreveport across the river does not have.",
-  "open_questions": [
-    "Which of the three treatment schemes runs day to day is not stated in sources read. Coordinates left null."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder LA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker LA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 79506 and surface-water type match master list. Updated sources to 2025 city report and 2025 LDH CCR, removed secondary water-quality lookup as a cited source. Chain fixed to alternate direct river or reservoir feed. Builder question resolved: three schemes run together or separately by source quality and demand, no single day-to-day scheme stated. Filtered yes and fluoride yes verified by city process language; 2025 fluoride value corrected to LDH 0.6 ppm. Reuse none de facto. Coordinates null. No final blockers known except Claude final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

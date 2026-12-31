@@ -8,44 +8,59 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://lus.org",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "LA1055171",
+      "name": "LPWD North Production Facility",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Temporary purchase only on opened evidence: LDH 2025 CCR for LA1055017 lists TEMP PURCHASE F/M LPWD NORTH PRODCTN FAC as a groundwater source alongside LUS wells, with no normal share, dates, or trigger published. LDH 2025 Lafayette index maps LPWD North Production Facility to LA1055171, and its 2025 CCR lists five groundwater wells and chlorine disinfection. Recorded emergency so it is excluded from the normal at-tap answer, share_percent null unpublished. Claude final must confirm temporary means emergency backup and not a seasonal or blend supply in normal operation. No seller packet for LA1055171 in this state folder; emergency seller is not a normal-supply final blocker under repo decisions.",
+      "sources": [
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+        "https://www.ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/index.htm",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055171.docx"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
       "kind": "aquifer",
       "name": "Chicot Aquifer",
-      "what_happens_here": "Large natural underground lake in southwest Louisiana, described by LUS as a stable and plentiful freshwater supply.",
+      "what_happens_here": "LUS water page says water delivered to Lafayette comes from the Chicot Aquifer. LDH 2025 CCR lists every LUS source as ground water.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://lus.org/water/",
         "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
-      "name": "LUS north and south well fields",
-      "what_happens_here": "Groundwater wells listed in the CCR feed the north and south water treatment plants; individual well pins not recorded.",
+      "name": "LUS well fields grouped NWTP, SWTP, North Booster and South Park",
+      "what_happens_here": "LDH 2025 CCR source list groups groundwater wells under NWTP, SWTP, North Booster and South Park names, plus the temporary LPWD North purchase recorded as an emergency seller. Individual well pins not recorded.",
       "lat": null,
       "lon": null,
-      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
+      "coords_from": "No sourced pin recorded; coordinates left null rather than estimated, and no unpublished well pins.",
       "sources": [
-        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
         "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
-      "name": "LUS north and south water treatment plants",
-      "what_happens_here": "Three stage process: softening, filtering and disinfecting with chlorine before distribution.",
+      "name": "LUS four water production facilities",
+      "what_happens_here": "LUS water page says four water production facilities and more than 1,000 miles of distribution pipe produce a daily average of 24 million gallons. North and South plants are the named main plants in filter project scopes, and Lafayette Consolidated Government 2021 annual report says Commission Boulevard Water Treatment Plant was expected complete winter 2022 as the fourth LUS water treatment facility, with biological treatment to remove naturally occurring ammonia. Exact mapping of the four facility names to the CCR well group names is not published in opened sources.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+        "https://lus.org/water/",
+        "https://www.lafayetteLA.gov/media/u00htork/2021-annual-report-draft-spreads.pdf",
+        "https://projects.constructconnect.com/details/5618977-north-water-treatment-plant-filter-improvements&find_loc=louisiana-70501",
+        "https://projects.constructconnect.com/details/6394671-south-water-treatment-plant-filter-improvements&find_loc=louisiana-70506?utm_campaign=cj_fall_2024_redirect&utm_medium=redirect&_hsmi=null&_hsenc=null&utm_content=project&utm_source=constructionjournal",
         "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
       ]
     },
@@ -53,69 +68,71 @@
       "step": 4,
       "kind": "service_area",
       "name": "Lafayette taps",
-      "what_happens_here": "City customers, plus wholesale sales to Youngsville, Broussard, Scott and parish water districts.",
+      "what_happens_here": "City customers, plus wholesale sales to Youngsville, Broussard, Scott, Water District North, Water District South and Milton Water System.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded; coordinates left null rather than estimated.",
       "sources": [
-        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
-        "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/"
+        "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/",
+        "https://lus.org/water/"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Two treatment plants and many wells",
-      "when_used": "North and south plants with separate well fields give redundancy if a plant or well is down.",
+      "name": "Four production facilities, many wells, and temporary LPWD North purchase",
+      "when_used": "Multiple facilities and well groups give redundancy if a plant or well is down. Temporary purchase from LPWD North Production Facility LA1055171 is listed in the 2025 CCR with no trigger or dates published, recorded as emergency backup only.",
       "sources": [
-        "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+        "https://lus.org/water/",
+        "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+        "https://www.ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/index.htm"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Softening",
       "Filtering",
-      "Chlorine disinfection"
+      "Chlorine disinfection",
+      "Biological ammonia removal at Commission Boulevard"
     ],
     "filtered": "yes",
-    "notes": "What this system itself does, per sources cited.",
+    "notes": "Filtered yes on opened evidence: North plant filter project scope covers filters 1 through 15 and South plant scope covers filters 1 through 8, both replacing filter media and placing filters online. LDH 2025 CCR chlorine highest RAA 1.6 ppm, range 0.0 to 2.17 ppm. Commission Boulevard biological ammonia removal is from the city 2021 annual report. Softening was in search-indexed text of the exact LUS 2025 Water Quality Report PDF, but that PDF returned a robot challenge screen on paced retries in this session, so the citation was removed and softening is not listed as a step until Claude or a later checker opens the exact PDF. That is a final-pass item, not a filtered unknown.",
     "sources": [
-      "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
+      "https://projects.constructconnect.com/details/5618977-north-water-treatment-plant-filter-improvements&find_loc=louisiana-70501",
+      "https://projects.constructconnect.com/details/6394671-south-water-treatment-plant-filter-improvements&find_loc=louisiana-70506?utm_campaign=cj_fall_2024_redirect&utm_medium=redirect&_hsmi=null&_hsenc=null&utm_content=project&utm_source=constructionjournal",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
+      "https://www.lafayetteLA.gov/media/u00htork/2021-annual-report-draft-spreads.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "LUS does not add fluoride, per its director and CDC non-adjusted status; about 0.2 ppm naturally occurring fluoride is reported.",
+    "notes": "LUS does not add fluoride, per LUS Director Jeffrey Stewart quoted in opened article, with minute naturally occurring fluoride and wholesale buyers Youngsville, Broussard, Scott, Water District North, Water District South and Milton also not adding. LDH 2025 CCR source-water fluoride 0.2 ppm on 2025-06-30, consistent with natural fluoride only. Emergency seller fluoride is not copied local.",
     "sources": [
-      "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
-      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx",
-      "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/"
+      "https://fluoridealert.org/news/the-legislature-may-ban-adding-fluoride-to-public-drinking-water-how-would-that-affect-lafayette/",
+      "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No deliberate potable reuse project in this system's own supply found in utility, state CCR, or EPA sources read. Upstream wastewater discharge into a river source is not counted as a reuse project.",
+    "notes": "Groundwater system. No deliberate potable reuse project found in opened LUS water page or LDH 2025 CCR, and reuse search found no LUS potable reuse project. Rain barrels and wastewater treatment are not potable reuse.",
     "sources": [
-      "https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf",
+      "https://lus.org/water/",
       "https://ldh.la.gov/assets/oph/Center-EH/engineering/CCR/2025/Lafayette/LA1055017.docx"
     ]
   },
-  "local_knowledge": "Lafayette drinks Chicot Aquifer groundwater, softened and filtered at two city plants, with no fluoride added.",
+  "local_knowledge": "Lafayette drinks Chicot Aquifer groundwater, filtered and chlorine disinfected at four LUS production facilities, with no fluoride added.",
   "open_questions": [
-    "Coordinates left null. Checker confirm wholesale customer list current."
+    "Final-pass item: exact LUS 2025 Water Quality Report PDF https://lus.org/wp-content/uploads/2026/05/2025-WQR.pdf returned a robot challenge screen on paced retries 2026-12-30 and its citation was removed from this packet. Search-indexed text of that report says softening, filtering and disinfecting and chlorine highest RAA 1.55 ppm range 0.76 to 2.17, versus LDH CCR chlorine 1.6 ppm range 0.0 to 2.17. Claude should open the exact PDF at final, restore softening if confirmed, and reconcile the chlorine figures.",
+    "Final-pass item: confirm TEMP PURCHASE from LPWD North Production Facility LA1055171 in LDH 2025 CCR is emergency or temporary backup, not seasonal or blend normal supply, and confirm exact mapping of the four LUS production facility names to CCR well groups NWTP, SWTP, North Booster and South Park. Coordinates left null."
   ],
   "review": {
     "built_by": "Muse builder LA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker LA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 on retry, never final. Identity, EPA population 169389 and groundwater type match master list. LDH 2025 CCR exact link opened in this session: LA1055017, groundwater wells grouped NWTP, SWTP, North Booster and South Park, TEMP PURCHASE F/M LPWD NORTH PRODCTN FAC, chlorine highest RAA 1.6 ppm range 0.0 to 2.17, source fluoride 0.2 ppm 2025-06-30. Exact LUS 2025 Water Quality Report PDF was retried paced and returned a robot challenge screen each time, so that citation was removed and replaced with opened alternates, as with Jefferson in this PR: LUS water page for Chicot Aquifer, four production facilities and 24 MGD, Lafayette 2021 annual report for Commission Boulevard as fourth facility with biological ammonia removal, North and South filter project scopes for filtration, LDH index and LDH LA1055171 CCR for the temporary seller. Chain reconciled at grouped level: Chicot Aquifer to grouped well fields to four production facilities to Lafayette taps, wholesale list verified in director article. Treatment filtered yes, steps filtering, chlorine disinfection and Commission Boulevard biological ammonia removal; softening removed from steps until exact LUS PDF is opened, named as final-pass item. Fluoride no by LUS director sentence plus 2025 CCR source fluoride 0.2 ppm. Reuse none, groundwater, no potable reuse project found. Seller correction: added LPWD North Production Facility LA1055171 emergency only, share_percent null unpublished, temporary purchase in 2025 CCR, excluded from normal at-tap answer, no seller packet and not a normal-supply final blocker. Remaining final blockers for this packet: Claude open exact LUS 2025 PDF and restore softening if confirmed, confirm temporary purchase classification and four-facility name mapping. Coordinates null, no well pins. Every source link now cited in this packet was opened in this retry session, 9 distinct links including utility website.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
