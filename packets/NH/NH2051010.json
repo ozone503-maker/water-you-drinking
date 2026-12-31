@@ -52,13 +52,14 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Canobie Lake Water Treatment Facility",
-      "what_happens_here": "The Canobie Lake facility treats Canobie Lake and Arlington Pond water; its TOMCO system mixes carbon dioxide with treated water to increase alkalinity and stabilize pH, and the CCR reports filtered-water turbidity results.",
+      "what_happens_here": "The Canobie Lake facility treats Canobie Lake and Arlington Pond water; its TOMCO system mixes carbon dioxide with treated water to increase alkalinity and stabilize pH, and the CCR reports filtered-water turbidity results. Checker 2026-12-30: town Systems Sections page gives Canobie plant capacity 6.0 mgd designed for the Surface Water Treatment Rule; full train and disinfection chemical are not published in official sources opened.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin recorded in this build; coordinates left null rather than estimated. Checker to add GNIS or published pins for public named places.",
       "sources": [
         "https://www.salemnh.gov/511/Utilities",
-        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report",
+        "http://www.salemnh.gov/520/Systems-Sections"
       ]
     },
     {
@@ -88,22 +89,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Arlington Pond winter switch",
-      "when_used": "Arlington Pond becomes the primary source in colder winter months while Canobie Lake regenerates, and Canobie resumes as primary May through October.",
-      "sources": [
-        "https://www.salemnh.gov/511/Utilities"
-      ]
-    },
-    {
-      "name": "Southern NH Regional Water Line (Manchester)",
-      "when_used": "Regional connection built in response to MtBE contamination and 2016 drought, strengthening long-term supply stability for Salem and neighboring communities.",
-      "sources": [
-        "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Surface water treatment at the Canobie Lake facility",
@@ -112,14 +98,15 @@
       "Carbon dioxide alkalinity and pH stabilization (TOMCO system)"
     ],
     "filtered": "yes",
-    "notes": "Salem treats its two lake sources at the Canobie Lake facility and reports filtered-water turbidity in its CCR; carbon dioxide is mixed with treated water for alkalinity and stable pH. Checker to confirm the full treatment train from the plant description.",
+    "notes": "Salem treats its two lake sources at the Canobie Lake facility, designed for the Surface Water Treatment Rule at 6.0 mgd, and reports filtered-water turbidity in its CCR; carbon dioxide is mixed with treated water for alkalinity and stable pH. Checker 2026-12-30: full treatment train and disinfection chemical are not published in official sources opened and are classified honest unknown; filtered yes stands on the SWTR design and filtered turbidity reporting. Builder note retained: checker was to confirm the full train.",
     "sources": [
-      "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report"
+      "https://www.salemnh.gov/DocumentCenter/View/6880/2025-Water-Quality-Report",
+      "http://www.salemnh.gov/520/Systems-Sections"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Salem own water is not fluoridated: the town states Manchester water is fluoridated however the water from Salem is not, so fluoride in the blended system comes from the Manchester seller coded above and is diluted at entry.",
+    "notes": "Salem own water is not fluoridated: the town states Manchester water is fluoridated however the water from Salem is not, so fluoride in the blended system comes from the Manchester seller coded above and is diluted at entry. Checker 2026-12-30: town utility sentence is that Manchester water is fluoridated however the water from Salem is not; at the tap the blend is partly fluoridated through the Manchester seller, local stays no.",
     "sources": [
       "https://www.salemnh.gov/511/Utilities"
     ]
@@ -133,17 +120,17 @@
   },
   "local_knowledge": "Salem flips between two lakes by season, then blends in fluoridated Manchester water through a regional line built after drought and MtBE scares.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
-    "Checker to confirm the full Canobie Lake treatment train and disinfection chemical from a plant source, and whether a published Manchester share percent exists for a later year."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Full Canobie Lake treatment train and disinfection chemical not published in official sources opened; classified honest unknown, filtered yes rests on Surface Water Treatment Rule design and CCR filtered turbidity. No published Manchester share percent found; 2025 gallons are Canobie 526 million, Arlington 386 million, Manchester regional line 195 million of about 1,107 million supplied, recorded without calculating a percent. Arlington winter switch and regional line removed from backup_sources because they are seasonal and normal chain supply, not backup only."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 21080 kept with NHDES about 20,000 in population_note, chain Canobie Lake and Arlington Pond to Canobie facility to Southern NH Regional Water Line to Salem and part Windham taps, Manchester blend seller verified with 2025 gallon figures and no invented percent, filtered yes, fluoride no local and partly at tap through seller, reuse none. Fixed: seasonal and normal sources removed from backups, SWTR design source added, treatment train gap classified. CCR year used: 2025. Remaining final blockers: seller Manchester NH1471010 must be final before this packet is final; null pins only otherwise.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

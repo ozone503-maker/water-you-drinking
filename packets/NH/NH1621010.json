@@ -104,7 +104,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Pennichuck is not on the NHDES list of fluoridated community systems, its CCR treatment description lists no fluoride addition, and its reported fluoride level was 0.22 ppm, consistent with natural background rather than fluoridation.",
+    "notes": "Pennichuck is not on the NHDES list of fluoridated community systems, its CCR treatment description lists no fluoride addition, and its reported fluoride level was 0.22 ppm, consistent with natural background rather than fluoridation. Checker 2026-12-30: 2025 CCR fluoride 0.22 ppm with natural deposits as typical source, no fluoride addition in the treatment description, and Nashua Core is not on the NHDES fluoridated list; other Pennichuck systems buying fluoridated Manchester water are different PWSIDs.",
     "sources": [
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
       "https://pennichuck.com/pdf/CCR-A0.pdf"
@@ -112,24 +112,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse source is described in the CCR used; the sources described are the Merrimack River, Pennichuck Brook and Supply Pond. Checker to confirm whether upstream treated wastewater discharges to the Merrimack River should count as indirect reuse for this packet.",
+    "notes": "No planned potable reuse project is described in the CCR used; sources are the Merrimack River, Pennichuck Brook ponds and Supply Pond. Checker 2026-12-30: upstream treated wastewater discharge to the Merrimack River is de facto reuse and codes none per DECISIONS and Claude Round 6. Builder note retained: checker was to confirm the classification, now settled.",
     "sources": [
       "https://pennichuck.com/pdf/CCR-A0.pdf"
     ]
   },
   "local_knowledge": "Nashua drinks from two surface sources at once: the protected Pennichuck Brook ponds and the Merrimack River, filtered through granular activated carbon.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null.",
-    "Checker to confirm the recycled-water classification for the Merrimack River source, the current Merrimack versus Pennichuck Brook production split, and whether any emergency interconnection should be listed as a backup source."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Merrimack River versus Pennichuck Brook production split is not published in the CCR opened; classified honest unknown, not a table answer. No emergency interconnection was found in sources opened; Merrimack Village District buying from Pennichuck is outflow, not a Pennichuck seller or backup."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 88853 kept with wider company footprint in population_note, chain watershed to Harris and Supply Ponds and Merrimack River to Nashua plant to contact chamber to taps, no sellers, filtered yes with GAC, fluoride no (natural 0.22 ppm), reuse none. Fixed: settled de facto reuse as none and clarified fluoride basis. CCR year used: 2025 data, 2026 report CCR-A0. Remaining final blockers: none named; null pins only.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

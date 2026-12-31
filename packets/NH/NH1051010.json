@@ -8,7 +8,18 @@
   "epa_source_type": "Groundwater",
   "utility_website": "https://www.aquarionwater.com",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "NH2111010",
+      "name": "Seabrook Water Dept",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Checker addition 2026-12-30: since July 2024 the Sun Valley portion of the Hampton system has been supplied by the Seabrook system in normal operation, 15,100 gallons a day in 2025, while the Hampton Bridge is repaired, so Seabrook is coded a blend seller, not only a backup. No share percent is published, so share_percent is null and the published gallon figure is recorded here. Seabrook PWSID NH2111010 is from EPA SDWIS derived secondary listings; no primary NHDES or EPA document with the ID surfaced in checker search, and no Seabrook packet exists in the repo yet, which is a final blocker named in open questions.",
+      "sources": [
+        "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/nh/hampton_nh_wqr-final.pdf?sfvrsn=550e2cb_5"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -76,7 +87,7 @@
   "backup_sources": [
     {
       "name": "Seabrook system interconnection (Sun Valley)",
-      "when_used": "Since July 2024 the Sun Valley portion of the Hampton system has been supplied by the Seabrook system, 15,100 gallons a day in 2025, while the Hampton Bridge is being repaired; Aquarion also described a Seabrook interconnection for redundancy.",
+      "when_used": "Since July 2024 the Sun Valley portion of the Hampton system has been supplied by the Seabrook system, 15,100 gallons a day in 2025, while the Hampton Bridge is being repaired; Aquarion also described a Seabrook interconnection for redundancy. Checker 2026-12-30: coded as blend seller NH2111010 above because water flows into the Hampton system in normal operation for Sun Valley; this backup entry is retained only as the interconnection record, not double counted as supply.",
       "sources": [
         "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/nh/hampton_nh_wqr-final.pdf?sfvrsn=550e2cb_5",
         "https://gc.nh.gov/statstudcomm/committees/1493/minutes/2022-02-11%20Meeting%20Minutes.pdf"
@@ -90,8 +101,8 @@
       "Corrosion control at all sources",
       "Granular activated carbon PFAS removal at Well 6"
     ],
-    "filtered": "yes",
-    "notes": "Aquarion calls the well water naturally filtered groundwater, with disinfection and corrosion control at all sources and PFAS removal treatment at Well 6; the Mill Road project installed GAC pressure vessels for Well 6.",
+    "filtered": "partly",
+    "notes": "Checker correction 2026-12-30: filtered partly. Aquarion calls the well water naturally filtered groundwater with disinfection and corrosion control at all sources, but only Well 6 at Mill Road passes granular activated carbon PFAS plant filtration; the other wells have no plant filtration step, so not every glass is plant-filtered. Builder note retained: natural underground filtration, disinfection and corrosion control at all sources, GAC at Well 6.",
     "sources": [
       "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/nh/hampton_nh_wqr-final.pdf?sfvrsn=550e2cb_5",
       "https://sos.nh.gov/media/xiafmlpe/083-gc-agenda-07272022.pdf"
@@ -99,7 +110,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Aquarion Hampton is not on the NHDES list of fluoridated community systems and its 2025 report treatment description lists disinfection, corrosion control and Well 6 PFAS treatment, with no fluoride addition.",
+    "notes": "Aquarion Hampton is not on the NHDES list of fluoridated community systems and its 2025 report treatment description lists disinfection, corrosion control and Well 6 PFAS treatment, with no fluoride addition. Checker 2026-12-30: no fluoride mention in the 2025 report and Hampton is not on the NHDES fluoridated list; Seabrook seller fluoride is unknown until its packet is built and is not copied into local.",
     "sources": [
       "https://www.des.nh.gov/sites/g/files/ehbemt341/files/documents/2020-01/dwgb-5-1.pdf",
       "https://www.aquarionwater.com/docs/default-source/water-quality/water-quality-reports/nh/hampton_nh_wqr-final.pdf?sfvrsn=550e2cb_5"
@@ -114,17 +125,17 @@
   },
   "local_knowledge": "Hampton is a well town at the beach: sixteen seacoast wells, one of them carbon-filtered for PFAS, and a temporary Seabrook feed for one neighborhood while the bridge is fixed.",
   "open_questions": [
-    "Coordinates were not recorded from sourced pins, so all lat/lon are null; well locations are not pinned.",
-    "Checker to decide whether the temporary Seabrook Sun Valley supply should also be coded as a blend seller, which would need a Seabrook packet, or stay a backup during bridge repair."
+    "Coordinates: all lat/lon left null, no sourced GNIS or published pin recorded and no estimate invented; well and intake locations are not pinned. Null pins do not block final per Claude Round 2.",
+    "Missing seller packet: Seabrook Water Dept NH2111010 is a blend seller in normal operation for Sun Valley since July 2024 and has no packet in the repo; final blocker until a Seabrook packet is built and final, and its fluoride, filtered and reuse answers at the Sun Valley tap follow that packet. PWSID source is EPA SDWIS derived secondary listings; builder session should confirm the ID from a primary record."
   ],
   "review": {
     "built_by": "Muse builder NH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 34000 kept with about 18,000 residents plus visitors in population_note, chain seacoast aquifers to 16 wells to treatment to piping to Hampton, North Hampton and Rye taps, fluoride no local, reuse none. Fixed: filtered yes corrected to partly (only Well 6 GAC plant filtration, other wells disinfection and corrosion only) and Seabrook coded as blend seller NH2111010 with published 15,100 gallons a day and no invented percent. CCR year used: 2025 Water Quality Report. Remaining final blockers: missing Seabrook seller packet NH2111010, seller not final; null pins only otherwise.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
