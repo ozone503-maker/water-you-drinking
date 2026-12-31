@@ -20,7 +20,8 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://readingohio.org/documents/embeds/CCR-2025.pdf",
-        "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/"
+        "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+        "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
       ]
     },
     {
@@ -33,7 +34,8 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
-        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf",
+        "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
       ]
     },
     {
@@ -45,7 +47,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf",
+        "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
       ]
     },
     {
@@ -58,7 +61,8 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
-        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf",
+        "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
       ]
     },
     {
@@ -70,65 +74,66 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://readingohio.org/documents/embeds/CCR-2025.pdf"
+        "https://readingohio.org/documents/embeds/CCR-2025.pdf",
+        "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Stored water during Ohio River pollution events",
-      "when_used": "When a spill or pollution slug passes, GCWW can turn off the river intake and use stored water until it passes, per its source protection description in buyer CCRs.",
+      "when_used": "When a spill or pollution slug passes, GCWW can shut down Ohio River intake pumping and use stored and supplementary water until the spill passes, per GCWW reports page and buyer CCRs.",
       "sources": [
-        "https://www.norwoodohio.gov/DocumentCenter/View/3154"
+        "https://www.norwoodohio.gov/DocumentCenter/View/3154",
+        "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Presettling and settling",
-      "Coagulation and final settling",
-      "Sand and gravel filtration",
-      "Granular activated carbon at Miller",
-      "Chlorine disinfection",
-      "Fluoride addition"
+      "Miller: coagulation and flocculation",
+      "Miller: sedimentation and secondary sedimentation",
+      "Miller: rapid sand filtration",
+      "Miller: granular activated carbon",
+      "Miller: ultraviolet disinfection",
+      "Miller: chlorine disinfection, fluoridation and corrosion control",
+      "Bolton: lime softening",
+      "Bolton: dual media filtration (sand, anthracite and gravel)",
+      "Bolton: chlorine disinfection, fluoridation, corrosion control and pH adjustment"
     ],
     "filtered": "yes",
-    "notes": "Miller sequence from GCWW treatment description reproduced in buyer CCR; GAC is a daily treatment step at Miller. Bolton sequence to be itemized by checker.",
+    "notes": "Miller Ohio River about 88 percent and Bolton Great Miami Buried Valley Aquifer groundwater about 12 percent, mixed in distribution. GCWW reports page and treatment brochure itemize both plants; filtered yes at both. Well count not stated in packet because buyer CCR and GCWW page differ.",
     "sources": [
-      "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+      "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/",
+      "https://www.cincinnati-oh.gov/sites/water/assets/File/WQTBrochure.pdf",
       "https://www.norwoodohio.gov/DocumentCenter/View/3154"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride added to protect teeth as required by Ohio law; 2025 levels about 0.88 ppm Miller and 0.86 ppm Bolton in buyer CCR tables.",
+    "notes": "Added yes. GCWW reports page FAQ asks why fluoride is added and states fluoride is added to protect teeth as required by Ohio law passed in 1969; 2025 buyer CCR tables about 0.88 ppm Miller and 0.86 ppm Bolton.",
     "sources": [
-      "https://readingohio.org/documents/embeds/CCR-2025.pdf",
-      "https://www.tapwaterinfo.com/bfwc.pdf"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Ohio River and Great Miami Aquifer sources and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
-    "sources": [
-      "http://www.cincinnati-oh.gov/water/water-quality-and-treatment/water-treatment/",
+      "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/",
       "https://readingohio.org/documents/embeds/CCR-2025.pdf"
     ]
   },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Sources are Ohio River at Miller and Great Miami Buried Valley Aquifer at Bolton. Upstream treated wastewater in the Ohio River is not a planned potable reuse project; none found.",
+    "sources": [
+      "https://cincyweb.cincinnati-oh.gov/water/water-quality-and-treatment/water-quality-reports/"
+    ]
+  },
   "local_knowledge": "Two unlike sources in one glass: Ohio River water through carbon at Miller, aquifer well water from Bolton, mixed in the mains.",
-  "open_questions": [
-    "Itemize Bolton plant treatment steps from GCWW sources.",
-    "Pin Ohio River intake area, Miller and Bolton plants from published or GNIS coordinates; wells stay unpinned.",
-    "Settle recycled_water_local classification for Ohio River and Great Miami Aquifer sources."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 800000 and Surface water source type match master row; at least 1.1 million customers is utility regional count. Chain Ohio River, aquifer, Bolton wellfield, Miller and Bolton plants, service area verified. Itemized Miller and Bolton treatment including UV and Bolton lime softening and dual media filtration, filtered yes. Replaced weak tapwaterinfo fluoride source with GCWW reports page. Backup stored water sourced to GCWW page. Reuse unknown changed to none under de facto rule. Pins left null, wells and intake unpinned. Remaining final blockers: none found by checker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

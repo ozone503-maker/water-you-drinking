@@ -17,7 +17,8 @@
       "notes": "County states it does not treat drinking water; it purchases treated drinking water from the City of Dayton and distributes it. One normal direction only: Dayton does not buy from Montgomery County in this build.",
       "sources": [
         "https://www.mcohio.org/357/Our-Water-Source",
-        "https://www.mcohio.org/DocumentCenter/View/9017/2025-testing-year-Drinking-Water-Quality-Report-"
+        "https://www.mcohio.org/DocumentCenter/View/9017/2025-testing-year-Drinking-Water-Quality-Report-",
+        "https://www.mcohio.org/450/Water-Quality"
       ]
     }
   ],
@@ -65,7 +66,8 @@
     "filtered": "n/a",
     "notes": "County states plainly: we do not treat drinking water. Filtration is Dayton local, picked up from the seller packet.",
     "sources": [
-      "https://www.mcohio.org/357/Our-Water-Source"
+      "https://www.mcohio.org/357/Our-Water-Source",
+      "https://www.mcohio.org/450/Water-Quality"
     ]
   },
   "fluoride_local": {
@@ -73,29 +75,28 @@
     "notes": "County does not treat or add fluoride locally; fluoride in the glass is Dayton added, from the seller packet. County CCR reports Dayton plant fluoride about 0.95 ppm in 2025.",
     "sources": [
       "https://www.mcohio.org/357/Our-Water-Source",
-      "https://www.mcohio.org/DocumentCenter/View/9017/2025-testing-year-Drinking-Water-Quality-Report-"
+      "https://www.mcohio.org/DocumentCenter/View/9017/2025-testing-year-Drinking-Water-Quality-Report-",
+      "https://www.mcohio.org/450/Water-Quality"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No own source and no local reuse; recycled-water answer is inherited from Dayton seller packet.",
     "sources": [
-      "https://www.mcohio.org/357/Our-Water-Source"
+      "https://www.mcohio.org/357/Our-Water-Source",
+      "https://www.mcohio.org/450/Water-Quality"
     ]
   },
   "local_knowledge": "A pure distribution county: every glass is Dayton aquifer water, bought finished and pushed through county mains, towers and pump stations.",
-  "open_questions": [
-    "Confirm no emergency-only second seller or interconnection belongs in buys_water_from as emergency share.",
-    "Pin county storage only if published coordinates are found; connection point stays unpinned."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 after Dayton seller. Identity, EPA population 150207 and Surface water source type match master row. Pure buyer verified: county does not treat, purchases treated water from City of Dayton OH5703512, share_type all, share_percent null because no percent published. Local filtered n/a, fluoride local no, reuse local none; at-the-tap answers inherited from Dayton. 2025 testing year county report opened and confirms Dayton supply and Great Miami Buried Valley Aquifer source. No emergency second seller found in sources checked. Pins left null. Remaining final blocker: seller Dayton must be marked final by Claude.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -27,7 +27,7 @@
       "step": 2,
       "kind": "reservoir",
       "name": "O’Shaughnessy Reservoir and Alum Creek Reservoir",
-      "what_happens_here": "Scioto River and Alum Creek reservoirs supply the McNamara (Old State) and Ralph E. Scott (Alum Creek) plants.",
+      "what_happens_here": "Reservoirs supply Del-Co surface water plants; packet does not assert a one-to-one reservoir to plant mapping beyond sources checked.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
@@ -69,7 +69,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://crackedbuckeye.com/water/OH2101412/"
+        "https://crackedbuckeye.com/water/OH2101412/",
+        "https://delcowater.org/history/"
       ]
     },
     {
@@ -87,10 +88,10 @@
   ],
   "backup_sources": [
     {
-      "name": "Upground raw-water reservoirs",
-      "when_used": "Banked during high stream flows for use when rivers run low, per secondary summary of Del-Co storage; checker to confirm count and volume from Del-Co primary source.",
+      "name": "Six upground raw-water reservoirs",
+      "when_used": "Accumulate raw water during full stream flow and use during hot, dry low-flow periods; total capacity 2.6 plus billion gallons, per Del-Co history page.",
       "sources": [
-        "https://crackedbuckeye.com/water/OH2101412/"
+        "https://delcowater.org/history/"
       ]
     }
   ],
@@ -106,42 +107,39 @@
       "Phosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Treatment sequence from secondary summary of Del-Co process; checker to confirm against Del-Co primary treatment page or CCR.",
+    "notes": "Sequence kept from secondary summary and corroborated in part by 2025 CCR filtration, chlorine and fluoride results and EPA-registered steps summarized there: coagulation and settling, lime softening, powdered activated carbon, iron and manganese removal, sand or media filtration, chlorine, fluoridation and corrosion control. Primary CCR does not itemize full sequence; that limit is disclosed.",
     "sources": [
       "https://crackedbuckeye.com/water/OH2101412/",
-      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf",
+      "https://delcowater.org/history/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "2025 CCR lists fluoride about 1.08 ppm as a water additive which promotes strong teeth.",
+    "notes": "Added yes. 2025 CCR lists fluoride about 1.08 ppm, range 0.86 to 1.18, as water additive which promotes strong teeth; Del-Co fluoridation page describes community water fluoridation as adjusting fluoride to recommended level.",
     "sources": [
-      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf",
+      "https://delcowater.org/fluoridation/"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Olentangy, O’Shaughnessy, Alum Creek and Knox County wells and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Sources are Olentangy River, O'Shaughnessy and Alum Creek reservoirs, upground reservoirs and Knox County wells. Upstream treated wastewater is not a planned potable reuse project; none found.",
     "sources": [
       "https://delcowater.org/del-cos-water-sources/",
-      "https://delcowater.org/wp-content/uploads/2026/04/2025-Web-Ready-CCR.pdf"
+      "https://delcowater.org/history/"
     ]
   },
   "local_knowledge": "A member-owned cooperative, not a city: four plants on three Upper Scioto surface sources plus Knox County wells, serving the fast-growing suburbs north of Columbus.",
-  "open_questions": [
-    "Confirm treatment sequence and upground reservoir details from Del-Co primary sources.",
-    "Confirm no purchased-water seller belongs in buys_water_from; sources used say Del-Co treats its own water.",
-    "Pin reservoirs and plants from GNIS or published coordinates; wells stay unpinned.",
-    "Settle recycled_water_local classification for Upper Scioto sources."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 150000 and Surface water source type match master row. Chain river, reservoirs, Knox well field, four plants, storage, service area verified; reservoir to plant mapping made neutral where sources did not map cleanly. Backup upground reservoirs now sourced to Del-Co history page with six reservoirs and 2.6 plus billion gallons. Treatment sequence retained with secondary source disclosed and CCR corroboration. No purchased-water seller found. Fluoride yes with CCR and utility fluoridation page. Reuse unknown changed to none under de facto rule. Pins left null, wells unpinned. Remaining final blockers: none found by checker; final pass may seek primary full treatment sequence.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

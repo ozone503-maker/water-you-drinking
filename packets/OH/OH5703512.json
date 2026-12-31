@@ -76,46 +76,46 @@
   "treatment_local": {
     "steps": [
       "Lime softening",
+      "Carbon dioxide pH adjustment after softening",
       "Fluoride addition",
       "Chlorine disinfection",
       "Rapid sand filtration as final step"
     ],
     "filtered": "yes",
-    "notes": "City treatment page sequence; checker to add carbon dioxide pH adjustment if confirmed in current city CCR.",
+    "notes": "City treatment page plus Greene County CCR reproducing Dayton treatment text: conventional lime softening, carbon dioxide pH adjustment, water is fluoridated, then disinfected with chlorine, rapid sand filtration is the final step. Miami and Ottawa plants each rated 96 MGD.",
     "sources": [
-      "https://www.daytonohio.gov/371/Testing-Treatment-Taste"
+      "https://www.daytonohio.gov/371/Testing-Treatment-Taste",
+      "https://www.greenecountyohio.gov/DocumentCenter/View/34775/CCR-2026-Kitridge-PDF"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "City treatment page lists fluoride among treatment chemicals; Dayton CCR tables report about 0.89 to 0.95 ppm by plant.",
+    "notes": "Added yes. Greene County 2026 CCR (2025 testing year) reproducing Dayton text says the water is fluoridated; city page lists fluoride among treatment chemicals. Earlier Dayton plant tables about 0.89 to 0.95 ppm.",
     "sources": [
       "https://www.daytonohio.gov/371/Testing-Treatment-Taste",
-      "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF"
+      "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF",
+      "https://www.greenecountyohio.gov/DocumentCenter/View/34775/CCR-2026-Kitridge-PDF"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources describe aquifer recharge by rain, surface water and manmade recharge ponds, with no potable wastewater reuse program listed. Checker to confirm recharge ponds are not treated wastewater.",
+    "notes": "None. Aquifer recharge ponds are river recharge, not treated wastewater: USGS says Dayton artificial recharge source is streamflow diverted from Mad River into infiltration ditches and lagoons, and Great Miami River water pumped into ponds and lagoons. No planned potable reuse project found.",
     "sources": [
       "https://www.mcohio.org/357/Our-Water-Source",
-      "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF"
+      "https://www.greenecountyohio.gov/DocumentCenter/View/31855/CCR-2024-Dayton-PDF",
+      "https://pubs.usgs.gov/circ/1999/circ1186/html/boxg.html"
     ]
   },
   "local_knowledge": "Dayton drinks from one of the great buried valley aquifers, a trillion-gallon sole source under the Miami and Mad rivers, lime-softened at two big plants.",
-  "open_questions": [
-    "Confirm recharge pond water type for recycled_water_local none finding.",
-    "Backup source beyond two well fields and two plants was not found; checker to confirm emergency interconnections.",
-    "Pin plants from published coordinates; well fields stay unpinned."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 141407 and Surface water source type match master row; utility regional count stays in population_note. Chain aquifer, Miami and Mad River well fields, Miami and Ottawa plants, storage, service area verified. Added carbon dioxide pH step and Greene County 2026 CCR (2025 testing) fluoride sentence. Recharge resolved: USGS river recharge, not treated wastewater, reuse none stands. No normal seller, no emergency seller found in sources checked; two well fields and two plants are redundancy only. Pins left null, wells unpinned, null pins do not block final. Remaining final blockers: none found by checker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

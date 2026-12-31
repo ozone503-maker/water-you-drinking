@@ -4,7 +4,7 @@
   "state": "OH",
   "city_or_area": "Toledo and surrounding Lucas County communities",
   "population_served": 360000,
-  "population_note": "EPA/master-list number kept. City pages describe service to Toledo and surrounding communities, wider than the city alone.",
+  "population_note": "EPA/master-list number kept. City pages describe service to Toledo and surrounding communities, wider than the city alone. City treatment page says Toledo supplies approximately 500,000 people in city and surrounding Lucas, Wood, Fulton and south Monroe County, Michigan, about 75 MGD; EPA number 360000 kept as population_served.",
   "epa_source_type": "Surface water",
   "utility_website": "https://toledo.oh.gov/residents/water/quality",
   "special": "",
@@ -19,7 +19,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "http://cdn.toledo.oh.gov/uploads/documents/2023-Water-Quality-Report.pdf"
+        "http://cdn.toledo.oh.gov/uploads/documents/2023-Water-Quality-Report.pdf",
+        "https://toledo.oh.gov/departments/public-works/water/water-treatment"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://toledo.oh.gov/residents/water/quality/common-issues"
+        "https://toledo.oh.gov/residents/water/quality/common-issues",
+        "https://toledo.oh.gov/departments/public-works/water/water-treatment"
       ]
     },
     {
@@ -44,7 +46,8 @@
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
         "https://toledo.oh.gov/residents/water/quality",
-        "https://toledo.oh.gov/news/2021/07/01/ozone-treatment-begins-at-collins-park-water-treatment-plant"
+        "https://toledo.oh.gov/news/2021/07/01/ozone-treatment-begins-at-collins-park-water-treatment-plant",
+        "https://toledo.oh.gov/departments/public-works/water/water-treatment"
       ]
     },
     {
@@ -56,56 +59,56 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins.",
       "sources": [
-        "https://toledo.oh.gov/residents/water/water-system-improvements/collins-park-treatment-plant-improvements"
+        "https://toledo.oh.gov/residents/water/water-system-improvements/collins-park-treatment-plant-improvements",
+        "https://toledo.oh.gov/departments/public-works/water/water-treatment"
       ]
     }
   ],
   "backup_sources": [],
   "treatment_local": {
     "steps": [
+      "Intake chemical feed including permanganate and powdered activated carbon at low service pump station",
       "Coagulation and lime softening",
+      "Settling",
       "Ozone treatment of settled water",
-      "Biologically active filtration",
+      "Biologically active granular activated carbon filtration",
       "Chlorine disinfection",
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Collins Park modernization added ozone and biologically active filters; city softens water before distribution. Checker to confirm full current sequence order from city sources.",
+    "notes": "Collins Park sequence clarified from city ozone and improvements pages: ozone began June 24, 2021 on settled water, GAC filters biologically active once ozone online, filter rebuilds completed March 2023. City page confirms largest water softening plant on Lake Erie and filtering about 75 MGD.",
     "sources": [
       "https://toledo.oh.gov/residents/water/quality",
       "https://toledo.oh.gov/news/2021/07/01/ozone-treatment-begins-at-collins-park-water-treatment-plant",
-      "http://cdn.toledo.oh.gov/uploads/documents/2023-Water-Quality-Report.pdf"
+      "http://cdn.toledo.oh.gov/uploads/documents/2023-Water-Quality-Report.pdf",
+      "https://toledo.oh.gov/departments/public-works/water/water-treatment"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "2023 CCR lists fluoride about 1.00 ppm as a water additive to promote strong teeth.",
+    "notes": "Added yes based on 2023 CCR table: fluoride about 1.00 ppm, range 0.97 to 1.03, listed as water additive to promote strong teeth. No separate city addition sentence found in sources checked; table source disclosed here.",
     "sources": [
       "http://cdn.toledo.oh.gov/uploads/documents/2023-Water-Quality-Report.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Sources used describe Lake Erie as the source and do not describe a potable reuse program; whether upstream treated wastewater discharges should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "None under de facto rule. Source is Lake Erie Maumee Bay through intake crib to Collins Park. Lake Erie receives upstream treated wastewater, but no planned potable reuse project for Toledo supply was found.",
     "sources": [
       "http://cdn.toledo.oh.gov/uploads/documents/2023-Water-Quality-Report.pdf",
-      "https://toledo.oh.gov/residents/water/quality"
+      "https://toledo.oh.gov/departments/public-works/water/water-treatment"
     ]
   },
   "local_knowledge": "Lake Erie water softened and ozonated at Collins Park, a plant rebuilt around algal bloom defense after the 2014 Toledo water crisis era upgrades.",
-  "open_questions": [
-    "Backup source beyond Collins Park redundancy was not found on city pages used; checker to confirm any emergency interconnections.",
-    "Pin Collins Park from published coordinates; intake crib stays unpinned unless city publishes it.",
-    "Settle recycled_water_local classification for Lake Erie at Toledo."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder OH",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker OH 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 360000 and Surface water source type match master row; approximately 500,000 regional people moved to population_note. Chain Lake Erie, intake crib and low service pump, Collins Park, service area verified. Treatment order clarified with intake chemical feed, ozone on settled water and biologically active GAC filtration. Fluoride yes from 2023 CCR table, no addition sentence found and that limit is stated. No emergency seller or backup source found beyond Collins Park redundancy. Reuse unknown changed to none under de facto rule. Pins left null, intake unpinned. Remaining final blockers: none found by checker.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
