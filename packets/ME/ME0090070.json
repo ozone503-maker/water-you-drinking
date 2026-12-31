@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
       ]
@@ -31,7 +31,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
       ]
@@ -44,7 +44,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
       ]
@@ -57,7 +57,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
       ]
@@ -70,7 +70,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
       ]
@@ -93,33 +93,34 @@
     ]
   },
   "fluoride_local": {
-    "added": "yes",
-    "notes": "Fluoride is added for dental health benefits. A 2026 fluoride supply shortage reportedly paused addition in Auburn and Lewiston; checker to confirm whether dosing has resumed.",
+    "added": "no",
+    "notes": "Program yes, feed currently off: fluoride was added for dental health (2024 CCR sentence) since shortly after the 1968 vote, but addition stopped 2026-07-30 in the global fluoride shortage with no timetable to resume; no resumption found as of 2026-12-30, so today's glass gets no added fluoride. Restore to yes when dosing resumes.",
     "sources": [
-      "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
+      "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf",
+      "https://fluoridealert.org/news/no-fluoride-in-the-water-shortage-prompts-changes-in-maine-cities-of-lewiston-and-auburn/",
+      "https://fluoridealert.org/news/how-a-global-fluoride-shortage-is-affecting-maines-water-systems/",
+      "https://awsd.org/wp-content/uploads/2026/08/AWSD-Fluoride-Statement.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named in the utility report are the natural sources in the chain only. No potable reuse in sources used.",
+    "notes": "Lake Auburn watershed source only in the 2024 CCR; no potable reuse project. Reuse none.",
     "sources": [
       "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf"
     ]
   },
   "local_knowledge": "Auburn owns the Lake Auburn water rights and dams, shares the lake with Lewiston since 1875, and filters none of it.",
   "open_questions": [
-    "Confirm the 2026 fluoride shortage pause and resumption date.",
-    "No seller link to Lewiston is recorded: the cities share the source and treatment plant rather than one buying finished water from the other. Checker to confirm the legal and operational split.",
-    "Add GNIS or published pins for public named places; keep intakes and wells unpinned unless the utility publishes them."
+    "Fluoride feed offline since 2026-07-30 in supply shortage; confirm resumption date before final and flip fluoride_local back to yes when dosing resumes."
   ],
   "review": {
     "built_by": "Muse builder ME",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ME 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2024 CCR (latest official found; a 2025 CCR exists per secondary listings), LAWPC FAQ via Lewiston packet, fluoride shortage reporting and AWD fluoride statement. Chain, filtration exemption (filtered no), shared lake/plant with Lewiston and no seller link verified: co-owned source and plant, neither buys finished water. Fluoride changed yes to no for current glass: feed stopped 2026-07-30, no timetable, no resumption found; program and 1968 vote recorded. EPA population kept. Null pins do not block final. Final blocker: none except fluoride resumption date to recheck at final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

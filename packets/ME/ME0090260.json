@@ -18,7 +18,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
         "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
@@ -32,7 +32,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
         "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
@@ -42,28 +42,30 @@
       "step": 3,
       "kind": "well_field",
       "name": "Jordan Avenue Station, Brunswick",
-      "what_happens_here": "135 small 2.5-inch wells in a pincushion wellfield, running in parallel with the large wells; pH is adjusted by aeration to reduce corrosivity.",
+      "what_happens_here": "135 small 2.5-inch wells in a pincushion wellfield, running in parallel with the large wells. Since 2026 the Jordan Avenue plant treats this water with greensand filtration, granular activated carbon and anion exchange for PFAS, plus aeration pH adjustment.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
-        "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
+        "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf",
+        "https://www.btwater.org/BTWD%20Jordan%20Station%20Handout%20web%20v2.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "treatment_plant",
       "name": "District well stations",
-      "what_happens_here": "Sodium hypochlorite disinfection and fluoride at all sources, phosphate corrosion inhibitor, iron and manganese filtration for Holden and Taylor water, aeration for Jordan Avenue water.",
+      "what_happens_here": "Sodium hypochlorite disinfection and fluoride at all sources, phosphate corrosion inhibitor, iron and manganese filtration for Holden and Taylor water, greensand/GAC/anion-exchange filtration for Jordan Avenue water since 2026. Williams Station water is not described as filtered in district reports.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
-        "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
+        "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf",
+        "https://www.btwater.org/BTWD%20Jordan%20Station%20Handout%20web%20v2.pdf"
       ]
     },
     {
@@ -74,7 +76,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
         "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
@@ -88,7 +90,7 @@
       "lat": null,
       "lon": null,
       "coords_quality": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: null pins do not block final; intake and well locations are not published by the utility, and no sourced GNIS or published pin was added in this check.",
       "sources": [
         "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
         "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
@@ -100,19 +102,21 @@
     "steps": [
       "Sodium hypochlorite disinfection",
       "Iron and manganese filtration for Holden and Taylor well water",
+      "Greensand filtration, granular activated carbon and anion exchange PFAS treatment for Jordan Avenue wellfield water since 2026",
       "Aeration pH adjustment for Jordan Avenue wellfield water",
       "Phosphate corrosion inhibitor"
     ],
-    "filtered": "yes",
-    "notes": "Partly: Holden and Taylor well water is filtered for iron and manganese; Jordan Avenue wellfield water is aerated for pH and not described as filtered in the 2024 report.",
+    "filtered": "partly",
+    "notes": "Partly: Holden and Taylor water is filtered for iron and manganese and Jordan Avenue water is filtered through the 2026 greensand/GAC/anion-exchange PFAS plant; Williams Station water has no filtration step in district reports from 2009 to 2024, only disinfection, fluoride and phosphate at all sources.",
     "sources": [
       "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
-      "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
+      "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf",
+      "https://www.btwater.org/BTWD%20Jordan%20Station%20Handout%20web%20v2.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is added to promote dental health, 0.8 ppm in May 2024 testing.",
+    "notes": "Utility sentence in 2024 CCR: we add fluoride to promote dental health; 0.8 ppm in May 2024 testing.",
     "sources": [
       "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
       "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
@@ -120,7 +124,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources named in the utility report are the natural sources in the chain only. No potable reuse in sources used.",
+    "notes": "Sand and gravel aquifer wells only in the 2024 CCR; no potable reuse. Reuse none.",
     "sources": [
       "https://www.btwater.org/files/Water%20Quality%20Reports/2024_ME0090260CCR%20-1-.pdf",
       "https://www.btwater.org/files/Water%20Quality%20Reports/2023_ME000187_WR.pdf"
@@ -128,17 +132,16 @@
   },
   "local_knowledge": "Brunswick and Topsham drink a sand and gravel aquifer through big wells and a pincushion of 135 little ones.",
   "open_questions": [
-    "Confirm Williams Station treatment and whether the new Topsham treatment facility changed which well streams are filtered; confirm emergency interconnections, none documented in sources used.",
-    "Add GNIS or published pins for public named places; keep intakes and wells unpinned unless the utility publishes them."
+    "Williams Station treatment: no filtration step in district reports through 2024; if a newer CCR shows Williams filtration, filtered becomes yes."
   ],
   "review": {
     "built_by": "Muse builder ME",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker ME 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Opened 2024 CCR (latest official found), 2023 report and district Jordan Avenue handout. Filtered corrected yes to partly: builder notes already said partly, and Williams Station remains unfiltered in every district report checked, while Jordan Avenue gained greensand/GAC/anion-exchange PFAS filtration in 2026 (open house 2026-09-10). Fluoride yes by utility sentence. No seller; district sells to Midcoast Regional Redevelopment Authority per EPA record, not a buyer here. EPA population kept. Null pins do not block final. Final blocker: none; Williams filtration status is the partly basis, recheck if a 2025 CCR appears.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
