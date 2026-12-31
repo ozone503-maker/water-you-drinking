@@ -54,17 +54,30 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Whitefish Water Treatment Plant",
-      "what_happens_here": "Filtration plant north of the city on Reservoir Road, expanded in fall 2021. Screening, coagulation, contact adsorption clarification, filtration, and chlorination.",
+      "what_happens_here": "Filtration plant expanded in fall 2021. Contact adsorption clarification in Trident units, mixed media filtration, and chlorine gas primary and secondary disinfection. Six units, firm capacity 5.0 million gallons a day in May 2025 planning material. No UV step is described.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
       "sources": [
         "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
-        "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf"
+        "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf",
+        "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516"
       ]
     },
     {
       "step": 5,
+      "kind": "storage",
+      "name": "Finished water storage tanks",
+      "what_happens_here": "Finished storage at the treatment plant, Lower Grouse Mountain, and Upper Grouse Mountain, 1.85 million gallons total in May 2025 planning material.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin only from a published or GNIS source, or leave unpinned.",
+      "sources": [
+        "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516"
+      ]
+    },
+    {
+      "step": 6,
       "kind": "service_area",
       "name": "Whitefish taps",
       "what_happens_here": "Treated Haskill Basin water, topped up with Whitefish Lake water at peak times, serves Whitefish taps.",
@@ -88,22 +101,22 @@
   ],
   "treatment_local": {
     "steps": [
-      "Raw water screening",
-      "Coagulation",
+      "Screen boxes at creek diversions",
       "Contact adsorption clarification",
-      "Filtration",
-      "Chlorination"
+      "Mixed media filtration",
+      "Chlorine gas primary and secondary disinfection"
     ],
     "filtered": "yes",
-    "notes": "Surface water filtration plant treating both Haskill Basin and Whitefish Lake water.",
+    "notes": "Surface water filtration plant treating both Haskill Basin and Whitefish Lake water. Checker update 2026-12-30: Treatment updated from May 2025 planning material and 2018 DEQ fact sheet. Filtered yes for both Haskill and lake water. No UV described after the 2021 expansion.",
     "sources": [
       "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf",
-      "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR"
+      "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
+      "https://www.cityofwhitefish.gov/DocumentCenter/View/5753/Whitefish-South-Tank-PER-DRAFT_20250516"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "CCR fluoride is 0.02 ppm, a trace natural level far below a fluoridation target, and no fluoride addition is described in the treatment process.",
+    "notes": "CCR fluoride is 0.02 ppm, a trace natural level far below a fluoridation target, and no fluoride addition is described in the treatment process. Checker update 2026-12-30: No utility does-not-add sentence was found; no rests on 2024 CCR fluoride 0.02 ppm trace level and no fluoride step in the treatment process list.",
     "sources": [
       "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR",
       "http://deq.mt.gov/files/Water/WQInfo/Documents/MT-18-25/2018_FS_MT0030414.pdf"
@@ -111,24 +124,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are Haskill Basin creeks and Whitefish Lake. No potable reuse source is listed.",
+    "notes": "Sources listed are Haskill Basin creeks and Whitefish Lake. No potable reuse source is listed. Checker update 2026-12-30: Haskill creeks and Whitefish Lake only. Lake upstream inputs are de facto at most and coded none; no planned potable reuse project listed. Filter backwash discharge is not potable reuse.",
     "sources": [
       "https://cityofwhitefish.gov/DocumentCenter/View/5763/2024-CCR"
     ]
   },
   "local_knowledge": "Most of the year Whitefish drinks creek water off Big Mountain. The lake only joins the glass when summer demand outruns the creeks.",
   "open_questions": [
-    "Get the newest CCR direct link and confirm treatment steps after the 2021 expansion, including whether UV disinfection was added.",
-    "Pin Whitefish Lake, Haskill Creek Reservoir, and the plant from published or GNIS coordinates."
+    "Future status only: confirm answers in a 2025 data CCR when published. Not a checked or final blocker.",
+    "Coordinates intentionally null. Optional Whitefish Lake pin only from a published or GNIS source; no intake pin."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 10418, Haskill primary and Whitefish Lake seasonal secondary chain, storage, filtered yes, fluoride no, reuse none. CCR year used: 2024 data, latest official CCR found, with May 2025 planning material for current plant and storage. Fixed treatment steps to clarification, mixed media filtration, and chlorine gas, confirmed no UV described, added finished storage step. No seller, no loop. Coordinates left null, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

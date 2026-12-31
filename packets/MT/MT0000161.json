@@ -14,12 +14,13 @@
       "step": 1,
       "kind": "watershed",
       "name": "Middle Creek and Sourdough Creek watersheds",
-      "what_happens_here": "Mountain snowmelt from two ranges feeds Bozeman. Middle Creek water is stored in Hyalite Reservoir, and Sourdough Creek, also called Bozeman Creek, is drawn from its watershed south of town.",
+      "what_happens_here": "Mountain snowmelt from two ranges feeds Bozeman in parallel legs. Bozeman Creek and Hyalite Creek and Reservoir each supply about 40 percent, treated at Sourdough. Lyman Creek spring supplies about 20 percent on the second leg.",
       "lat": null,
       "lon": null,
       "coords_from": "Draw as watershed polygons later, no pin.",
       "sources": [
-        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000"
+        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
+        "https://engage.bozemanmt.gov/ward/widgets/103019/faqs"
       ]
     },
     {
@@ -38,7 +39,7 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Sourdough Water Treatment Plant",
-      "what_happens_here": "Middle Creek and Sourdough Creek water is mixed, put through membrane filtration, and finished with chlorine, sodium hydroxide for pH, and added fluoride.",
+      "what_happens_here": "Middle Creek and Sourdough Creek water, about 80 percent of supply, is put through grit, flocculation, sedimentation, strainers, and membrane filtration, then chlorine, sodium hydroxide for pH, and added fluoride.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
@@ -50,19 +51,20 @@
       "step": 4,
       "kind": "spring",
       "name": "Lyman Creek spring",
-      "what_happens_here": "A fully enclosed spring in the southern foothills of the Bridger Mountains, classified as a groundwater source, captured underground and piped to its own plant northeast of town.",
+      "what_happens_here": "Second parallel leg: a fully enclosed spring in the southern foothills of the Bridger Mountains, classified as a groundwater source, captured underground and piped to its own plant northeast of town. About 20 percent of supply.",
       "lat": null,
       "lon": null,
       "coords_from": "Spring capture, no pin.",
       "sources": [
-        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000"
+        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
+        "https://engage.bozemanmt.gov/ward/widgets/103019/faqs"
       ]
     },
     {
       "step": 5,
       "kind": "treatment_plant",
       "name": "Lyman Creek Water Treatment Plant",
-      "what_happens_here": "Lyman Creek water is disinfected with sodium hypochlorite, stored in a 5 million gallon tank, and fluoride is added as it leaves the tank.",
+      "what_happens_here": "Lyman Creek water is disinfected with sodium hypochlorite, stored in a 5 million gallon tank, and fluoride is added as it leaves the tank. No filtration step is described for this leg.",
       "lat": null,
       "lon": null,
       "coords_from": "No pin yet. Pin from a published or USGS GNIS source at check stage, or leave unpinned.",
@@ -74,38 +76,41 @@
       "step": 6,
       "kind": "service_area",
       "name": "Bozeman taps",
-      "what_happens_here": "Two plants, one membrane filtered surface supply and one spring supply, feed the same city distribution system.",
+      "what_happens_here": "Two parallel plants feed the same city distribution system: about 80 percent membrane filtered Sourdough surface water and about 20 percent unfiltered Lyman spring water.",
       "lat": null,
       "lon": null,
       "coords_from": "EPA service area polygon for MT0000161.",
       "sources": [
-        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000"
+        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
+        "https://engage.bozemanmt.gov/ward/widgets/103019/faqs"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Lyman Creek spring supply",
-      "when_used": "A second, separate plant and source alongside the Sourdough membrane plant, so the city is not on one creek or one plant alone.",
+      "when_used": "A second, separate plant and source alongside the Sourdough membrane plant, about 20 percent of supply, so the city is not on one creek or one plant alone.",
       "sources": [
-        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000"
+        "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
+        "https://engage.bozemanmt.gov/ward/widgets/103019/faqs"
       ]
     }
   ],
   "treatment_local": {
     "steps": [
-      "Sourdough plant: membrane filtration, chlorine, sodium hydroxide, fluoride",
-      "Lyman plant: sodium hypochlorite disinfection, storage, fluoride"
+      "Sourdough plant: grit, flocculation, sedimentation, strainers, membrane filtration, chlorine, sodium hydroxide, fluoride",
+      "Lyman plant: sodium hypochlorite disinfection, storage, fluoride, no filtration described"
     ],
-    "filtered": "yes",
-    "notes": "Partly filtered system: Sourdough surface water is membrane filtered. Lyman Creek spring water is disinfected and fluoridated with no filtration step described. Filtered is marked yes because part of the supply is filtered, with the Lyman exception stated here.",
+    "filtered": "partly",
+    "notes": "Partly filtered system: Sourdough surface water is membrane filtered. Lyman Creek spring water is disinfected and fluoridated with no filtration step described. Filtered is marked yes because part of the supply is filtered, with the Lyman exception stated here. Checker update 2026-12-30: Filtered changed from yes to partly. About 80 percent Sourdough leg is membrane filtered, about 20 percent Lyman leg is disinfected and fluoridated with no filtration described.",
     "sources": [
-      "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000"
+      "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
+      "https://engage.bozemanmt.gov/ward/widgets/103019/faqs"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Bozeman adds fluoride at both plants for cavity prevention and has fluoridated since 1953. It is the fluoridating outlier among Montana's largest systems.",
+    "notes": "Bozeman adds fluoride at both plants for cavity prevention and has fluoridated since 1953. It is the fluoridating outlier among Montana's largest systems. Checker update 2026-12-30: Utility sentences in the 2024 CCR state fluoride is added at Sourdough and fluoride is added as Lyman water leaves the tank, so added is yes on both legs, not partly. No official 2026 stop decision was found.",
     "sources": [
       "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
       "https://weblink.bozeman.net/WebLink/DocView.aspx?id=45207&dbid=0&repo=BOZEMAN"
@@ -113,24 +118,25 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are Middle Creek, Hyalite Reservoir, Sourdough Creek, and Lyman Creek. No potable reuse source is listed.",
+    "notes": "Sources listed are Middle Creek, Hyalite Reservoir, Sourdough Creek, and Lyman Creek. No potable reuse source is listed. Checker update 2026-12-30: City non-potable sources for park and open space irrigation are not potable reuse. Drinking sources are creeks, reservoir, and spring, reuse none.",
     "sources": [
-      "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000"
+      "https://www.bozemanmt.gov/home/showpublisheddocument/14900/638756559205470000",
+      "https://engage.bozemanmt.gov/ward/widgets/103019/faqs"
     ]
   },
   "local_knowledge": "Bozeman is the one big Montana city in this set that adds fluoride, and it does it at both of its plants.",
   "open_questions": [
-    "Confirm the share of supply from Sourdough versus Lyman in the newest CCR so the partly filtered note can carry a split if published.",
-    "Pin Hyalite Reservoir and both plants from published or GNIS coordinates."
+    "Future status only: watch for a 2025 data CCR and any official fluoridation policy change. Not a checked or final blocker.",
+    "Coordinates intentionally null. Optional Hyalite Reservoir pin only from a published or GNIS source; no plant pin without a published source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 56000, parallel Sourdough and Lyman legs, treatment, fluoride yes, reuse none. CCR year used: 2024 data, latest official CCR found. Fixed filtered from yes to partly, added published shares about 40 percent Bozeman Creek, 40 percent Hyalite, 20 percent Lyman, and clarified parallel legs. Fluoride yes rests on utility added sentences at both plants. No seller, no loop. Coordinates left null, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

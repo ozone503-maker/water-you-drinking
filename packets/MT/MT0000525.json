@@ -50,7 +50,7 @@
       "step": 4,
       "kind": "service_area",
       "name": "Great Falls taps",
-      "what_happens_here": "Finished water serves Great Falls and is also supplied to Malmstrom Air Force Base and Black Eagle.",
+      "what_happens_here": "Finished water serves Great Falls and is supplied to Malmstrom Air Force Base through a consecutive connection from MT0000525.",
       "lat": null,
       "lon": null,
       "coords_from": "EPA service area polygon for MT0000525.",
@@ -60,7 +60,15 @@
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "No second source published",
+      "when_used": "No backup source or emergency intertie was found in the 2025 CCR or sources checked. Finished water storage and plant redundancy are not a second raw source. A future backup source study is not current supply.",
+      "sources": [
+        "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
       "Coagulation and flocculation with alum and polymer",
@@ -70,14 +78,14 @@
       "Chlorine, then ammonia for chloramines"
     ],
     "filtered": "yes",
-    "notes": "Conventional plant with dual media filters, UV, and chloramine residual.",
+    "notes": "Conventional plant with dual media filters, UV, and chloramine residual. Checker update 2026-12-30: Filtered yes. Corrosion control with pH control and orthophosphate was scheduled to start in 2026 in the 2025 CCR; it does not change the filtered answer.",
     "sources": [
       "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "The CCR states all fluoride present is naturally occurring, about 0.7 mg/L. No fluoride is added.",
+    "notes": "The CCR states all fluoride present is naturally occurring, about 0.7 mg/L. No fluoride is added. Checker update 2026-12-30: Utility sentence verified in 2025 CCR: all fluoride present is naturally occurring. Level corrected to 0.8 mg/L in 2025, not about 0.7.",
     "sources": [
       "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report",
       "https://mt-greatfalls.civicplus.com/DocumentCenter/View/768/2024-Consumer-Confidence-Report"
@@ -85,24 +93,23 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "The listed source is the Missouri River. No potable reuse source is listed in the CCR.",
+    "notes": "The listed source is the Missouri River. No potable reuse source is listed in the CCR. Checker update 2026-12-30: Missouri River only. Upstream treated wastewater is de facto reuse and coded none; no planned indirect or direct potable reuse project listed.",
     "sources": [
       "https://www.greatfallsmt.gov/DocumentCenter/View/15219/2025-Consumer-Confidence-Report"
     ]
   },
   "local_knowledge": "The intake sits just above where the Sun River joins the Missouri, so the glass is Missouri River water, not Sun River water.",
   "open_questions": [
-    "Find any backup source or emergency intertie the city publishes. None was found in the CCR.",
-    "Pin the treatment plant from a published or GNIS coordinate."
+    "Coordinates intentionally null: no intake pin. Optional public plant pin only from a published or GNIS source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 60000, Missouri River intake south of Sun River confluence, conventional filtered treatment with UV and chloramines, fluoride no by utility naturally occurring sentence, reuse none, Malmstrom consecutive supply. CCR year used: 2025 data. Fixed fluoride level to 0.8 mg/L, removed unsourced Black Eagle claim from the service step, recorded no published backup source or intertie. No buys, no loop. Coordinates left null, no intake pin, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -14,9 +14,10 @@
       "name": "Billings City Of",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Heights Water purchases water from the City of Billings. Its CCR states the source is surface water from the Yellowstone River and points readers to the City of Billings water quality report for treatment monitoring.",
+      "notes": "Heights Water purchases water from the City of Billings. The 2024 CCR lists only a consecutive connection from MT0000153 and classifies the district as a surface water purchaser. Share type all, share percent not published and left null.",
       "sources": [
-        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911",
+        "https://www.heightswaterdistrict.com/DocumentCenter/View/534/Heights-Water-2024-CCR"
       ]
     }
   ],
@@ -25,65 +26,90 @@
       "step": 1,
       "kind": "pipeline",
       "name": "City of Billings supply connection",
-      "what_happens_here": "Heights Water purchases treated water from the City of Billings. The source behind the connection is Yellowstone River surface water treated by Billings, traced in the Billings packet MT0000153.",
+      "what_happens_here": "Heights Water purchases all treated water from the City of Billings through a consecutive connection from MT0000153. The source behind the connection is Yellowstone River surface water treated by Billings, traced in the Billings packet MT0000153.",
       "lat": null,
       "lon": null,
-      "coords_from": "Connection point not published here, no pin.",
+      "coords_from": "No pin for a wholesale connection.",
       "sources": [
-        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911",
+        "https://www.heightswaterdistrict.com/DocumentCenter/View/534/Heights-Water-2024-CCR"
       ]
     },
     {
       "step": 2,
+      "kind": "storage",
+      "name": "Hilltop, Lanier, and Oxbow storage",
+      "what_happens_here": "Purchased water passes through district storage tanks with mixers. The Oxbow tank has a chlorinator, added because water is held longer there, while other tanks do not, per February 2026 board minutes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin yet. Pin only from a published or GNIS source, or leave unpinned.",
+      "sources": [
+        "https://www.heightswaterdistrict.com/AgendaCenter/ViewFile/Minutes/_02182026-14"
+      ]
+    },
+    {
+      "step": 3,
       "kind": "service_area",
       "name": "Billings Heights taps",
-      "what_happens_here": "Purchased treated water is distributed by the County Water District of Billings Heights to homes and businesses in the Heights.",
+      "what_happens_here": "Purchased treated water is distributed by the County Water District of Billings Heights to homes and businesses in the Heights. At the tap it inherits Billings filtration, fluoride, and reuse answers.",
       "lat": null,
       "lon": null,
       "coords_from": "EPA service area polygon for MT0000155.",
       "sources": [
-        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+        "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911",
+        "https://www.heightswaterdistrict.com/DocumentCenter/View/534/Heights-Water-2024-CCR"
       ]
     }
   ],
-  "backup_sources": [],
+  "backup_sources": [
+    {
+      "name": "District storage tanks",
+      "when_used": "Storage tanks and mixers buffer purchased supply. No second seller or local source is listed.",
+      "sources": [
+        "https://www.heightswaterdistrict.com/AgendaCenter/ViewFile/Minutes/_02182026-14"
+      ]
+    }
+  ],
   "treatment_local": {
     "steps": [
-      "No local treatment described. Treated water is purchased from the City of Billings."
+      "No local filtration. Purchased treated water from Billings, with an Oxbow tank chlorinator for residual maintenance."
     ],
     "filtered": "n/a",
-    "notes": "Buyer system. Filtration happens at the City of Billings plant and is inherited from the seller packet.",
+    "notes": "Buyer system. Filtration happens at the City of Billings plant and is inherited at the tap from the seller packet, not copied into local fields. Local step is storage and Oxbow chlorination only. Checker update 2026-12-30: February 2026 board minutes resolve the booster question.",
     "sources": [
-      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911",
+      "https://www.heightswaterdistrict.com/DocumentCenter/View/534/Heights-Water-2024-CCR",
+      "https://www.heightswaterdistrict.com/AgendaCenter/ViewFile/Minutes/_02182026-14"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "The district does not add fluoride locally. It buys treated City of Billings water, and Billings does not add fluoride either. The at-the-tap answer is inherited from the seller.",
+    "notes": "The district does not add fluoride locally. It buys treated City of Billings water, and Billings does not add fluoride either. The at-the-tap answer is inherited from the seller. Checker update 2026-12-30: Local added stays no. Seller fluoride answer is inherited at the tap only and was not copied as a local treatment fact.",
     "sources": [
-      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911",
+      "https://www.heightswaterdistrict.com/DocumentCenter/View/534/Heights-Water-2024-CCR"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local source or reuse. All water is purchased treated Yellowstone River water from the City of Billings.",
+    "notes": "No local source or reuse. All water is purchased treated Yellowstone River water from the City of Billings. Checker update 2026-12-30: Local reuse none. Seller reuse answer inherited at the tap only.",
     "sources": [
-      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911"
+      "https://cwdbillingsheightsmt.civicpluswebopen.com/media/2911",
+      "https://www.heightswaterdistrict.com/DocumentCenter/View/534/Heights-Water-2024-CCR"
     ]
   },
   "local_knowledge": "Heights taps drink the same Yellowstone River water as Billings, bought wholesale and distributed by the county district.",
   "open_questions": [
-    "Confirm on the newest district CCR that no local chemical addition, such as a chlorine booster, is used, and get its direct link.",
-    "Confirm whether the district keeps its own finished water storage tanks that belong in the chain."
+    "Coordinates intentionally null. Optional public tank pin only from a published or GNIS source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified buyer after seller Billings: identity, EPA population 12000, all water purchased from MT0000153, share percent unpublished and null, no duplicate seller, no loop, missing seller none. CCR year used: 2024 data, latest district CCR found. Fixed chain by adding district storage, resolved local chemical addition as Oxbow tank chlorinator only, kept filtered n/a local, fluoride local no, reuse local none, with seller answers inherited at tap. Coordinates left null, null does not block final. Remaining final blockers: seller Billings MT0000153 is checked in this PR and must reach final before this packet can be final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

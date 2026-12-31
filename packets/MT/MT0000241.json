@@ -14,7 +14,7 @@
       "step": 1,
       "kind": "watershed",
       "name": "Tenmile Creek watershed",
-      "what_happens_here": "Helena's main mountain source west of town, gravity fed from the Tenmile Creek drainage off the Continental Divide.",
+      "what_happens_here": "Helena main mountain source west of town, gravity fed from the Tenmile Creek drainage off the Continental Divide, including Chessman and Scott Reservoirs in the watershed.",
       "lat": null,
       "lon": null,
       "coords_from": "Draw as a watershed polygon later, no pin.",
@@ -64,9 +64,22 @@
     },
     {
       "step": 5,
+      "kind": "well_field",
+      "name": "Eureka Well, Hale and Eureka groundwater",
+      "what_happens_here": "Parallel groundwater leg inside the city at the Hale and Eureka source. The CCR calls it a pure groundwater source that does not require further treatment. It produced 140.3 million gallons in 2024, alongside Tenmile at 1.215 billion gallons and Missouri River at 741.7 million gallons.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Well, no pin.",
+      "sources": [
+        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf",
+        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000241.pdf"
+      ]
+    },
+    {
+      "step": 6,
       "kind": "service_area",
       "name": "Helena taps",
-      "what_happens_here": "Two filtered surface supplies, plus additional groundwater from the Eureka Well, feed Helena taps.",
+      "what_happens_here": "Filtered Tenmile and Missouri River surface water, plus unfiltered Eureka Well groundwater, feed Helena taps in parallel.",
       "lat": null,
       "lon": null,
       "coords_from": "EPA service area polygon for MT0000241.",
@@ -76,14 +89,6 @@
     }
   ],
   "backup_sources": [
-    {
-      "name": "Eureka Well (Hale and Eureka groundwater)",
-      "when_used": "Additional groundwater produced inside the city alongside the two surface plants. The CCR describes it as a pure groundwater source that does not require further treatment.",
-      "sources": [
-        "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf",
-        "https://deq.mt.gov/files/Water/WPB/NRISReports/MT0000241.pdf"
-      ]
-    },
     {
       "name": "Missouri River Treatment Plant",
       "when_used": "Peaking and backup supply, and full supply while the Tenmile plant is closed for maintenance, as in late 2024 into April 2025.",
@@ -99,40 +104,39 @@
       "Missouri River plant: flocculation, sedimentation, sand and anthracite filtration, sodium hypochlorite",
       "Eureka Well groundwater: no further treatment described"
     ],
-    "filtered": "yes",
-    "notes": "Both surface plants filter. The Eureka Well groundwater portion is described as needing no further treatment, so that share is unfiltered.",
+    "filtered": "partly",
+    "notes": "Both surface plants filter. The Eureka Well groundwater portion is described as needing no further treatment, so that share is unfiltered. Checker update 2026-12-30: Filtered changed from yes to partly. Tenmile and Missouri River legs are sand and anthracite filtered; Eureka groundwater share needs no further treatment and is unfiltered.",
     "sources": [
       "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Helena is listed as non-fluoridated in Montana DEQ derived listings, and reported fluoride averages about 0.3 mg/L with no addition described in the CCR treatment process.",
+    "notes": "Helena is listed as non-fluoridated in Montana DEQ derived listings, and reported fluoride averages about 0.3 mg/L with no addition described in the CCR treatment process. Checker update 2026-12-30: FluorideAlert source removed and builder average corrected. No utility does-not-add sentence was found; no rests on no fluoride step in the treatment process and table values Tenmile non-detect, Missouri River 0.8 ppm, Hale and Eureka 0.10 ppm, likely source erosion of natural deposits. Missouri leg is naturally higher, not added, so not partly.",
     "sources": [
-      "https://fluoridealert.org/researchers/states/montana/",
       "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Sources listed are Tenmile Creek, the Missouri River, and Eureka Well groundwater. No potable reuse source is listed. Filter backwash recycling inside the plants is plant process water, not a drinking water reuse source.",
+    "notes": "Sources listed are Tenmile Creek, the Missouri River, and Eureka Well groundwater. No potable reuse source is listed. Filter backwash recycling inside the plants is plant process water, not a drinking water reuse source. Checker update 2026-12-30: Missouri River upstream wastewater is de facto and coded none. Plant backwash recycling and irrigation are process water, not potable reuse. No planned indirect or direct project listed.",
     "sources": [
       "https://www.helenamt.gov/files/assets/helena/v/3/government/departments/public-works/water-treatment/documents/2024-water-quality-ccr.pdf"
     ]
   },
   "local_knowledge": "Helena can drink from the mountains west of town or the Missouri River east of town, and switches between them with the seasons and maintenance.",
   "open_questions": [
-    "Confirm current Eureka Well status and share, and whether Hale is a separate source name in the newest CCR.",
-    "Pin Canyon Ferry Reservoir, both plants, and any public storage from published or GNIS coordinates."
+    "Future status only: confirm Eureka share and Hale naming in a 2025 data CCR when published. Not a checked or final blocker.",
+    "Coordinates intentionally null: no well pin. Optional Canyon Ferry Reservoir pin only from a published or GNIS source."
   ],
   "review": {
     "built_by": "Muse builder MT",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MT 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 32091, Tenmile, Missouri River, and Eureka legs, treatment, fluoride no, reuse none. CCR year used: 2024 data, latest official CCR found. Fixed filtered from yes to partly, moved Eureka from backup into the chain as a normal parallel leg with 2024 production, added Chessman and Scott Reservoirs to Tenmile watershed, removed FluorideAlert source and unsupported fluoride average. No seller, no loop. Coordinates left null, no well pin, null does not block final. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
