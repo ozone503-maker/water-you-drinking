@@ -6,10 +6,11 @@
       "name": "Central Iowa Water Works (CIWW)",
       "share_type": "all",
       "share_percent": null,
-      "notes": "Since January 1, 2025 regional production sits with CIWW. This system keeps local distribution and buys its finished water wholesale. The seller packet carries source, treatment, fluoride and reuse.",
+      "notes": "Des Moines Water Works is a CIWW founding member and the contract operator for the Fleur Drive, McMullen and Saylorville regional plants. As the retail system in this packet it keeps local distribution and buys finished regional water wholesale from CIWW, while plant operation is traced in the seller packet. Share_type is all and share_percent stays null because no percent is published.",
       "sources": [
+        "https://ciww.gov/faq/",
         "https://ciww.gov/about-us/",
-        "https://www.wdmww.com/service-area.aspx"
+        "https://www.dmww.com/your_water/water_quality/treatment_process.php"
       ]
     }
   ],
@@ -27,12 +28,13 @@
       "step": 1,
       "kind": "pipeline",
       "name": "CIWW wholesale connection",
-      "what_happens_here": "Des Moines Water Works continues as the retail utility for its customers and operates the Fleur Drive, McMullen and Saylorville plants as contract operator for CIWW, but production ownership and wholesale supply moved to the regional authority.",
+      "what_happens_here": "Des Moines Water Works continues as the retail utility for its customers and operates the Fleur Drive, McMullen and Saylorville plants as contract operator for CIWW. Regional production and wholesale supply sit with CIWW, and local distribution stays with Des Moines Water Works.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
         "https://www.dmww.com/your_water/water_quality/treatment_process.php",
+        "https://ciww.gov/faq/",
         "https://ciww.gov/about-us/"
       ]
     },
@@ -40,11 +42,12 @@
       "step": 2,
       "kind": "storage",
       "name": "Des Moines distribution and storage",
-      "what_happens_here": "Finished regional water enters the Des Moines distribution system, about 1,400 miles of main in the utility report.",
+      "what_happens_here": "Finished regional water enters the Des Moines distribution system, described by the utility as more than 1,600 miles of mains with 10 storage tanks. The 2024 report said about 1,400 miles at that time.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
+        "https://www.dmww.com/your_water/water_quality/treatment_process.php",
         "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
       ]
     },
@@ -57,6 +60,7 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
+        "https://www.dmww.com/your_water/water_quality/treatment_process.php",
         "https://iowaccr.org/reports/report_pdfs/Norwalk/2024DMWWCCR.pdf"
       ]
     }
@@ -64,38 +68,40 @@
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
-    "notes": "Passes bought CIWW finished water through local storage and distribution. Treatment happens at CIWW regional plants, traced in the seller packet.",
+    "notes": "Retail Des Moines Water Works passes bought CIWW finished water through local storage and distribution. Des Moines Water Works also operates regional plants as CIWW contract operator, and that production treatment is traced in the seller packet, not counted as local retail treatment.",
     "sources": [
-      "https://ciww.gov/about-us/"
+      "https://ciww.gov/faq/",
+      "https://www.dmww.com/your_water/water_quality/treatment_process.php"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "This system does not add fluoride itself. Fluoride is adjusted at CIWW production plants, picked up from the seller packet.",
+    "notes": "Retail Des Moines Water Works does not add fluoride itself in this buyer packet. Fluoride is adjusted at CIWW production plants operated under contract, picked up from the seller packet.",
     "sources": [
       "https://www.dmww.com/your_water/water_quality/treatment_process.php",
-      "https://ciww.gov/about-us/"
+      "https://ciww.gov/faq/"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No local reuse source. Bought water source and reuse are traced in the CIWW seller packet.",
     "sources": [
+      "https://ciww.gov/faq/",
       "https://ciww.gov/about-us/"
     ]
   },
   "local_knowledge": "Rank 1 in Iowa by EPA retail count, but no longer the producer on paper. The rivers still supply about 600,000 central Iowans through CIWW.",
   "open_questions": [
-    "Checker: EPA now lists Des Moines Water Works as purchased surface water. Confirm no separate retail treatment step remains local."
+    "Final pass: confirm the EPA record seller name is updated to CIWW IA7727033 for Des Moines retail purchased water, since opened utility pages prove the regional model and contract operator role but do not print an EPA seller field."
   ],
   "review": {
     "built_by": "Muse builder IA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA retail population with about 600,000 regional count only in population_note, Surface water source type, website, seller link, chain, local treatment n/a, fluoride local no and reuse local none against Des Moines Water Works treatment page, CIWW FAQ and about pages, and 2024 Des Moines CCR. Fixed distribution to more than 1,600 miles and 10 storage tanks from the current utility page, removed unsupported transfer date, and clarified retail buyer versus contract operator roles so seller treatment and fluoride are not copied into local fields. Remaining final item is EPA seller field confirmation.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

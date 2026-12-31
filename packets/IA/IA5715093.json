@@ -15,7 +15,7 @@
       "step": 1,
       "kind": "river",
       "name": "Cedar River",
-      "what_happens_here": "The Cedar River watershed covers more than 6,500 square miles upstream into southern Minnesota. Most water in the city well aquifer is pulled from the river by pumping.",
+      "what_happens_here": "The Cedar River influences and recharges the city well aquifer. The 2022 report says the river itself is not the source water, and the city tests river water anyway. Most aquifer water is pulled from the river by pumping.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -38,8 +38,8 @@
     {
       "step": 3,
       "kind": "well_field",
-      "name": "Shallow vertical and collector wells",
-      "what_happens_here": "The city obtains supply from shallow vertical and collector wells in the sand and gravel along the river. No pins: individual well locations not published in sources used.",
+      "name": "Wells in Cedar River sand and gravel",
+      "what_happens_here": "The city obtains supply from wells in sand and gravel along the Cedar River. No pins: individual well locations not published in sources used.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
@@ -63,11 +63,12 @@
       "step": 5,
       "kind": "storage",
       "name": "Cedar Rapids storage and distribution",
-      "what_happens_here": "Finished water is pumped to distribution systems and reserves serving the city and wholesale customers.",
+      "what_happens_here": "Finished water is pumped to storage, booster stations and more than 700 miles of mains serving Cedar Rapids, Robins, Glenbrook Cove subdivision of Marion and Poweshiek Water Association.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
+        "https://cms8.revize.com/revize/cedarrapids/Utilities/2022%20Water%20Quality%20Report.pdf?t=20230517154822241",
         "https://www.cedar-rapids.org/residents/utilities/our_treatment_process.php"
       ]
     },
@@ -110,8 +111,8 @@
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name wells in the Cedar River alluvial aquifer and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Source is wells in the Cedar River alluvial aquifer. No planned direct or indirect potable reuse project is described. Upstream treated wastewater discharge, if present, is de facto reuse and is classified none under the repo decision, not indirect potable reuse.",
     "sources": [
       "https://cms8.revize.com/revize/cedarrapids/Utilities/2022%20Water%20Quality%20Report.pdf?t=20230517154822241",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -119,16 +120,16 @@
   },
   "local_knowledge": "EPA calls it surface water, but the glass starts in wells beside the river, filtered by riverbank sand before lime softening.",
   "open_questions": [
-    "Checker: master list says Surface water while the source is river recharged wells. Confirm EPA source type wording and current well count from the latest report."
+    "Final pass: current well count was not confirmed from the opened official sources. EPA and master source type stays Surface water, while the packet explains the actual river recharged alluvial wells."
   ],
   "review": {
     "built_by": "Muse builder IA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, master population, Surface water source type, website, chain, treatment, fluoride yes and reuse against the Cedar Rapids 2022 Water Quality Report and current city treatment and softening pages opened 2026-12-30. Fixed river step by removing unsupported watershed size and stating the river recharges wells but is not itself source water, simplified well types to the sourced sand and gravel wells, added more than 700 miles of mains, and changed reuse unknown to none under the de facto reuse decision. Remaining final item is current well count if Claude wants it in the packet.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

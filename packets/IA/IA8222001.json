@@ -9,7 +9,7 @@
   "city_or_area": "Davenport, Bettendorf, LeClaire, Riverdale, Panorama Park, Blue Grass and nearby Scott County, Iowa",
   "population_served": 147720,
   "epa_source_type": "Surface water",
-  "utility_website": "https://amwater.com/iaaw/resources/PDF/quadcities_twq.pdf",
+  "utility_website": "https://iowaamwater.com",
   "chain": [
     {
       "step": 1,
@@ -20,43 +20,45 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "http://amwater.com/resources/ccr/quadcities_2020.pdf"
+        "https://amwater.com/resources/ccr/quadcities.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "intake",
       "name": "Mississippi River intake",
-      "what_happens_here": "One river intake feeds the treatment plant. No pin: intake location not published in sources used.",
+      "what_happens_here": "River intake water feeds the East River Station treatment plant. No pin: intake location not published in sources used.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "http://amwater.com/resources/ccr/quadcities_2020.pdf"
+        "https://amwater.com/resources/ccr/quadcities.pdf"
       ]
     },
     {
       "step": 3,
       "kind": "treatment_plant",
       "name": "East River Station Treatment Facility, Davenport",
-      "what_happens_here": "Conventional coagulation and settling with a parallel Superpulsator clarifier, followed by granular activated carbon filtration. EPA treatment records also list ultraviolet light, chloramine disinfection, phosphate corrosion control and fluoride, with no softening step.",
+      "what_happens_here": "Conventional coagulation and settling with a parallel Superpulsator clarifier, granular activated carbon filtration, ultraviolet disinfection installed in 2022, chloramine disinfection, phosphate corrosion control and fluoride supplementation. No lime softening step is named in the CCR treatment description.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
+        "https://amwater.com/resources/ccr/quadcities.pdf",
         "http://amwater.com/resources/ccr/quadcities_2020.pdf"
       ]
     },
     {
       "step": 4,
       "kind": "storage",
-      "name": "Quad Cities storage tanks and boosters",
-      "what_happens_here": "Treated water is stored and boosted across the district, about 20 million gallons a day on average in the utility report.",
+      "name": "Quad Cities distribution",
+      "what_happens_here": "Treated water moves through district distribution to Davenport, Bettendorf, LeClaire, Riverdale, Panorama Park, Blue Grass and nearby Scott County. The 2020 report said average supplied was about 20 million gallons a day.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "http://amwater.com/resources/ccr/quadcities_2020.pdf"
+        "http://amwater.com/resources/ccr/quadcities_2020.pdf",
+        "https://amwater.com/resources/ccr/quadcities.pdf"
       ]
     },
     {
@@ -68,7 +70,8 @@
       "lon": null,
       "coords_from": "no pin: named place or facility, coordinates not published in sources used",
       "sources": [
-        "https://amwater.com/iaaw/resources/PDF/quadcities_twq.pdf"
+        "http://amwater.com/resources/ccr/quadcities_2020.pdf",
+        "https://amwater.com/resources/ccr/quadcities.pdf"
       ]
     }
   ],
@@ -83,39 +86,38 @@
       "Fluoridation"
     ],
     "filtered": "yes",
-    "notes": "No lime softening. River hardness stays in the glass.",
+    "notes": "No lime softening step is named in the CCR treatment description. River hardness stays in the glass.",
     "sources": [
-      "http://amwater.com/resources/ccr/quadcities_2020.pdf",
-      "https://amwater.com/iaaw/resources/PDF/quadcities_twq.pdf"
+      "https://amwater.com/resources/ccr/quadcities.pdf",
+      "http://amwater.com/resources/ccr/quadcities_2020.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is listed as naturally occurring and a water additive, about 0.53 to 0.99 mg/L in the utility typical quality sheet.",
+    "notes": "Iowa American supplements the Quad Cities supply with fluoride to an optimal 0.7 mg/L. The 2025 report lists fluoride 0.66 ppm, and the 2020 report put natural background at about 0.35 ppm before adjustment.",
     "sources": [
-      "https://amwater.com/iaaw/resources/PDF/quadcities_twq.pdf"
+      "https://amwater.com/resources/ccr/quadcities.pdf",
+      "http://amwater.com/resources/ccr/quadcities_2020.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Mississippi River and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Source is Mississippi River surface water. No planned direct or indirect potable reuse project is described. Upstream treated wastewater discharge, if present, is de facto reuse and is classified none under the repo decision, not indirect potable reuse.",
     "sources": [
-      "http://amwater.com/resources/ccr/quadcities_2020.pdf",
+      "https://amwater.com/resources/ccr/quadcities.pdf",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
     ]
   },
   "local_knowledge": "A private utility glass: Iowa American Water, not the city, treats the Mississippi at East River Station.",
-  "open_questions": [
-    "Checker: open the current Quad Cities report and confirm ultraviolet disinfection and the fluoride target, since the utility PDF used here is the 2020 report."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder IA",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker IA 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, master population, Surface water source type, website, chain, treatment, fluoride yes and reuse against the Iowa American Quad Cities 2025 CCR, 2020 CCR and utility home page opened 2026-12-30. Fixed website from the old typical quality PDF to the utility site, replaced stale sources with the 2025 CCR at fact blocks, removed unsupported one intake and EPA records wording, confirmed ultraviolet disinfection since 2022 and fluoride supplementation to 0.7 mg/L, and changed reuse unknown to none under the de facto reuse decision. Open question resolved. No remaining final blocker named from opened sources.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
