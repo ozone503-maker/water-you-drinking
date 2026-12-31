@@ -6,7 +6,7 @@
   "population_served": 212227,
   "population_note": "EPA master list count retained exactly as listed.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.cfpua.org/Archive.aspx?ADID=811",
+  "utility_website": "https://www.cfpua.org/257/Water-Treatment",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -92,14 +92,15 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Sweeney uses ozone, biological and granular activated carbon filtration and UV. Richardson uses reverse osmosis on groundwater. Both finish with chlorine and fluoride.",
+    "notes": "Sweeney uses ozone, biological and granular activated carbon filtration and UV. Richardson uses reverse osmosis on groundwater. Both finish with chlorine and fluoride. Checker: CFPUA water treatment page confirms Sweeney granular activated carbon, ozone and UV, and Richardson reverse osmosis on Castle Hayne and Pee Dee groundwater. EPA source type stays Surface water as listed, while the real mix is surface water plus groundwater in the chain. Master list marks this system as selling to other systems, but sells_water_to is not hand-written.",
     "sources": [
-      "https://www.cfpua.org/Archive.aspx?ADID=811"
+      "https://www.cfpua.org/Archive.aspx?ADID=811",
+      "https://www.cfpua.org/257/Water-Treatment"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "CFPUA fluoridates at Sweeney and resumed adding fluoride at Richardson after feed modifications, so both plants add fluoride before distribution.",
+    "notes": "CFPUA fluoridates at Sweeney and resumed adding fluoride at Richardson after feed modifications, so both plants add fluoride before distribution. Checker: the alert opened says fluoride addition resumed at Richardson effective Tuesday January 28 after an April 2018 stop, but the fetched alert text did not show the resumption year, so no year is asserted here.",
     "sources": [
       "https://www.cfpua.org/CivicAlerts.asp?AID=1117&ARC=2278",
       "https://www.cfpua.org/Archive.aspx?ADID=811"
@@ -107,7 +108,7 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply.",
+    "notes": "No potable reuse supply was found in the sources checked. North Carolina reclaimed water rules cover non-potable uses such as irrigation and cooling, not drinking water supply. Checker: upstream treated wastewater in the Cape Fear River is de facto river flow with no project aimed at drinking supply, so potable_reuse stays none.",
     "sources": [
       "https://www.deq.nc.gov/about/divisions/water-resources/water-planning/water-supply-planning/water-conservation/save-water-nc/businessindustry/water-reuse-reclamation",
       "https://www.deq.nc.gov/about/divisions/water-resources/drinking-water"
@@ -115,16 +116,16 @@
   },
   "local_knowledge": "Wilmington mostly drinks Cape Fear River water through granular carbon at Sweeney, blended with reverse-osmosis groundwater from Richardson.",
   "open_questions": [
-    "Coordinates were not recorded from a sourced pin, so all lat/lon are null."
+    "Final pass: confirm the year fluoride addition resumed at Richardson; the alert opened gives Tuesday January 28 and an April 2018 stop, but no year in fetched text."
   ],
   "review": {
     "built_by": "Muse builder NC",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NC 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population and EPA surface-water label against master row; opened all packet links plus CFPUA water treatment page. 2023 CCR confirms consolidated CFPUA-Wilmington, Sweeney Cape Fear River plant with deep-bed GAC, UV, ozonation and chlorine, and Richardson groundwater plant with low-pressure reverse osmosis. Updated utility website to the treatment page and clarified surface plus groundwater mix and Richardson fluoride resumption year gap. Remaining final blocker: confirm Richardson fluoride resumption year and latest CCR fluoride values if Claude wants the date pinned. Coordinates null, no estimates.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
