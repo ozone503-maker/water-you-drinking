@@ -14,10 +14,10 @@
       "step": 1,
       "kind": "aquifer",
       "name": "Jordan and related aquifers",
-      "what_happens_here": "Most water is drawn from the Jordan Aquifer, with multi-formation wells in Prairie du Chien-Jordan, Prairie du Chien-Wonewoc, Jordan-Wonewoc and Jordan-St. Lawrence aquifers.",
+      "what_happens_here": "Most water is drawn from the Jordan Aquifer, with multi-formation wells in Prairie du Chien-Jordan, Prairie du Chien-Wonewoc, Jordan-Wonewoc, Jordan and Jordan-St. Lawrence aquifers per 2025 CCR; RPU page also names Prairie du Chien-Mt. Simon.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.rpu.org/water/water-quality/annual-report/",
         "https://www.rpu.org/media/ti5d5xgn/2025-consumer-confidence-report-city-of-rochester.pdf"
@@ -27,10 +27,10 @@
       "step": 2,
       "kind": "well_field",
       "name": "Rochester municipal wells",
-      "what_happens_here": "29 wells in the 2025 report, 389 to 981 feet deep, located throughout the city. No well pins: locations not published in sources used.",
+      "what_happens_here": "29 wells in the 2025 CCR, 389 to 981 feet deep, located throughout the city. RPU water quality page says 31 deep wells; CCR count kept for 2025. No well pins.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.rpu.org/media/ti5d5xgn/2025-consumer-confidence-report-city-of-rochester.pdf"
       ]
@@ -42,7 +42,7 @@
       "what_happens_here": "Water is pumped directly from wells into distribution; chlorine, hydrofluosilicic acid fluoride and blended polyphosphate corrosion control are added at each well house.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.rpu.org/water/water-quality/annual-report/"
       ]
@@ -54,7 +54,7 @@
       "what_happens_here": "Treated well water enters the Rochester distribution system.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.rpu.org/water/water-quality/annual-report/"
       ]
@@ -75,7 +75,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. RPU adds hydrofluosilicic acid at each well house to about 0.7 mg/L.",
+    "notes": "RPU adds hydrofluosilicic acid at each well house; small amount of fluoride is added to meet Minnesota Statute 144.145, set at 0.7 mg/L. 2025 CCR fluoride 0.71 ppm.",
     "sources": [
       "https://www.rpu.org/water/water-quality/annual-report/",
       "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
@@ -91,17 +91,17 @@
   },
   "local_knowledge": "Rochester drinks deep Jordan aquifer water straight from well houses, hard water with no softening or filtration plant in between.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan."
+    "Coordinates intentionally null: no unpublished intake or well pins, no estimates. Optional public named place pins only from a published or GNIS source. Null pins do not block final.",
+    "Emergency interconnects classified: no normal-supply purchase found in the latest CCR or utility sources checked, so no seller is listed for emergency ties. Claude to decide at final if EPA-listed emergency interconnects should be entered as emergency sellers; they are not the usual glass."
   ],
   "review": {
     "built_by": "Muse builder MN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 123624, Jordan and related aquifers, well-house chemical addition, filtered no (direct well to distribution, no filtration plant described), fluoride yes by RPU own added sentence, reuse none. CCR year used: 2025. Noted well count difference: 29 in 2025 CCR against 31 on RPU page, CCR kept. No seller. Coordinates null, no well pins. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

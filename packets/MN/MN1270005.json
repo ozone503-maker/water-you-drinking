@@ -14,10 +14,10 @@
       "step": 1,
       "kind": "aquifer",
       "name": "Quaternary Drift, Tunnel City-Wonewoc, Jordan and Mount Simon aquifers",
-      "what_happens_here": "Wells draw from these aquifers; the city page names Quaternary Drift and Tunnel City-Wonewoc as primary.",
+      "what_happens_here": "Wells draw from these aquifers; the city page names Quaternary Drift and Tunnel City-Wonewoc as primary, and the 2024 CCR lists Tunnel City-Mt. Simon, Quaternary Buried Artesian, Tunnel City-Wonewoc, Jordan and Quaternary Water Table aquifers for the fourteen non-emergency wells.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brooklynpark.org/city-utilities/drinking-water-report/",
         "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf"
@@ -27,10 +27,10 @@
       "step": 2,
       "kind": "well_field",
       "name": "Brooklyn Park wells",
-      "what_happens_here": "17 wells: 10 supply the treatment plant, 7 pump directly into the system, of which 4 are peaking and 3 emergency only; 2024 report lists 14 wells 213 to 617 feet deep. No well pins.",
+      "what_happens_here": "17 wells: 10 supply the treatment plant, 7 pump directly into the system, of which 4 are peaking and 3 emergency only. City page gives 213 to 430 feet for the 17 wells; 2024 CCR gives fourteen wells 213 to 617 feet. No well pins.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf",
         "https://www.brooklynpark.org/wp-content/uploads/2023/07/CCR_Report_PWS_1270005_2024.pdf"
@@ -43,7 +43,7 @@
       "what_happens_here": "Iron and manganese filtration plant up to 26 million gallons a day: aerators, solids-contact clarifiers and filters; no centralized softening. Disinfection with chlorine.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf",
         "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
@@ -56,7 +56,7 @@
       "what_happens_here": "Three water towers and three underground reservoirs, over 15 million gallons of storage.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
       ]
@@ -68,7 +68,7 @@
       "what_happens_here": "Treated and direct well water distributed citywide; among the hardest water in the state at about 34 to 38 grains per gallon.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
       ]
@@ -91,8 +91,8 @@
       "Chlorine disinfection",
       "Fluoride adjustment under Minnesota law"
     ],
-    "filtered": "yes",
-    "notes": "Plant filters iron and manganese for the 10 plant wells; other wells pump directly, so not every gallon is filtered.",
+    "filtered": "partly",
+    "notes": "Plant filters iron and manganese for the 10 plant wells; the other wells pump directly into the system (4 peaking in normal high demand, 3 emergency only), so not every normal gallon is filtered. Filtered is partly, not yes.",
     "sources": [
       "https://www.brooklynpark.org/wp-content/uploads/2023/02/ccep020623ws.pdf",
       "https://www.brooklynpark.org/city-utilities/drinking-water-report/"
@@ -100,7 +100,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally.",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7. 2024 CCR fluoride 0.67 ppm; city drinking water page updated 2026 describes disinfection and iron and manganese removal. No utility sentence saying adds fluoride was found beyond state requirement and CCR level, noted for Claude.",
     "sources": [
       "https://www.health.mn.gov/communities/environment/water/com/fluoride.html",
       "https://www.brooklynpark.org/wp-content/uploads/2023/07/CCR_Report_PWS_1270005_2024.pdf"
@@ -116,17 +116,17 @@
   },
   "local_knowledge": "Brooklyn Park sits on a shallow drift aquifer it shares with Maple Grove, very hard water, iron and manganese filtered but not softened.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan."
+    "Coordinates intentionally null: no unpublished intake or well pins, no estimates. Optional public named place pins only from a published or GNIS source. Null pins do not block final.",
+    "Emergency interconnect classified: EPA SDWIS lists Interconnect - Maple Grove as emergency consecutive connection. No normal-supply purchase in CCR, so no seller listed. Claude to decide at final if emergency seller entry is wanted; reciprocal emergency entries would loop."
   ],
   "review": {
     "built_by": "Muse builder MN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 89995, groundwater wells, plant and storage order, fluoride yes, reuse none. CCR year used: 2024 CCR latest in packet, with city drinking water page updated June 2026 for current well count. Fixed filtered yes to partly (10 plant wells filtered, peaking wells pump direct), reconciled 17 wells total against fourteen wells in 2024 CCR (3 emergency only). No normal-supply seller; EPA lists an emergency interconnect with Maple Grove, classified in open_questions, not listed as a seller. Coordinates null, no well pins. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

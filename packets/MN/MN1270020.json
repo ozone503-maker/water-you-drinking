@@ -2,7 +2,7 @@
   "pwsid": "MN1270020",
   "system_name": "Maple Grove",
   "state": "MN",
-  "city_or_area": "Maple Grove and wholesale customers including Osseo and Corcoran areas",
+  "city_or_area": "Maple Grove and wholesale customers including Osseo, Corcoran and Dayton areas",
   "population_served": 82000,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Groundwater",
@@ -13,11 +13,11 @@
     {
       "step": 1,
       "kind": "aquifer",
-      "name": "Drift aquifer north of the gravel mining area",
-      "what_happens_here": "City supply is from the shallow drift aquifer, a localized source available only to Maple Grove and Brooklyn Park, protected under the gravel mining plan and wellhead protection plan.",
+      "name": "Glacial Drift aquifer north of the gravel mining area",
+      "what_happens_here": "City supply is primarily from the shallow Glacial Drift aquifer, a localized source available only to Maple Grove and Brooklyn Park, protected under the gravel mining plan and wellhead protection plan. Two deeper Mt. Simon-Hinckley wells are emergency only.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326"
       ]
@@ -26,10 +26,10 @@
       "step": 2,
       "kind": "well_field",
       "name": "Maple Grove wells",
-      "what_happens_here": "About 10 to 11 primary wells, roughly 157 to 295 feet deep with deeper emergency wells reported in the city water quality report summary. No well pins.",
+      "what_happens_here": "10 primary wells, 157 to 295 feet deep in the drift aquifer, plus 2 deeper emergency wells in the Mt. Simon-Hinckley bedrock aquifer. No well pins.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326",
         "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId="
@@ -39,10 +39,10 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Maple Grove water treatment plant",
-      "what_happens_here": "30 million gallon a day media filtration plant removes iron and manganese by coagulation, sedimentation and filtration; chlorine and fluoride added; hardness is not removed, about 26 grains per gallon.",
+      "what_happens_here": "30 million gallon a day media filtration plant removes iron and manganese; chlorine, fluoride and orthophosphate are added; hardness is not removed, about 26 grains per gallon, and centralized softening is still being evaluated, not in place.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId=",
         "https://maplegrovemn.gov/954/Centralized-water-softening"
@@ -52,10 +52,10 @@
       "step": 4,
       "kind": "service_area",
       "name": "Maple Grove area taps",
-      "what_happens_here": "Serves Maple Grove and wholesale customers; Osseo reports purchased water from Maple Grove.",
+      "what_happens_here": "Serves Maple Grove and wholesale customers; Osseo 2025 CCR reports purchased water from Maple Grove, and Maple Grove reporting names Osseo, Corcoran and Dayton as supplied communities.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.osseomn.gov/DocumentCenter/View/222",
         "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId="
@@ -64,8 +64,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Deeper emergency wells",
-      "when_used": "Emergency supply beyond the primary drift-aquifer wells.",
+      "name": "Mt. Simon-Hinckley emergency wells",
+      "when_used": "Two deeper wells used for emergency supply only, beyond the 10 primary drift-aquifer wells.",
       "sources": [
         "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326"
       ]
@@ -77,10 +77,11 @@
       "Media filtration for iron and manganese",
       "Chlorine disinfection",
       "Fluoride addition",
+      "Orthophosphate corrosion control",
       "No centralized softening (under evaluation)"
     ],
     "filtered": "yes",
-    "notes": "Centralized media filtration plant treats the well supply.",
+    "notes": "Centralized media filtration plant treats the primary well supply. Softening is a study and public feedback process, not current treatment.",
     "sources": [
       "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId=",
       "https://www.maplegrovemn.gov/AgendaCenter/ViewFile/Item/5555?fileID=20326"
@@ -88,7 +89,7 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. City plan states chlorine and fluoride are added at the plant.",
+    "notes": "City reporting states raw water is treated with chlorine and fluoride as required by MDH, and fluoride is added to municipal systems as required, 0.5 to 0.9 ppm. Osseo 2025 CCR fluoride 0.73 ppm in purchased Maple Grove water.",
     "sources": [
       "https://maplegrovemn.gov/DocumentCenter/View/5583/2010-Maple-Grove-water-distribution-plan-?bidId=",
       "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
@@ -104,18 +105,17 @@
   },
   "local_knowledge": "Maple Grove and Brooklyn Park share a shallow drift aquifer under the gravel pits, filtered for iron and manganese, still very hard.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
-    "Replace 2010 plan treatment citation with current CCR if checker finds it; confirm well count and depths from current report."
+    "Coordinates intentionally null: no unpublished intake or well pins, no estimates. Optional public named place pins only from a published or GNIS source. Null pins do not block final.",
+    "Emergency interconnects classified: no normal-supply purchase found in the latest CCR or utility sources checked, so no seller is listed for emergency ties. Claude to decide at final if EPA-listed emergency interconnects should be entered as emergency sellers; they are not the usual glass."
   ],
   "review": {
     "built_by": "Muse builder MN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 82000, drift aquifer wells, media filtration plant, filtered yes, fluoride yes, reuse none. CCR years used: Maple Grove 2025 reporting via city and Osseo 2025 CCR for wholesale sale; builder 2010 plan retained only for aquifer protection history. Fixed city_or_area to add Dayton, wells to 10 primary plus 2 Mt. Simon-Hinckley emergency, added orthophosphate step, softening still evaluation only. No normal-supply seller. Coordinates null, no well pins. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

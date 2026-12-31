@@ -6,7 +6,7 @@
   "population_served": 76546,
   "population_note": "EPA and master-list number kept as is.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://www.plymouthmn.gov/Home/Components/News/News/7537/",
+  "utility_website": "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -17,21 +17,21 @@
       "what_happens_here": "Wells draw from these bedrock aquifers.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+        "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "Plymouth municipal wells",
-      "what_happens_here": "17 wells ranging from 302 to 473 feet deep in city drinking water reports. No well pins.",
+      "what_happens_here": "17 wells ranging from 302 to 473 feet deep, per 2025 drinking water report. No well pins.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+        "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
       ]
     },
     {
@@ -41,10 +41,10 @@
       "what_happens_here": "Two treatment plants remove dissolved iron and manganese with filtration; Zachary plant on the east side rehabilitated filter cells in 2022. Chlorine disinfection and fluoride adjustment.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.plymouthmn.gov/Home/Components/News/News/7537/",
-        "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+        "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
       ]
     },
     {
@@ -54,9 +54,9 @@
       "what_happens_here": "Treated well water distributed through Plymouth mains and storage facilities.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+        "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
       ]
     }
   ],
@@ -72,38 +72,37 @@
     "notes": "Both Plymouth plants filter for iron and manganese.",
     "sources": [
       "https://www.plymouthmn.gov/Home/Components/News/News/7537/",
-      "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+      "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally.",
+    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7. 2025 report fluoride about 0.62 ppm. No utility sentence saying adds fluoride was found beyond state requirement and report level, noted for Claude.",
     "sources": [
       "https://www.health.mn.gov/communities/environment/water/com/fluoride.html",
-      "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+      "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No potable reuse in this build: sources describe groundwater wells only, with no reuse program.",
     "sources": [
-      "https://www.premierwatermn.com/wp-content/uploads/2019/08/2018-Plymouth-Water-Report.pdf"
+      "https://www.plymouthmn.gov/departments/public-works/sewer-water/drinking-water/water-report"
     ]
   },
   "local_knowledge": "Plymouth runs two iron and manganese plants on deep bedrock wells, Zachary east and Central west.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
-    "Replace 2018 report citation with current CCR from city or MDH database at check time; confirm current well count."
+    "Coordinates intentionally null: no unpublished intake or well pins, no estimates. Optional public named place pins only from a published or GNIS source. Null pins do not block final.",
+    "Emergency interconnects classified: no normal-supply purchase found in the latest CCR or utility sources checked, so no seller is listed for emergency ties. Claude to decide at final if EPA-listed emergency interconnects should be entered as emergency sellers; they are not the usual glass."
   ],
   "review": {
     "built_by": "Muse builder MN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 76546, bedrock aquifer wells, Zachary and Central plants, filtered yes, fluoride yes, reuse none. CCR year used: 2025 drinking water report via city water report page. Replaced 2018 Premier Water report citation with city 2025 report page, confirmed 17 wells 302 to 473 feet, Zachary filter rehabilitation 2022 retained. No normal-supply seller. Coordinates null, no well pins. Remaining final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

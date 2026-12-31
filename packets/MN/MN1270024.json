@@ -17,10 +17,10 @@
       "what_happens_here": "The city's drinking water comes from the Mississippi River; about 21 billion gallons a year are pumped from the river.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/",
-        "https://minneapolismn.gov/media/-www-content-assets/documents/8.5x11---Created-May-2025---2024-CCR.pdf"
+        "https://minneapolismn.gov/media/-www-content-assets/documents/2025-CCR-Revised-(2).pdf"
       ]
     },
     {
@@ -30,7 +30,7 @@
       "what_happens_here": "Raw river water is pumped to the treatment plants. Intake pin withheld: exact intake location not published in sources used.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
       ]
@@ -39,10 +39,10 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "Fridley and Columbia Heights water plants",
-      "what_happens_here": "Water is softened, then filtered: granular activated carbon at Fridley, ultrafiltration membranes at Columbia Heights, then disinfected with chlorine and finished with corrosion control and fluoride.",
+      "what_happens_here": "Water is softened, then filtered: granular activated carbon at Fridley, ultrafiltration membranes at Columbia Heights, then disinfected with chlorine and ammonia (chloramine) and finished with corrosion control and fluoride.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
       ]
@@ -54,7 +54,7 @@
       "what_happens_here": "Delivered to Minneapolis residents, seven suburban cities including Bloomington, and businesses and institutions.",
       "lat": null,
       "lon": null,
-      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "coords_from": "No pin: coordinates not published in sources used, or feature is a line or area. Intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
       ]
@@ -65,45 +65,47 @@
     "steps": [
       "Lime softening (about 65,000 pounds of hardness removed daily)",
       "Filtration: granular activated carbon at Fridley, ultrafiltration membranes at Columbia Heights",
-      "Chlorine disinfection",
+      "Chlorine and ammonia disinfection (chloramine)",
       "Corrosion control additive",
       "Fluoride addition"
     ],
     "filtered": "yes",
     "notes": "Both plants filter, by different media.",
     "sources": [
-      "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
+      "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/",
+      "https://minneapolismn.gov/media/-www-content-assets/documents/2025-CCR-Revised-(2).pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7; this system fluoridates locally. City lists fluoride in its finishing step.",
+    "notes": "City lists fluoride in its finishing step. Minnesota law requires municipal systems to adjust fluoride to 0.5 to 0.9 mg/L, average 0.7. 2025 CCR fluoride 0.67 ppm.",
     "sources": [
       "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/",
+      "https://minneapolismn.gov/media/-www-content-assets/documents/2025-CCR-Revised-(2).pdf",
       "https://www.health.mn.gov/communities/environment/water/com/fluoride.html"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. Utility sources name the Mississippi River and do not describe a potable reuse program; whether upstream treated wastewater discharge to the river counts as indirect reuse was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "No planned potable reuse project aimed at this Mississippi River supply was found in utility sources. Upstream treated wastewater discharge to the river is de facto only and counts as none under DECISIONS.md Dec 30 rule; mention here, not indirect.",
     "sources": [
-      "https://minneapolismn.gov/media/-www-content-assets/documents/8.5x11---Created-May-2025---2024-CCR.pdf"
+      "https://minneapolismn.gov/media/-www-content-assets/documents/2025-CCR-Revised-(2).pdf",
+      "https://www.minneapolismn.gov/government/departments/public-works/water-treatment-distribution/treatment-delivery/"
     ]
   },
   "local_knowledge": "Minneapolis softens Mississippi River water and sells it on to suburbs, so a Bloomington glass is part river, part deep well.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects: EPA wholesale listings show neighbor connections for several metro systems, but no normal-supply purchase was documented in the utility sources used, so none is listed as a seller here (listing reciprocal emergency ties as buys would create a seller loop). Checker to verify against the current CCR and interconnection plan.",
-    "Settle recycled_water_local indirect question for Mississippi River source."
+    "Coordinates intentionally null: no unpublished intake or well pins, no estimates. Optional public named place pins only from a published or GNIS source. Null pins do not block final.",
+    "Emergency interconnects classified: no normal-supply purchase found in the latest CCR or utility sources checked, so no seller is listed for emergency ties. Claude to decide at final if EPA-listed emergency interconnects should be entered as emergency sellers; they are not the usual glass."
   ],
   "review": {
     "built_by": "Muse builder MN",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker MN 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Seller checked before buyer Bloomington. Verified identity, EPA population 425300, Mississippi River source, Fridley intake order, Fridley and Columbia Heights plants, filtered yes, fluoride yes, reuse none. CCR year used: 2025. Fixed disinfection to chlorine and ammonia (chloramine), replaced 2024 CCR source with 2025 CCR, changed reuse unknown to none (de facto upstream discharge, no planned project). No buys, no seller loop. Coordinates null, no intake pin. Remaining final blockers: none known; emergency interconnect classification in open_questions.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
