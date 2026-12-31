@@ -1,0 +1,143 @@
+{
+ "pwsid": "GA1210038",
+ "system_name": "Atlanta-Fulton County Water Resources Commission",
+ "state": "GA",
+ "city_or_area": "Wholesale supply to Atlanta, Sandy Springs and northern Fulton County",
+ "population_served": 0,
+ "population_note": "EPA retail population served is 0 because this is a wholesaler only system. Retail populations are counted in buyer packets GA1210001 Atlanta and GA1210005 North Fulton County, not here.",
+ "epa_source_type": "Surface water",
+ "utility_website": "https://fultoncountyga.gov/waterquality",
+ "special": "wholesaler_only",
+ "buys_water_from": [],
+ "chain": [
+  {
+   "step": 1,
+   "kind": "watershed",
+   "name": "Chattahoochee River basin",
+   "what_happens_here": "Rainfall in the north Georgia Chattahoochee basin, held in Lake Lanier, flows downstream to the Tom Lowe intake area at Johns Creek.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "river",
+   "name": "Chattahoochee River",
+   "what_happens_here": "The Chattahoochee River is the source water processed at the Tom Lowe plant.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+   ]
+  },
+  {
+   "step": 3,
+   "kind": "reservoir",
+   "name": "Tom Lowe raw water reservoirs",
+   "what_happens_here": "Two drinking water reservoirs totaling about 895 million gallons, about 30 days of supply, buffer river withdrawals.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+   ]
+  },
+  {
+   "step": 4,
+   "kind": "treatment_plant",
+   "name": "Tom Lowe Atlanta-Fulton County Water Treatment Plant",
+   "what_happens_here": "Jointly owned plant in Johns Creek, operated by the Atlanta-Fulton County Water Resources Commission for Atlanta, Sandy Springs and northern Fulton County. Activated carbon is used for taste and odor compounds.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf",
+    "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
+   ]
+  },
+  {
+   "step": 5,
+   "kind": "pipeline",
+   "name": "Wholesale transmission to Atlanta and North Fulton distribution",
+   "what_happens_here": "Treated water goes to City of Atlanta northeast system and Fulton County north Fulton distribution. Atlanta own plants supply about 75 percent of Atlanta water, Tom Lowe supplies the remainder.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+    "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
+   ]
+  },
+  {
+   "step": 6,
+   "kind": "service_area",
+   "name": "Wholesale customer taps",
+   "what_happens_here": "Atlanta and North Fulton retail systems deliver Tom Lowe treated water to homes and businesses. This wholesaler has no retail taps of its own.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf",
+    "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
+   ]
+  }
+ ],
+ "backup_sources": [
+  {
+   "name": "895 million gallon raw water reservoirs",
+   "when_used": "About 30 days of supply if river withdrawal is interrupted.",
+   "sources": [
+    "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+   ]
+  }
+ ],
+ "treatment_local": {
+  "steps": [
+   "Gravity settling in raw water reservoirs",
+   "Pre-treatment disinfection with sodium hypochlorite",
+   "Coagulation and flocculation",
+   "Sedimentation",
+   "Filtration",
+   "Activated carbon for taste and odor",
+   "Post-treatment disinfection with sodium hypochlorite",
+   "Fluoride, lime and orthophosphate final treatment"
+  ],
+  "filtered": "yes",
+  "notes": "Fulton process diagram in 2020 CCR, data 2019, lists settling, pre-disinfection, coagulation and flocculation, sedimentation, filtration, post-disinfection, then fluoride, lime and orthophosphate. 2026 CCR covering 2025 confirms current source, reservoirs, activated carbon use and turbidity results.",
+  "sources": [
+   "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Services/Water-documents/FulCo---2020-CCR-FINAL-spread.pdf",
+   "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+  ]
+ },
+ "fluoride_local": {
+  "added": "yes",
+  "notes": "Final treatment fluoride is added to help prevent tooth decay per Fulton process diagram. 2026 report covering 2025 lists Tom Lowe plant fluoride highest 0.80 ppm, range 0.61 to 0.80.",
+  "sources": [
+   "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Services/Water-documents/FulCo---2020-CCR-FINAL-spread.pdf",
+   "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+  ]
+ },
+ "recycled_water_local": {
+  "potable_reuse": "none",
+  "notes": "No potable reuse project is named in Fulton report sources opened. Source is Chattahoochee River surface water. Upstream treated wastewater in Lanier and Chattahoochee basin is de facto only and not counted as planned indirect reuse.",
+  "sources": [
+   "https://fultoncountyga.gov/-/media/Departments/Public-Works/Water-Quality-Reports/2026-CCRFINAL6426-WEB.pdf"
+  ]
+ },
+ "local_knowledge": "Glass story: one joint plant on the Chattahoochee at Johns Creek, big raw reservoirs in front of it, supplying all of North Fulton and the northeast slice of Atlanta.",
+ "open_questions": [],
+ "review": {
+  "built_by": "Muse checker GA 2 extra seller build",
+  "built_on": "2026-12-30",
+  "checked_by": "Muse checker GA 2",
+  "checked_on": "2026-12-30",
+  "checker_notes": "Built and checked in same QC pass 2026-12-30 as required same-state extra seller for GA1210001 blend and GA1210005 all. Built_by label is transparent; Claude final pass is the independent step. EPA population 0 wholesaler only, surface water. Chain, treatment filtered yes, fluoride yes with utility sentence, reuse none verified in Fulton 2026 CCR covering 2025 and 2020 process diagram. No final blockers beyond Claude final pass.",
+  "claude_check": "",
+  "claude_checked_on": "",
+  "status": "checked"
+ }
+}

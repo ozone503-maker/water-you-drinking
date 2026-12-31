@@ -1,137 +1,135 @@
 {
-  "pwsid": "GA0670003",
-  "system_name": "Cobb County Water System",
-  "state": "GA",
-  "city_or_area": "Unincorporated Cobb County and Acworth area",
-  "population_served": 695000,
-  "population_note": "EPA master list number kept exactly.",
-  "epa_source_type": "Surface water",
-  "utility_website": "https://www.cobbcounty.gov/water/your-water/water-quality-reports",
-  "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "GA0670002",
-      "name": "Cobb County-Marietta Water Authority",
-      "share_type": "all",
-      "share_percent": null,
-      "notes": "Cobb County Water System purchases all of its water wholesale from Cobb County-Marietta Water Authority, which treats it and sends it to the county distribution system. Seller packet GA0670002 is outside the GA core 10 and was not built in this only-10 push, so it is a missing-seller blocker for check/final.",
-      "sources": [
-        "https://www.cobbcounty.gov/water/your-water/water-quality-reports",
-        "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
-      ]
-    }
-  ],
-  "chain": [
-    {
-      "step": 1,
-      "kind": "watershed",
-      "name": "Etowah River and Chattahoochee River basins",
-      "what_happens_here": "Rainfall feeds Lake Allatoona on the Etowah and the Chattahoochee River at east Cobb.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
-      ]
-    },
-    {
-      "step": 2,
-      "kind": "reservoir",
-      "name": "Lake Allatoona and Chattahoochee River",
-      "what_happens_here": "The authority two sources are Lake Allatoona, a Corps of Engineers impoundment, and the Chattahoochee River south of Morgan Falls Reservoir.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
-      ]
-    },
-    {
-      "step": 3,
-      "kind": "treatment_plant",
-      "name": "Hugh A. Wyckoff and James E. Quarles treatment plants",
-      "what_happens_here": "Wyckoff treats Lake Allatoona water for north and west Cobb; Quarles treats Chattahoochee River water for east Cobb. Both are seller plants, not Cobb County Water System plants.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
-      ]
-    },
-    {
-      "step": 4,
-      "kind": "pipeline",
-      "name": "Wholesale transmission into Cobb distribution",
-      "what_happens_here": "Treated wholesale water is fed into Cobb County Water System distribution lines.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.cobbcounty.gov/water/your-water/water-quality-reports"
-      ]
-    },
-    {
-      "step": 5,
-      "kind": "service_area",
-      "name": "Cobb County taps",
-      "what_happens_here": "Homes and businesses in the Cobb County Water System service area receive purchased treated water; the county system itself does not treat drinking water.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.cobbcounty.gov/water/your-water/water-quality-reports"
-      ]
-    }
-  ],
-  "backup_sources": [
-    {
-      "name": "Two seller sources and two seller plants",
-      "when_used": "If one source or plant is constrained, the other basin and plant can carry more of the wholesale supply; Hickory Log Creek Reservoir storage also backs the authority supply.",
-      "sources": [
-        "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060",
-        "https://www.woodstockga.gov/news_detail_T15_R348.php"
-      ]
-    }
-  ],
-  "treatment_local": {
-    "steps": [
-      "No local drinking water treatment; distribution only"
-    ],
-    "filtered": "n/a",
-    "notes": "Cobb County Water System purchases all water wholesale and distributes it. Filtration happens at the seller Wyckoff and Quarles plants.",
-    "sources": [
-      "https://www.cobbcounty.gov/water/your-water/water-quality-reports"
-    ]
-  },
-  "fluoride_local": {
-    "added": "no",
-    "notes": "This system does not add fluoride itself; fluoride is added by the seller Cobb County-Marietta Water Authority under Georgia fluoridation requirements and is picked up from the seller packet.",
-    "sources": [
-      "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060",
-      "https://www.woodstockga.gov/news_detail_T15_R348.php"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "No local potable reuse: this is a distribution system buying treated surface water. Seller reuse classification belongs in the GA0670002 packet.",
-    "sources": [
-      "https://www.cobbcounty.gov/water/your-water/water-quality-reports",
-      "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
-    ]
-  },
-  "local_knowledge": "Glass story: Cobb County taps are wholesale water, half the story Lake Allatoona and half Chattahoochee River, treated by the Cobb-Marietta authority and only distributed by the county system.",
-  "open_questions": [
-    "Checker: build or confirm seller packet GA0670002 Cobb County-Marietta Water Authority; missing seller blocks final.",
-    "Checker: confirm any normal-year split between Wyckoff and Quarles water in Cobb distribution before adding a share percent."
-  ],
-  "review": {
-    "built_by": "Muse builder GA",
-    "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
-    "claude_check": "",
-    "claude_checked_on": "",
-    "status": "built"
+ "pwsid": "GA0670003",
+ "system_name": "Cobb County Water System",
+ "state": "GA",
+ "city_or_area": "Unincorporated Cobb County, Acworth, Kennesaw, Powder Springs and Mableton",
+ "population_served": 695000,
+ "population_note": "EPA master list number kept exactly.",
+ "epa_source_type": "Surface water",
+ "utility_website": "https://www.cobbcounty.gov/water/your-water/water-quality-reports",
+ "special": "",
+ "buys_water_from": [
+  {
+   "pwsid": "GA0670002",
+   "name": "Cobb County-Marietta Water Authority",
+   "share_type": "all",
+   "share_percent": null,
+   "notes": "Cobb County Water System purchases all of its water wholesale from Cobb County-Marietta Water Authority, which treats it and sends it to the county distribution system. Seller packet GA0670002 built as same-state extra in this QC pass.",
+   "sources": [
+    "https://www.cobbcounty.gov/water/your-water/water-quality-reports",
+    "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060",
+    "https://www.ccmwa.org/education/annual-water-quality-information"
+   ]
   }
+ ],
+ "chain": [
+  {
+   "step": 1,
+   "kind": "watershed",
+   "name": "Etowah River and Chattahoochee River basins",
+   "what_happens_here": "Rainfall feeds Lake Allatoona on the Etowah and the Chattahoochee River at east Cobb.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "reservoir",
+   "name": "Lake Allatoona and Chattahoochee River",
+   "what_happens_here": "The authority two sources are Lake Allatoona, a Corps of Engineers impoundment, and the Chattahoochee River south of Morgan Falls Reservoir.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
+   ]
+  },
+  {
+   "step": 3,
+   "kind": "treatment_plant",
+   "name": "Hugh A. Wyckoff and James E. Quarles treatment plants",
+   "what_happens_here": "Wyckoff treats Lake Allatoona water for north and west Cobb; Quarles treats Chattahoochee River water for east Cobb. Both are seller plants, not Cobb County Water System plants.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
+   ]
+  },
+  {
+   "step": 4,
+   "kind": "pipeline",
+   "name": "Wholesale transmission into Cobb distribution",
+   "what_happens_here": "Treated wholesale water is fed into Cobb County Water System distribution lines.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.cobbcounty.gov/water/your-water/water-quality-reports"
+   ]
+  },
+  {
+   "step": 5,
+   "kind": "service_area",
+   "name": "Cobb County taps",
+   "what_happens_here": "Homes and businesses in the Cobb County Water System service area receive purchased treated water; the county system itself does not treat drinking water.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.cobbcounty.gov/water/your-water/water-quality-reports"
+   ]
+  }
+ ],
+ "backup_sources": [
+  {
+   "name": "Two seller sources and two seller plants",
+   "when_used": "If one source or plant is constrained, the other basin and plant can carry more of the wholesale supply; Hickory Log Creek Reservoir storage also backs the authority supply.",
+   "sources": [
+    "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060",
+    "https://www.woodstockga.gov/news_detail_T15_R348.php"
+   ]
+  }
+ ],
+ "treatment_local": {
+  "steps": [
+   "No local drinking water treatment; distribution only"
+  ],
+  "filtered": "n/a",
+  "notes": "Cobb County Water System purchases all water wholesale and distributes it. Filtration happens at the seller Wyckoff and Quarles plants.",
+  "sources": [
+   "https://www.cobbcounty.gov/water/your-water/water-quality-reports"
+  ]
+ },
+ "fluoride_local": {
+  "added": "no",
+  "notes": "This system does not add fluoride itself; fluoride is added by the seller Cobb County-Marietta Water Authority under Georgia fluoridation requirements and is picked up from the seller packet.",
+  "sources": [
+   "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060",
+   "https://www.woodstockga.gov/news_detail_T15_R348.php"
+  ]
+ },
+ "recycled_water_local": {
+  "potable_reuse": "none",
+  "notes": "No local potable reuse: this is a distribution system buying treated surface water. Seller reuse classification belongs in the GA0670002 packet.",
+  "sources": [
+   "https://www.cobbcounty.gov/water/your-water/water-quality-reports",
+   "https://cms2.revize.com/revize/hiram/CCR%202024%20Final%20Report.pdf?t=202506051433060&t=202506051433060"
+  ]
+ },
+ "local_knowledge": "Glass story: Cobb County taps are wholesale water, half the story Lake Allatoona and half Chattahoochee River, treated by the Cobb-Marietta authority and only distributed by the county system.",
+ "open_questions": [],
+ "review": {
+  "built_by": "Muse builder GA",
+  "built_on": "2026-12-29",
+  "checked_by": "Muse checker GA 2",
+  "checked_on": "2026-12-30",
+  "checker_notes": "Checked 2026-12-30. Identity, EPA population 695000 and surface water verified. Pure buyer: county page says it purchases all water wholesale from CCMWA and distributes it, so treatment_local filtered n/a, fluoride_local no and reuse_local none are local only; seller answers inherit from GA0670002. Service area widened to unincorporated Cobb plus Acworth, Kennesaw, Powder Springs and Mableton per county service descriptions in sources opened. No Wyckoff versus Quarles split published, so no share percent. Final blocker: seller GA0670002 not final.",
+  "claude_check": "",
+  "claude_checked_on": "",
+  "status": "checked"
+ }
 }

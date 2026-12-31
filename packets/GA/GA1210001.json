@@ -1,176 +1,176 @@
 {
-  "pwsid": "GA1210001",
-  "system_name": "City of Atlanta Department of Watershed Management",
-  "state": "GA",
-  "city_or_area": "Atlanta, Sandy Springs and parts of Fulton and DeKalb counties",
-  "population_served": 1089893,
-  "population_note": "EPA master list number kept exactly. Atlanta reports regional service to more than 1.2 million people; that regional count is not substituted here.",
-  "epa_source_type": "Surface water",
-  "utility_website": "https://www.atlantaga.gov/",
-  "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "GA1210038",
-      "name": "Atlanta-Fulton County Water Resources Commission (Tom Lowe Atlanta-Fulton County Water Treatment Plant)",
-      "share_type": "blend",
-      "share_percent": 25,
-      "notes": "Chattahoochee and Hemphill plants provide about 75 percent of Atlanta drinking water; the rest comes from the jointly owned Tom Lowe plant serving the northeast system. Seller packet GA1210038 is outside the GA core 10 and was not built in this only-10 push, so it is a missing-seller blocker for check/final.",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
-        "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
-      ]
-    }
-  ],
-  "chain": [
-    {
-      "step": 1,
-      "kind": "watershed",
-      "name": "Chattahoochee River basin and Lake Lanier",
-      "what_happens_here": "Rainfall in the north Georgia Chattahoochee basin, held in Lake Lanier, flows downstream past Atlanta intakes. The Chattahoochee is Atlanta only local surface water source.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
-      ]
-    },
-    {
-      "step": 2,
-      "kind": "river",
-      "name": "Chattahoochee River",
-      "what_happens_here": "River water is withdrawn for the Chattahoochee, Hemphill and Tom Lowe treatment plants.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001"
-      ]
-    },
-    {
-      "step": 3,
-      "kind": "reservoir",
-      "name": "Hemphill reservoir and Bellwood Quarry reservoir",
-      "what_happens_here": "Hemphill takes river water that has stood in a reservoir. The Bellwood Quarry tunnel and reservoir add a large raw water reserve for the Hemphill and Chattahoochee plants.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
-        "https://www.atlantaga.gov/Home/Components/News/News/4721"
-      ]
-    },
-    {
-      "step": 4,
-      "kind": "intake",
-      "name": "Chattahoochee River intakes",
-      "what_happens_here": "EPA lists a Chattahoochee River intake and an Atlanta/Fulton consecutive connection for this system. Intake coordinates are not pinned here.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001"
-      ]
-    },
-    {
-      "step": 5,
-      "kind": "treatment_plant",
-      "name": "Hemphill, Chattahoochee and Tom Lowe water treatment plants",
-      "what_happens_here": "Hemphill and Chattahoochee treat about 75 percent of the city supply. Tom Lowe, jointly owned with Fulton County, treats the remainder for the northeast system.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
-        "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
-      ]
-    },
-    {
-      "step": 6,
-      "kind": "storage",
-      "name": "Clearwells and distribution storage tanks",
-      "what_happens_here": "Finished water is stored and pumped through the city distribution network.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
-      ]
-    },
-    {
-      "step": 7,
-      "kind": "service_area",
-      "name": "Atlanta taps",
-      "what_happens_here": "Homes and businesses in Atlanta and Atlanta-served parts of Fulton and DeKalb counties receive the blended treated river water.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
-        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001"
-      ]
-    }
-  ],
-  "backup_sources": [
-    {
-      "name": "Bellwood Quarry raw water reserve",
-      "when_used": "Drought or Chattahoochee River supply disruption; the quarry was built to raise Atlanta reserve from days to about 30 days or more.",
-      "sources": [
-        "https://www.atlantaga.gov/Home/Components/News/News/4721"
-      ]
-    },
-    {
-      "name": "Neighboring system interconnections",
-      "when_used": "Emergency supply through metro Atlanta interconnections, normally not the usual glass. Checker to confirm current normally closed connections from Georgia GEFA emergency plan records.",
-      "sources": [
-        "https://gefa.georgia.gov/document/document/gefa-water-system-interconnection-supply-plan-2018-update/download"
-      ]
-    }
-  ],
-  "treatment_local": {
-    "steps": [
-      "Coagulation and flocculation",
-      "Sedimentation",
-      "Rapid sand filtration",
-      "Chlorine disinfection",
-      "pH adjustment and corrosion control",
-      "Fluoride addition"
-    ],
-    "filtered": "yes",
-    "notes": "Atlanta own Hemphill and Chattahoochee plants are conventional filtered surface water plants; EPA lists coagulation, flocculation, sedimentation, rapid sand filtration and chlorination.",
-    "sources": [
-      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001",
-      "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
-    ]
-  },
-  "fluoride_local": {
-    "added": "yes",
-    "notes": "Fluoride is added to promote dental health; the 2025 report table lists fluoride as a water additive with highest monthly average 0.74 ppm.",
-    "sources": [
-      "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "No potable reuse source is named for Atlanta own supply in the report sources read; drinking source is Chattahoochee River surface water. Treated wastewater discharges upstream in the Lanier and Chattahoochee basin were not counted as this system own reuse in this build.",
-    "sources": [
-      "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
-    ]
-  },
-  "local_knowledge": "Glass story: Lake Lanier and Chattahoochee River water, split between Hemphill and Chattahoochee plants and the joint Tom Lowe plant in the northeast, with Bellwood Quarry as the big reserve.",
-  "open_questions": [
-    "Checker: build or confirm seller packet GA1210038 Atlanta-Fulton County Water Resources Commission; missing seller blocks final.",
-    "Checker: settle whether upstream treated wastewater returns to Lake Lanier and the Chattahoochee should make recycled_water_local indirect for Atlanta, or stay none as built.",
-    "Checker: confirm current Bellwood Quarry operating status and reserve days from a current city source."
-  ],
-  "review": {
-    "built_by": "Muse builder GA",
-    "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
-    "claude_check": "",
-    "claude_checked_on": "",
-    "status": "built"
+ "pwsid": "GA1210001",
+ "system_name": "City of Atlanta Department of Watershed Management",
+ "state": "GA",
+ "city_or_area": "Atlanta, Sandy Springs and parts of Fulton and DeKalb counties",
+ "population_served": 1089893,
+ "population_note": "EPA master list number kept exactly. Atlanta reports regional service to more than 1.2 million people; that regional count is not substituted here.",
+ "epa_source_type": "Surface water",
+ "utility_website": "https://atlantawatershed.org/water-quality-reports/",
+ "special": "",
+ "buys_water_from": [
+  {
+   "pwsid": "GA1210038",
+   "name": "Atlanta-Fulton County Water Resources Commission (Tom Lowe Atlanta-Fulton County Water Treatment Plant)",
+   "share_type": "blend",
+   "share_percent": null,
+   "notes": "Chattahoochee and Hemphill plants provide about 75 percent of Atlanta drinking water; the remainder comes from the jointly owned Tom Lowe Atlanta-Fulton plant serving the northeast system (2025 report summary in buyer CCR). Share percent set to null by checker: 25 is arithmetic remainder, not a directly published seller share. Seller packet GA1210038 built as same-state extra in this QC pass.",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+    "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting",
+    "https://atlantawatershed.org/water-quality-reports/"
+   ]
   }
+ ],
+ "chain": [
+  {
+   "step": 1,
+   "kind": "watershed",
+   "name": "Chattahoochee River basin and Lake Lanier",
+   "what_happens_here": "Rainfall in the north Georgia Chattahoochee basin, held in Lake Lanier, flows downstream past Atlanta intakes. The Chattahoochee is Atlanta only local surface water source.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "river",
+   "name": "Chattahoochee River",
+   "what_happens_here": "River water is withdrawn for the Chattahoochee, Hemphill and Tom Lowe treatment plants.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001"
+   ]
+  },
+  {
+   "step": 3,
+   "kind": "reservoir",
+   "name": "Hemphill reservoir and Bellwood Quarry reservoir",
+   "what_happens_here": "Hemphill takes river water that has stood in a reservoir. The Bellwood Quarry tunnel and reservoir add a large raw water reserve for the Hemphill and Chattahoochee plants.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+    "https://www.atlantaga.gov/Home/Components/News/News/4721",
+    "https://www.mswmag.com/editorial/2024/03/no-worries-about-water-supply"
+   ]
+  },
+  {
+   "step": 4,
+   "kind": "intake",
+   "name": "Chattahoochee River intakes",
+   "what_happens_here": "EPA lists a Chattahoochee River intake and an Atlanta/Fulton consecutive connection for this system. Intake coordinates are not pinned here.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001"
+   ]
+  },
+  {
+   "step": 5,
+   "kind": "treatment_plant",
+   "name": "Hemphill, Chattahoochee and Tom Lowe water treatment plants",
+   "what_happens_here": "Hemphill and Chattahoochee treat about 75 percent of the city supply. Tom Lowe, jointly owned with Fulton County, treats the remainder for the northeast system.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+    "https://www.fultoncountyga.gov/News/2021/04/23/Atlanta-Fulton-County-Water-Resource-Commission-Quarterly-Virtual-Meeting"
+   ]
+  },
+  {
+   "step": 6,
+   "kind": "storage",
+   "name": "Clearwells and distribution storage tanks",
+   "what_happens_here": "Finished water is stored and pumped through the city distribution network.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
+   ]
+  },
+  {
+   "step": 7,
+   "kind": "service_area",
+   "name": "Atlanta taps",
+   "what_happens_here": "Homes and businesses in Atlanta and Atlanta-served parts of Fulton and DeKalb counties receive the blended treated river water.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001"
+   ]
+  }
+ ],
+ "backup_sources": [
+  {
+   "name": "Bellwood Quarry raw water reserve",
+   "when_used": "Drought or Chattahoochee River supply disruption. Bellwood Quarry, now Shirley Clarke Franklin Reservoir, was completed in December 2020, holds 2.4 billion gallons of raw water, and gives about 30 days or more of emergency reserve depending on restrictions.",
+   "sources": [
+    "https://www.atlantaga.gov/Home/Components/News/News/4721",
+    "https://www.mswmag.com/editorial/2024/03/no-worries-about-water-supply"
+   ]
+  },
+  {
+   "name": "Neighboring system interconnections",
+   "when_used": "Emergency supply through metro Atlanta interconnections, normally not the usual glass. Checker to confirm current normally closed connections from Georgia GEFA emergency plan records.",
+   "sources": [
+    "https://gefa.georgia.gov/document/document/gefa-water-system-interconnection-supply-plan-2018-update/download"
+   ]
+  }
+ ],
+ "treatment_local": {
+  "steps": [
+   "Coagulation and flocculation",
+   "Sedimentation",
+   "Rapid sand filtration",
+   "Chlorine disinfection",
+   "pH adjustment and corrosion control",
+   "Fluoride addition"
+  ],
+  "filtered": "yes",
+  "notes": "Atlanta own Hemphill and Chattahoochee plants are conventional filtered surface water plants; EPA lists coagulation, flocculation, sedimentation, rapid sand filtration and chlorination.",
+  "sources": [
+   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:GA1210001",
+   "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
+  ]
+ },
+ "fluoride_local": {
+  "added": "yes",
+  "notes": "Fluoride is added to promote dental health; 2025 report highest monthly average 0.74 ppm, range 0.46 to 0.83, in buyer CCR table and Atlanta 2025 report listing.",
+  "sources": [
+   "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf",
+   "https://atlantawatershed.org/water-quality-reports/"
+  ]
+ },
+ "recycled_water_local": {
+  "potable_reuse": "none",
+  "notes": "No potable reuse source is named for Atlanta own supply in the report sources read; drinking source is Chattahoochee River surface water. Treated wastewater discharges upstream in the Lanier and Chattahoochee basin were not counted as this system own reuse in this build.",
+  "sources": [
+   "https://www.unioncityga.gov/files/assets/city/v/1/public-services/documents/2025-ccr-final.pdf"
+  ]
+ },
+ "local_knowledge": "Glass story: Lake Lanier and Chattahoochee River water, split between Hemphill and Chattahoochee plants and the joint Tom Lowe plant in the northeast, with Bellwood Quarry as the big reserve.",
+ "open_questions": [],
+ "review": {
+  "built_by": "Muse builder GA",
+  "built_on": "2026-12-29",
+  "checked_by": "Muse checker GA 2",
+  "checked_on": "2026-12-30",
+  "checker_notes": "Checked 2026-12-30. Identity, EPA population 1089893 kept with regional 1.2 million in population_note, surface water and EPA facilities verified. Website changed from generic city homepage to Atlanta watershed water quality reports page. Seller share percent removed, see seller note. Bellwood Quarry status updated: completed December 2020, 2.4 billion gallons, emergency reserve. Treatment filtered yes per EPA treatment list. Fluoride yes, 2025 report. Reuse none under de facto rule: upstream Lanier and Chattahoochee wastewater returns are not a planned Atlanta potable reuse project. Final blocker: seller GA1210038 not final.",
+  "claude_check": "",
+  "claude_checked_on": "",
+  "status": "checked"
+ }
 }

@@ -1,161 +1,162 @@
 {
-  "pwsid": "GA1510001",
-  "system_name": "Henry County Water Authority",
-  "state": "GA",
-  "city_or_area": "Henry County",
-  "population_served": 187437,
-  "population_note": "EPA master list number kept exactly. Henry report says about 204,000 consumers in 2025; EPA number kept exactly here.",
-  "epa_source_type": "Surface water",
-  "utility_website": "https://www.hcwa.com/resources_facilities/water_facilities.php",
-  "special": "",
-  "buys_water_from": [
-    {
-      "pwsid": "GA0890001",
-      "name": "DeKalb County",
-      "share_type": "blend",
-      "share_percent": null,
-      "notes": "Henry purchases a small amount, less than 1 percent in its 2016 financial report, from DeKalb County to serve a small high elevation area in north Henry County. No current share percent is claimed here. Clayton and McDonough ties are kept as backup interconnections; McDonough also buys from Henry, so listing it as a normal seller would create a loop.",
-      "sources": [
-        "https://cms3.revize.com/revize/henrycountywaterauthority/Documents/About%20Us/Financials/2016CAFRfinal.pdf",
-        "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-      ]
-    }
-  ],
-  "chain": [
-    {
-      "step": 1,
-      "kind": "watershed",
-      "name": "Tussahaw, Towaliga, Long Branch and Indian Creek watersheds",
-      "what_happens_here": "Rainfall runoff in Henry County streams fills five drinking water reservoirs.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.hcwa.com/resources_facilities/reservoirs.php",
-        "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-      ]
-    },
-    {
-      "step": 2,
-      "kind": "reservoir",
-      "name": "Tussahaw, Upper Towaliga, Lower Towaliga, Long Branch and Gardner reservoirs",
-      "what_happens_here": "Five reservoirs hold more than 18 billion gallons, more than 500 days of supply even without additional rainfall.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450",
-        "https://www.hcwa.com/resources_facilities/reservoirs.php"
-      ]
-    },
-    {
-      "step": 3,
-      "kind": "intake",
-      "name": "Reservoir intake pumping stations",
-      "what_happens_here": "Raw water reaches the treatment plants via intake pumping stations capable of over 50 million gallons per day combined. Intake coordinates are not pinned here.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.hcwa.com/resources_facilities/reservoirs.php"
-      ]
-    },
-    {
-      "step": 4,
-      "kind": "treatment_plant",
-      "name": "Tussahaw and Towaliga water treatment plants",
-      "what_happens_here": "Two plants with combined capacity 40.5 million gallons per day treat reservoir surface water around the clock.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.hcwa.com/resources_facilities/water_facilities.php",
-        "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-      ]
-    },
-    {
-      "step": 5,
-      "kind": "storage",
-      "name": "Ground and elevated storage tanks and clearwells",
-      "what_happens_here": "About 29.5 million gallons of treated water storage feeds distribution.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.hcwa.com/resources_facilities/water_facilities.php"
-      ]
-    },
-    {
-      "step": 6,
-      "kind": "service_area",
-      "name": "Henry County taps",
-      "what_happens_here": "Henry County homes and businesses receive local reservoir water, with a small DeKalb blend in the north high elevation area.",
-      "lat": null,
-      "lon": null,
-      "coords_from": "no pin sourced in this build; lat/lon left null",
-      "sources": [
-        "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-      ]
-    }
-  ],
-  "backup_sources": [
-    {
-      "name": "Five reservoir storage, over 500 days",
-      "when_used": "Drought reserve: total raw storage over 18 billion gallons equates to more than 500 days without additional rainfall.",
-      "sources": [
-        "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-      ]
-    },
-    {
-      "name": "Clayton County and McDonough interconnections",
-      "when_used": "Emergency or zone supply. Georgia GEFA plan documents normally closed interconnections with DeKalb and Clayton; McDonough kept as backup because it also buys from Henry, avoiding a loop.",
-      "sources": [
-        "https://gefa.georgia.gov/document/document/gefa-water-system-interconnection-supply-plan-2018-update/download"
-      ]
-    }
-  ],
-  "treatment_local": {
-    "steps": [
-      "Coagulation and flocculation",
-      "Sedimentation",
-      "Filtration",
-      "Chlorine disinfection",
-      "Fluoride addition to Georgia EPD optimum"
-    ],
-    "filtered": "yes",
-    "notes": "Henry is a filtered surface water system; its report uses turbidity as an indicator of filtration effectiveness and notes fluoride added to the Georgia EPD optimum of 0.7 ppm.",
-    "sources": [
-      "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-    ]
-  },
-  "fluoride_local": {
-    "added": "yes",
-    "notes": "Fluoride is added in treatment to bring the natural level to the Georgia EPD optimum of 0.7 parts per million.",
-    "sources": [
-      "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
-    ]
-  },
-  "recycled_water_local": {
-    "potable_reuse": "none",
-    "notes": "No potable reuse source is named in Henry drinking sources read; supply is five surface reservoirs. Land application of treated wastewater on forests is not counted as potable reuse in this build.",
-    "sources": [
-      "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450",
-      "https://www.hcwa.com/resources_facilities/reservoirs.php"
-    ]
-  },
-  "local_knowledge": "Glass story: Henry County built its own lakes, five reservoirs holding over 500 days of rain, treated at Tussahaw and Towaliga, with only a sip of DeKalb water in the north.",
-  "open_questions": [
-    "Checker: confirm current DeKalb purchase share and whether Clayton tie is normal or emergency only.",
-    "Checker: confirm land application sites do not feed drinking reservoirs in a way that should count as indirect reuse."
-  ],
-  "review": {
-    "built_by": "Muse builder GA",
-    "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
-    "claude_check": "",
-    "claude_checked_on": "",
-    "status": "built"
+ "pwsid": "GA1510001",
+ "system_name": "Henry County Water Authority",
+ "state": "GA",
+ "city_or_area": "Henry County",
+ "population_served": 187437,
+ "population_note": "EPA master list number kept exactly. Henry report says about 204,000 consumers in 2025; EPA number kept exactly here.",
+ "epa_source_type": "Surface water",
+ "utility_website": "https://www.hcwa.com/resources_facilities/water_facilities.php",
+ "special": "",
+ "buys_water_from": [
+  {
+   "pwsid": "GA0890001",
+   "name": "DeKalb County",
+   "share_type": "blend",
+   "share_percent": null,
+   "notes": "Henry purchases a small amount, less than 1 percent in its 2016 financial report, from DeKalb County to serve a small high elevation area in north Henry County. No current share percent published in sources opened. Clayton and McDonough ties kept as backup interconnections; McDonough also buys from Henry, so listing it as a normal seller would create a loop.",
+   "sources": [
+    "https://cms3.revize.com/revize/henrycountywaterauthority/Documents/About%20Us/Financials/2016CAFRfinal.pdf",
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+   ]
   }
+ ],
+ "chain": [
+  {
+   "step": 1,
+   "kind": "watershed",
+   "name": "Tussahaw, Towaliga, Long Branch and Indian Creek watersheds",
+   "what_happens_here": "Rainfall runoff in Henry County streams fills five drinking water reservoirs.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.hcwa.com/resources_facilities/reservoirs.php",
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+   ]
+  },
+  {
+   "step": 2,
+   "kind": "reservoir",
+   "name": "Tussahaw, Upper Towaliga, Lower Towaliga, Long Branch and Gardner reservoirs",
+   "what_happens_here": "Five reservoirs hold more than 18 billion gallons, more than 500 days of supply even without additional rainfall.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450",
+    "https://www.hcwa.com/resources_facilities/reservoirs.php"
+   ]
+  },
+  {
+   "step": 3,
+   "kind": "intake",
+   "name": "Reservoir intake pumping stations",
+   "what_happens_here": "Raw water reaches the treatment plants via intake pumping stations capable of over 50 million gallons per day combined. Intake coordinates are not pinned here.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.hcwa.com/resources_facilities/reservoirs.php"
+   ]
+  },
+  {
+   "step": 4,
+   "kind": "treatment_plant",
+   "name": "Tussahaw and Towaliga water treatment plants",
+   "what_happens_here": "Two plants with combined capacity 40.5 million gallons per day treat reservoir surface water around the clock.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.hcwa.com/resources_facilities/water_facilities.php",
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+   ]
+  },
+  {
+   "step": 5,
+   "kind": "storage",
+   "name": "Ground and elevated storage tanks and clearwells",
+   "what_happens_here": "Finished water storage feeds distribution. 2026 CCR lists 15 storage tanks with 28.9 million gallons; facilities page lists about 29.5 million gallons total storage.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.hcwa.com/resources_facilities/water_facilities.php",
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+   ]
+  },
+  {
+   "step": 6,
+   "kind": "service_area",
+   "name": "Henry County taps",
+   "what_happens_here": "Henry County homes and businesses receive local reservoir water, with a small DeKalb blend in the north high elevation area.",
+   "lat": null,
+   "lon": null,
+   "coords_from": "no pin sourced in this build; lat/lon left null",
+   "sources": [
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+   ]
+  }
+ ],
+ "backup_sources": [
+  {
+   "name": "Five reservoir storage, over 500 days",
+   "when_used": "Drought reserve: total raw storage over 18 billion gallons equates to more than 500 days without additional rainfall.",
+   "sources": [
+    "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+   ]
+  },
+  {
+   "name": "Clayton County and McDonough interconnections",
+   "when_used": "Emergency or zone supply. Georgia GEFA plan documents normally closed interconnections with DeKalb and Clayton; McDonough kept as backup because it also buys from Henry, avoiding a loop.",
+   "sources": [
+    "https://gefa.georgia.gov/document/document/gefa-water-system-interconnection-supply-plan-2018-update/download"
+   ]
+  }
+ ],
+ "treatment_local": {
+  "steps": [
+   "Coagulation and flocculation",
+   "Sedimentation",
+   "Filtration",
+   "Chlorine disinfection",
+   "Fluoride addition to Georgia EPD optimum"
+  ],
+  "filtered": "yes",
+  "notes": "Henry is a filtered surface water system; its report uses turbidity as an indicator of filtration effectiveness and notes fluoride added to the Georgia EPD optimum of 0.7 ppm.",
+  "sources": [
+   "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+  ]
+ },
+ "fluoride_local": {
+  "added": "yes",
+  "notes": "Fluoride is added in treatment to bring the natural level to the Georgia EPD optimum of 0.7 parts per million.",
+  "sources": [
+   "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450"
+  ]
+ },
+ "recycled_water_local": {
+  "potable_reuse": "none",
+  "notes": "No potable reuse: supply is five surface reservoirs. Treated wastewater is spray irrigated on undeveloped forests at Bear Creek, Indian Creek and Walnut Creek land application sites, not delivered to drinking reservoirs as a planned potable reuse project in sources opened.",
+  "sources": [
+   "https://www.hcwa.com/2026%20CCR%20WEB_2.pdf?t=202606111212450",
+   "https://www.hcwa.com/resources_facilities/reservoirs.php",
+   "https://www.hcwa.com/resources_facilities/green_space.php"
+  ]
+ },
+ "local_knowledge": "Glass story: Henry County built its own lakes, five reservoirs holding over 500 days of rain, treated at Tussahaw and Towaliga, with only a sip of DeKalb water in the north.",
+ "open_questions": [
+  "Confirm current DeKalb purchase share and whether Clayton tie is normal or emergency only."
+ ],
+ "review": {
+  "built_by": "Muse builder GA",
+  "built_on": "2026-12-29",
+  "checked_by": "Muse checker GA 2",
+  "checked_on": "2026-12-30",
+  "checker_notes": "Checked 2026-12-30. Identity, EPA population 187437 kept, about 204,000 consumers in 2025 in population_note, surface water verified. Five reservoirs, 40.5 MGD combined plants and storage verified in 2026 CCR covering 2025; storage figure reconciled in chain note. Fluoride yes per utility footnote, added to Georgia EPD optimum 0.7 ppm. Reuse none: forest land application is not potable reuse. DeKalb blend kept, share dated 2016, no current percent claimed. Final blockers: seller GA0890001 not final; confirm current DeKalb share and Clayton flow class before final.",
+  "claude_check": "",
+  "claude_checked_on": "",
+  "status": "checked"
+ }
 }
