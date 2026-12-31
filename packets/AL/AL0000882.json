@@ -14,10 +14,10 @@
       "name": "Limestone County Water & Sewer Auth. (Binford Turner plant)",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "Huntsville also distributes water bought from Limestone County Turner plant and publishes it in a separate column in its water quality report. Share percent not published in sources read. Reciprocal sales back to Limestone and Madison County are recorded as interconnections in those packets to avoid a seller cycle.",
+      "notes": "Huntsville 2026 Water Quality Report publishes Huntsville and Limestone County Turner WTP columns side by side, showing bought Turner water in normal distribution. Share percent is not published in sources opened. Reciprocal sales to Limestone and Madison County are recorded in those packets to avoid a seller cycle.",
       "sources": [
-        "https://tapwatermap.com/al/huntsville/",
-        "https://windowwashingguide.com/states/alabama/huntsville"
+        "https://www.hsvutil.org/Document_Center/Publications/Water%20Quality%20Reports/WQR-2026-11x17.pdf",
+        "https://tapwatermap.com/al/huntsville/"
       ]
     }
   ],
@@ -86,7 +86,7 @@
       "step": 6,
       "kind": "storage",
       "name": "Distribution storage tanks",
-      "what_happens_here": "Finished water is stored and pumped through the Huntsville distribution system; checker to name main storage from utility records.",
+      "what_happens_here": "Finished water is stored, with about 52 million gallons of storage named on the utility water page, and pumped through the Huntsville distribution system.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
@@ -107,15 +107,7 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Limestone County Turner plant interconnection",
-      "when_used": "Bought water supplements Huntsville own plants; also recorded as a blend seller above.",
-      "sources": [
-        "https://tapwatermap.com/al/huntsville/"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [
       "Coagulation",
@@ -126,38 +118,40 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Conventional five step treatment at the surface water plants; groundwater plants treat limestone well water.",
+    "notes": "Conventional treatment: coagulation, flocculation, sedimentation, filtration with anthracite, sand and gravel, and chlorine disinfection. Groundwater from Lincoln Dallas and Williams wells is treated in the same system. Filtered yes for own water. Bought Turner water is followed through the Limestone packet.",
     "sources": [
-      "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      "https://www.hsvutil.org/community_resources/educational_resources/water.php",
+      "https://www.hsvutil.org/Document_Center/Publications/Water%20Quality%20Reports/WQR-2026-11x17.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "A City of Huntsville ordinance requires fluoride addition, added per EPA and ADEM recommended guidelines.",
+    "notes": "Utility water page says a City of Huntsville ordinance requires addition of fluoride, added per EPA and ADEM guidelines. 2026 report fluoride WTP highest detect 0.62 ppm for Huntsville and 1.3 ppm for Limestone Turner column. Local answer is yes for Huntsville own water.",
     "sources": [
-      "https://www.hsvutil.org/community_resources/educational_resources/water.php"
+      "https://www.hsvutil.org/community_resources/educational_resources/water.php",
+      "https://www.hsvutil.org/Document_Center/Publications/Water%20Quality%20Reports/WQR-2026-11x17.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse source is named; supply is Tennessee River surface water, limestone groundwater and bought Limestone County water. Upstream wastewater returns to the Tennessee River were not counted as own reuse.",
+    "notes": "No planned potable reuse project aimed at this supply was named. Supply is Tennessee River, limestone groundwater and bought Limestone County water. Upstream Tennessee River wastewater returns are de facto reuse and are classified none under the Dec 30 decision.",
     "sources": [
       "https://www.hsvutil.org/community_resources/educational_resources/water.php"
     ]
   },
   "local_knowledge": "Glass story: Tennessee River water plus limestone well water, with some neighborhoods getting bought Limestone County Turner plant water.",
   "open_questions": [
-    "Checker: get published share percent for Limestone County bought water if any, and confirm reciprocal interconnections do not need a cycle-safe encoding change.",
-    "Checker: settle indirect reuse question for Tennessee River upstream discharges."
+    "Final blocker: Limestone County seller AL0000833 is checked but not final, and its fluoride is unknown. Huntsville cannot go final until the seller does.",
+    "Share percent for bought Turner water was not published in sources opened. Keep null unless the utility publishes it."
   ],
   "review": {
     "built_by": "Muse builder AL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AL 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Huntsville Utilities water page and 2026 Water Quality Report with 2025 monitoring. Verified identity, master population 310107, surface water type, Tennessee River plants South Parkway 48, Southwest 48 and Southeast 12 MGD, Lincoln Dallas 9 MGD and Williams Well 4.5 MGD limestone groundwater, conventional filtration, fluoride ordinance sentence, separate Limestone Turner column proving normal bought water. Removed weak window washing source and duplicate backup entry for the same Turner interconnection already encoded as blend seller. Filtered yes, fluoride yes, reuse none. Final blocker: seller Limestone not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

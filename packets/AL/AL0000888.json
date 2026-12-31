@@ -14,9 +14,10 @@
       "name": "Huntsville Utilities Water Dept.",
       "share_type": "all",
       "share_percent": null,
-      "notes": "EPA lists Madison County as surface water purchased from another system, buying from Huntsville Utilities. Every normal glass is bought treated water in this build; checker to confirm any own wells in current CCR.",
+      "notes": "EPA based records list Madison County as purchased surface water buying from Huntsville Utilities. LCWSA 2025 CCR also shows Madison County water moving daily into Limestone northern zones, consistent with a pass-through county system. Every normal glass is bought treated water in this encoding. Own wells or treatment were not named in sources opened.",
       "sources": [
-        "https://tapwatermap.com/al/huntsville/"
+        "https://tapwatermap.com/al/huntsville/",
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     },
     {
@@ -24,7 +25,7 @@
       "name": "New Hope Water System",
       "share_type": "emergency",
       "share_percent": null,
-      "notes": "EPA also lists New Hope as a seller connection; encoded emergency, not the usual glass, pending checker confirmation of normal versus backup use. Seller packet not built in AL core 10.",
+      "notes": "EPA based records also list New Hope AL0000893 as a seller connection. Normal versus emergency use was not settled in sources opened. Encoded emergency so it stays out of the usual glass until proven normal. If normal, Huntsville all is wrong and New Hope packet is required.",
       "sources": [
         "https://tapwatermap.com/al/huntsville/"
       ]
@@ -47,12 +48,13 @@
       "step": 2,
       "kind": "storage",
       "name": "County distribution storage tanks",
-      "what_happens_here": "Bought treated water is stored and pumped through county mains; checker to name tanks from county records.",
+      "what_happens_here": "Bought treated water is stored and pumped through county mains. Tank names were not in the county report page text opened.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://www.madisoncountyal.gov/departments/water-department/annual-drinking-water-report"
+        "https://www.madisoncountyal.gov/departments/water-department/annual-drinking-water-report",
+        "https://tapwatermap.com/al/huntsville/"
       ]
     },
     {
@@ -72,7 +74,7 @@
   "backup_sources": [
     {
       "name": "New Hope Water System interconnection",
-      "when_used": "Backup or supplemental connection listed by EPA; checker to confirm when used.",
+      "when_used": "EPA listed connection. Encoded emergency pending proof of normal use. Checker could not settle share type from the county report page text opened.",
       "sources": [
         "https://tapwatermap.com/al/huntsville/"
       ]
@@ -83,14 +85,15 @@
       "No local treatment plant in this build; treated water is bought from Huntsville Utilities"
     ],
     "filtered": "n/a",
-    "notes": "Pass-through buyer in this build. Checker to confirm any local chlorination or booster treatment.",
+    "notes": "Purchased surface water pass-through. No local treatment plant, own wells or booster treatment were named in sources opened. Local booster confirmation is a final blocker.",
     "sources": [
-      "https://tapwatermap.com/al/huntsville/"
+      "https://tapwatermap.com/al/huntsville/",
+      "https://www.madisoncountyal.gov/departments/water-department/annual-drinking-water-report"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No local fluoride addition found; fluoride in the glass comes from seller Huntsville Utilities, which adds fluoride by city ordinance. Checker to confirm from county CCR.",
+    "notes": "No local fluoride addition was found. Fluoride in the glass comes from seller Huntsville Utilities, which adds fluoride by ordinance, and from any New Hope water if that connection is used. Local addition confirmation from the county CCR text is a final blocker.",
     "sources": [
       "https://tapwatermap.com/al/huntsville/",
       "https://www.hsvutil.org/community_resources/educational_resources/water.php"
@@ -98,24 +101,24 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local potable reuse source; this is a purchased-water system. Seller reuse is followed through Huntsville packet.",
+    "notes": "No local potable reuse source. Purchased water system. Seller reuse is followed through Huntsville packet.",
     "sources": [
       "https://tapwatermap.com/al/huntsville/"
     ]
   },
   "local_knowledge": "Glass story: Huntsville treated Tennessee River and well water, bought by the county and delivered to county taps.",
   "open_questions": [
-    "Checker: confirm Madison County has no own wells or treatment in the current CCR, and confirm New Hope connection share type.",
-    "Checker: build seller packet AL0000893 if New Hope is a normal supply, not emergency."
+    "Final blocker: confirm New Hope AL0000893 share type. If normal blend, change Huntsville from all to blend and build New Hope packet. If emergency only, current encoding stands.",
+    "Final blocker: confirm no own wells, local treatment, booster chlorination or local fluoride addition from the county CCR text. County page opened presents the 2025 report but fetched text did not expose the report body."
   ],
   "review": {
     "built_by": "Muse builder AL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AL 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against EPA based Huntsville connections summary, Madison County annual drinking water report page presenting the 2025 report, Huntsville utility page and LCWSA 2025 CCR daily Madison County purchase statement. Verified identity, master population 119100, purchased surface water, Huntsville seller, New Hope connection, sales onward to Limestone. No county CCR body text was opened, so own wells, local treatment, local fluoride and New Hope share type remain final blockers. Filtered n/a local, fluoride no local, reuse none local.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

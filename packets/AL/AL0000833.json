@@ -2,11 +2,11 @@
   "pwsid": "AL0000833",
   "system_name": "Limestone County Water & Sewer Auth.",
   "state": "AL",
-  "city_or_area": "Limestone County, Athens area, Ardmore, Madison area and nearby Tennessee communities",
+  "city_or_area": "Limestone County including Athens, Ardmore, Madison area, East Lauderdale and nearby Tennessee communities",
   "population_served": 90900,
   "population_note": "EPA master list number kept exactly.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+  "utility_website": "https://limestonecountywater.com/",
   "special": "",
   "buys_water_from": [
     {
@@ -14,9 +14,9 @@
       "name": "Athens Utilities",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "LCWSA purchases water from Athens Utilities and mixes it with its own Elk River and well water. Seller packet not built in AL core 10, missing seller blocks final.",
+      "notes": "LCWSA 2025 CCR says additional water is purchased from Athens Utilities daily for northern zones and mixed with own supply. Seller packet AL0000824 is not built. Missing normal seller blocks final.",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf",
         "https://taprecordatlas.com/alabama/limestone-county-water-and-sewer-auth-al0000833/"
       ]
     },
@@ -25,9 +25,10 @@
       "name": "Decatur, Municipal Utilities Board of",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "LCWSA purchases water from Decatur Utilities and mixes it with its own water. Decatur is AL spare rank 11, packet not built in this core 10 push, missing seller blocks final.",
+      "notes": "LCWSA 2025 CCR lists purchases from Decatur for southern and eastern demand, mixed with own supply. Seller packet AL0001084 is not built in the core 10. Missing normal seller blocks final.",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf",
+        "https://taprecordatlas.com/alabama/limestone-county-water-and-sewer-auth-al0000833/"
       ]
     }
   ],
@@ -41,7 +42,7 @@
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     },
     {
@@ -53,7 +54,7 @@
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     },
     {
@@ -65,7 +66,7 @@
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     },
     {
@@ -77,40 +78,40 @@
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     },
     {
       "step": 5,
       "kind": "storage",
       "name": "Distribution storage tanks",
-      "what_happens_here": "Own treated water is mixed with purchased Athens and Decatur water and stored for distribution; checker to name storage.",
+      "what_happens_here": "Own treated water is mixed with purchased water and stored for distribution. Storage names were not in the 2025 CCR text opened.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     },
     {
       "step": 6,
       "kind": "service_area",
       "name": "Limestone County taps",
-      "what_happens_here": "About 30,000 customers in Athens, Ardmore, Madison, East Lauderdale and nearby Tennessee areas receive the blended supply.",
+      "what_happens_here": "About 32,000 customers in the 2025 CCR, with water provided to Ardmore, Huntsville, Minor Hill, Tennessee and Giles County, Tennessee, plus the Athens, Madison and East Lauderdale service areas named in earlier reports.",
       "lat": null,
       "lon": null,
       "coords_from": "no pin sourced in this build; lat/lon left null",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
-      "name": "Huntsville Utilities and Madison County interconnections",
-      "when_used": "LCWSA also purchases from Huntsville Utilities and Madison County Water Department per its CCR. Those reciprocal connections are recorded here as backups, not buys_water_from, to avoid a seller cycle with Huntsville and Madison County packets. Checker to confirm normal shares and cycle-safe encoding.",
+      "name": "Huntsville Utilities and Madison County reciprocal purchases",
+      "when_used": "LCWSA 2025 CCR says it purchases from Huntsville for southern and eastern demand and from Madison County daily for northern zones. Those are normal purchases in the report, but they are recorded here, not in buys_water_from, because Huntsville buys from Limestone and Madison County buys from Huntsville, so encoding all links as blend sellers creates a seller loop. This cycle-safe encoding needs a Claude or model decision before final.",
       "sources": [
-        "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+        "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf",
         "https://taprecordatlas.com/alabama/limestone-county-water-and-sewer-auth-al0000833/"
       ]
     }
@@ -122,40 +123,40 @@
       "Disinfection"
     ],
     "filtered": "yes",
-    "notes": "Elk River water is conventionally filtered; Lawson and Newby well water is ultrafiltered.",
+    "notes": "North Limestone Elk River leg uses coagulation, sedimentation, filtration and disinfection. Binford Turner Lawson and Newby well leg uses ultrafiltration and disinfection, with corrosion control. Filtered yes for own water. Bought water treatment is followed through sellers where encoded.",
     "sources": [
-      "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
     ]
   },
   "fluoride_local": {
-    "added": "no",
-    "notes": "CCR fluoride result was not detected in the report read and no fluoride addition is described; fluoride in bought Athens, Decatur, Huntsville or Madison water is followed through sellers where encoded. Checker to confirm current fluoridation practice.",
+    "added": "unknown",
+    "notes": "Builder no was not proven. LCWSA 2025 CCR detected table lists fluoride ND to 1.3 ppm for LCWSA, with Athens 0.554, Decatur 0.08 to 0.92, Huntsville ND to 0.62 and Madison County 0.01 to 0.83 in seller columns. No sentence in the opened 2025 CCR says LCWSA adds fluoride or does not add it. Older report fluoride was not detected. Unknown blocks final.",
     "sources": [
-      "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf"
+      "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable reuse source is named; supply is Elk River surface water, wells and purchased water. Upstream Elk River wastewater discharges were not counted as own reuse.",
+    "notes": "No planned potable reuse project aimed at this supply was named. Supply is Elk River, wells and purchased water. Upstream Elk River municipal discharges are de facto reuse and are classified none under the Dec 30 decision.",
     "sources": [
-      "https://limestonecountywater.com/wp-content/uploads/2024/04/2023-CCR.pdf",
+      "https://limestonecountywater.com/wp-content/uploads/2026/05/2025-CCR.pdf",
       "https://www.athensalabama.us/DocumentCenter/View/828/2016-Water-Report?bidId="
     ]
   },
   "local_knowledge": "Glass story: Elk River water and ultrafiltered well water blended with bought Athens and Decatur water, plus Huntsville and Madison interconnections.",
   "open_questions": [
-    "Checker: build seller packets AL0000824 Athens and AL0001084 Decatur; missing sellers block final.",
-    "Checker: confirm Huntsville and Madison County purchase shares and whether they must be blend sellers with a cycle-safe model change.",
-    "Checker: confirm fluoride addition yes or no from current CCR."
+    "Missing seller packets AL0000824 Athens and AL0001084 Decatur block final.",
+    "Final blocker: reciprocal normal purchases from Huntsville AL0000882 and Madison County AL0000888 are recorded as backup interconnections to avoid a seller loop. Claude or model decision needed for cycle-safe seller encoding.",
+    "Final blocker: fluoride_local unknown. Confirm from LCWSA whether it adds fluoride at North Limestone or Binford Turner."
   ],
   "review": {
     "built_by": "Muse builder AL",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AL 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against LCWSA 2025 CCR, calendar 2025 data, opened in full, plus EPA based taprecordatlas connections page. Verified identity, master population 90900, surface water type, Elk River North Limestone plant, Lawson and Newby wells to Binford Turner ultrafiltration, about 32,000 customers, Athens and Madison County daily purchases, Decatur and Huntsville purchases. Replaced 2023 CCR links that failed to open with the 2025 CCR. Fixed utility website from a CCR PDF to the utility homepage. Changed fluoride no to unknown because the 2025 table shows ND to 1.3 ppm and no addition sentence was found. Filtered yes, reuse none. Final blockers: missing Athens and Decatur packets, reciprocal seller cycle encoding, unknown fluoride.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
