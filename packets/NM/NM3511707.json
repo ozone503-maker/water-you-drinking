@@ -4,7 +4,7 @@
   "state": "NM",
   "city_or_area": "Las Cruces",
   "population_served": 98175,
-  "population_note": "EPA population from master list.",
+  "population_note": "EPA population 98,175 kept. Las Cruces Utilities 2020 CCR says water provided to more than 100,000 residents.",
   "epa_source_type": "Groundwater",
   "utility_website": "https://lascruces.gov",
   "special": "",
@@ -17,10 +17,11 @@
       "what_happens_here": "Drinking water is groundwater from the Mesilla and Jornada Bolson aquifers under the Rio Grande valley and desert east of the city.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://lascruces.gov/wp-content/uploads/2024/04/2020CRC-CLC.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -29,10 +30,11 @@
       "what_happens_here": "About 25 to 28 active wells, 300 to 1,000 feet deep, in or near the city limits.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin: intake or well location not published by the utility.",
       "sources": [
         "https://lascruces.gov/wp-content/uploads/2024/04/2020CRC-CLC.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
@@ -41,10 +43,11 @@
       "what_happens_here": "Deep groundwater is disinfected with chlorine; naturally occurring calcium, manganese and iron make it hard water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://lascruces.gov/wp-content/uploads/2024/04/2020CRC-CLC.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -53,10 +56,11 @@
       "what_happens_here": "Treated well water is stored and distributed across Las Cruces.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://lascruces.gov/wp-content/uploads/2024/04/2020CRC-CLC.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 5,
@@ -65,10 +69,11 @@
       "what_happens_here": "More than 100,000 residents per the utility report; EPA master list count is 98,175.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://lascruces.gov/wp-content/uploads/2024/04/2020CRC-CLC.pdf"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [],
@@ -91,23 +96,22 @@
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "Supply is bolson groundwater only; no potable reuse is described in the utility report. Checker to confirm current reclaimed water use is non-potable only.",
+    "notes": "Groundwater supply only. East Mesa reclaimed Class 1A water is for non-potable irrigation of parks and recreation areas, not potable reuse.",
     "sources": [
+      "https://lascruces.gov/property/utilities/utility-services/operations-and-maintenance/water-quality-resources/class-1a-reclaimed-water/",
       "https://lascruces.gov/wp-content/uploads/2024/04/2020CRC-CLC.pdf"
     ]
   },
   "local_knowledge": "Chihuahuan Desert city on deep bolson groundwater, hard water, natural fluoride near the target.",
-  "open_questions": [
-    "Get the newest CCR and confirm well count and any reclaimed water program status."
-  ],
+  "open_questions": [],
   "review": {
     "built_by": "Muse builder NM",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NM 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Identity verified. Latest CCR opened in QC is 2020 (city index lists newer reports behind a municode link that returned 403; do not claim 2025 CCR read). 2020 CCR: Mesilla and Jornada Bolsons, 25 active wells 300 to 1,000 ft, chlorine, fluoride 0.63 ppm range 0.25 to 0.63 natural deposits. City fluoride fact sheet says Las Cruces Utilities does not add fluoride, natural 0.26 to 0.8 ppm. Filtered no, fluoride no. Reuse none, reclaimed irrigation only, city Class 1A page added. Population note added, EPA number kept. Well count narrowed to sourced 25. No seller.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

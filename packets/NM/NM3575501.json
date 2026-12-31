@@ -14,7 +14,7 @@
       "name": "Albuquerque Water System",
       "share_type": "blend",
       "share_percent": null,
-      "notes": "UNM Hospital and South Campuses are primarily supplied by the Albuquerque Bernalillo County Water Utility Authority, and all campuses use ABCWUA water during UNM system outages; Central and part of North Campus drink UNM's own well water.",
+      "notes": "UNM Hospital and South Campuses are primarily supplied by the Albuquerque Bernalillo County Water Utility Authority, and all campuses use ABCWUA water during UNM system outages; Central and part of North Campus drink UNM's own well water. Checker: blend is a geographic campus split, Hospital and South Campus primarily ABCWUA in normal operation, all campuses ABCWUA during outages; no share percent published.",
       "sources": [
         "https://ehs.unm.edu/environmental-affairs/drinking-water-quality.html"
       ]
@@ -28,11 +28,12 @@
       "what_happens_here": "Groundwater pumped from a well on campus, about 2,000 gallons per minute from a maximum depth of about 720 feet.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://ehs.unm.edu/environmental-affairs/drinking-water-quality.html",
         "https://ehs.unm.edu/assets/documents/water-reports/2020-ccr.pdf"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 2,
@@ -41,10 +42,11 @@
       "what_happens_here": "Single campus well supplies Central Campus and portions of North Campus.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin: intake or well location not published by the utility.",
       "sources": [
         "https://ehs.unm.edu/environmental-affairs/drinking-water-quality.html"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 3,
@@ -53,10 +55,11 @@
       "what_happens_here": "Well water is pumped to a 1,250,000 gallon storage tank, chlorinated, then distributed.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://ehs.unm.edu/environmental-affairs/drinking-water-quality.html"
-      ]
+      ],
+      "coords_quality": null
     },
     {
       "step": 4,
@@ -65,10 +68,11 @@
       "what_happens_here": "Central and North Campus taps on UNM well water; Hospital and South Campus taps primarily on Albuquerque water.",
       "lat": null,
       "lon": null,
-      "coords_from": "no pin yet, checker to add GNIS or published coords for named public places",
+      "coords_from": "No pin added in QC; named public place, GNIS or published pin still to source.",
       "sources": [
         "https://ehs.unm.edu/environmental-affairs/drinking-water-quality.html"
-      ]
+      ],
+      "coords_quality": null
     }
   ],
   "backup_sources": [
@@ -92,9 +96,10 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "UNM does not add fluoride to the drinking water, stated in its water quality report; measured 0.5 ppm natural.",
+    "notes": "UNM does not add fluoride, stated explicitly in its 2020 report; 2025 CCR fluoride 0.46 ppm, 2023 sample, natural deposits. Bought ABCWUA water is fluoridated in the seller packet, not copied into local. ",
     "sources": [
-      "https://ehs.unm.edu/assets/documents/water-reports/2020-ccr.pdf"
+      "https://ehs.unm.edu/assets/documents/water-reports/2020-ccr.pdf",
+      "https://ehs.unm.edu/assets/documents/water-reports/2025-ccr.pdf"
     ]
   },
   "recycled_water_local": {
@@ -106,17 +111,16 @@
   },
   "local_knowledge": "Campus with its own deep well inside a city water system, hospital on city water.",
   "open_questions": [
-    "EPA master list says surface water, reflecting purchased ABCWUA water; UNM's own source is a groundwater well. Checker to note coding.",
-    "Confirm current campus well count."
+    "Final blocker: seller NM3510701 not final yet."
   ],
   "review": {
     "built_by": "Muse builder NM",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NM 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Identity verified campus system NM3575501. CCR year 2025 added; 2025 CCR and EHS page confirm Central and part North Campus single groundwater well about 2,000 gpm, maximum depth about 720 ft, 1.25 MG tank, chlorinated distribution, Hospital and South primarily ABCWUA, outages all ABCWUA. EPA Surface water label kept from master list, own source is groundwater and purchased ABCWUA water explains coding. Filtered no local, fluoride no local, reuse none local. Seller NM3510701 blend geographic split, share percent null. Final blocker seller not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
