@@ -16,7 +16,7 @@
       "share_percent": null,
       "notes": "Boone County Water District purchases its water from the Boone-Florence Water Commission, its sole wholesale source in PSC filings. The commission buys treated Ohio River water from Greater Cincinnati Water Works; see the Boone-Florence seller packet.",
       "sources": [
-        "https://tapwaterinfo.com/2021/boone.pdf",
+        "http://www.tapwaterinfo.com/boone.pdf",
         "https://psc.ky.gov/pscscf/2020%20cases/2020-00369/20201215_PSC_ORDER.pdf"
       ]
     }
@@ -32,7 +32,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://tapwaterinfo.com/2021/boone.pdf"
+        "http://www.tapwaterinfo.com/boone.pdf"
       ]
     },
     {
@@ -45,7 +45,7 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://tapwaterinfo.com/2021/boone.pdf"
+        "http://www.tapwaterinfo.com/boone.pdf"
       ]
     },
     {
@@ -58,14 +58,14 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://tapwaterinfo.com/2021/boone.pdf"
+        "http://www.tapwaterinfo.com/boone.pdf"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Northern Kentucky Water District emergency supply",
-      "when_used": "Emergency only under the 2003 emergency supply agreement among Boone-Florence, Boone County, Florence and NKWD, renewed for 20 years from January 31, 2023. Normal supply is Boone-Florence / Cincinnati, not NKWD.",
+      "when_used": "Emergency only under the Emergency Supply Agreement among Boone-Florence, Boone County, Florence and NKWD; Florence council approved the first amendment Oct 10, 2023, and said the emergency supply is tested annually and had not been used other than testing. Normal supply is Boone-Florence / Cincinnati, not NKWD. Checker 2026-12-30: removed builder's unverified 20-year renewal date, which the cited minutes do not state.",
       "sources": [
         "https://florence-ky.gov/wp-content/uploads/2023/10/10.10.23-Business-Meeting-Minutes.esign_.pdf"
       ]
@@ -74,40 +74,39 @@
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
-    "notes": "No local treatment plant: Boone District has no water production facilities in PSC filings and purchases its total requirements wholesale.",
+    "notes": "No local treatment plant in sources opened: Boone District purchases its water wholesale from Boone-Florence/GCWW (2025 report). Checker 2026-12-30: builder claim of no production facilities in PSC filings softened, the cited 2020 PSC order shows purchase from Boone-Florence but does not itself say no production facilities.",
     "sources": [
       "https://psc.ky.gov/pscscf/2020%20cases/2020-00369/20201215_PSC_ORDER.pdf",
-      "https://tapwaterinfo.com/2021/boone.pdf"
+      "http://www.tapwaterinfo.com/boone.pdf"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Boone County does not add fluoride locally. Fluoride in the glass is added by Greater Cincinnati Water Works and inherited through Boone-Florence.",
+    "notes": "Boone County does not add fluoride locally. Fluoride in the glass is added by Greater Cincinnati Water Works and inherited through Boone-Florence. Checker 2026-12-30: 2025 report (water purchased during 2025) still names Boone-Florence/GCWW Ohio River water as the purchase; no local fluoride addition named.",
     "sources": [
-      "https://tapwaterinfo.com/2021/boone.pdf"
+      "http://www.tapwaterinfo.com/boone.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "No local source or reuse program: purchased water distribution only. Recycled water answer for the glass is inherited from the Boone-Florence and Cincinnati seller chain.",
     "sources": [
-      "https://tapwaterinfo.com/2021/boone.pdf"
+      "http://www.tapwaterinfo.com/boone.pdf"
     ]
   },
   "local_knowledge": "Boone County stopped buying Northern Kentucky water and switched to Cincinnati: Ohio River water from the Miller Plant, through Boone-Florence, to Burlington taps.",
   "open_questions": [
-    "Replace 2021 report source with the latest Boone County water quality report and confirm sole-source status still holds.",
-    "Add named storage tanks and delivery points with sources and pins where published.",
-    "Confirm no local booster chlorination or other local treatment step."
+    "Confirm no local booster chlorination or other local treatment step (honest unknown after 2025 report and PSC order opened; neither names one).",
+    "Add named storage tanks and delivery points with sources and pins where published (coordinate pin still needed, non-blocking; null pins are honest)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Boone County 2025 report (water purchased during 2025, replaces builder 2021 report), 2020 PSC order and Florence Oct 2023 emergency agreement minutes. Identity matches master list. Seller Boone-Florence all, share percent unpublished. Local fluoride no, filtered n/a, reuse none, all inherited from seller chain. Fixed emergency backup wording (removed unverified 20-year renewal) and softened no-production claim. CCR year 2025. Remaining: booster chlorination honest unknown, pins null honest. Final blockers: seller KY0081013 and Cincinnati OH3102612 not final.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

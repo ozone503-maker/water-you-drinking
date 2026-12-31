@@ -6,7 +6,7 @@
   "population_served": 76326,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
+  "utility_website": "https://www.hcwd2.org/",
   "special": "",
   "buys_water_from": [
     {
@@ -100,22 +100,24 @@
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "District treatment page lists coagulation/flocculation, sedimentation in ClariCones, filtration, chlorine disinfection, then chloramine formation for distribution.",
+    "notes": "District treatment page lists coagulation/flocculation, sedimentation in ClariCones, filtration, chlorine disinfection in clear wells, then liquid ammonium sulfate to form chloramines. Checker 2026-12-30: dual-media anthracite/sand and fluoride feed are documented for White Mills in Treatment Plant Operator magazine (2013); district page does not name filter media or fluoride, so media detail is White Mills-specific in the source opened.",
     "sources": [
-      "https://www.hcwd2.org/treatment-plants-water-loading-stations/"
+      "https://www.hcwd2.org/treatment-plants-water-loading-stations/",
+      "https://www.tpomag.com/editorial/2013/03/people_make_the_difference_wso"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Report tables list fluoride at both district plants, about 0.64 to 0.81 ppm in 2023 reporting, as water additive which promotes strong teeth, under Kentucky fluoridation rules. Purchased Louisville water is also fluoridated by the seller.",
+    "notes": "Kentucky fluoridation rules require systems serving 3,000 or more to adjust fluoride-deficient water; White Mills operators feed fluoride before the clearwell (Treatment Plant Operator, 2013). Checker 2026-12-30: builder's 0.64 to 0.81 ppm 2023 table values were not in the 2025 CCR text opened (data tables did not extract), so the numbers are removed here and the yes rests on the fluoride feed account plus the state rule; purchased Louisville water is also fluoridated by the seller.",
     "sources": [
       "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
-      "https://apps.legislature.ky.gov/law/kar/titles/902/115/010/?ref=forwardky.com"
+      "https://apps.legislature.ky.gov/law/kar/titles/902/115/010/?ref=forwardky.com",
+      "https://www.tpomag.com/editorial/2013/03/people_make_the_difference_wso"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name the Nolin River, Elizabethtown springs and wells, plus purchased Ohio River water and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Unknown in this build. The utility sources used name the Nolin River, Elizabethtown springs and wells, plus purchased Ohio River water and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker 2026-12-30: reclassified unknown to none under DECISIONS.md Dec 30 de facto reuse rule: no planned project aims treated wastewater at this drinking supply in the utility sources opened; upstream treated wastewater discharge to the source river/aquifer, if any, is de facto and noted here, not indirect reuse.",
     "sources": [
       "https://www.hcwd2.org/wp-content/uploads/2026/05/hcwd2_ccr_2025.pdf",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -123,18 +125,18 @@
   },
   "local_knowledge": "Three waters in one county system: Nolin River at White Mills, Elizabethtown springs and wells at City Springs, and Louisville Ohio River water through the connection.",
   "open_questions": [
-    "Publish or find the Louisville purchase share percent and which areas normally receive it.",
-    "Pin Nolin River, Cave Spring and the two plants from GNIS or published coordinates; leave wells unpinned unless the district publishes them.",
-    "Settle recycled_water_local classification for Nolin River and spring sources."
+    "Publish or find the Louisville purchase share percent and which areas normally receive it (honest unknown; 2025 CCR names the connection, no percent).",
+    "Pin Nolin River, Cave Spring and the two plants from GNIS or published coordinates; leave wells unpinned unless the district publishes them (coordinate pin still needed, non-blocking).",
+    "Confirm fluoride feed at City Springs plant specifically from a district source (White Mills feed documented; City Springs honest unknown in sources opened)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against HCWD2 2025 CCR (Nolin River at Cave Spring White Mills, Old City/Gaither springs and four wells City Springs, Louisville connection Ohio River water, ClariCone capacities), district treatment page and TPO White Mills account (dual-media anthracite/sand, fluoride feed). Seller Louisville blend, no share percent published. Fluoride yes, filtered yes. Reuse unknown to none de facto. CCR year 2025, data tables did not extract so builder fluoride numbers removed. Remaining: Louisville share, City Springs fluoride feed source, pins. Final blocker: seller Louisville not final at check time.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

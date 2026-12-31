@@ -2,13 +2,34 @@
   "pwsid": "KY0340250",
   "system_name": "Kentucky-American Water Co",
   "state": "KY",
-  "city_or_area": "Lexington and Fayette, Clark, Scott, Jessamine, Harrison, Bourbon, Woodford and Owen counties, Kentucky",
+  "city_or_area": "Lexington and Fayette, Clark, Scott, Jessamine, Harrison, Bourbon, Woodford and Owen counties, plus Glencoe area (Gallatin County) and Wheatley area (Carroll County), Kentucky",
   "population_served": 669042,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population kept exact. Kentucky American Water describes serving approximately half a million people statewide in older report material; that regional/statewide count does not replace the EPA number for KY0340250.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://amwater.com/ccr/centralandnorthern.pdf",
+  "utility_website": "https://amwater.com/kyaw",
   "special": "",
-  "buys_water_from": [],
+  "buys_water_from": [
+    {
+      "pwsid": "KY0390130",
+      "name": "Gallatin County Water",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Glencoe area customers receive water purchased from Gallatin County Water (PWSID KY0390130), groundwater from an aquifer beneath Gallatin County; they may also receive water Gallatin County purchases from Warsaw Water Works (KY0390444), which is Gallatin's seller, not a direct KAW seller in the report. Blend because KAW's own three plants serve the rest of the system; no share percent published in the 2025 CCR. Missing seller packet KY0390130 is a final blocker.",
+      "sources": [
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    },
+    {
+      "pwsid": "KY0210066",
+      "name": "Carroll County Water District #1",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Wheatley area customers receive water purchased from Carroll County Water District #1 (PWSID KY0210066), groundwater from wells in the Ohio River alluvial aquifer, per KAW 2025 CCR. Blend because KAW's own three plants serve the rest of the system; no share percent published. Missing seller packet KY0210066 is a final blocker.",
+      "sources": [
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    }
+  ],
   "chain": [
     {
       "step": 1,
@@ -68,7 +89,7 @@
       "step": 5,
       "kind": "service_area",
       "name": "Lexington area taps",
-      "what_happens_here": "Customers receive treated Kentucky River and Jacobson Reservoir water, with the plant mix depending on location.",
+      "what_happens_here": "Central Division customers receive treated Kentucky River and Jacobson Reservoir water, plant mix depending on location. Glencoe area customers receive purchased Gallatin County groundwater and Wheatley area customers purchased Carroll County groundwater; see buys_water_from.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -81,7 +102,7 @@
   "backup_sources": [
     {
       "name": "Kentucky River as alternate raw water for Richmond Road Station",
-      "when_used": "Richmond Road Station can draw from Jacobson Reservoir and the Kentucky River; checker to confirm when each source is used.",
+      "when_used": "Richmond Road Station can draw from Jacobson Reservoir and the Kentucky River; raw water source is selected based on supply, water quality and power consumption (2014 basis of design). This is an alternate raw water source for the same plant, not a separate emergency supply.",
       "sources": [
         "https://psc.ky.gov/pscecf/2014-00258/15800_efs/08252014094255/KAW_APP_Corrected_EXC_082514.pdf"
       ]
@@ -90,14 +111,15 @@
   "treatment_local": {
     "steps": [
       "Conventional surface water treatment",
-      "Filtration",
+      "Coagulation, flocculation and sedimentation (Richmond Road design)",
+      "Filtration (granular activated carbon cap filters at Richmond Road design)",
       "Chlorine primary disinfection",
       "Chloramine secondary disinfection",
-      "Corrosion inhibitor",
+      "Poly-orthophosphate corrosion control",
       "Fluoride addition"
     ],
     "filtered": "yes",
-    "notes": "Report turbidity section measures filtration effectiveness at all three plants. Typical quality sheet lists chloramines as disinfectant type.",
+    "notes": "2025 CCR turbidity measures filtration effectiveness at all three plants and lists chloramines and chlorine; typical quality sheet lists chloramines as disinfectant type. Checker 2026-12-30: added poly-orthophosphate corrosion control named in the 2025 CCR and Richmond Road process detail from the 2014 design memo; purchased Glencoe/Wheatley groundwater treatment is the sellers', not local.",
     "sources": [
       "https://amwater.com/ccr/centralandnorthern.pdf",
       "http://amwater.com/kyaw/resources/PDF/lexington_twq.pdf"
@@ -105,14 +127,14 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Kentucky American Water states in its 2025 report that it adds fluoride to the water supply as required by state law. Plant fluoride results were about 0.71 to 0.81 ppm.",
+    "notes": "Kentucky American Water states in its 2025 CCR: it adds fluoride to the water supply as required by state law. 2025 plant fluoride report levels 0.71 to 0.81 ppm. Purchased Gallatin/Carroll water fluoride is inherited from those sellers once their packets exist.",
     "sources": [
       "https://amwater.com/ccr/centralandnorthern.pdf"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name Kentucky River pools 3 and 9 and Jacobson Reservoir and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Unknown in this build. The utility sources used name Kentucky River pools 3 and 9 and Jacobson Reservoir and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker 2026-12-30: reclassified unknown to none under DECISIONS.md Dec 30 de facto reuse rule: no planned project aims treated wastewater at this drinking supply in the utility sources opened; upstream treated wastewater discharge to the source river/aquifer, if any, is de facto and noted here, not indirect reuse.",
     "sources": [
       "https://amwater.com/ccr/centralandnorthern.pdf",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -120,18 +142,18 @@
   },
   "local_knowledge": "Lexington water comes down the Kentucky River staircase: pool 9 by town, pool 3 in Owen County, plus Jacobson Reservoir inside Fayette County.",
   "open_questions": [
-    "Pin Kentucky River pools, Jacobson Reservoir and the three plants from GNIS or published coordinates.",
-    "Confirm current treatment sequence at each plant from Kentucky American Water, beyond Richmond Road design documents.",
-    "Settle recycled_water_local classification for Kentucky River and Jacobson Reservoir sources."
+    "Missing seller packets KY0390130 (Gallatin County Water) and KY0210066 (Carroll County Water District #1), both same-state extras for a builder session; final blockers, named here and in PR body. Warsaw KY0390444 sits behind Gallatin, not direct to KAW in the CCR.",
+    "Pin Kentucky River pools, Jacobson Reservoir and the three plants from GNIS or published coordinates (coordinate pin still needed, non-blocking; intakes unpinned).",
+    "Confirm current treatment sequence at Kentucky River Station and Station II itemized, beyond Richmond Road design documents (honest unknown in plant-by-plant detail)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against KAW 2025 CCR, typical quality sheet and Richmond Road 2014 design memo. Major fix: builder omitted Northern Division purchased supply; added sellers Gallatin County Water KY0390130 (Glencoe) and Carroll County Water District #1 KY0210066 (Wheatley), both blend, no published share percent, both missing packets and final blockers. Warsaw KY0390444 is Gallatin's seller, not direct. Fluoride yes per CCR sentence adds fluoride as required by state law, 0.71-0.81 ppm. Filtered yes. Reuse unknown to none de facto. CCR year 2025. Remaining: missing seller packets, pins, plant-by-plant treatment detail.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

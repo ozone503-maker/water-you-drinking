@@ -4,9 +4,9 @@
   "state": "KY",
   "city_or_area": "Owensboro and nearby Daviess County communities, Kentucky",
   "population_served": 60473,
-  "population_note": "EPA master list population kept exact.",
+  "population_note": "EPA master list population kept exact. OMU's 2017 report said over 55,000 residents in Owensboro plus distribution to three districts serving the remainder of Daviess County and some surrounding counties; that older retail/wholesale description does not replace the EPA number. Source: https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf",
+  "utility_website": "https://omu.org/",
   "special": "",
   "buys_water_from": [],
   "chain": [
@@ -40,7 +40,7 @@
       "step": 3,
       "kind": "treatment_plant",
       "name": "William R. Cavin Water Treatment Plant",
-      "what_happens_here": "Well water is treated at the Cavin plant before distribution. Older OMU reporting describes aeration, lime softening, chlorination, anthracite sand and gravel filtration, fluoride and polyphosphate addition.",
+      "what_happens_here": "Well water is treated at the Cavin plant before distribution (2025 report: 41 wells pump to the William R. Cavin Water Treatment Plant). Older OMU reporting (2017, when it described two plants) lists aeration, lime softening, chlorination, anthracite sand and gravel filtration, fluoride and polyphosphate addition.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
@@ -88,7 +88,7 @@
       "Polyphosphate corrosion control"
     ],
     "filtered": "yes",
-    "notes": "Treatment sequence from OMU water quality reporting. Checker to confirm current sequence at Cavin plant alone, since older reporting described two plants.",
+    "notes": "Treatment sequence from OMU 2017 reporting; 2025 report confirms 41 wells to Cavin plant, filtration effectiveness turbidity, lime addition in treatment, and chlorine, but does not itemize the full current sequence. Checker 2026-12-30: sequence kept as builder had it, flagged that Cavin-only current itemization was not in the 2025 report opened.",
     "sources": [
       "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf",
       "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
@@ -96,15 +96,16 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "OMU reporting says fluoride, as required for dental health by the state of Kentucky, is added after filtration. Recent report fluoride was about 0.67 ppm.",
+    "notes": "OMU 2017 reporting says fluoride, as required for dental health by the state of Kentucky, is added after filtration. 2025 report fluoride 0.67 ppm (Jun-23 sample) as water additive which promotes strong teeth.",
     "sources": [
       "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2017.pdf",
-      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf"
+      "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf",
+      "https://apps.legislature.ky.gov/law/kar/titles/902/115/010/?ref=forwardky.com"
     ]
   },
   "recycled_water_local": {
-    "potable_reuse": "unknown",
-    "notes": "Unknown in this build. The utility sources used name Ohio River Alluvium groundwater and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source.",
+    "potable_reuse": "none",
+    "notes": "Unknown in this build. The utility sources used name Ohio River Alluvium groundwater and describe no planned, direct or indirect potable reuse program for this system. Whether upstream treated wastewater discharges to that source should count as indirect reuse for this packet was not settled from a utility, state or EPA source. Checker 2026-12-30: reclassified unknown to none under DECISIONS.md Dec 30 de facto reuse rule: no planned project aims treated wastewater at this drinking supply in the utility sources opened; upstream treated wastewater discharge to the source river/aquifer, if any, is de facto and noted here, not indirect reuse.",
     "sources": [
       "https://omu.org/wp-content/uploads/OMU_Water_Quality_Report_2025.pdf",
       "https://www.epa.gov/ground-water-and-drinking-water/potable-water-reuse-and-drinking-water"
@@ -112,18 +113,17 @@
   },
   "local_knowledge": "Owensboro does not drink the Ohio River straight: 41 wells pull alluvium groundwater northeast of town and the Cavin plant softens it.",
   "open_questions": [
-    "Confirm current Cavin-only treatment sequence and well count from latest OMU source; well count changes as wells are plugged and added.",
-    "Pin aquifer area and Cavin plant from published coordinates; leave wells unpinned unless OMU publishes them.",
-    "Settle recycled_water_local classification for alluvium groundwater."
+    "Confirm current Cavin-only treatment sequence itemized from a current OMU source (honest unknown in detail; 2025 report confirms filtration, lime and chlorine, 2017 report itemizes the older two-plant sequence).",
+    "Pin aquifer area and Cavin plant from published coordinates; leave wells unpinned unless OMU publishes them (coordinate pin still needed, non-blocking)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against OMU 2025 report (41 wells, Ohio River Alluvium, Cavin plant, fluoride 0.67 ppm Jun-23, filtration turbidity, lime, chlorine) and 2017 report itemizing aeration, lime softening, chlorination, anthracite/sand/gravel filtration, fluoride and polyphosphate. Identity and EPA population match master list; older 55,000-plus-districts count in population_note. Fluoride yes, filtered yes. Reuse unknown to none de facto rule. CCR year 2025. Remaining: Cavin-only sequence detail and pins. No final blockers known beyond Claude final pass.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

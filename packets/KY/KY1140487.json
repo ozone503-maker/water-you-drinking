@@ -6,7 +6,7 @@
   "population_served": 91118,
   "population_note": "EPA master list population kept exact.",
   "epa_source_type": "Surface water",
-  "utility_website": "https://www.warrenwater.com/wqr",
+  "utility_website": "https://www.warrenwater.com/",
   "special": "",
   "buys_water_from": [
     {
@@ -61,21 +61,14 @@
       ]
     }
   ],
-  "backup_sources": [
-    {
-      "name": "Glasgow Water Company interconnection",
-      "when_used": "EPA wholesale relationship data lists Warren County buying from and selling to Glasgow Water Company, a reciprocal tie. Recorded as a backup and open question here, not as a normal seller, to avoid a seller loop. Checker to confirm direction, share and emergency or normal use from utility sources.",
-      "sources": [
-        "https://taprecordatlas.com/kentucky/warren-county-water-district-ky1140487/"
-      ]
-    }
-  ],
+  "backup_sources": [],
   "treatment_local": {
     "steps": [],
     "filtered": "n/a",
-    "notes": "No local treatment plant in sources used. Warren County passes through finished water purchased from Bowling Green Municipal Utilities.",
+    "notes": "No local treatment plant in sources opened. Warren County passes through finished water purchased from Bowling Green Municipal Utilities. Checker 2026-12-30: 2025 report chlorine row is tested by WCWD, which shows distribution monitoring, not proof of local booster chlorination; builder backup entry for Glasgow removed, see open questions.",
     "sources": [
-      "https://www.warrenwater.com/wqr"
+      "https://www.warrenwater.com/wqr",
+      "https://taprecordatlas.com/kentucky/warren-county-water-district-ky1140487/"
     ]
   },
   "fluoride_local": {
@@ -94,18 +87,18 @@
   },
   "local_knowledge": "Warren County taps drink Bowling Green city water: Big Barren River water treated by BGMU and sold out into the county.",
   "open_questions": [
-    "Confirm Glasgow Water Company interconnection direction and use from Warren County or Glasgow utility sources; do not add reciprocal seller links that form a loop.",
-    "Add named storage tanks and wholesale delivery points with sources and pins where published.",
-    "Confirm no local booster chlorination or other local treatment step."
+    "Glasgow Water Company KY0050929: EPA wholesale data lists Warren County buying from and selling to Glasgow (reciprocal), and a 2008 Glasgow wholesale tariff listed Warren County, but Warren's 2025 report says it purchases the water delivered to its customers from BGMU and names no Glasgow supply. Per DECISIONS.md sellers are listed only where a report shows water flowing into the buyer in normal operation, so no Glasgow seller or backup entry is recorded; classified conflicting sources, final-pass item for Claude. If normal Glasgow inflow is confirmed, a Glasgow seller packet is needed.",
+    "Add named storage tanks and wholesale delivery points with sources and pins where published (coordinate pin still needed, non-blocking; district site counts 28 storage tanks and 36 pumping stations).",
+    "Confirm no local booster chlorination or other local treatment step (honest unknown after 2025 report opened)."
   ],
   "review": {
     "built_by": "Muse builder KY",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KY 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30 against Warren County 2025 report (purchases water delivered to customers from BGMU, Big Barren River source, fluoride 0.69 ppm tested by BGMU, chlorine tested by WCWD) and EPA-derived wholesale listing. Seller BGMU all, no share percent. Local fluoride no, filtered n/a, reuse none, inherited from BGMU. Glasgow reciprocal EPA listing classified conflicting, no seller/backup recorded per DECISIONS seller rule, final-pass item. CCR year 2025. Remaining: Glasgow direction, booster chlorination, pins. Final blocker: seller BGMU not final at check time.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
