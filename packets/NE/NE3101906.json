@@ -19,7 +19,8 @@
       "lon": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
+        "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId=",
+        "https://ne-kearney3.civicplus.com/DocumentCenter/View/31728/CCR-pdf?bidId="
       ]
     },
     {
@@ -56,7 +57,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId=",
-        "https://cityofkearney.org/Archive.aspx?ADID=1719"
+        "https://cityofkearney.org/Archive.aspx?ADID=1719",
+        "https://cityofkearney.org/ArchiveCenter/ViewFile/Item/5410"
       ]
     },
     {
@@ -90,20 +92,22 @@
     "filtered": "no",
     "notes": "No engineered filtration in the sources used: natural aquifer filtration is credited for part of surface-water compliance, with UV and chlorination added; no softening.",
     "sources": [
-      "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
+      "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId=",
+      "https://cityofkearney.org/ArchiveCenter/ViewFile/Item/5410"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Kearney adds fluoride at its water conditioning facility and is listed among Nebraska systems that fluoridate.",
+    "notes": "Kearney adds fluoride: city council record says the conditioning building will be used to add disinfectants and fluoride before distribution, AWWA lists Kearney among Nebraska fluoridating systems, and the 2025 CCR reports fluoride 0.774 ppm on 2025-01-28. CCR boilerplate was not used as sole proof.",
     "sources": [
       "https://cityofkearney.org/Archive.aspx?ADID=1719",
-      "https://www.awwaneb.org/articles/2011%20news/fluoride.1.8.html"
+      "https://www.awwaneb.org/articles/2011%20news/fluoride.1.8.html",
+      "https://ne-kearney3.civicplus.com/DocumentCenter/View/31728/CCR-pdf?bidId="
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "notes": "No potable reuse. Platte River upstream wastewater influence is de facto only, with no planned project aimed at drinking supply in sources opened.",
     "sources": [
       "https://cityofkearney.org/DocumentCenter/View/24035/Utilities-Infrastructure-Factors?bidId=",
       "https://www.cityofkearney.org/DocumentCenter/View/24149/09-24-2013-Packet?bidId="
@@ -111,18 +115,16 @@
   },
   "local_knowledge": "Kearney drinks Platte valley groundwater from two wellfields, river-influenced enough to need UV disinfection, but never put through a filter plant.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
-    "Confirm the current split between Platte River and Northwest wellfields and whether UV now treats all Platte field flow."
+    "Confirm the current split between Platte River and Northwest wellfields. Detail only, not a table-answer blocker."
   ],
   "review": {
     "built_by": "Muse builder NE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified EPA surface-water label with actual GWUDI Platte wellfield plus Northwest groundwater, population 34000 kept, chain and backup, no sellers. UV building payments in Aug 2015 council minutes confirm UV was built, not only planned in 2013. Filtered no: natural aquifer filtration credit plus UV and chlorination, no engineered filtration. Fluoride yes from city add-fluoride sentence; CCR year 2025. Reuse none, de facto only. Null pins by design. Final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

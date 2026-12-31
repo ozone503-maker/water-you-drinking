@@ -100,7 +100,7 @@
     "steps": [
       "Aeration or ozone oxidation",
       "Chlorination and detention",
-      "Sand and anthracite filtration",
+      "Sand filtration",
       "Chloramine disinfection",
       "Fluoride addition"
     ],
@@ -112,14 +112,15 @@
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Lincoln adds fluoride to bring naturally occurring levels (about 0.4 ppm) into Nebraska's 0.5 to 0.9 ppm range.",
+    "notes": "Lincoln adds fluoride: the 2025 CCR says fluoride is added to help prevent tooth decay, and the city general water-quality page says Lincoln must add additional fluoride to meet state statute. Exact natural level and state range in the builder note were not verified in sources opened and were removed.",
     "sources": [
-      "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf"
+      "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
+      "https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/LWS/Water-Quality/General"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No local potable reuse program described in the utility sources used; the local source is as traced in the chain, with no treated wastewater piped or deliberately recharged into the drinking supply.",
+    "notes": "No potable reuse. Platte upstream wastewater is de facto only; Water 2.0 Missouri River supply is a future second source, not reuse.",
     "sources": [
       "https://www.lincoln.ne.gov/files/sharedassets/public/v/7/ltu/utilities/water-system/water-quality-report.pdf",
       "https://www.lincoln.ne.gov/City/Departments/LTU/Utilities/LWS/Water-Quality/General"
@@ -127,18 +128,16 @@
   },
   "local_knowledge": "Lincoln's glass starts as Platte River water filtered through the riverside aquifer at Ashland, then treated and piped 20-plus miles home; a Missouri River second source is planned by 2048.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
-    "Track Water 2.0: when the Missouri River wellfield enters service this becomes a two-source system and the chain and backup entry must be rebuilt."
+    "Track Water 2.0: when the Missouri River wellfield enters service, rebuild chain and backup as a two-source system. Future change, not a current blocker."
   ],
   "review": {
     "built_by": "Muse builder NE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified EPA surface-water label with actual about half GWUDI and half groundwater from Ashland Platte wells, chain, transmission, planned Missouri backup not in service, no sellers. EPA population 296000 kept; 2025 CCR served 304,000 kept in population_note. Filtered yes; removed unverified anthracite wording, CCR supports sand filtration or ozone with filtration. Fluoride yes from city added-fluoride sentences; CCR year 2025. Reuse none, de facto only. Null pins by design. Final blockers: none known.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

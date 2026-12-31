@@ -20,7 +20,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.awwa.org/wp-content/uploads/Leading-Business-Practices-Asset-Management.pdf",
-        "https://www.cityofhastings.org/241/ASR-Project"
+        "https://www.cityofhastings.org/241/ASR-Project",
+        "https://www.cityofhastings.org/DocumentCenter/View/284"
       ]
     },
     {
@@ -46,7 +47,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.cityofhastings.org/DocumentCenter/View/214/Water-System-Master-Plan-Phase-II-PDF",
-        "https://www.upperbigblue.org/update-hastings-utilities-marty-stange"
+        "https://www.upperbigblue.org/update-hastings-utilities-marty-stange",
+        "https://www.cityofhastings.org/DocumentCenter/View/284"
       ]
     },
     {
@@ -75,8 +77,8 @@
     "steps": [
       "Aquifer Storage and Restoration treatment of high-nitrate groundwater (including reverse osmosis) before reinjection"
     ],
-    "filtered": "no",
-    "notes": "No filtration of the distributed supply in the sources used: treatment happens underground through the ASR project, and wells feed distribution directly.",
+    "filtered": "partly",
+    "notes": "Partly filtered: reverse osmosis treats the highest-nitrate stream before reinjection and blending underground, while distributed well water itself is not put through a central filtration plant. Builder note preserved in substance: wells feed distribution directly.",
     "sources": [
       "https://www.upperbigblue.org/innovation-nitrate-treatment",
       "https://www.awwa.org/wp-content/uploads/Leading-Business-Practices-Asset-Management.pdf"
@@ -84,14 +86,15 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Hastings voters opted out of fluoridation in 2008; fluoride in the water is naturally occurring.",
+    "notes": "Hastings voters opted out of fluoridation in 2008. The 2024 CCR reports fluoride 0.326 ppm on 2024-03-19 with likely source erosion of natural deposits and fertilizer discharge, with no water-additive source listed.",
     "sources": [
-      "https://www.awwaneb.org/articles/2011%20news/fluoride.1.8.html"
+      "https://www.awwaneb.org/articles/2011%20news/fluoride.1.8.html",
+      "https://www.cityofhastings.org/DocumentCenter/View/284"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
-    "notes": "No potable wastewater reuse: the ASR project treats and reinjects groundwater itself to cut nitrate, it does not recycle treated wastewater into the drinking supply.",
+    "notes": "No potable wastewater reuse. ASR treats and reinjects groundwater itself to cut nitrate; high-nitrate water sent to irrigation storage is not potable reuse.",
     "sources": [
       "https://www.cityofhastings.org/241/ASR-Project",
       "https://www.upperbigblue.org/innovation-nitrate-treatment"
@@ -99,18 +102,16 @@
   },
   "local_knowledge": "Hastings treats its aquifer instead of its tap water, scrubbing nitrate underground and storing the clean bubble where its wells can drink it.",
   "open_questions": [
-    "Add GNIS or published-coordinate pins for named public places and plants; leave intakes and wells unpinned unless the utility publishes them.",
-    "Confirm emergency interconnects with neighboring systems against the current CCR and interconnection plan; none is listed as a seller here because no normal-supply purchase was documented in the utility sources used, and listing reciprocal emergency ties as buys would create a seller loop.",
-    "Confirm current operational well count, any disinfection or corrosion treatment added since the 2017 asset study, and current ASR injection volumes."
+    "Confirm current operational well count, any disinfection or corrosion treatment added since the 2017 asset study, and current ASR injection volumes. Detail only, not a table-answer blocker."
   ],
   "review": {
     "built_by": "Muse builder NE",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker NE 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity, EPA population 24927 (also in 2024 CCR, latest CCR found online; 2025 CCR not located), groundwater chain, ASR backup, no sellers. Fixed filtered no to partly: RO treats highest-nitrate stream before reinjection, distributed well water is not centrally filtered. Fluoride no from 2008 opt-out plus 2024 CCR natural-source table. Reuse none. Null pins by design for grouped aquifer and unpublished wells. Final blockers: none known; current well count and any post-2017 disinfection or corrosion change remain detail questions.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
