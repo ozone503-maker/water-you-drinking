@@ -21,20 +21,21 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://cityofmhk.com/DocumentCenter/View/50273/2017-Water-Quality-Report---Online-PDF?bidId=",
-        "https://hardwaterbycity.com/hard-water-manhattan-ks/"
+        "https://ruralwaterdistrict1ptks.com/documents/1046/MANHATTAN_CITY_OF__KS2016112_.pdf"
       ]
     },
     {
       "step": 2,
       "kind": "well_field",
       "name": "Manhattan municipal wellfield",
-      "what_happens_here": "19 public water supply wells near the confluence in the current report, 20 in older reports, supply the city.",
+      "what_happens_here": "Well count conflicts in official sources: city water page says 20 public water supply groundwater wells along the Big Blue River, 2026 CCR summary says 19 wells near the confluence, older reports 20. Count not settled, both dated here.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://hardwaterbycity.com/hard-water-manhattan-ks/",
+        "https://www.manhattanks.gov/305/Water",
+        "https://ruralwaterdistrict1ptks.com/documents/1046/MANHATTAN_CITY_OF__KS2016112_.pdf",
         "https://cityofmhk.com/DocumentCenter/View/50273/2017-Water-Quality-Report---Online-PDF?bidId="
       ]
     },
@@ -49,7 +50,8 @@
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://www.manhattanks.gov/305/Water",
-        "https://hardwaterbycity.com/hard-water-manhattan-ks/"
+        "https://cityofmhk.com/DocumentCenter/View/50273/2017-Water-Quality-Report---Online-PDF?bidId=",
+        "https://ruralwaterdistrict1ptks.com/documents/1046/MANHATTAN_CITY_OF__KS2016112_.pdf"
       ]
     },
     {
@@ -88,25 +90,27 @@
       "Chloramine disinfection"
     ],
     "filtered": "yes",
-    "notes": "Lime softening filtration plant treating well water.",
+    "notes": "Lime softening filtration plant treating well water, 30 MGD design capacity, six towers and six booster stations. Rapid sand filtration from EPA record summarized in third party page, corroborated by plant type, media sentence in official source not opened.",
     "sources": [
       "https://www.manhattanks.gov/305/Water",
-      "https://hardwaterbycity.com/hard-water-manhattan-ks/"
+      "https://cityofmhk.com/DocumentCenter/View/50273/2017-Water-Quality-Report---Online-PDF?bidId=",
+      "https://ruralwaterdistrict1ptks.com/documents/1046/MANHATTAN_CITY_OF__KS2016112_.pdf"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "City reports state chloramines and fluoride are added during treatment; EPA record lists fluoridation at the plant.",
+    "notes": "City 2017 report states chloramines and fluoride are added as part of treatment, average 0.62 ppm range 0.51 to 0.83 then. 2026 CCR covering 2025 fluoride 0.7 ppm range 0.57 to 0.7.",
     "sources": [
       "https://cityofmhk.com/DocumentCenter/View/50273/2017-Water-Quality-Report---Online-PDF?bidId=",
-      "https://hardwaterbycity.com/hard-water-manhattan-ks/"
+      "https://ruralwaterdistrict1ptks.com/documents/1046/MANHATTAN_CITY_OF__KS2016112_.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "Source named is the confluence wellfield only. No potable reuse in sources used.",
     "sources": [
-      "https://hardwaterbycity.com/hard-water-manhattan-ks/"
+      "https://www.manhattanks.gov/305/Water",
+      "https://ruralwaterdistrict1ptks.com/documents/1046/MANHATTAN_CITY_OF__KS2016112_.pdf"
     ]
   },
   "local_knowledge": "Manhattan drinks well water from the meeting of two rivers, Big Blue and Kansas, then lime-softens it hard enough to land near 6 grains at the tap.",
@@ -117,11 +121,11 @@
   "review": {
     "built_by": "Muse builder KS",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KS 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 54,763 and groundwater type match master row. Table answers from 2026 CCR covering 2025 mirror PDF, fluoride 0.7 ppm, plus city water page and 2017 report for fluoride added sentence and confluence source. Fixes: hardwaterbycity removed as source everywhere, replaced with city page, 2017 report and CCR mirror; well count conflict written into chain. Open questions classified: 19 versus 20 wells conflicting official sources, final blocker for Claude to settle current count; wholesale customers including Fort Riley honest unknown, not verified; rapid sand media official sentence not opened. Reuse none, groundwater wells only. Coordinates null, wells unpinned.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

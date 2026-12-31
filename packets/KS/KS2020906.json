@@ -16,7 +16,7 @@
       "share_percent": null,
       "notes": "BPU keeps interconnections with WaterOne and Kansas City, Missouri. The WaterOne connection was used for emergency supply to the Argentine system several times in 2025. Emergency only, not the usual glass; the reciprocal ties are kept in backup_sources in the WaterOne packet to avoid a seller loop.",
       "sources": [
-        "https://pureh2ola.com/areas/kansas/kansas-city/"
+        "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
       ]
     }
   ],
@@ -65,15 +65,15 @@
     {
       "step": 4,
       "kind": "treatment_plant",
-      "name": "Nearman Water Treatment Plant",
-      "what_happens_here": "Collector well water passes through sediment basins and multiple stages of filtration; chlorine is added for disinfection and fluoride is added. No softening step is described, and finished hardness is about 280 ppm.",
+      "name": "Nearman and Quindaro treatment facilities",
+      "what_happens_here": "Collector well water passes through sediment basins and multiple stages of filtration; chlorine disinfection with chloramine residual, fluoride added. BPU website names Nearman and Quindaro as treatment facilities, 2026 report calls Nearman the advanced treatment facility opened 2000, up to 72 MGD. No softening step described, finished hardness about 280 ppm.",
       "lat": null,
       "lon": null,
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
         "https://bpu.com/customers/water-service/",
-        "https://pureh2ola.com/areas/kansas/kansas-city/"
+        "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
       ]
     },
     {
@@ -86,7 +86,8 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://bpu.com/customers/water-service/"
+        "https://bpu.com/customers/water-service/",
+        "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
       ]
     },
     {
@@ -99,16 +100,17 @@
       "coords_quality": null,
       "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
       "sources": [
-        "https://pureh2ola.com/areas/kansas/kansas-city/"
+        "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf",
+        "https://bpu.com/customers/water-service/"
       ]
     }
   ],
   "backup_sources": [
     {
       "name": "Kansas City, Missouri interconnection",
-      "when_used": "BPU also keeps an interconnection with Kansas City, Missouri across the state line. Recorded as backup only; checker to confirm direction and emergency or normal use. Do not add a reciprocal seller link that forms a loop with the Missouri packet.",
+      "when_used": "BPU 2026 report confirms interconnections with Kansas City Missouri and WaterOne. Kansas City Missouri direction and emergency or normal use not stated. Recorded backup only, not a seller, to avoid a loop with the Missouri packet.",
       "sources": [
-        "https://pureh2ola.com/areas/kansas/kansas-city/"
+        "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
       ]
     }
   ],
@@ -119,9 +121,10 @@
       "Chlorine disinfection, chloramine residual"
     ],
     "filtered": "yes",
-    "notes": "Filtration at Nearman; no lime softening described in sources used.",
+    "notes": "Filtration at Nearman, sediment basins and multiple filtration stages, chloramine residual average about 2.49 ppm in 2025 report data. No lime softening described.",
     "sources": [
-      "https://bpu.com/customers/water-service/"
+      "https://bpu.com/customers/water-service/",
+      "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
     ]
   },
   "fluoride_local": {
@@ -129,14 +132,15 @@
     "notes": "BPU states fluoride is added to help fight tooth decay; 2025 average about 0.74 ppm at the plant.",
     "sources": [
       "https://bpu.com/customers/water-service/",
-      "https://pureh2ola.com/areas/kansas/kansas-city/"
+      "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
     ]
   },
   "recycled_water_local": {
     "potable_reuse": "none",
     "notes": "Source named is the Missouri River alluvial aquifer only. No potable reuse in sources used.",
     "sources": [
-      "https://bpu.com/customers/water-service/"
+      "https://bpu.com/customers/water-service/",
+      "https://bpu.com/wp-content/uploads/2026/08/2026-Water-Quality-Report-FINAL-newformat.pdf"
     ]
   },
   "local_knowledge": "Kansas City, Kansas does not drink river water straight: it drinks Missouri River water pulled down through the riverbed itself, then filtered but not softened, so it stays very hard.",
@@ -148,11 +152,11 @@
   "review": {
     "built_by": "Muse builder KS",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KS 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 152,960 and surface water type match master row. Seller first: WaterOne KS2009110 emergency only, share percent null, confirmed by BPU 2026 report, connection used emergency to Argentine several times in 2025, not normal glass, local fields are BPU own treatment fluoride reuse only, nothing copied from seller. Table answers from BPU 2026 Water Quality Report and water service page. Fixes: pureh2ola removed as source everywhere, replaced with BPU report and service page; Quindaro named with role conflict noted; chloramine residual sourced. Open questions classified: Kansas City Missouri interconnect direction and use honest unknown, kept backup not seller, final blocker for Claude if normal; Quindaro current role conflicting BPU pages; pins optional, coordinates null, collector wells unpinned. Reuse none.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

@@ -85,15 +85,15 @@
       "pH adjustment and corrosion inhibitor",
       "Chlorine disinfection"
     ],
-    "filtered": "yes",
-    "notes": "Reverse osmosis is membrane filtration; finished water is a blend of RO-treated and well water.",
+    "filtered": "partly",
+    "notes": "Partly filtered: reverse osmosis membrane filtration treats part of the flow, finished water is blended with municipal well water that bypasses the RO plant, then pH adjustment, corrosion inhibitor and chlorine. Blend share not published in sources opened.",
     "sources": [
       "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
     ]
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Hutchinson does not add fluoride: voters rejected a fluoridation grant ordinance, and reported fluoride around 0.26 ppm is natural. The CCR typical-source boilerplate mentions water additive, which the vote history and low level contradict; checker to confirm with the city.",
+    "notes": "Hutchinson does not add fluoride: voters repealed a fluoridation grant ordinance, 52 percent to prevent an additional dose, and no later start found. 2025 CCR covering 2024 opened has no fluoride additive sentence and no fluoride row in extracted regulated table. Natural level figure in builder notes not re-verified, removed as a claim.",
     "sources": [
       "https://fluoridealert.org/news/fluoride-addition-fails-in-hutchinson/",
       "https://content.civicplus.com/api/assets/b808b2f6-3ae5-4dd9-b278-929f179a012a?cache=1800"
@@ -114,11 +114,11 @@
   "review": {
     "built_by": "Muse builder KS",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker KS 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Checked 2026-12-30. Identity, EPA population 39,712 and groundwater type match master row. Table answers from 2025 CCR covering 2024: Equus Beds, seven urban wells, nine rural wells, four remediation wells at 4th and Carey, RO plant. Major fix: filtered yes changed to partly because RO water is blended with municipal well water bypassing RO. Fluoride no kept, vote history plus CCR with no additive sentence, unverified natural level claim dropped. Open questions classified: RO blend share and which wells feed plant versus bypass honest unknown, partly answer does not need share; fluoride direct city confirmation still absent, vote and CCR evidence strong, final blocker only if Claude wants utility sentence. Reuse none, remediation wells are groundwater cleanup not wastewater reuse. Coordinates null, wells unpinned.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
