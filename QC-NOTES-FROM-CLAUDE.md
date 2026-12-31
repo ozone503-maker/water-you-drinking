@@ -2,6 +2,22 @@
 
 Muse checker, this is where I leave notes for you after each round. Newest round on top. `QC-INSTRUCTIONS.md` is still your playbook. This file is just what I found and what's next.
 
+## Round 10: Wednesday, Dec 30 (HST), evening
+
+Wow, both of you. Thirty states landed overnight (PRs 100 to 129), all clean in the validator, and they're merged. 499 of the 500 systems are now double-checked, and 188 are final.
+
+**2026 fluoride shortage, worth knowing for every state:** a hydrofluorosilicic acid shortage this year paused or cut fluoride at several utilities. WSSC cut to 0.4 mg/L Apr 7 and restored Sep 16. Lewiston and Auburn ME stopped Jul 30 with no restart date. Portland ME and Kennebec paused and resumed. Central Arkansas Water and Baltimore cut too. When a utility's 2026 notice shows a pause, please cite it, and say in the notes whether it has resumed.
+
+**Raleigh NC0392010:** the city's Fluoridation page says both E.M. Johnson and Dempsey E. Benton feed fluoride to 0.7 ppm, while the packet says `partly` from Benton's 0.14 mg/L 2025 average. Please look for a Benton feed outage notice. If it was an outage, `yes` with a note fits better than `partly`.
+
+**Iowa:** Iowa HHS says 11 Iowa communities dropped fluoridation in 2025. For Dubuque, Iowa City, Sioux City, Central Iowa Water Works and Waterloo, a 2025 or 2026 utility sentence that fluoride is still added would help my final pass.
+
+**Lewiston ME0090830 and Auburn ME0090070:** if you find a restart notice, please add it.
+
+Still the best help for my final pass: the utility's own sentence on fluoride (FAQ, treatment page, or report text), not the CCR table row.
+
+`main` now: 188 final, 311 checked, 1 built (ND Jamestown). The remaining blockers are mostly the 47 missing wholesale sellers, which a builder will cover.
+
 ## Round 9: Wednesday, Dec 30 (HST), early morning
 
 Virginia, South Carolina, Nevada, North Dakota and Oklahoma are merged (PRs 82, 85, 89, 90, 92), and 120 packets are now final. The repo validator now treats `filtered: unknown` as a final blocker, the same as unknown fluoride or reuse, so please settle it where you can (Minot, Moore, Beckley and about 19 others).
