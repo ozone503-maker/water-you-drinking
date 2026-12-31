@@ -6,7 +6,7 @@
   "population_served": 27000,
   "population_note": "EPA/master list population 27000 kept exact as is.",
   "epa_source_type": "Groundwater",
-  "utility_website": "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf",
+  "utility_website": "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/cuc-water-quality-2026_final.pdf?sfvrsn=120b135b_6",
   "special": "",
   "buys_water_from": [
     {
@@ -14,10 +14,11 @@
       "name": "Golden Heart Utilities",
       "share_type": "all",
       "share_percent": null,
-      "notes": "All normal supply. College Utilities calls the Golden Heart Utilities water plant and distribution system the source of its drinking water. EPA lists this system as purchased groundwater.",
+      "notes": "All normal supply. The 2025 CCR calls the Golden Heart Utilities water plant and distribution system the source of College Utilities drinking water; EWG/EPA data lists purchased groundwater from Golden Heart Utilities. The 2026 CCR repeats the seller's four-well source description without naming the seller, so the seller link rests on the 2025 report and EWG.",
       "sources": [
         "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf",
-        "https://www.ewg.org/tapwater/system.php?pws=AK2310900"
+        "https://www.ewg.org/tapwater/system.php?pws=AK2310900",
+        "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/cuc-water-quality-2026_final.pdf?sfvrsn=120b135b_6"
       ]
     }
   ],
@@ -72,10 +73,10 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "No fluoride is added by College Utilities. Fluoride in the glass is whatever the Golden Heart supply carries, natural only since Fairbanks ended fluoridation in 2011.",
+    "notes": "No fluoride is added by College Utilities, a distribution system for bought finished water. Fluoride in the glass is whatever the Golden Heart supply carries, natural only since Fairbanks prohibited supplemental fluoridation in 2011; that answer is inherited from the seller packet, not copied here.",
     "sources": [
       "https://www.myutility.us/docs/default-source/akwater/water-quality-reports/college-utilities/2025/cuc-ccr-2025.pdf",
-      "https://fluoridealert.org/news/fairbanks-fluoride-gone/"
+      "https://gray-ktvf-prod.cdn.arcpublishing.com/2024/07/17/rates-tooth-decay-young-children-might-be-decreasing-across-alaska-does-interior-follow-trend/"
     ]
   },
   "recycled_water_local": {
@@ -87,17 +88,17 @@
   },
   "local_knowledge": "College Utilities is a distribution system, not a source. Its water is Golden Heart water.",
   "open_questions": [
-    "Confirm no local wells, booster chlorination or fluoride feed exist in this system.",
-    "College Utilities also sells on to smaller systems including the University of Alaska Fairbanks. Those buyers belong in their own packets if built as extras."
+    "Confirm no local wells, booster chlorination or fluoride feed exist in this system (honest unknown; reports describe distribution of Golden Heart water and repeat the seller well description).",
+    "College Utilities also sells on to smaller systems including the University of Alaska Fairbanks; those buyers belong in their own packets if built as extras (not built in this state pass)."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Buyer checked after its seller AK2310730. Verified identity and EPA population 27000 against master list and seller link (all, share_percent null) against College Utilities 2025 CCR naming Golden Heart plant/distribution as the source, EWG purchased-groundwater listing, and 2026 CCR (2025 tests) for current report year. Local fields only: filtered n/a, fluoride added no, reuse none locally, seller answers inherited. Updated utility website to the 2026 CCR. Remaining final blockers: seller not final; local booster/well question classified as honest unknown.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

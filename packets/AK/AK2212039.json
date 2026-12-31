@@ -49,7 +49,7 @@
     {
       "step": 4,
       "kind": "treatment_plant",
-      "name": "Arctic Valley water treatment plant, JBER-Richardson",
+      "name": "JBER-Richardson water treatment plant (Arctic Valley)",
       "what_happens_here": "Surface water undergoes several conventional water treatment processes. Finished water is tested several times a day for pH, chlorine residual and fluoride. Doyon produced over 1 billion gallons in 2025.",
       "lat": null,
       "lon": null,
@@ -94,20 +94,20 @@
   ],
   "treatment_local": {
     "steps": [
-      "Conventional surface water treatment",
-      "In-line chlorination of well water",
+      "Conventional surface water treatment of Ship Creek Reservoir water",
+      "In-line chlorination of each of the three well supplies",
       "Chlorine disinfection",
-      "Fluoride level control"
+      "Fluoride addition"
     ],
-    "filtered": "yes",
-    "notes": "Conventional treatment of Ship Creek surface water includes filtration. Well water is chlorinated in line and blended in.",
+    "filtered": "partly",
+    "notes": "Ship Creek surface water undergoes several conventional water treatment processes at the plant (turbidity treatment technique reported daily in 2025). The three wells get in-line chlorination only and are blended in, so filtered is partly.",
     "sources": [
       "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Fluoride is a chemical additive in this system and finished water is tested several times a day to keep fluoride at appropriate levels.",
+    "notes": "Fluoride is listed as a chemical additive in the 2026 report (2025 tests, daily range 0.09 to 0.76 ppm) and finished water is tested several times a day to keep fluoride at appropriate levels. No utility sentence saying 'we add fluoride' was found in the report; the chemical-additive table row plus daily level control is the evidence.",
     "sources": [
       "https://doyonutilities.com/wp-content/uploads/JBER-8.5x11-v4.pdf",
       "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
@@ -122,18 +122,18 @@
   },
   "local_knowledge": "Ship Creek reservoir water plus three base wells, treated by Doyon, feeds both sides of JBER.",
   "open_questions": [
-    "Pin Ship Creek Reservoir from USGS GNIS for the checker.",
-    "Confirm the current plant name and status after the Arctic Valley upgrade and new plant work.",
-    "Confirm the surface to groundwater share if Doyon publishes one."
+    "Pin Ship Creek Reservoir from a sourced USGS GNIS record (coordinate still needing a sourced pin; no pin added).",
+    "Confirm the current plant name and status after the Arctic Valley upgrade; the 2026 report does not name the plant.",
+    "Confirm the surface to groundwater share if Doyon publishes one; none was published in sources checked (honest unknown)."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Seller checked before its Elmendorf buyer. Verified identity and EPA population 20284 against master list; chain, treatment, fluoride and reuse against Doyon 2026 JBER water quality report (2025 tests), which names Ship Creek Surface Water Reservoir plus three Richardson wells, PWSIDs AK2212039 and AK2211423, and over 1 billion gallons produced in 2025. Fixed filtered yes to partly (well share chlorination only). Fluoride yes kept on chemical-additive table row (0.09 to 0.76 ppm daily 2025) plus several-times-daily fluoride level testing; no utility add-fluoride sentence found, flagged in fluoride notes for Claude. Reuse none: reservoir and wells only. Remaining final blockers: none for table answers; GNIS pin, plant name/status and unpublished source share classified in open questions.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

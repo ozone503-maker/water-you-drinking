@@ -2,7 +2,7 @@
   "pwsid": "AK2210906",
   "system_name": "MOA Municipality of Anchorage (Anchorage Water and Wastewater Utility)",
   "state": "AK",
-  "city_or_area": "Anchorage, Eagle River and northern communities, Alaska",
+  "city_or_area": "Anchorage Bowl and northern communities (Eagle River, Chugiak, Birchwood, Peters Creek, Eklutna), Alaska",
   "population_served": 221351,
   "population_note": "EPA/master list population 221351 kept exact as is.",
   "epa_source_type": "Surface water",
@@ -48,6 +48,18 @@
     },
     {
       "step": 4,
+      "kind": "well_field",
+      "name": "Municipal wells in deep aquifers",
+      "what_happens_here": "Supplemental normal supply. Anchorage well production was 93.3 million gallons in 2025, 1 percent of total production. Well water gets hypochlorite disinfection, with no particulate treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.awwu.biz/about-us/awwu-overview"
+      ]
+    },
+    {
+      "step": 5,
       "kind": "treatment_plant",
       "name": "Eklutna and Ship Creek water treatment facilities",
       "what_happens_here": "Coagulation, flocculation, sedimentation and filtration remove glacial particulate matter, then hypochlorite disinfection. Fluoride is added as Anchorage Municipal Code requires.",
@@ -59,7 +71,20 @@
       ]
     },
     {
-      "step": 5,
+      "step": 6,
+      "kind": "storage",
+      "name": "Reservoirs and clearwells",
+      "what_happens_here": "Over 50 million gallons of storage is available in reservoirs around the city, with booster pumps and pressure regulating valves. The 2025 master plan page counts 19 reservoirs and clearwells storing more than 70 million gallons.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
+      "sources": [
+        "https://www.awwu.biz/about-us/awwu-overview",
+        "https://awwumasterplan.com/oloh_1/"
+      ]
+    },
+    {
+      "step": 7,
       "kind": "pipeline",
       "name": "Transmission and distribution mains",
       "what_happens_here": "Treated water flows through large diameter transmission mains to neighborhood distribution mains and individual service lines of over 55,000 customers.",
@@ -71,7 +96,7 @@
       ]
     },
     {
-      "step": 6,
+      "step": 8,
       "kind": "service_area",
       "name": "Anchorage taps",
       "what_happens_here": "Homes and businesses across metropolitan Anchorage receive the blended treated supply.",
@@ -85,8 +110,8 @@
   ],
   "backup_sources": [
     {
-      "name": "Municipal wells in deep aquifers",
-      "when_used": "Supplemental supply, 93.3 million gallons and 1 percent of 2025 production. Well water gets hypochlorite disinfection, no particulate treatment.",
+      "name": "Ship Creek and municipal wells supplement Eklutna supply",
+      "when_used": "Supplemental normal supply in 2025 production (Ship Creek 4 percent, Anchorage wells 1 percent), not emergency-only sources, so they stay in the chain.",
       "sources": [
         "https://www.awwu.biz/about-us/awwu-overview"
       ]
@@ -101,15 +126,16 @@
       "Hypochlorite disinfection",
       "Fluoride addition"
     ],
-    "filtered": "yes",
-    "notes": "Surface water at both plants is filtered. Supplemental well water is disinfected with hypochlorite and not filtered for particulates.",
+    "filtered": "partly",
+    "notes": "Surface water at both plants is filtered (coagulation, flocculation, sedimentation, filtration, then hypochlorite). Supplemental municipal well water, 1 percent of 2025 production, is disinfected with hypochlorite and not filtered for particulates, so filtered is partly.",
     "sources": [
-      "https://www.awwu.biz/about-us/awwu-overview"
+      "https://www.awwu.biz/about-us/awwu-overview",
+      "https://awwumasterplan.com/oloh_1/"
     ]
   },
   "fluoride_local": {
     "added": "yes",
-    "notes": "Anchorage Municipal Code requires the utility to add fluoride.",
+    "notes": "Anchorage Municipal Code requires the utility to add fluoride to promote healthy teeth throughout Anchorage (utility sentence on AWWU overview page).",
     "sources": [
       "https://www.awwu.biz/about-us/awwu-overview"
     ]
@@ -123,17 +149,17 @@
   },
   "local_knowledge": "Eklutna Lake does almost all the work, about 94 percent in 2025, with Ship Creek and wells as the supplement.",
   "open_questions": [
-    "Pin Eklutna Lake and Ship Creek reservoir from USGS GNIS for the checker.",
-    "Confirm current wholesale or military customers, if any, from buyer packets rather than hand listing them here."
+    "Pin Eklutna Lake and Ship Creek Reservoir from sourced USGS GNIS records (coordinates still needing sourced pins; no pins added).",
+    "Wholesale or military customers, if any, are derived from buyer packets rather than hand listed here; no normal-supply seller link into this system was found in sources checked."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity and EPA population 221351 against master list; chain, treatment, fluoride and reuse against AWWU overview page (2025 production: Eklutna 94 percent, Ship Creek 4 percent, Anchorage wells 1 percent) and AWWU 2025 water master plan page for service area, 12 wells, 19 reservoirs/clearwells. Fixed filtered yes to partly (well share unfiltered), added municipal well field and storage steps to the chain, corrected service area to Anchorage Bowl plus northern communities. Fluoride yes confirmed by utility sentence citing Anchorage Municipal Code. Reuse none: treated wastewater discharged to Cook Inlet, Eagle River and Glacier Creek, not returned to drinking supply. No CCR year used; table answers rest on the utility overview page. Remaining final blockers: none for table answers; GNIS pins still needed (open question).",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

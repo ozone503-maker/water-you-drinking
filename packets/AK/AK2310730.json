@@ -52,7 +52,7 @@
       "step": 4,
       "kind": "storage",
       "name": "Indoor treated water storage",
-      "what_happens_here": "Treatment and storage are contained indoors because of arctic cold.",
+      "what_happens_here": "Treatment and storage are contained indoors because of arctic cold; a basement clearwell stores about 4.7 million gallons of treated water.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
@@ -77,14 +77,15 @@
   "backup_sources": [],
   "treatment_local": {
     "steps": [
-      "Lime softening",
+      "Lime softening (lime raises pH)",
       "Chlorine oxidation of iron and manganese",
       "Ferric sulfate coagulation with polymer",
       "Solids contact clarifier settling",
+      "Filtration (plant filters backwashed nightly in the plant process description)",
       "Chlorine disinfection"
     ],
-    "filtered": "unknown",
-    "notes": "Sources checked name clarifier settling and call the train treatment and filtration, but do not name a media filter step. Filtered is left unknown for the checker to settle from the plant record, not guessed.",
+    "filtered": "yes",
+    "notes": "Lime softening plant: lime, chlorine oxidation, ferric sulfate and polymer coagulation/settling in solids contact clarifiers, then filtration and chlorine disinfection. The plant process description (Environmental Protection, 2003, co-authored by a GHU utility engineer) says filters were backwashed nightly and calls it the treatment and filtration process; the 2026 CCR (2025 tests) names the four wells and chlorination but does not list process steps, so current filter media is not named in sources checked.",
     "sources": [
       "https://eponline.com/articles/2003/09/01/a-clean-river-runs-through-it.aspx?admgarea=ht.sustainability",
       "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
@@ -92,10 +93,11 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Fairbanks ended added fluoride in 2011 and the utility emptied its fluoride hopper. Raw groundwater carries about 0.3 ppm natural fluoride. The 2026 report lists no fluoride additive.",
+    "notes": "Fairbanks prohibited supplemental fluoridation in 2011, preventing Golden Heart Utilities from adding fluoride; levels fell to about 0.3 ppm, the naturally occurring amount (KTVF 2024 reporting the Alaska Department of Health bulletin). The utility emptied its fluoride hopper when addition stopped. The 2026 CCR lists no fluoride additive.",
     "sources": [
-      "https://fluoridealert.org/news/fairbanks-fluoride-gone/",
-      "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf"
+      "https://gray-ktvf-prod.cdn.arcpublishing.com/2024/07/17/rates-tooth-decay-young-children-might-be-decreasing-across-alaska-does-interior-follow-trend/",
+      "https://www.mywater.us/docs/mywateruslibraries/water-quality-reports/ghu-water-quality-2026_final.pdf",
+      "https://fluoridealert.org/news/fairbanks-fluoride-gone/"
     ]
   },
   "recycled_water_local": {
@@ -107,17 +109,17 @@
   },
   "local_knowledge": "Fairbanks drinks Tanana Valley groundwater, softened to pull iron and manganese out, with natural fluoride only since 2011.",
   "open_questions": [
-    "Settle filtered yes or no from a current plant process record: clarifiers are sourced, a media filter is not named in sources checked.",
-    "Pin the Chena River well field area only if the utility publishes it."
+    "Confirm current filter media/type from a current plant record; filtration is sourced to the 2003 plant description (filters backwashed nightly), and the 2026 CCR does not list process steps (honest unknown for media).",
+    "Pin the Chena River well field area only if the utility publishes it (no pin added)."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Seller checked before its College Utilities buyer. Verified identity and EPA population 78324 against master list; source and reuse against GHU 2026 CCR (2025 tests): four wells 80 to 90 feet deep, average 3.2 million gallons per day, Tanana Valley aquifer. Settled filtered unknown to yes: plant process description names clarifiers plus filters backwashed nightly in the treatment and filtration process; current media unnamed, classified in open questions. Fluoride no confirmed: 2011 Fairbanks prohibition preventing GHU from adding fluoride, natural level about 0.3 ppm, no fluoride additive in 2026 CCR. Reuse none: four wells only. Remaining final blockers: none for table answers.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

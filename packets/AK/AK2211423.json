@@ -14,7 +14,7 @@
       "name": "Doyon Utilities JBER - Richardson",
       "share_type": "all",
       "share_percent": null,
-      "notes": "All normal supply. Doyon provides water to the point of demarcation between Richardson and Elmendorf, where 673d CES takes over. The two systems are connected and operate as one continuous system from the treatment plant to the consumer. EPA lists this system as purchased surface water.",
+      "notes": "All normal supply. Doyon provides water to the point of demarcation between Richardson and Elmendorf, where 673d CES and Bioenvironmental Engineering take over per the 2026 report (the same report also says the 773d Civil Engineer Squadron manages Elmendorf distribution lines). The two systems are connected and operate as one continuous system from the treatment plant to the consumer. EPA lists this system as purchased surface water.",
       "sources": [
         "https://www.doyonutilities.com/download/jber-richardson-june-2025/?tmstv=1797720064"
       ]
@@ -37,7 +37,7 @@
       "step": 2,
       "kind": "storage",
       "name": "Elmendorf distribution storage and mains",
-      "what_happens_here": "673d Civil Engineer Squadron provides distribution oversight on the Elmendorf side while Bioenvironmental Engineering monitors quality.",
+      "what_happens_here": "Elmendorf distribution lines are managed on the Elmendorf side (773d Civil Engineer Squadron per the 2026 report; the report also names 673d CES at the demarcation point) while Bioenvironmental Engineering monitors quality.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
@@ -85,17 +85,17 @@
   },
   "local_knowledge": "Elmendorf does not make its own water. Every glass is treated on the Richardson side from Ship Creek and Richardson wells.",
   "open_questions": [
-    "Confirm no booster chlorination or fluoride feed exists on the Elmendorf side.",
-    "Confirm whether any emergency intertie to Anchorage water exists and, if so, add it as an emergency seller with a source."
+    "Confirm no booster chlorination or fluoride feed exists on the Elmendorf side (honest unknown after the 2026 report, which describes distribution oversight and monitoring only).",
+    "Confirm whether any emergency intertie to Anchorage water exists and, if so, add it as an emergency seller with a source (none found in sources checked)."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Buyer checked after its seller AK2212039. Verified identity and EPA population 30003 against master list and seller link (all, share_percent null, no published split) against Doyon 2026 JBER report (2025 tests): two PWSIDs, one continuous system, Doyon water to the demarcation point. Local fields only: filtered n/a, fluoride added no and reuse none locally, with seller answers inherited, not copied. Fixed distribution oversight naming to match the report's 773d CES line and flagged the report's own 673d CES demarcation line. Remaining final blockers: seller not final; booster/intertie questions classified as honest unknowns in open questions.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }

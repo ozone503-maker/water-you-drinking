@@ -50,7 +50,7 @@
       "step": 4,
       "kind": "treatment_plant",
       "name": "Kodiak water treatment facility",
-      "what_happens_here": "Unfiltered surface water supply treated by disinfection. The city chose UV disinfection as the secondary method alongside chlorine for its unfiltered supply.",
+      "what_happens_here": "Unfiltered surface water supply treated by disinfection. The city chose UV disinfection as the secondary method alongside chlorine for its unfiltered supply (2011 city resolution in the state capital packet); the 2024 CCR describes treatment as disinfection with chlorine or other disinfectant.",
       "lat": null,
       "lon": null,
       "coords_from": "No sourced pin in sources checked; leave null for checker/GNIS. No pin for unpublished intakes or wells.",
@@ -95,7 +95,7 @@
   },
   "fluoride_local": {
     "added": "no",
-    "notes": "Kodiak city does not add fluoride to its water. Only the separate Coast Guard base supply on the island is fluoridated.",
+    "notes": "Kodiak city water is not fluoridated; only the separate Coast Guard base supply on the island is fluoridated (Kodiak Kindness, local health source). The 2024 CCR lists no fluoride additive and no fluoride row was found in it. No utility sentence on fluoride was found, flagged for Claude.",
     "sources": [
       "https://www.kodiakkindness.org/blog/vitamins-for-infants-d-iron-fluoride-and-more"
     ]
@@ -109,17 +109,17 @@
   },
   "local_knowledge": "Protected watershed reservoirs, unfiltered, UV plus chlorine, no added fluoride in the city system.",
   "open_questions": [
-    "Confirm UV facility is in current operation and its place in the treatment train.",
-    "Pin Monashka and Pillar Creek reservoirs from USGS GNIS for the checker."
+    "Confirm UV facility is in current operation and its place in the treatment train from a current city source; UV choice is sourced to the 2011 resolution and disinfection-only treatment to the 2024 CCR (honest unknown for current UV status).",
+    "Pin Monashka and Pillar Creek reservoirs from sourced USGS GNIS records (coordinates still needing sourced pins; no pins added)."
   ],
   "review": {
     "built_by": "Muse builder AK",
     "built_on": "2026-12-29",
-    "checked_by": "",
-    "checked_on": "",
-    "checker_notes": "",
+    "checked_by": "Muse checker AK 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity (AK2250011 in 2024 CCR) and EPA population 9547 against master list; chain and reuse against 2024 CCR (Monashka primary about 5 miles north, Pillar Creek alternative about 1.5 miles northwest, Upper Reservoir final holding basin, protected gated watersheds). Filtered no kept: unfiltered supply, disinfection treatment in CCR, UV as secondary disinfectant sourced to 2011 city resolution. Fluoride no kept on local health source stating city water is not fluoridated and only the Coast Guard base supply is; no utility fluoride sentence found, flagged in notes. Reuse none: three reservoirs only. Remaining final blockers: none for table answers; current UV operation and GNIS pins classified in open questions.",
     "claude_check": "",
     "claude_checked_on": "",
-    "status": "built"
+    "status": "checked"
   }
 }
