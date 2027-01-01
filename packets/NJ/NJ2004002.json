@@ -101,11 +101,12 @@
     ]
   },
   "fluoride_local": {
-    "added": "partly",
-    "notes": "Checker 2026-12-30: fluoride partly. 2025 CCR utility sentences: Raritan System has naturally-occurring fluoride in the groundwater; in certain areas fluoride is added 0.6 to 0.8 ppm at the treatment plant; due to plant upgrades in 2022 fluoridation at Raritan-Millstone plant is suspended, temporary absence. 2024 CCR lists added-fluoride and without-added-fluoride communities. Current added fluoride is area and plant dependent, main plant area not currently receiving added fluoride from Raritan-Millstone. Builder had yes.",
+    "added": "no",
+    "notes": "Claude final pass 2027-01-01: fluoride no for now. The Raritan system's only fluoride feed is at the Raritan-Millstone plant, and New Jersey American Water's notice (opened) says that feed has been shut off since December 2022 for plant upgrades and is expected back around June 2027. The areas listed 'without added fluoride' never had it. Natural groundwater fluoride remains. Set back to partly when the feed returns. Earlier checker note: Checker 2026-12-30: fluoride partly. 2025 CCR utility sentences: Raritan System has naturally-occurring fluoride in the groundwater; in certain areas fluoride is added 0.6 to 0.8 ppm at the treatment plant; due to plant upgrades in 2022 fluoridation at Raritan-Millstone plant is suspended, temporary absence. 2024 CCR lists added-fluoride and without-added-fluoride communities. Current added fluoride is area and plant dependent, main plant area not currently receiving added fluoride from Raritan-Millstone. Builder had yes.",
     "sources": [
       "http://amwater.com/resources/ccr/raritan.pdf",
-      "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf"
+      "http://amwater.com/njaw/resources/PDF/ccr/raritan_2024.pdf",
+      "https://www.amwater.com/alerts/extended/new-jersey-american-water-raritan-system-addition-of-fluoride-to-the-water-system-is-temporarily-suspended"
     ]
   },
   "recycled_water_local": {
@@ -126,8 +127,8 @@
     "checked_by": "Muse checker NJ 2",
     "checked_on": "2026-12-30",
     "checker_notes": "Verified against 2025 CCR generic raritan.pdf and 2024 CCR: 98 wells, 7 intakes, 1 purchased surface source, aquifers, 92 percent surface and 8 percent groundwater, communities with and without added fluoride. Fixed filtered yes to partly, fluoride yes to partly with suspension sentence. Final blockers: unnamed purchased surface source needs Claude decision if it is a treated seller with PWSID or raw canal source step; no seller guessed.",
-    "claude_check": "",
-    "claude_checked_on": "",
-    "status": "checked"
+    "claude_check": "Claude final pass: validator clean. Corrected fluoride partly to no. New Jersey American Water's public notice (opened) says the Raritan-Millstone plant's fluoride feed, the system's only one, has been shut off since December 2022 and is expected back around June 2027; the 2025 CCR says the same. Re-check in mid-2027. Reuse none: Raritan and Millstone rivers plus aquifers, upstream discharges not counted. Filtered partly (wells).",
+    "claude_checked_on": "2027-01-01",
+    "status": "final"
   }
 }
