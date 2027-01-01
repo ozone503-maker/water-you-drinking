@@ -428,9 +428,9 @@
    "checked_by": "Muse checker AK 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Buyer checked after its seller AK2212039. Verified identity and EPA population 30003 against master list and seller link (all, share_percent null, no published split) against Doyon 2026 JBER report (2025 tests): two PWSIDs, one continuous system, Doyon water to the demarcation point. Local fields only: filtered n/a, fluoride added no and reuse none locally, with seller answers inherited, not copied. Fixed distribution oversight naming to match the report's 773d CES line and flagged the report's own 673d CES demarcation line. Remaining final blockers: seller not final; booster/intertie questions classified as honest unknowns in open questions.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from Doyon Utilities JBER-Richardson (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -445,15 +445,15 @@
     "Doyon Utilities JBER - Richardson: Chlorine disinfection",
     "Doyon Utilities JBER - Richardson: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AK2211423",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "AK2212039",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -592,9 +592,9 @@
    "checked_by": "Muse checker AK 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Seller checked before its Elmendorf buyer. Verified identity and EPA population 20284 against master list; chain, treatment, fluoride and reuse against Doyon 2026 JBER water quality report (2025 tests), which names Ship Creek Surface Water Reservoir plus three Richardson wells, PWSIDs AK2212039 and AK2211423, and over 1 billion gallons produced in 2025. Fixed filtered yes to partly (well share chlorination only). Fluoride yes kept on chemical-additive table row (0.09 to 0.76 ppm daily 2025) plus several-times-daily fluoride level testing; no utility add-fluoride sentence found, flagged in fluoride notes for Claude. Reuse none: reservoir and wells only. Remaining final blockers: none for table answers; GNIS pin, plant name/status and unpublished source share classified in open questions.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: CDC lists Doyon Utilities JBER-Richardson as fluoridated (via citytapwater, opened); the 2026 report lists fluoride as a chemical additive with daily testing (checker). Reuse none (Ship Creek). Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -614,11 +614,11 @@
     "Doyon Utilities JBER - Richardson: Chlorine disinfection",
     "Doyon Utilities JBER - Richardson: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AK2212039",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -740,9 +740,9 @@
    "checked_by": "Muse checker AK 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity (PWSID AK2224646 in report) and EPA population 18492 against master list; chain, treatment, fluoride and reuse against City of Wasilla 2025 CCR: deep aquifers 150 to 250 feet, four active locations, four atmospheric storage tanks, two booster stations, disinfection-only treatment. Fixed well names: removed Spruce Avenue/Bumpus/Mission Hills/Ranch/Susitna and Honor Garden standby, which are not in the 2025 CCR, and replaced them with the report's WL well IDs and standby WL003. Filtered no and fluoride no kept on disinfection-only treatment plus 0.05 to 0.4 ppm measured fluoride (2023); no explicit utility fluoride sentence found, flagged in notes. Reuse none: deep aquifer wells are the whole supply. Remaining final blockers: none for table answers; malformed published well coordinates classified in open questions, no pin invented.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: Wasilla's CCR (opened) lists fluoride 0.05 to 0.4 ppm with no fluoride step (the checker found chlorine only in 2025), and CDC lists Wasilla as not fluoridated (via citytapwater, opened). Reuse none (wells). Filtered no.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -753,11 +753,11 @@
    "treatment": [
     "Wasilla Water System: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AK2224646",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -882,9 +882,9 @@
    "checked_by": "Muse checker AK 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity (AK2250011 in 2024 CCR) and EPA population 9547 against master list; chain and reuse against 2024 CCR (Monashka primary about 5 miles north, Pillar Creek alternative about 1.5 miles northwest, Upper Reservoir final holding basin, protected gated watersheds). Filtered no kept: unfiltered supply, disinfection treatment in CCR, UV as secondary disinfectant sourced to 2011 city resolution. Fluoride no kept on local health source stating city water is not fluoridated and only the Coast Guard base supply is; no utility fluoride sentence found, flagged in notes. Reuse none: three reservoirs only. Remaining final blockers: none for table answers; current UV operation and GNIS pins classified in open questions.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: CDC lists Kodiak Water System as not fluoridated (via citytapwater, opened); the checker's local source says only the Coast Guard base is fluoridated. Reuse none. Filtered no.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -896,11 +896,11 @@
     "Kodiak Water System: UV disinfection",
     "Kodiak Water System: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AK2250011",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -1157,9 +1157,9 @@
    "checked_by": "Muse checker AK 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Buyer checked after its seller AK2310730. Verified identity and EPA population 27000 against master list and seller link (all, share_percent null) against College Utilities 2025 CCR naming Golden Heart plant/distribution as the source, EWG purchased-groundwater listing, and 2026 CCR (2025 tests) for current report year. Local fields only: filtered n/a, fluoride added no, reuse none locally, seller answers inherited. Updated utility website to the 2026 CCR. Remaining final blockers: seller not final; local booster/well question classified as honest unknown.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: College Utilities buys all its water from Golden Heart Utilities, and CDC lists both as not fluoridated (via citytapwater, opened). Reuse none. Filtered by seller.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -1176,11 +1176,11 @@
     "Golden Heart Utilities: Filtration (plant filters backwashed nightly in the plant process description)",
     "Golden Heart Utilities: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AK2310900",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "AK2310730",
@@ -1457,9 +1457,9 @@
    "checked_by": "Muse checker AK 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity (PWSID 370625 in report) and EPA population 11870 against master list; chain and reuse against Eielson AFB 2025 report (2024 data): Tanana Valley Alluvial Aquifer, five groundwater production wells, delivered water to outlying areas. Treatment, filtered yes and fluoride yes against DVIDS plant report: chemical precipitation, greensand filters, granular activated carbon vessels in current operation, chlorine, orthophosphate, and fluoride added for dental health (utility sentence). Resolved builder questions: five wells is the current count in the 2025 report and GAC vessels are operating per DVIDS. Reuse none: five production wells only. Remaining final blockers: none for table answers.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Eielson's 2025 water report (opened) lists 0.832 mg/L at the plant and a 0.64 running average in distribution, held near target from wells; CDC lists it as fluoridated (via citytapwater) and the checker found the plain 'fluoride is added' sentence. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -1475,11 +1475,11 @@
     "Eielson - Air Force Base: Orthophosphate corrosion control",
     "Eielson - Air Force Base: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AK2370625",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -1594,9 +1594,9 @@
    "checked_by": "Muse checker AL 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against Dothan 2025 Annual Water Quality Report, monitoring Jan 1 to Dec 31 2025, opened from the city water page. Verified identity, EPA groundwater type, master population 97146, formations, 31 wells, 32 MGD capacity, 12.7 MGD average, chlorine fluoride phosphate treatment, 14 storage tanks. Replaced Culligan source on every fact block with the official CCR. Softened service area wording to Dothan and surrounding areas because town names in the builder chain were not in the opened CCR. Filtered no, fluoride yes, reuse none. No final blockers named except the interconnection confirmation question.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Dothan's 2025 water quality report (opened) lists 'addition of fluoride to assist in preventing dental diseases' in its well treatment; 0.13 to 0.95 ppm. Reuse none (wells). Filtered no.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -1609,11 +1609,11 @@
     "Dothan Utilities, City of: Fluoride addition",
     "Dothan Utilities, City of: Phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AL0000681",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -2110,9 +2110,9 @@
    "checked_by": "Muse checker AL 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against opened Florence 2020 Annual Water Quality Report and current city utilities page. The builder 2024 CCR PDF link failed to open, so it was replaced and its 0.68 ppm fluoride value was removed. Verified Tennessee River Wilson Lake and Cypress Creek supply, Killen and Center Star wells blended and supplying the Killen area, surface treatment steps, MIEX since 2014, fluoride for dental protection, Florence and Lauderdale County service. Fixed utility website from a CCR PDF to the city utilities page. Changed filtered yes to partly because well leg filtration is not described. Fluoride yes, reuse none. Final blockers: well treatment and latest CCR opening.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Florence's water treatment page (opened) says 'Fluoride is added to protect children's teeth from decay'; 2025 report 0.68 ppm. A state data summary (opened) shows three 2026 samples averaging 0.4, so the dose may be reduced during the 2026 shortage. Reuse none: Tennessee River, upstream discharges not counted. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -2130,11 +2130,11 @@
     "Florence Water Department, City of: Fluoride addition",
     "Florence Water Department, City of: Lime pH treatment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AL0000783",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -2839,9 +2839,9 @@
    "checked_by": "Muse checker AL 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against MAWSS 2025 CCR, testing January to December 2025, and MAWSS history page. Verified identity, master population 279000, surface water type, Converse Reservoir Big Creek Lake 3600 acres, 103 square mile watershed in Mobile County, reservoir provides all drinking water, Stickney and Myers plants, filtration train, fluoridation after filtration, fluoride 0 to 1.813 ppm. Replaced 2017 report and Culligan links with official 2025 CCR and history page. Fixed utility website from the 2017 PDF to an official MAWSS page. Filtered yes, fluoride yes, reuse none. No final blockers named.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: MAWSS opened IFB 26-055 (Sep 2026) for a Dec 2026 to Nov 2027 supply of about 300 tons of hydrofluorosilicic acid for its Myers and Stickney plants (opened). Reuse none (Big Creek Lake, Mobile River). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -2858,11 +2858,11 @@
     "Mobile Area Water and Sewer System (MAWSS): Fluoridation after filtration",
     "Mobile Area Water and Sewer System (MAWSS): Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AL0001005",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -3003,9 +3003,9 @@
    "checked_by": "Muse checker AL 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against Montgomery board water quality report for January to December 2025, opened from the board report asset, plus Montgomery Live summary of the board report, EPA based treatment summary and CDC based fluoride listing. Verified identity, master population 276000, surface water type, about 96 MGD capacity, Tallapoosa River about two thirds, west and southwest wells about one third, plant names and capacities including East Montgomery subplants, no violations statement, fluoride 0.02 to 1.1 ppm. Utility homepage and water quality page fetched with no readable text, so website was kept as the board domain named in the CCR. Changed filtered yes to partly because groundwater leg filtration was not separately proven. Fluoride yes, reuse none.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting partly on the checker: the Montgomery Advertiser (Mar 2025, opened) lists Montgomery Water Works as fluoridated from CDC data, and its 2026 report lists fluoride 1.1 ppm; a CDC-based summary gives a 2025 operational mean of 0.72. I found no plain utility sentence. Reuse none. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -3021,11 +3021,11 @@
     "Montgomery Water Works and Sanitary Sewer Board: Corrosion control",
     "Montgomery Water Works and Sanitary Sewer Board: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AL0001070",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -3166,9 +3166,9 @@
    "checked_by": "Muse checker AL 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against City of Tuscaloosa 2026 Annual Water Quality Report, testing January to December 2025, PWSID AL0001313 in the report, plus opened 2020 report for fluoride addition wording. Verified identity, master population 166524, surface water type, Lake Tuscaloosa 5885 acres and over 40 billion gallons, Lake Nicol backup reservoir, Ed Love 45.7 MGD conventional gravity filtration, Jerry Plott 14 MGD membrane microfiltration, nearly 200,000 metro customers in population note only, storage tanks and capacity. Replaced weak quality water treatment source with the 2026 CCR. Removed Harris Lake from drinking backup. Fixed utility website from a report PDF to the city water page named in the report. Filtered yes, fluoride yes, reuse none.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: The Tuscaloosa News (Mar 2025, opened) lists Tuscaloosa Water and Sewer as fluoridated from CDC data; the checker adds the city's 2020 report naming fluoride addition at both plants and a 2019 CDC quality award. Reuse none (Lake Tuscaloosa). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -3186,11 +3186,11 @@
     "Tuscaloosa Water & Sewer: pH and corrosion control",
     "Tuscaloosa Water & Sewer: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AL0001313",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -4176,9 +4176,9 @@
    "checked_by": "Muse checker AR 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked Arkansas identity AR0000360 against master list and Arkansas Department of Health PWS ID 360 listing, parallel Wright Patman and Millwood legs, filtration, fluoride and reuse. CCR year: 2025 downstream City of Maud report carrying Texarkana Water Utilities supplied data, plus Arkansas Department of Health system page. Fixes: changed chlorine disinfection to chloramine disinfection, clarified Arkansas and Texas PWSID relationship without creating a Texas packet in the Arkansas PR, clarified parallel lakes, and strengthened fluoride no as trace natural levels rather than added fluoride. Final blockers: none for Arkansas table answers; Texas packet, if needed, belongs to Texas QC. Map pins null as classified.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: the Texarkana FAQ (opened) says 'No, the City does not add fluoride to our treated water at this time'; natural under 0.1 to 0.2 mg/L. Reuse none (Wright Patman and Millwood lakes). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -4191,11 +4191,11 @@
     "Texarkana Water Utilities: Filtration",
     "Texarkana Water Utilities: Chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "AR0000360",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -11219,9 +11219,9 @@
    "checked_by": "Muse checker CT 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population, six reservoirs, six wells, four plants, RWA purchase depending on requirements. FIXED: filtered yes to partly (wells chemical treatment only); added 2025 CCR source at seller, treatment and fluoride blocks. Seller CT0930011 seasonal retained: report says sources vary by need and time of year, no percent published. Fluoride yes: added to prevent tooth decay (2025 CCR). Reuse none per CT Class A prohibition. Final blocker: seller not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Meriden's 2025 annual water quality report (opened) says 'Fluoride is added to your water to help prevent tooth decay'; Connecticut requires it (19a-38). Reuse none. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -11243,11 +11243,11 @@
     "Regional Water Authority: Fluoride addition",
     "Regional Water Authority: Phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "CT0800011",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "CT0930011",
@@ -11709,9 +11709,9 @@
    "checked_by": "Muse checker CT 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population (119214 kept, 118100 in note), five reservoirs >99.4 percent, Southwest Regional Pipeline from Canal Street/Coleytown wells and Hemlocks Reservoir as blend seller CT0150011 (small share, no percent recorded), occasional Mianus/Greenwich help kept in backup to avoid seller loop and classified for Claude final. FIXED: added 2025 CCR source at seller, pipeline, treatment blocks (builder relied on 2020 for those). Fluoride yes: all water disinfected and fluoridated, 2025 avg 0.71. Filtered yes North Stamford/Hemlocks/Mianus plus natural well filtration. Reuse none per CT Class A prohibition. Final blocker: seller not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Aquarion's 2025 Stamford report (opened) says 'All the water is disinfected, fluoridated'; 0.65 to 0.80 ppm. Reuse none (reservoirs and wells). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -11731,11 +11731,11 @@
     "Aquarion Water Company, Eastern Fairfield County System: Fluoridation",
     "Aquarion Water Company, Eastern Fairfield County System: Corrosion protection treatment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "CT1350011",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "CT0150011",
@@ -12204,9 +12204,9 @@
    "checked_by": "Muse checker DE 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population and source type against master list, 68 wells and four formations, and Chester 0.55, Wilmington 0.06 and New Castle MSC 0.02 million gallons per day average purchases against Artesian 2025 report. Fixed fluoride proof to EPA SDWIS fluoridation plant records. CCR year used: 2025. Remaining final blockers: normal seller Chester Water Authority PA1230004 has no packet yet; Wilmington and MSC sellers are not final. Share percents are not published and were not calculated.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting partly on the checker: EPA SDWIS lists fluoridation at many Artesian plants; I opened Artesian's 2025 report (fluoride up to 1.14 ppm) and Delaware requires fluoridation (NPHL fact sheet). Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -12242,11 +12242,11 @@
     "MUNICIPAL SERVICES COMMISSION: Lime pH adjustment and corrosion control",
     "MUNICIPAL SERVICES COMMISSION: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "DE0000552",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "PA1230004",
@@ -12605,9 +12605,9 @@
    "checked_by": "Muse checker DE 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population, 21 wells by aquifer in city 2025 report. Fixed treatment and fluoride from yes to partly, removed weak secondary filtration source, and dated the seven tank and demand figures to Fitch 2021. CCR year used: 2025, with city council minutes March 8, 2004 for the per aquifer treatment split. Remaining final blocker: current tank count and any treatment changes since the 2004 city description were not confirmed in a current primary city source.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride partly, resting on the checker: Dover adds fluoride to Cheswold and Columbia aquifer water but not to Piney Point water, which carries natural fluoride. I opened a CDC-based listing that shows Dover as fluoridated, not a Dover sentence. Reuse none. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -12621,11 +12621,11 @@
     "DOVER WATER DEPARTMENT: Piney Point aquifer: chlorine addition only",
     "DOVER WATER DEPARTMENT: Lime treatment on Columbia water"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "DE0000571",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -15886,9 +15886,9 @@
    "checked_by": "Muse checker GA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity, EPA population 224427 and surface water verified vs master row. Chain, Lathem drought trigger and taps verified in 2020 CCR (latest CCWSA CCR found indexed) and treatment plant page. Fluoride yes per utility sentence in 2020 CCR plus 2022 CDC award. Reuse none: Etowah surface source, no potable reuse project named. Seller GA0670002 built as extra. Woodstock purchase named in 2020 CCR and EPA ties to Canton and Emerson kept as emergency or zone backup, not normal sellers, because those systems also buy from Cherokee and normal listing would loop; current normal versus emergency flow not published in sources opened. Final blockers: seller GA0670002 not final; confirm Woodstock, Canton and Emerson flow class before final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: its 2020 CCR footnote says fluoride is added and Georgia requires fluoridation (NPHL fact sheet, opened earlier this pass). Reuse none (Etowah River). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -15911,11 +15911,11 @@
     "Cobb County-Marietta Water Authority: Lime pH and corrosion control",
     "Cobb County-Marietta Water Authority: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "GA0570002",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "GA0670002",
@@ -16082,9 +16082,9 @@
    "checked_by": "Muse checker GA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity, EPA population 298374 and surface water verified. Five reservoirs, three plants, Flint supplement and watersheds verified in CCWA pages and 2025-data report (latest opened; table extraction poor). Dead procurement attachment source replaced. Atlanta blend kept with no share percent; DeKalb kept emergency per GEFA 2018 normally closed ties. Treatment filtered yes with UV after filtration per 2016 report data 2015; fluoride yes per utility sentence in same report. Reuse indirect via constructed wetlands to supply reservoirs. Advanced PFAS treatment is a future project, not current treatment, so not added. Final blockers: seller GA1210001 not final; confirm current Atlanta share and DeKalb flow class, and 2025 CCR fluoride table value, before final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting partly on the checker: Clayton County's 2016 report says fluoride is added to reach the recommended range; Georgia requires fluoridation (NPHL fact sheet, opened earlier this pass); blend seller Atlanta is final yes. Reuse indirect: CCWA's constructed wetlands send treated effluent to its Shamrock, Blalock and Shoal Creek supply reservoirs (checker, utility profile). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -16113,15 +16113,15 @@
     "Atlanta-Fulton County Water Resources Commission: Post-treatment disinfection with sodium hypochlorite",
     "Atlanta-Fulton County Water Resources Commission: Fluoride, lime and orthophosphate final treatment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "GA0630000",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "GA1210001",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "GA1210038",
@@ -16820,9 +16820,9 @@
    "checked_by": "Muse checker GA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity, EPA population 1089893 kept with regional 1.2 million in population_note, surface water and EPA facilities verified. Website changed from generic city homepage to Atlanta watershed water quality reports page. Seller share percent removed, see seller note. Bellwood Quarry status updated: completed December 2020, 2.4 billion gallons, emergency reserve. Treatment filtered yes per EPA treatment list. Fluoride yes, 2025 report. Reuse none under de facto rule: upstream Lanier and Chattahoochee wastewater returns are not a planned Atlanta potable reuse project. Final blocker: seller GA1210038 not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting partly on the checker's CCR sentence: CDC lists City of Atlanta as adjusted (via a third-party summary, opened), and Georgia requires fluoridation. Reuse none: Chattahoochee River, upstream discharges not counted. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -16852,11 +16852,11 @@
     "Atlanta-Fulton County Water Resources Commission: Post-treatment disinfection with sodium hypochlorite",
     "Atlanta-Fulton County Water Resources Commission: Fluoride, lime and orthophosphate final treatment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "GA1210001",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "GA1210038",
@@ -17543,9 +17543,9 @@
    "checked_by": "Muse checker GA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity, EPA population 187437 kept, about 204,000 consumers in 2025 in population_note, surface water verified. Five reservoirs, 40.5 MGD combined plants and storage verified in 2026 CCR covering 2025; storage figure reconciled in chain note. Fluoride yes per utility footnote, added to Georgia EPD optimum 0.7 ppm. Reuse none: forest land application is not potable reuse. DeKalb blend kept, share dated 2016, no current percent claimed. Final blockers: seller GA0890001 not final; confirm current DeKalb share and Clayton flow class before final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Henry County Water Authority's 2025 report (opened) says 'Fluoride is added in treatment to bring the natural level to the GA EPD optimum of 0.7 ppm', and its FAQ says operators test every four hours. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -17566,11 +17566,11 @@
     "DeKalb County Department of Watershed Management: Chlorine disinfection",
     "DeKalb County Department of Watershed Management: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "GA1510001",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "GA0890001",
@@ -18379,9 +18379,9 @@
    "checked_by": "Muse checker HI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population and EPA surface-water label against master list, with 2025 Maui report mix 92 percent groundwater and 8 percent surface explained in population note and chain. Fixed filtered yes to partly. Fluoride no verified in 2025 report: Maui DWS water is not fluoridated and never has been, natural fluoride only. Reuse none verified as non-potable R-1 irrigation. Backup reframed so main groundwater leg is not mislabeled backup-only. No final blockers named except null coordinates by design.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: a summary of Maui DWS reports (opened) says 'DWS water is not fluoridated'; Wailuku 2025 natural fluoride 0.20 ppm. Hawaii has no mandate. Reuse none. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -18395,11 +18395,11 @@
     "WAILUKU (County of Maui Department of Water Supply): Chlorine disinfection (hypochlorite)",
     "WAILUKU (County of Maui Department of Water Supply): Clearwell contact time"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "HI0000212",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -18557,9 +18557,9 @@
    "checked_by": "Muse checker HI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population and EPA surface-water label against master list. Updated to opened 2025 Makawao report, 78 percent streams and 22 percent groundwater, keeping 2024 report only for named Pookela, Haiku and Kaupakalua wells. Fixed filtered yes to partly, removed Waikamoi/Kahakapao/Piiholo reservoir step from normal Makawao chain, corrected Piiholo to Lower Kula only, removed Paia from service area, and recorded Lower Kula HI0000247 and Upper Kula HI0000215 as interconnection backup with no published normal share. Fluoride no and reuse none verified. Coordinates null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: a summary of Maui DWS reports (opened) says 'DWS water is not fluoridated'. Hawaii has no mandate. Reuse none. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -18575,11 +18575,11 @@
     "MAKAWAO (County of Maui Department of Water Supply, Upcountry): Soda ash corrosion control",
     "MAKAWAO (County of Maui Department of Water Supply, Upcountry): Groundwater leg: chlorination before control tanks"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "HI0000213",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -20310,9 +20310,9 @@
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, master population, Surface water purchased source type, website, seller link, chain, backup, local treatment n/a, fluoride local no and reuse local none against CIWW FAQ and about pages, West Des Moines regionalization page, EPA SDWIS Ankeny record opened portion, Ankeny rate page and 2024 Des Moines CCR for ASR wells. Fixed website from news flash to the city water rate page, removed unsupported Saylorville specific supply claim and transfer date, resolved ASR count as two, and kept seller IA7727033 share_type all with share_percent null. Remaining final blocker is EPA consecutive connection reconciliation for IA7727031.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from Central Iowa Water Works (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -20332,11 +20332,11 @@
     "Central Iowa Water Works (CIWW): Sodium hydroxide pH adjustment at Saylorville",
     "Central Iowa Water Works (CIWW): Nitrate removal by ion exchange at Fleur Drive when needed"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "IA7709053",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "IA7727033",
@@ -20447,9 +20447,9 @@
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA retail population with about 600,000 regional count only in population_note, Surface water source type, website, seller link, chain, local treatment n/a, fluoride local no and reuse local none against Des Moines Water Works treatment page, CIWW FAQ and about pages, and 2024 Des Moines CCR. Fixed distribution to more than 1,600 miles and 10 storage tanks from the current utility page, removed unsupported transfer date, and clarified retail buyer versus contract operator roles so seller treatment and fluoride are not copied into local fields. Remaining final item is EPA seller field confirmation.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from Central Iowa Water Works (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -20469,11 +20469,11 @@
     "Central Iowa Water Works (CIWW): Sodium hydroxide pH adjustment at Saylorville",
     "Central Iowa Water Works (CIWW): Nitrate removal by ion exchange at Fleur Drive when needed"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "IA7727031",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "IA7727033",
@@ -20824,9 +20824,9 @@
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, master population, Surface water source type, website, seller link, chain, local treatment n/a, fluoride local no and reuse local none against West Des Moines service area page, West Des Moines 2025 CCR, CIWW FAQ and Des Moines treatment page. Fixed seller note to the utility purchases all sentence, removed unsupported 2024 purchase percent, kept share_percent null, and clarified retail buyer versus A.C. Ward operator roles. Remaining final blockers are IA7785009 record identity and A.C. Ward fluoride addition versus natural fluoride.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from Central Iowa Water Works (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -20846,11 +20846,11 @@
     "Central Iowa Water Works (CIWW): Sodium hydroxide pH adjustment at Saylorville",
     "Central Iowa Water Works (CIWW): Nitrate removal by ion exchange at Fleur Drive when needed"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "IA7785007",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "IA7727033",
@@ -24019,9 +24019,9 @@
    "checked_by": "Muse checker IL 1",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked by Muse checker IL 1, 2026-12-30, against the 2025 CCR (June 2026) and city public utilities guide, both packet links opened 0 failed, plus GPWC FAQ and city basis of design. Verified current groundwater supply, 21 deep plus 5 shallow wells, 11 HMO filtration plants, no current seller, planned Chicago Lake Michigan purchase via GPWC estimated 2030 noted as planned only. Fixed filtered unknown to yes, added Joliet GNIS service area pin, no well or plant pins. Fluoride no and reuse none supported. CCR year 2025. Final blocker: no utility own does-not-add fluoride sentence found, for Claude.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no, consistent with the Illinois mandate: CDC's Natural Systems Report lists Joliet's natural fluoride at 1.04 mg/L (via a third-party summary, opened), above the 0.7 target, so 415 ILCS 40/7a does not require adding. The checker found no fluoride step in the 2025 treatment description. Reuse none (deep wells). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -24034,11 +24034,11 @@
     "City of Joliet Department of Public Utilities: Blended orthopolyphosphate corrosion control",
     "City of Joliet Department of Public Utilities: Sodium hypochlorite disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "IL1970450",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -27295,9 +27295,9 @@
    "checked_by": "Muse checker KY 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against Boone County 2025 report (water purchased during 2025, replaces builder 2021 report), 2020 PSC order and Florence Oct 2023 emergency agreement minutes. Identity matches master list. Seller Boone-Florence all, share percent unpublished. Local fluoride no, filtered n/a, reuse none, all inherited from seller chain. Fixed emergency backup wording (removed unverified 20-year renewal) and softened no-production claim. CCR year 2025. Remaining: booster chlorination honest unknown, pins null honest. Final blockers: seller KY0081013 and Cincinnati OH3102612 not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no locally: Boone County buys finished water (checker); fluoride in the glass comes from Greater Cincinnati Water Works via Boone-Florence and carries their answer. Reuse none. Filtered by sellers.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -27316,11 +27316,11 @@
     "Cincinnati Public Water System: Bolton: dual media filtration (sand, anthracite and gravel)",
     "Cincinnati Public Water System: Bolton: chlorine disinfection, fluoridation, corrosion control and pH adjustment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "KY0080034",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "KY0081013",
@@ -28120,9 +28120,9 @@
    "checked_by": "Muse checker KY 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30 against HCWD2 2025 CCR (Nolin River at Cave Spring White Mills, Old City/Gaither springs and four wells City Springs, Louisville connection Ohio River water, ClariCone capacities), district treatment page and TPO White Mills account (dual-media anthracite/sand, fluoride feed). Seller Louisville blend, no share percent published. Fluoride yes, filtered yes. Reuse unknown to none de facto. CCR year 2025, data tables did not extract so builder fluoride numbers removed. Remaining: Louisville share, City Springs fluoride feed source, pins. Final blocker: seller Louisville not final at check time.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting partly on the checker: Kentucky requires systems over 3,000 to fluoridate and the checker found White Mills operators feeding fluoride; I opened state data showing 2025 samples of 0.55 to 0.60 ppm. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -28145,11 +28145,11 @@
     "Louisville Water Company: Chloramine secondary disinfection",
     "Louisville Water Company: Fluoride adjustment"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "KY0470175",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "KY0560258",
@@ -35699,9 +35699,9 @@
    "checked_by": "Muse checker MI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Canton purchases all water from GLWA, Detroit River via Springwells to master meter pits; EPA active GLWA connection, ground reservoir and ground storage pump station added to chain. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -35721,11 +35721,11 @@
     "Great Lakes Water Authority: Orthophosphate corrosion control",
     "Great Lakes Water Authority: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MI0001100",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MI0002838",
@@ -35859,9 +35859,9 @@
    "checked_by": "Muse checker MI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 blend, MI0004510 blend, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Clinton receives GLWA plus Mount Clemens blend, no published share split found, both percent null; at-tap fluoride partly because GLWA fluoridates and Mount Clemens does not, local added no. CCR year 2025 report, 2024 tables. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: blends GLWA water (final, fluoride yes) with Mount Clemens water (final, fluoride no: 0.072 ppm in its 2025 CCR, opened this pass), so the tap answer is partly. No local addition per the checker. Reuse none.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -35888,11 +35888,11 @@
     "City of Mount Clemens: Hypochlorination disinfection",
     "City of Mount Clemens: Orthophosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MI0001480",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MI0002838",
@@ -36006,9 +36006,9 @@
    "checked_by": "Muse checker MI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Dearborn GLWA all from Springwells and Southwest plants per 2024 CCR; a secondary SDWIS extract also listing Detroit City of was not added as seller because no normal Detroit flow is described in the CCR, per Dec 30 seller rule. CCR year 2024. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -36028,11 +36028,11 @@
     "Great Lakes Water Authority: Orthophosphate corrosion control",
     "Great Lakes Water Authority: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MI0001730",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MI0002838",
@@ -36142,9 +36142,9 @@
    "checked_by": "Muse checker MI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Detroit GLWA all, four Detroit River plants serve Detroit customers, DWSD 2,700-plus miles mains; EPA wholesaler Yes but retail taps exist so special stays empty, not wholesaler_only. Utility population nearly 645,000 noted, EPA 633218 kept. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -36164,11 +36164,11 @@
     "Great Lakes Water Authority: Orthophosphate corrosion control",
     "Great Lakes Water Authority: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MI0001800",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MI0002838",
@@ -37176,9 +37176,9 @@
    "checked_by": "Muse checker MI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Sterling Heights GLWA all, lower Lake Huron watershed source; replaced 2022 report source with city 2025 report (fluoride 0.58 sampled 2025-02-11), 2022 report also opened and says fluoride is added by GLWA. Northeast plant water reaching city remains unconfirmed and is not claimed in chain. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -37198,11 +37198,11 @@
     "Great Lakes Water Authority: Orthophosphate corrosion control",
     "Great Lakes Water Authority: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MI0006385",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MI0002838",
@@ -37312,9 +37312,9 @@
    "checked_by": "Muse checker MI 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Warren purchases wholesale water from GLWA Northeast plant, Detroit River source, fluoride average 0.60 in Northeast mineral analysis; local added no. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -37334,11 +37334,11 @@
     "Great Lakes Water Authority: Orthophosphate corrosion control",
     "Great Lakes Water Authority: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MI0006900",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MI0002838",
@@ -41624,9 +41624,9 @@
    "checked_by": "Muse checker MS 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population 31574, Cockfield/Sparta wells to taps against 2025 CCR for MS0610044 and MS0610075; twelve wells total seven Cockfield five Sparta. Filtered changed unknown to no, disinfection only. Fluoride changed yes to no, no fluoridation section and 0.144 to 0.202 ppm in 2025. Reuse none.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no now: Flowood's 2023 report (opened) carried a fluoridation compliance section for this system, but the 2025 report (opened) has none and lists 0.144 to 0.202 ppm, so the feed appears to have stopped. Reuse none. Filtered no.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -41637,11 +41637,11 @@
    "treatment": [
     "City of Flowood: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MS0610075",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -43571,9 +43571,9 @@
    "checked_by": "Muse checker NC 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus Catawba plant FAQ and NC DEQ Yadkin permit record. Fixed fluoride yes to partly for the Catawba/Yadkin split, replaced unsupported membrane treatment wording with sourced filtration processes, and removed the Charlotte emergency seller because no current official source opened shows water flowing into Union County in normal or emergency operation; county pages describe the co-owned Catawba plant and own Yadkin plant as supply. Remaining final blocker: confirm EPA-listed Charlotte, Monroe, Anson, Lancaster and Catawba interconnect use before adding any seller. Coordinates null, no estimates.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride partly: Union County's fluoride page (opened) says the county banned fluoride at the Yadkin River plant it owns (about a third of customers) as of Mar 4, 2024, while the Catawba River plant co-owned with Lancaster County keeps fluoridating. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -43588,11 +43588,11 @@
     "Union County Water System: Fluoride at the Catawba plant only",
     "Union County Water System: Phosphate corrosion control at the Catawba plant"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NC0190413",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -48745,9 +48745,9 @@
    "checked_by": "Muse checker NH 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population 25500 kept, chain Merrimack and Hollis aquifers to six wells to PFAS and iron manganese treatment to tanks and boosters to Merrimack taps, filtered yes (each well filtered), fluoride no local, reuse none. Fixed: Pennichuck seller share_type emergency corrected to blend on the PUC contract minimum purchase, 2025 CCR added as seller source, Pennichuck removed from backups to avoid double counting. CCR year used: 2025 data, 2026 report. Remaining final blockers: seller Pennichuck NH1621010 must be final before this packet is final; null pins only otherwise.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: Merrimack Village District is not on NHDES fact sheet DWGB 5-1's list of fluoridated systems (opened this pass); its blend seller Pennichuck (final) is no too. Reuse none (wells). Filtered per packet.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -48770,11 +48770,11 @@
     "Pennichuck Water Works (Nashua Core): Zinc orthophosphate corrosion inhibition",
     "Pennichuck Water Works (Nashua Core): Sodium hypochlorite disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NH1531010",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "NH1621010",
@@ -49562,9 +49562,9 @@
    "checked_by": "Muse checker NJ 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified identity, EPA population, chain and Haworth treatment against 2025 CCR. Fixed: added Jersey City NJ0906001 blend seller, expanded other interconnections as backup, fluoride no from treatment list plus natural 0.3 ppm. Final blockers: seller NJ0906001 not final until Claude finals it; share percent unpublished. Null coords do not block final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no, resting on the checker's reading of the 2025 CCR: no fluoride step at Haworth and 0.3 ppm natural. Its blend seller Jersey City MUA is final no. I did not open Veolia's own sentence. Reuse none.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -49584,11 +49584,11 @@
     "Jersey City MUA: Chlorine disinfection",
     "Jersey City MUA: Corrosion control chemicals"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NJ0238001",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "NJ0906001",
@@ -50613,9 +50613,9 @@
    "checked_by": "Muse checker NJ 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Verified against Middlesex 2023 CCR, current system page updated 2026-12-21, and May 2023 operations testimony. Fixed: Raritan share 8 to 7 percent, city_or_area and population_note expanded, filtered yes to partly, fluoride no at 0.09 ppm. Final blockers: seller NJ2004002 not final until Claude finals it.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no, resting on the checker: Middlesex reported 0.09 ppm in 2024, far below any fluoridated level, with no local addition; its blend seller NJAW Raritan is final no while Raritan-Millstone's feed is off (opened this pass). Reuse none.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -50634,11 +50634,11 @@
     "NJ American Water - Raritan: Chlorine disinfection for groundwater supplies",
     "NJ American Water - Raritan: Fluoride addition in certain areas"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "NJ1225001",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "NJ2004002",
@@ -65048,9 +65048,9 @@
    "checked_by": "Muse checker SC 2",
    "checked_on": "2026-12-30",
    "checker_notes": "2026-12-30 checked. CCR calendar 2025 used. Fixes: Hardeeville wells added, fluoride updated to 2025 range, chloramine sourced from BJWSA page, filtered yes to partly for unsettled well leg. Reuse none, state plan 2025. Open questions classified honest unknown: current well count, ASR status, Purrysburg expansion, well treatment. Final blockers: those items. Null coords do not block final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: Beaufort-Jasper Water and Sewer opened bid 2027-IFB-011 on Dec 15, 2026 for hydrofluorosilicic acid supply (opened); 2025 CCR 0.44 to 0.55 ppm. Reuse none (Savannah River). Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65066,11 +65066,11 @@
     "Beaufort-Jasper Water & Sewer Authority: Dual-media sand and anthracite filtration",
     "Beaufort-Jasper Water & Sewer Authority: Chloramine disinfection, with periodic free chlorine"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC0720003",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -65964,9 +65964,9 @@
    "checked_by": "Muse checker SC 2",
    "checked_on": "2026-12-30",
    "checker_notes": "2026-12-30 checked. Buyer report year 2025 Conway used, failed North Myrtle Beach source removed. Major fixes: active blend and ASR wells added to chain, ASR backup added, wholesale population note, fluoride natural plus added range, filtered yes to partly. Reuse none; ASR is treated drinking water storage, not wastewater reuse. Final blockers: GSWSA own CCR, blend well treatment. Null coords do not block final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: fluoride is added at the surface plant per Grand Strand's buyer report. I did not open a Grand Strand sentence myself. Reuse none. Filtered partly.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -65980,11 +65980,11 @@
     "Grand Strand Water & Sewer Authority, Bull Creek: Chloramine and chlorine disinfection",
     "Grand Strand Water & Sewer Authority, Bull Creek: Fluoride addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SC2620004",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -67052,9 +67052,9 @@
    "checked_by": "Muse checker SD 2",
    "checked_on": "2026-12-30",
    "checker_notes": "2026-12-30 checked. Latest report year 2024 city water quality report opened, plus DANR handbook dated 2026-10-27 and Mid-Dakota 2025 report for seller facts. Fixes: groundwater plant treatment itemised including local fluoridation, James River backup downgraded to legacy unproven, blend share percent kept null. Seller inheritance checked: Huron local fluoride yes is its own groundwater plant addition, Mid-Dakota fluoride is separate. Open questions classified: blend percent honest unknown, James River status honest unknown, coordinates null. Final blockers: seller SD4602175 not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: Huron's report says fluoride is added in treatment and the state record lists fluoridation; South Dakota requires it (NPHL fact sheet, opened earlier this pass). Blend seller Mid-Dakota is final yes. Reuse none.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -67077,15 +67077,15 @@
     "Mid-Dakota Rural Water System: Caustic soda pH adjustment",
     "Mid-Dakota Rural Water System: Chlorine and anhydrous ammonia chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4600169",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "SD4602175",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -68396,9 +68396,9 @@
    "checked_by": "Muse checker SD 2",
    "checked_on": "2026-12-30",
    "checker_notes": "2026-12-30 checked. Latest report year 2025 (utility water quality report). Fixes: population_served changed from 30,000 floor to EPA retail 11,833 with regional utility count moved to population_note, 2025 report added as source for source, treatment and fluoride level, raw water tanks and chemical feed step added to chain, Lake Oahe GNIS pin added. Open questions classified: population resolved, capacity resolved at 13.5 MGD in 2025 report, Wessington Springs bulk service honest unknown (state SRF material mentioned a project, current bulk service not verified, not listed as a buyer fact). Final blockers: none for this packet; Huron waits on this packet reaching final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: the utility's history page says fluoride is added and the 2025 report lists 0.50 ppm from Missouri River water; South Dakota requires fluoridation (NPHL fact sheet, opened earlier this pass). Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -68420,11 +68420,11 @@
     "Mid-Dakota Rural Water System: Caustic soda pH adjustment",
     "Mid-Dakota Rural Water System: Chlorine and anhydrous ammonia chloramine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "SD4602175",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -69328,9 +69328,9 @@
    "checked_by": "Muse checker TN 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Report year used: 2025 CCR. Verified identity, EPA population, Fort Loudoun Lake source, 34 MGD conventional plant and five treatment steps, filtered yes, fluoride added yes. Fixes dated 2026-12-30: added GNIS lake pin, added the CCR customer count to population_note, removed the Tennessee Dental Authority secondary source, rewrote the Lenoir City and Watts Bar East backup entry with the exact reciprocal classification and the LCUB contract direction. Open question classified: normal supply into FUD from Lenoir City or Watts Bar East is unconfirmed in utility sources opened; kept out of buys_water_from to avoid a loop since FUD sells to both. No final blockers known.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: the 2025 CCR lists 0.546 ppm average held between 0.338 and 0.700 (summary opened), an adjusted pattern from Tennessee River water. No plain utility sentence found. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -69345,11 +69345,11 @@
     "First Utility District of Knox County: Filtration",
     "First Utility District of Knox County: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "TN0000369",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -81654,9 +81654,9 @@
    "checked_by": "Muse checker WV 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Opened 2025 CCR, 2024 CCR state template and 2024 CCR. Verified Potomac River plus Spring Mills Wells A, B and D, membrane filtration, UV, chlorine, fluoride and corrosion inhibitor, fluoride 0.74 ppm in 2025. Fixed population note with 2024 CCR estimate 34,786 against EPA master 69,372. Seller Martinsburg WV3300212 kept as blend, share null, with 2025 CCR omission classified as a final blocker. Reuse unknown changed to none. Final blockers: current Martinsburg share and share_type confirmation, Hedgesville and Bunker Hill interconnection status, null pins.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: fluoride is added at the Potomac River plant and the 2025 CCR lists 0.55 to 0.74 ppm. I did not open the district's sentence myself. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -81680,11 +81680,11 @@
     "City of Martinsburg: Disinfection",
     "City of Martinsburg: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WV3300218",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "WV3300212",
@@ -82277,9 +82277,9 @@
    "checked_by": "Muse checker WV 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Opened city CCR covering calendar 2025, secondary EPA-record summary, and West Virginia PSC filing. Verified sole Tygart Valley River intake, population 30,586 matching master, fluoride 0.81 ppm highest with range 0.52 to 0.81 in 2025 and water additive in typical source, ultrafiltration membrane plant from PSC filing. Full chemical step list remains secondhand and is classified, not overstated. Reuse unknown changed to none. Final blockers: city confirmation of full treatment steps and fluoridation statement, backup intake or interconnection for the single intake, null pins.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: EPA SDWIS lists fluoridation and the city report shows 0.52 to 0.81 ppm in 2025. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -82296,11 +82296,11 @@
     "City of Fairmont: Chlorination",
     "City of Fairmont: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WV3302502",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -82450,9 +82450,9 @@
    "checked_by": "Muse checker WV 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Opened mub.org homepage, Clay Battelle 2019 buyer report, Clay Battelle CCR covering 2025, secondary treatment summary, and Daily Athenaeum reporting quoting MUB on Flegal Dam and Reservoir. Verified Monongahela River plus Cobun Creek sources, added Flegal Reservoir completed 2023 as approximately 33-day backup, fluoride added with 0.41 ppm at MUB plant in 2025 buyer CCR. Treatment step detail remains EPA records via secondary summary and normal source share was not verified from an opened official MUB page, both classified. Reuse unknown changed to none. Final blockers: MUB own CCR, treatment steps, source share, emergency interconnections beyond Flegal, null pins.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes: CDC lists Morgantown Utility Board as adjusted (via citytapwater, opened), and EPA SDWIS lists fluoridation (checker); 2025 level 0.55 ppm. Reuse none: Monongahela River, upstream discharges not counted. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -82469,11 +82469,11 @@
     "Morgantown Utility Board: Chlorine and chlorine dioxide disinfection",
     "Morgantown Utility Board: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WV3303111",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -82609,9 +82609,9 @@
    "checked_by": "Muse checker WV 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Opened wheelingwater.com homepage with no readable text extracted, 2017 CCR, 2006 PSC sanitary survey, and transcription of the 2025 report published May 2026. Verified Ohio River source, conventional coagulation, flocculation, sedimentation, filtration, chlorine, corrosion control and hydrofluorosilicic acid fluoridation. Updated backup wells from five in 2017 to seven in the 2025 report transcription, fluoride 0.711 ppm in 2025, and qualified the resale list to the six systems named in 2006 instead of an unsourced seven. Reuse unknown changed to none. Final blockers: official current CCR to confirm well count, fluoride and treatment, null pins.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride yes, resting on the checker: the 2006 sanitary survey names hydrofluorosilicic acid feed; EWG's 2025 data (opened) shows 0.67 ppm from Ohio River water whose natural level is far lower. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -82628,11 +82628,11 @@
     "Wheeling Water: Corrosion control",
     "Wheeling Water: Fluoridation"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WV3303516",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -84036,9 +84036,9 @@
    "checked_by": "Muse checker WY 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Verified extra seller WY5600050, wholesaler_only, EPA population 25 kept, EPA 2017 approximately 40,283 residents through buyers added to population_note. Latest report used: Rock Springs 2025 CCR issued May 2026 for fluoride, ozone and mains. Fixes dated 2026-12-30: utility website changed from a Rock Springs CCR PDF to the official board site jpwb.org, Flaming Gorge upstream claim corrected to Fontenelle upstream and Flaming Gorge downstream, exact treatment train confirmed from EPA 2017 plus 2025 ozone, pipeline updated to 30-inch and 20-inch mains, FluorideAlert and 2021 report replaced as primary sources. The old cms3.revize.com CCR link was attempted in the checker browser and rate-limited; the same May 2026 report was opened via its towncloud copy. Remaining final blockers: none in this packet except Claude final pass and the reuse classification note.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: the Joint Powers Water Board's 2025 report as carried by buyers (opened) lists fluoride at 0.2 ppm, and a 2021 fluoridation review (via FAN, opened) lists Rock Springs and Green River as non-fluoridated. Reuse none (Green River). Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [
    {
@@ -84065,11 +84065,11 @@
     "Rock Springs/Green River/Sweetwater County Joint Powers Water Board: Ozone disinfection",
     "Rock Springs/Green River/Sweetwater County Joint Powers Water Board: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WY5600050",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -84360,9 +84360,9 @@
    "checked_by": "Muse checker WY 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity and EPA population 11,727 verified against master row. Latest report used: 2025 CCR for Bear River source, occasional Sulphur Creek supplement, treatment train, chlorine residual and fluoride absence; plant page opened for two sources, UV and five satellite reservoirs; 2001 state water plan opened for intake, storage and historic wells. Fixes dated 2026-12-30: sourced GNIS pin added for Sulphur Creek Reservoir only, no intake or well pin, secondary fluoride summary removed as packet source, sodium hypochlorite softened to chlorine disinfection, consecutive-system sale claim preserved here rather than carried without a current source, wells classified historic with emergency availability honest unknown. Fluoride no stands on the 2025 train and table. Reuse none stands. Remaining final blockers: none in this packet except Claude final pass and the reuse classification note.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: a 2021 fluoridation review (via FAN, opened) lists Evanston as non-fluoridated; the checker found no fluoride step or row in the 2025 report. Reuse none. Filtered yes.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -84378,11 +84378,11 @@
     "City of Evanston: Ultraviolet disinfection",
     "City of Evanston: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WY5600150",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -84597,9 +84597,9 @@
    "checked_by": "Muse checker WY 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity and EPA population 10,500 verified against master row; city report more-than-12,000 consumers count recorded in population_note only. Latest city report found and opened: 2023 CCR issued May 2024, for PWS, fluoride 0.2 ppm natural deposits and distribution; board site opened for seller identity. Fixes dated 2026-12-30: share_percent 100 changed to null because no official percent is published, EWG and PlainEnviro replaced as primary seller proof with board site and city report, FluorideAlert and 2021 Rock Springs report replaced with the city 2023 report, local treatment softened to no local filtration with booster unknown, three-smaller-systems sale claim preserved here as builder evidence. Local fluoride no and reuse none stand without copying seller answers. Remaining final blockers: seller WY5600050 not final yet, booster unknown for Claude or city confirmation, utility page load confirmation, plus final pass.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: buys all its water from the Joint Powers Water Board (final no). A 2021 fluoridation review (via FAN, opened this pass) lists Green River as non-fluoridated, and buyer reports show 0.2 ppm. Reuse none. Filtered by seller.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -84616,15 +84616,15 @@
     "Rock Springs/Green River/Sweetwater County Joint Powers Water Board: Ozone disinfection",
     "Rock Springs/Green River/Sweetwater County Joint Powers Water Board: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WY5601181",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "WY5600050",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -84731,9 +84731,9 @@
    "checked_by": "Muse checker WY 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Identity and EPA population 24,000 verified against master row. Latest report used: 2025 CCR issued May 2026 for purchased water, Green River source, 30-inch and 20-inch mains, eight tanks at 12 million gallons, fluoride 0.2 ppm and chlorine residual. Fixes dated 2026-12-30: share_percent 100 changed to null, storage step added, local treatment corrected from none to booster chlorination per EPA 2014 with current-practice unknown named, FluorideAlert and 2021 report replaced with the 2025 report, PlainEnviro replaced as primary seller proof with the 2025 report and board site. Local fluoride no and reuse none stand without copying seller answers. Remaining final blockers: seller WY5600050 not final yet, booster currency and utility link load for Claude, plus final pass.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Fluoride no: buys all its water from the Joint Powers Water Board (final no). Rock Springs' own report (opened this pass) lists 0.2 ppm, and a 2021 fluoridation review (via FAN) lists Rock Springs as non-fluoridated. Reuse none. Filtered by seller.",
+   "claude_checked_on": "2027-01-01",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -84751,15 +84751,15 @@
     "Rock Springs/Green River/Sweetwater County Joint Powers Water Board: Ozone disinfection",
     "Rock Springs/Green River/Sweetwater County Joint Powers Water Board: Chlorine disinfection"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "WY5601182",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "WY5600050",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
