@@ -178,3 +178,6 @@ Sellers are listed only where a report shows water flowing into the buyer in nor
 
 ## Wholesaler-only population (Dec 30)
 - A packet marked `special: "wholesaler_only"` has no retail taps, so `population_served` may stay empty. Every other packet still needs EPA's number.
+
+## Seller water as delivered to one buyer (Jan 1)
+- When a seller's own answer is `partly` because different plants feed different buyers (MWRA: Carroll is fluoridated, other supply areas are not), the buyer's `buys_water_from` entry can carry `delivered: {fluoride, filtered, potable_reuse, sources}` for the water it actually gets. Each field is optional, and `sources` is required. The tap answer uses it in place of the seller's overall answer.

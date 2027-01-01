@@ -171,6 +171,17 @@ def validate_packet(path, p, packets, master=None):
             seen.add(sid)
         if b.get("share_type") not in SHARE_TYPES:
             f.append(Finding("error", "bad_enum", f"{where} share_type '{b.get('share_type')}' not one of {sorted(SHARE_TYPES)}"))
+        dv = b.get("delivered")
+        if dv is not None:
+            okv = {"fluoride": {"yes", "no", "partly"}, "potable_reuse": REUSE - {"unknown"},
+                   "filtered": {"yes", "no", "partly"}}
+            for k, v in dv.items():
+                if k == "sources":
+                    continue
+                if k not in okv or v not in okv[k]:
+                    f.append(Finding("error", "bad_enum", f"{where} delivered.{k} '{v}' not allowed"))
+            if not dv.get("sources"):
+                f.append(Finding("error", "missing_source", f"{where} delivered has no sources"))
         sp = b.get("share_percent")
         if sp is not None and not (isinstance(sp, (int, float)) and 0 < sp <= 100):
             f.append(Finding("error", "bad_share", f"{where} share_percent must be 1-100 or null"))
@@ -339,7 +350,14 @@ def effective(pid, packets, _trail=None):
         treat += e["treatment"]
         if st == "seasonal":
             notes.append(f"Part of the year, water comes from {b.get('name') or sid}.")
-        parts.append((e["fluoride"], e["potable_reuse"], e["filtered"]))
+        dv = b.get("delivered") or {}
+        # a seller whose own answer is "partly" because different plants feed different buyers can
+        # say, per buyer, what its water is like as delivered to this buyer (sourced in the entry)
+        parts.append((dv.get("fluoride", e["fluoride"]), dv.get("potable_reuse", e["potable_reuse"]),
+                      dv.get("filtered", e["filtered"])))
+        if dv:
+            notes.append(f"Water from {b.get('name') or sid} as delivered here: "
+                         + ", ".join(f"{k} {v}" for k, v in dv.items() if k != "sources") + ".")
         if not seller_chain and st in ("all", "blend"):
             seller_chain = e["chain"]
 
