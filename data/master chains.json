@@ -30799,10 +30799,16 @@
     "name": "Massachusetts Water Resources Authority (MWRA)",
     "share_type": "all",
     "share_percent": 100,
-    "notes": "BWSC purchases water from MWRA for distribution in Boston; every glass is bought MWRA water.",
+    "notes": "BWSC purchases water from MWRA for distribution in Boston; every glass is bought MWRA water. Delivered water comes from MWRA's Carroll plant, which adds fluoride at 0.7 mg/L; Boston and Quincy are both on MWRA's list of communities Carroll serves (MWRA Carroll page, opened Jan 1, 2027).",
     "sources": [
      "https://www.mwra.com/sites/default/files/2025-06/Boston2025.pdf"
-    ]
+    ],
+    "delivered": {
+     "fluoride": "yes",
+     "sources": [
+      "https://www.mwra.com/node/1437"
+     ]
+    }
    }
   ],
   "chain": [
@@ -30869,16 +30875,18 @@
    "checked_by": "Muse checker MA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Opened BWSC homepage, MWRA Boston 2025 report with 2024 test results and MWRA Carroll plant page listing Boston as served. Seller MWRA all 100 percent confirmed. Local treatment filtered n/a pass-through, local fluoride no with MWRA Carroll fluoride inherited, local reuse none. Null pins do not block final. Final blocker: seller not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buys all its water from MWRA. MWRA's Carroll Water Treatment Plant page lists Boston among the communities it serves and lists hydrofluorosilicic acid at 0.7 mg/L 'for dental health' in its treatment table, so the seller entry carries delivered fluoride yes (new DECISIONS rule, Jan 1). Filtered no (Carroll uses ozone and UV, no filtration). Reuse none (Quabbin and Wachusett).",
+   "claude_checked_on": "2026-12-31",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "partly",
+   "fluoride": "yes",
    "potable_reuse": "none",
    "filtered": "no",
-   "notes": [],
+   "notes": [
+    "Water from Massachusetts Water Resources Authority (MWRA) as delivered here: fluoride yes."
+   ],
    "treatment": [
     "Massachusetts Water Resources Authority (MWRA): Ozone primary disinfection at Carroll",
     "Massachusetts Water Resources Authority (MWRA): Sodium bisulfite to quench ozone",
@@ -30888,11 +30896,11 @@
     "Massachusetts Water Resources Authority (MWRA): Chloramine residual disinfection",
     "Massachusetts Water Resources Authority (MWRA): UV and chlorine at Brutsch for Chicopee Valley Aqueduct communities"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MA3035000",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MA6000000",
@@ -31246,10 +31254,16 @@
     "name": "Massachusetts Water Resources Authority (MWRA)",
     "share_type": "all",
     "share_percent": 100,
-    "notes": "The City of Quincy purchases its water directly from the MWRA, delivered through five MWRA master meters into the city distribution system.",
+    "notes": "The City of Quincy purchases its water directly from the MWRA, delivered through five MWRA master meters into the city distribution system. Delivered water comes from MWRA's Carroll plant, which adds fluoride at 0.7 mg/L; Boston and Quincy are both on MWRA's list of communities Carroll serves (MWRA Carroll page, opened Jan 1, 2027).",
     "sources": [
      "https://www.mwra.com/media/file/quincy2025pdf"
-    ]
+    ],
+    "delivered": {
+     "fluoride": "yes",
+     "sources": [
+      "https://www.mwra.com/node/1437"
+     ]
+    }
    }
   ],
   "chain": [
@@ -31316,16 +31330,18 @@
    "checked_by": "Muse checker MA 2",
    "checked_on": "2026-12-30",
    "checker_notes": "Checked 2026-12-30. Opened MWRA Quincy 2025 report with 2024 test results, MWRA Carroll plant page and City of Quincy Water, Sewer and Drain Division page. Seller MWRA all 100 percent through five master meters confirmed. Local treatment filtered n/a pass-through, local fluoride no with MWRA Carroll fluoride inherited, local reuse none. Utility website replaced with official city division page. Null pins do not block final. Final blocker: seller not final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "claude_check": "Claude final pass: validator clean. Buys all its water from MWRA. MWRA's Carroll Water Treatment Plant page lists Quincy among the communities it serves and lists hydrofluorosilicic acid at 0.7 mg/L 'for dental health', so the seller entry carries delivered fluoride yes (new DECISIONS rule, Jan 1). Filtered no. Reuse none (Quabbin and Wachusett).",
+   "claude_checked_on": "2026-12-31",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
-   "fluoride": "partly",
+   "fluoride": "yes",
    "potable_reuse": "none",
    "filtered": "no",
-   "notes": [],
+   "notes": [
+    "Water from Massachusetts Water Resources Authority (MWRA) as delivered here: fluoride yes."
+   ],
    "treatment": [
     "Massachusetts Water Resources Authority (MWRA): Ozone primary disinfection at Carroll",
     "Massachusetts Water Resources Authority (MWRA): Sodium bisulfite to quench ozone",
@@ -31335,11 +31351,11 @@
     "Massachusetts Water Resources Authority (MWRA): Chloramine residual disinfection",
     "Massachusetts Water Resources Authority (MWRA): UV and chlorine at Brutsch for Chicopee Valley Aqueduct communities"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "MA3243000",
-     "status": "checked"
+     "status": "final"
     },
     {
      "pwsid": "MA6000000",
