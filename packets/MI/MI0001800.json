@@ -1,106 +1,106 @@
 {
- "pwsid": "MI0001800",
- "system_name": "Detroit Water and Sewerage Department (City of Detroit)",
- "state": "MI",
- "city_or_area": "Detroit, Michigan",
- "population_served": 633218,
- "population_note": "EPA/master-list number kept as population_served (633218). DWSD about page and 2025 report say city population nearly 645,000 / more than 645,000 residents; utility count recorded here only.",
- "epa_source_type": "Surface water",
- "utility_website": "https://detroitmi.gov/departments/water-and-sewerage-department/dwsd-resources/about-dwsd",
- "special": "",
- "buys_water_from": [
-  {
-   "pwsid": "MI0002838",
-   "name": "Great Lakes Water Authority",
-   "share_type": "all",
-   "share_percent": null,
-   "notes": "Detroit buys all of its treated water from GLWA. Detroit customers are served by the four GLWA plants that treat Detroit River water; DWSD delivers it through more than 2,700 miles of city water mains. Share percent not published in the sources used, so share_percent is null.",
-   "sources": [
-    "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
-    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800",
-    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-   ]
-  }
- ],
- "chain": [
-  {
-   "step": 1,
-   "kind": "pipeline",
-   "name": "GLWA transmission lines into Detroit",
-   "what_happens_here": "GLWA treats drinking water and transports it to Detroit's distribution system through transmission lines.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-   "sources": [
-    "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
-   ]
-  },
-  {
-   "step": 2,
-   "kind": "pipeline",
-   "name": "DWSD water mains",
-   "what_happens_here": "DWSD delivers treated water to neighborhoods through more than 2,700 miles of water mains to the service line of each home or business.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-   "sources": [
-    "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
-   ]
-  },
-  {
-   "step": 3,
-   "kind": "service_area",
-   "name": "Detroit taps",
-   "what_happens_here": "Treated Detroit River water reaches Detroit homes and businesses through the DWSD distribution system.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-   "sources": [
-    "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
-   ]
-  }
- ],
- "backup_sources": [],
- "treatment_local": {
-  "steps": [
-   "Distribution of purchased finished water through local mains"
+  "pwsid": "MI0001800",
+  "system_name": "Detroit Water and Sewerage Department (City of Detroit)",
+  "state": "MI",
+  "city_or_area": "Detroit, Michigan",
+  "population_served": 633218,
+  "population_note": "EPA/master-list number kept as population_served (633218). DWSD about page and 2025 report say city population nearly 645,000 / more than 645,000 residents; utility count recorded here only.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://detroitmi.gov/departments/water-and-sewerage-department/dwsd-resources/about-dwsd",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MI0002838",
+      "name": "Great Lakes Water Authority",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Detroit buys all of its treated water from GLWA. Detroit customers are served by the four GLWA plants that treat Detroit River water; DWSD delivers it through more than 2,700 miles of city water mains. Share percent not published in the sources used, so share_percent is null.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+      ]
+    }
   ],
-  "filtered": "n/a",
-  "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
-  "sources": [
-   "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
-   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800"
-  ]
- },
- "fluoride_local": {
-  "added": "no",
-  "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
-  "sources": [
-   "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
-   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800",
-   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-  ]
- },
- "recycled_water_local": {
-  "potable_reuse": "none",
-  "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
-  "sources": [
-   "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
-  ]
- },
- "local_knowledge": "Detroit built the regional system, then leased the plants to GLWA in 2016; DWSD still runs the city's 2,700 miles of mains.",
- "open_questions": [
-  "Checker 2026-12-30: pins left null, no GNIS/published coordinates added in this pass; null pins do not block final per Claude notes, intakes/wells stay unpinned.",
-  "No local booster chlorination, emergency interconnection or backup beyond seller redundancy was described in report/EPA sources checked, except storage named in chain where EPA lists it; honest unknown, not a check blocker."
- ],
- "review": {
-  "built_by": "Muse builder MI",
-  "built_on": "2026-12-29",
-  "checked_by": "Muse checker MI 2",
-  "checked_on": "2026-12-30",
-  "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Detroit GLWA all, four Detroit River plants serve Detroit customers, DWSD 2,700-plus miles mains; EPA wholesaler Yes but retail taps exist so special stays empty, not wholesaler_only. Utility population nearly 645,000 noted, EPA 633218 kept. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-  "claude_check": "",
-  "claude_checked_on": "",
-  "status": "checked"
- }
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "GLWA transmission lines into Detroit",
+      "what_happens_here": "GLWA treats drinking water and transports it to Detroit's distribution system through transmission lines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "DWSD water mains",
+      "what_happens_here": "DWSD delivers treated water to neighborhoods through more than 2,700 miles of water mains to the service line of each home or business.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Detroit taps",
+      "what_happens_here": "Treated Detroit River water reaches Detroit homes and businesses through the DWSD distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased finished water through local mains"
+    ],
+    "filtered": "n/a",
+    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+    "sources": [
+      "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+    "sources": [
+      "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001800",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+    "sources": [
+      "https://detroitmi.gov/sites/detroitmi.localhost/files/2026-06/DWSD%20-%20WQR%20-%202025%20-%20Final%20-1.pdf"
+    ]
+  },
+  "local_knowledge": "Detroit built the regional system, then leased the plants to GLWA in 2016; DWSD still runs the city's 2,700 miles of mains.",
+  "open_questions": [
+    "Checker 2026-12-30: pins left null, no GNIS/published coordinates added in this pass; null pins do not block final per Claude notes, intakes/wells stay unpinned.",
+    "No local booster chlorination, emergency interconnection or backup beyond seller redundancy was described in report/EPA sources checked, except storage named in chain where EPA lists it; honest unknown, not a check blocker."
+  ],
+  "review": {
+    "built_by": "Muse builder MI",
+    "built_on": "2026-12-29",
+    "checked_by": "Muse checker MI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Detroit GLWA all, four Detroit River plants serve Detroit customers, DWSD 2,700-plus miles mains; EPA wholesaler Yes but retail taps exist so special stays empty, not wholesaler_only. Utility population nearly 645,000 noted, EPA 633218 kept. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
+    "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+    "claude_checked_on": "2027-01-01",
+    "status": "final"
+  }
 }
