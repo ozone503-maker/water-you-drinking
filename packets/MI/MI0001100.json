@@ -1,118 +1,118 @@
 {
- "pwsid": "MI0001100",
- "system_name": "Canton Township",
- "state": "MI",
- "city_or_area": "Canton Township, Michigan",
- "population_served": 99627,
- "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
- "epa_source_type": "Surface water",
- "utility_website": "https://cantonmi.gov/210/Public-Works",
- "special": "",
- "buys_water_from": [
-  {
-   "pwsid": "MI0002838",
-   "name": "Great Lakes Water Authority",
-   "share_type": "all",
-   "share_percent": null,
-   "notes": "Canton purchases all of its water from GLWA: raw water is drawn from the Detroit River, treated at GLWA's Springwells plant, and transported via large transmission mains to master meter pits in Canton. Share percent not published in the sources used, so share_percent is null.",
-   "sources": [
-    "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF",
-    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100",
-    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-   ]
-  }
- ],
- "chain": [
-  {
-   "step": 1,
-   "kind": "pipeline",
-   "name": "GLWA transmission mains to Canton master meter pits",
-   "what_happens_here": "Treated Detroit River water is transported via large transmission mains to master meter pits in Canton.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-   "sources": [
-    "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
-   ]
-  },
-  {
-   "step": 2,
-   "kind": "pipeline",
-   "name": "Canton water distribution system",
-   "what_happens_here": "Canton Public Works operates the township distribution system, flushing dead-end mains and testing chlorine levels quarterly.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-   "sources": [
-    "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
-   ]
-  },
-  {
-   "step": 3,
-   "kind": "storage",
-   "name": "Ground reservoir and ground storage pump station",
-   "what_happens_here": "EPA SDWIS lists an active Canton ground reservoir and ground storage high-service pump station in distribution.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin: coordinates not published in sources used.",
-   "sources": [
-    "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100"
-   ]
-  },
-  {
-   "step": 4,
-   "kind": "service_area",
-   "name": "Canton taps",
-   "what_happens_here": "Purchased finished Detroit River water is distributed to Canton homes and businesses.",
-   "lat": null,
-   "lon": null,
-   "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
-   "sources": [
-    "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
-   ]
-  }
- ],
- "backup_sources": [],
- "treatment_local": {
-  "steps": [
-   "Distribution of purchased finished water through local mains"
+  "pwsid": "MI0001100",
+  "system_name": "Canton Township",
+  "state": "MI",
+  "city_or_area": "Canton Township, Michigan",
+  "population_served": 99627,
+  "population_note": "EPA/master-list number kept as population_served. Local system distributes purchased finished water; treatment is the seller's, recorded in the seller packet.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://cantonmi.gov/210/Public-Works",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MI0002838",
+      "name": "Great Lakes Water Authority",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "Canton purchases all of its water from GLWA: raw water is drawn from the Detroit River, treated at GLWA's Springwells plant, and transported via large transmission mains to master meter pits in Canton. Share percent not published in the sources used, so share_percent is null.",
+      "sources": [
+        "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+      ]
+    }
   ],
-  "filtered": "n/a",
-  "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
-  "sources": [
-   "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF",
-   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100"
-  ]
- },
- "fluoride_local": {
-  "added": "no",
-  "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
-  "sources": [
-   "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF",
-   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100",
-   "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
-  ]
- },
- "recycled_water_local": {
-  "potable_reuse": "none",
-  "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
-  "sources": [
-   "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
-  ]
- },
- "local_knowledge": "Canton's water crosses the county in GLWA transmission mains and enters the township at master meter pits.",
- "open_questions": [
-  "Checker 2026-12-30: pins left null, no GNIS/published coordinates added in this pass; null pins do not block final per Claude notes, intakes/wells stay unpinned.",
-  "No local booster chlorination, emergency interconnection or backup beyond seller redundancy was described in report/EPA sources checked, except storage named in chain where EPA lists it; honest unknown, not a check blocker."
- ],
- "review": {
-  "built_by": "Muse builder MI",
-  "built_on": "2026-12-29",
-  "checked_by": "Muse checker MI 2",
-  "checked_on": "2026-12-30",
-  "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Canton purchases all water from GLWA, Detroit River via Springwells to master meter pits; EPA active GLWA connection, ground reservoir and ground storage pump station added to chain. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
-  "claude_check": "",
-  "claude_checked_on": "",
-  "status": "checked"
- }
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "GLWA transmission mains to Canton master meter pits",
+      "what_happens_here": "Treated Detroit River water is transported via large transmission mains to master meter pits in Canton.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Canton water distribution system",
+      "what_happens_here": "Canton Public Works operates the township distribution system, flushing dead-end mains and testing chlorine levels quarterly.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Ground reservoir and ground storage pump station",
+      "what_happens_here": "EPA SDWIS lists an active Canton ground reservoir and ground storage high-service pump station in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: coordinates not published in sources used.",
+      "sources": [
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Canton taps",
+      "what_happens_here": "Purchased finished Detroit River water is distributed to Canton homes and businesses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin in this build: coordinates not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Distribution of purchased finished water through local mains"
+    ],
+    "filtered": "n/a",
+    "notes": "No local treatment plant or filtration is described in the utility report; the city or township operates the mains that carry purchased finished water to service lines. Filtered is n/a locally and inherited from the seller at the tap.",
+    "sources": [
+      "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "This system does not add fluoride itself: its report credits GLWA with delivering treated water and the local system with operating distribution mains, and EPA SDWIS lists no local fluoridation treatment process. Fluoride in the glass is inherited from the seller packet.",
+    "sources": [
+      "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0001100",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:MI0002838"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local recycled-water source: the only local source is purchased finished water. Any reuse answer for the usual glass comes from the seller packet.",
+    "sources": [
+      "https://www.cantonmi.gov/DocumentCenter/View/15574/Annual-Water-Quality-Report-PDF"
+    ]
+  },
+  "local_knowledge": "Canton's water crosses the county in GLWA transmission mains and enters the township at master meter pits.",
+  "open_questions": [
+    "Checker 2026-12-30: pins left null, no GNIS/published coordinates added in this pass; null pins do not block final per Claude notes, intakes/wells stay unpinned.",
+    "No local booster chlorination, emergency interconnection or backup beyond seller redundancy was described in report/EPA sources checked, except storage named in chain where EPA lists it; honest unknown, not a check blocker."
+  ],
+  "review": {
+    "built_by": "Muse builder MI",
+    "built_on": "2026-12-29",
+    "checked_by": "Muse checker MI 2",
+    "checked_on": "2026-12-30",
+    "checker_notes": "Verified identity/population/source vs EPA/master and website opened. Seller(s) MI0002838 all, percent null where unpublished, no self/duplicate/loop. Local filtered n/a, fluoride local no, reuse local none; app inherits seller answers at tap. Canton purchases all water from GLWA, Detroit River via Springwells to master meter pits; EPA active GLWA connection, ground reservoir and ground storage pump station added to chain. CCR year 2025. Remaining final blockers: seller_not_final until Claude finals normal-supply seller packet(s). Pins null.",
+    "claude_check": "Claude final pass: validator clean. Buyer: gets all its water from GLWA (final, fluoride yes). It adds nothing locally (checker), and local addition could not change a yes, so the tap answer is the seller's: fluoride yes. Reuse and filtered follow the seller's final packet.",
+    "claude_checked_on": "2027-01-01",
+    "status": "final"
+  }
 }
