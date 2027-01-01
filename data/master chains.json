@@ -19690,10 +19690,11 @@
   },
   "fluoride_local": {
    "added": "partly",
-   "notes": "Partly: some wells carry natural fluoride and need none added, while low fluoride wells at about 0.2 ppm get a little added to reach the recommended level, per the Waterloo Water Works general manager interview transcript. The 2025 report lists fluoride average 0.78 ppm, range 0.2 to 0.92 ppm.",
+   "notes": "Partly: some wells carry natural fluoride and need none added, while low fluoride wells at about 0.2 ppm get a little added to reach the recommended level, per the Waterloo Water Works general manager interview transcript. The 2025 report lists fluoride average 0.78 ppm, range 0.2 to 0.92 ppm. Round 10 follow-up 2026-12-30: the Waterloo 2025 Annual Drinking Water Quality Report lists fluoride source as erosion of natural deposits and water additive for the 2025 test year, average 0.78 ppm range 0.2 to 0.92, and the city hosted 2025 water analysis lists fluoride 0.78, so partly stands with no 2025 stop.",
    "sources": [
     "https://civicmedia.us/shows/kxel-live-and-local/2026/08/12/chad-coon-of-waterloo-water-works/transcript",
-    "https://iowaccr.org/wp-content/themes/ccr/downloadreport.php?id=1981&link=http://iowaccr.org/waterloo-waterworks"
+    "https://iowaccr.org/wp-content/themes/ccr/downloadreport.php?id=1981&link=http://iowaccr.org/waterloo-waterworks",
+    "https://www.cityofwaterlooiowa.com/Water%20Works/2025%20Water%20Analysis.pdf"
    ]
   },
   "recycled_water_local": {
@@ -19712,7 +19713,7 @@
    "built_on": "2026-12-29",
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Verified identity, master population, Groundwater source type, website, chain, treatment, fluoride and reuse against the opened Waterloo 2025 Annual Drinking Water Quality Report, Waterloo Water Works about page, and a 2026 interview transcript with the utility general manager on fluoride blending. Fixed city area by removing Evansdale, removed unsupported five and eight well split, towers and hardness value, changed fluoride yes to partly because some wells need no addition and low wells are dosed, and replaced the original city analysis PDF source throughout. The original PDF link itself was not opened because the browser fetch returned 429, so it was removed and superseded by the opened 2025 report and utility pages rather than claimed as opened. Remaining final item is naming the specific dosed wells if the utility publishes them.",
+   "checker_notes": "Verified identity, master population, Groundwater source type, website, chain, treatment, fluoride and reuse against the opened Waterloo 2025 Annual Drinking Water Quality Report, Waterloo Water Works about page, and a 2026 interview transcript with the utility general manager on fluoride blending. Fixed city area by removing Evansdale, removed unsupported five and eight well split, towers and hardness value, changed fluoride yes to partly because some wells need no addition and low wells are dosed, and replaced the original city analysis PDF source throughout. The original PDF link itself was not opened because the browser fetch returned 429, so it was removed and superseded by the opened 2025 report and utility pages rather than claimed as opened. Remaining final item is naming the specific dosed wells if the utility publishes them. Round 10 follow-up 2026-12-30: 2025 report water additive wording confirms partly, city 2025 analysis added.",
    "claude_check": "",
    "claude_checked_on": "",
    "status": "checked"
@@ -19833,9 +19834,10 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride is added to a level of 0.7 mg/L to help prevent tooth decay.",
+   "notes": "Fluoride is added to a level of 0.7 mg/L to help prevent tooth decay. Round 10 follow-up 2026-12-30: city treatment page still says fluoride is added to 0.7 mg/L, and the city FY2027 policy book water volume lists a fluoride chemical budget line for FY2026 and FY2027 requested, so no 2025 stop.",
    "sources": [
-    "https://cityofdubuque.org/522/Treatment-Process"
+    "https://cityofdubuque.org/522/Treatment-Process",
+    "https://www.cityofdubuque.org/DocumentCenter/View/63802/27-Policy-Book-Volume-I---Water"
    ]
   },
   "recycled_water_local": {
@@ -19853,10 +19855,10 @@
    "built_on": "2026-12-29",
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Verified identity, master population, Groundwater source type, website, chain, treatment, fluoride yes and reuse none against the city treatment process page and Water Department page opened 2026-12-30. No CCR was used. Fixed shallow and deep well depths to the city page values, fixed distribution to 330.4 miles, removed unsupported service connection count, oldest well dates and mid 1950s softening date. Open question resolved: two deep wells are Jordan and two are Mt. Simon, with corrected depth range. No remaining final blocker named from opened sources.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "checker_notes": "Verified identity, master population, Groundwater source type, website, chain, treatment, fluoride yes and reuse none against the city treatment process page and Water Department page opened 2026-12-30. No CCR was used. Fixed shallow and deep well depths to the city page values, fixed distribution to 330.4 miles, removed unsupported service connection count, oldest well dates and mid 1950s softening date. Open question resolved: two deep wells are Jordan and two are Mt. Simon, with corrected depth range. No remaining final blocker named from opened sources. Round 10 follow-up 2026-12-30: fluoride still added per city treatment page plus FY2026 to FY2027 fluoride budget line.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed on Dubuque's Treatment Process page ('Fluoride is added to a level of 0.7mg/L to help prevent tooth decay'); the checker also cites an FY2027 fluoride budget line. Reuse none.",
+   "claude_checked_on": "2026-12-31",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -19874,11 +19876,11 @@
     "Dubuque Water Works: Fluoridation to 0.7 mg/L",
     "Dubuque Water Works: Phosphate addition"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "IA3126052",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -19987,7 +19989,7 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "The city Water Division memo says fluoride has been added to Iowa City drinking water since 1953, with raw alluvial well water about 0.25 ppm in that memo. The 2019 report lists fluoride about 0.72 ppm, range 0.60 to 0.85, and the 2022 report lists 0.84 ppm, range 0.55 to 0.84.",
+   "notes": "The city Water Division memo says fluoride has been added to Iowa City drinking water since 1953, with raw alluvial well water about 0.25 ppm in that memo. The 2019 report lists fluoride about 0.72 ppm, range 0.60 to 0.85, and the 2022 report lists 0.84 ppm, range 0.55 to 0.84. Round 10 follow-up 2026-12-30: no readable 2025 or 2026 utility sentence confirming fluoride still added was found; the live city water page carries no fluoride sentence and the 2025 report document returned an access error when opened. No evidence of a 2025 stop was found either, so yes stays with this gap named for final.",
    "sources": [
     "https://www.iowa-city.org/WebLink/DocView.aspx?id=956414&dbid=0&repo=CityofIowaCity",
     "https://www.iowa-city.org/WebLink/DocView.aspx?id=1944700&dbid=0&repo=CityofIowaCity",
@@ -20005,14 +20007,15 @@
   },
   "local_knowledge": "Separate from the University of Iowa system, the spare rank 12 campus system. This is the city plant.",
   "open_questions": [
-   "Final pass: a direct official latest Iowa City CCR was not located in this check, so confirm current source mix, deep well aquifer names and standby status, and any phosphate step from the latest city report or Iowa DNR."
+   "Final pass: a direct official latest Iowa City CCR was not located in this check, so confirm current source mix, deep well aquifer names and standby status, and any phosphate step from the latest city report or Iowa DNR.",
+   "Final pass: round 10 follow-up 2026-12-30 found no readable 2025 or 2026 Iowa City utility sentence on fluoride still being added, and no evidence of a stop; confirm from the latest city report or Iowa DNR before final."
   ],
   "review": {
    "built_by": "Muse builder IA",
    "built_on": "2026-12-29",
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Verified identity, master population, Surface water source type, website, chain, treatment, fluoride yes and reuse against the Iowa City 2019 report, 2022 report, city Water Division page and city fluoridation memo. Fixed website to the city water page, added Lacina Meadows and Woodland Ridge to the service area, removed unsupported Silurian and Jordan names and depths and phosphate step, sourced fluoride addition from the city memo rather than the CCR table alone, and changed reuse unknown to none under the de facto reuse decision. Remaining final item is latest report confirmation of current source mix and deep well details.",
+   "checker_notes": "Verified identity, master population, Surface water source type, website, chain, treatment, fluoride yes and reuse against the Iowa City 2019 report, 2022 report, city Water Division page and city fluoridation memo. Fixed website to the city water page, added Lacina Meadows and Woodland Ridge to the service area, removed unsupported Silurian and Jordan names and depths and phosphate step, sourced fluoride addition from the city memo rather than the CCR table alone, and changed reuse unknown to none under the de facto reuse decision. Remaining final item is latest report confirmation of current source mix and deep well details. Round 10 follow-up 2026-12-30: Iowa City fluoride sentence gap named, no stop evidence found.",
    "claude_check": "",
    "claude_checked_on": "",
    "status": "checked"
@@ -20635,7 +20638,7 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "Fluoride levels are adjusted at the Fleur Drive and McMullen plants, and final Saylorville treatment adjusts fluoride, to help prevent tooth decay. A.C. Ward finished water listed fluoride at 1.1 ppm in the West Des Moines 2025 report, but an opened utility sentence proving Ward adds fluoride rather than carrying natural Jordan aquifer fluoride was not found, so that plant leg remains a final pass item.",
+   "notes": "Fluoride levels are adjusted at the Fleur Drive and McMullen plants, and final Saylorville treatment adjusts fluoride, to help prevent tooth decay. A.C. Ward finished water listed fluoride at 1.1 ppm in the West Des Moines 2025 report, but an opened utility sentence proving Ward adds fluoride rather than carrying natural Jordan aquifer fluoride was not found, so that plant leg remains a final pass item. Round 10 follow-up 2026-12-30: the Des Moines Water Works treatment page, written in current CIWW contract operator terms, says fluoride levels are adjusted at the regional plants and at final Saylorville treatment to help prevent tooth decay, so no 2025 stop at those plants. A.C. Ward leg remains as named below.",
    "sources": [
     "https://www.dmww.com/your_water/water_quality/treatment_process.php",
     "https://www.wdmww.com/CMDocs/WDMWW/WaterQuality/2025/West%20Des%20Moines%20CCR%202025.pdf"
@@ -20661,7 +20664,7 @@
    "built_on": "2026-12-29",
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Verified identity, EPA retail population 25 with about 600,000 served through members in population_note, Surface water source type, website, chain order, treatment, fluoride and reuse against CIWW about, facilities and FAQ pages, Des Moines Water Works treatment page, 2024 Des Moines CCR with 2023 results, and West Des Moines 2025 CCR. Fixed reuse unknown to none under the de facto reuse decision, added Grimes and Polk City member plants to the chain, added Saylorville Reservoir emergency backup, removed the unopened proof value of the ECHO shell link from the service area step, and softened the unsupported transfer date. Remaining final blockers are the A.C. Ward fluoride addition question and EPA record name confirmation for IA7727033.",
+   "checker_notes": "Verified identity, EPA retail population 25 with about 600,000 served through members in population_note, Surface water source type, website, chain order, treatment, fluoride and reuse against CIWW about, facilities and FAQ pages, Des Moines Water Works treatment page, 2024 Des Moines CCR with 2023 results, and West Des Moines 2025 CCR. Fixed reuse unknown to none under the de facto reuse decision, added Grimes and Polk City member plants to the chain, added Saylorville Reservoir emergency backup, removed the unopened proof value of the ECHO shell link from the service area step, and softened the unsupported transfer date. Remaining final blockers are the A.C. Ward fluoride addition question and EPA record name confirmation for IA7727033. Round 10 follow-up 2026-12-30: CIWW fluoride adjustment confirmed on current treatment page, Ward leg unchanged.",
    "claude_check": "",
    "claude_checked_on": "",
    "status": "checked"
@@ -21269,9 +21272,10 @@
   },
   "fluoride_local": {
    "added": "yes",
-   "notes": "After the contact basin, fluoride is added to the drinking water at the plant.",
+   "notes": "After the contact basin, fluoride is added to the drinking water at the plant. Round 10 follow-up 2026-12-30: city water plant page still says fluoride is added after the CT basin, and the utility 2025 Water Quality Report lists Southbridge fluoride 0.76 ppm, range 0.45 to 0.98, so no 2025 stop.",
    "sources": [
-    "https://www.sioux-city.org/736/Water-Plant"
+    "https://www.sioux-city.org/736/Water-Plant",
+    "https://www.sioux-city.org/Archive.aspx?ADID=101"
    ]
   },
   "recycled_water_local": {
@@ -21291,10 +21295,10 @@
    "built_on": "2026-12-29",
    "checked_by": "Muse checker IA 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Verified identity, master population, Surface water source type with city groundwater under direct influence wording explained, website, chain, treatment, fluoride yes and reuse against the city water plant page and city water quality document opened 2026-12-30. Fixed chain start by removing unsupported Big Sioux confluence wording and changed reuse unknown to none under the de facto reuse decision. Remaining final item is reconciling secondary consecutive connection listings, with no normal seller added on secondary evidence alone.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "checker_notes": "Verified identity, master population, Surface water source type with city groundwater under direct influence wording explained, website, chain, treatment, fluoride yes and reuse against the city water plant page and city water quality document opened 2026-12-30. Fixed chain start by removing unsupported Big Sioux confluence wording and changed reuse unknown to none under the de facto reuse decision. Remaining final item is reconciling secondary consecutive connection listings, with no normal seller added on secondary evidence alone. Round 10 follow-up 2026-12-30: fluoride still added per city plant page plus 2025 report level.",
+   "claude_check": "Claude final pass: validator clean. Fluoride yes confirmed on Sioux City's Water Plant page ('Following the CT Basin, fluoride is added to the drinking water'). Reuse none.",
+   "claude_checked_on": "2026-12-31",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -21312,11 +21316,11 @@
     "Sioux City Water Supply: Fluoridation",
     "Sioux City Water Supply: Phosphate corrosion control"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "IA9778054",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -33989,12 +33993,14 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Program yes, feed currently off: fluoride was added for dental health (2024 CCR sentence) since shortly after the 1968 vote, but addition stopped 2026-07-30 in the global fluoride shortage with no timetable to resume; no resumption found as of 2026-12-30, so today's glass gets no added fluoride. Restore to yes when dosing resumes.",
+   "notes": "Program yes, feed currently off: fluoride was added for dental health (2024 CCR sentence) since shortly after the 1968 vote, but addition stopped 2026-07-30 in the global fluoride shortage with no timetable to resume; no resumption found as of 2026-12-30, so today's glass gets no added fluoride. Restore to yes when dosing resumes. Round 10 follow-up 2026-12-30: no restart notice found. The Auburn Water District August 2026 packet says fluoride addition was suspended 2026-07-30 with suppliers offering no timetable, and the September 2026 packet lab table lists August 2026 fluoride as N/A with a fluoride offline 7/30/2026 note. District, Lewiston city and Lake Auburn commission sources searched through late 2026 show no resumption announcement, so no stays.",
    "sources": [
     "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf",
     "https://fluoridealert.org/news/no-fluoride-in-the-water-shortage-prompts-changes-in-maine-cities-of-lewiston-and-auburn/",
     "https://fluoridealert.org/news/how-a-global-fluoride-shortage-is-affecting-maines-water-systems/",
-    "https://awsd.org/wp-content/uploads/2026/08/AWSD-Fluoride-Statement.pdf"
+    "https://awsd.org/wp-content/uploads/2026/08/AWSD-Fluoride-Statement.pdf",
+    "https://awsd.org/wp-content/uploads/2026/08/AWD-August-Packet.pdf",
+    "https://awsd.org/wp-content/uploads/2026/09/AWD-September-Packet.pdf"
    ]
   },
   "recycled_water_local": {
@@ -34013,10 +34019,10 @@
    "built_on": "2026-12-29",
    "checked_by": "Muse checker ME 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Checked 2026-12-30. Opened 2024 CCR (latest official found; a 2025 CCR exists per secondary listings), LAWPC FAQ via Lewiston packet, fluoride shortage reporting and AWD fluoride statement. Chain, filtration exemption (filtered no), shared lake/plant with Lewiston and no seller link verified: co-owned source and plant, neither buys finished water. Fluoride changed yes to no for current glass: feed stopped 2026-07-30, no timetable, no resumption found; program and 1968 vote recorded. EPA population kept. Null pins do not block final. Final blocker: none except fluoride resumption date to recheck at final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "checker_notes": "Checked 2026-12-30. Opened 2024 CCR (latest official found; a 2025 CCR exists per secondary listings), LAWPC FAQ via Lewiston packet, fluoride shortage reporting and AWD fluoride statement. Chain, filtration exemption (filtered no), shared lake/plant with Lewiston and no seller link verified: co-owned source and plant, neither buys finished water. Fluoride changed yes to no for current glass: feed stopped 2026-07-30, no timetable, no resumption found; program and 1968 vote recorded. EPA population kept. Null pins do not block final. Final blocker: none except fluoride resumption date to recheck at final. Round 10 follow-up 2026-12-30: no fluoride restart notice found, district August and September 2026 packets added as sources, no kept.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no, for now: the Auburn Water District's September 2026 board packet marks 'Fluoride Offline 7/30/2026' with August fluoride N/A, following its Aug 6, 2026 public notice that Lewiston and Auburn suspended fluoridation in the national hydrofluorosilicic acid shortage with no supplier timetable. No restart found through late 2026 (checker round 10). Both utilities say they will restart when supply returns, so this answer should be re-checked. Reuse none (Lake Auburn).",
+   "claude_checked_on": "2026-12-31",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -34032,11 +34038,11 @@
     "Auburn Water District: Orthophosphate corrosion inhibitor",
     "Auburn Water District: Chloramine conversion with ammonia sulfate"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ME0090070",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -35185,12 +35191,14 @@
   },
   "fluoride_local": {
    "added": "no",
-   "notes": "Program yes, feed currently off: fluoride was added for dental health at the shared Lake Auburn plant, but addition stopped 2026-07-30 in the global fluoride shortage with no timetable to resume; no resumption found as of 2026-12-30, so today's glass gets no added fluoride. Restore to yes when dosing resumes.",
+   "notes": "Program yes, feed currently off: fluoride was added for dental health at the shared Lake Auburn plant, but addition stopped 2026-07-30 in the global fluoride shortage with no timetable to resume; no resumption found as of 2026-12-30, so today's glass gets no added fluoride. Restore to yes when dosing resumes. Round 10 follow-up 2026-12-30: no restart notice found. The Auburn Water District August 2026 packet says fluoride addition was suspended 2026-07-30 with suppliers offering no timetable, and the September 2026 packet lab table lists August 2026 fluoride as N/A with a fluoride offline 7/30/2026 note. District, Lewiston city and Lake Auburn commission sources searched through late 2026 show no resumption announcement, so no stays.",
    "sources": [
     "https://awsd.org/wp-content/uploads/2025/05/AWD-2024-CCR.pdf",
     "https://lakeauburnwater.org/wp-content/uploads/2022/06/LAWPC-Drinking-Water-FAQs-5.3.2022.pdf",
     "https://fluoridealert.org/news/no-fluoride-in-the-water-shortage-prompts-changes-in-maine-cities-of-lewiston-and-auburn/",
-    "https://fluoridealert.org/news/how-a-global-fluoride-shortage-is-affecting-maines-water-systems/"
+    "https://fluoridealert.org/news/how-a-global-fluoride-shortage-is-affecting-maines-water-systems/",
+    "https://awsd.org/wp-content/uploads/2026/08/AWD-August-Packet.pdf",
+    "https://awsd.org/wp-content/uploads/2026/09/AWD-September-Packet.pdf"
    ]
   },
   "recycled_water_local": {
@@ -35210,10 +35218,10 @@
    "built_on": "2026-12-29",
    "checked_by": "Muse checker ME 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Checked 2026-12-30. The packet 2022 Lewiston report URL failed to fetch and was replaced with the shared-plant Auburn 2024 CCR and LAWPC FAQ, which describe the same lake, intake and treatment for both cities; a Lewiston 2025 CCR exists per secondary listings but no official link surfaced. Filtration exemption (filtered no), UV, chlorine, chloramine conversion verified. Redundant waterline from the Turner Street chloramines facility to Main Street pump station is Lewiston's own transmission redundancy, not a seller or backup source. Fluoride changed yes to no for current glass: feed stopped 2026-07-30, no resumption found. EPA population kept. Null pins do not block final. Final blocker: fluoride resumption date to recheck at final.",
-   "claude_check": "",
-   "claude_checked_on": "",
-   "status": "checked"
+   "checker_notes": "Checked 2026-12-30. The packet 2022 Lewiston report URL failed to fetch and was replaced with the shared-plant Auburn 2024 CCR and LAWPC FAQ, which describe the same lake, intake and treatment for both cities; a Lewiston 2025 CCR exists per secondary listings but no official link surfaced. Filtration exemption (filtered no), UV, chlorine, chloramine conversion verified. Redundant waterline from the Turner Street chloramines facility to Main Street pump station is Lewiston's own transmission redundancy, not a seller or backup source. Fluoride changed yes to no for current glass: feed stopped 2026-07-30, no resumption found. EPA population kept. Null pins do not block final. Final blocker: fluoride resumption date to recheck at final. Round 10 follow-up 2026-12-30: no fluoride restart notice found, district August and September 2026 packets added as sources, no kept.",
+   "claude_check": "Claude final pass: validator clean. Fluoride no, for now: the Auburn Water District's September 2026 board packet marks 'Fluoride Offline 7/30/2026' with August fluoride N/A, following its Aug 6, 2026 public notice that Lewiston and Auburn suspended fluoridation in the national hydrofluorosilicic acid shortage with no supplier timetable. No restart found through late 2026 (checker round 10). Both utilities say they will restart when supply returns, so this answer should be re-checked. Reuse none (Lake Auburn).",
+   "claude_checked_on": "2026-12-31",
+   "status": "final"
   },
   "sells_water_to": [],
   "at_the_tap": {
@@ -35229,11 +35237,11 @@
     "Lewiston Water and Sewer Division: Orthophosphate corrosion inhibitor",
     "Lewiston Water and Sewer Division: Chloramine conversion with ammonia sulfate"
    ],
-   "all_sources_final": false,
+   "all_sources_final": true,
    "from": [
     {
      "pwsid": "ME0090830",
-     "status": "checked"
+     "status": "final"
     }
    ]
   }
@@ -44344,11 +44352,12 @@
   },
   "fluoride_local": {
    "added": "partly",
-   "notes": "Partly in 2025 finished-water evidence: E.M. Johnson fluoride averaged 0.71 mg/L, while Dempsey E. Benton averaged 0.14 mg/L. Both plant chemical tables list hydrofluorosilicic acid at 0.6 to 0.7 ppm as fluoride additive, so the Benton leg may reflect feed status or offline periods; final pass should confirm Benton feed status directly. The 2025 CCR reports fluoride amount detected 0.71, range 0.14 to 0.71.",
+   "notes": "Partly in 2025 finished-water evidence: E.M. Johnson fluoride averaged 0.71 mg/L, while Dempsey E. Benton averaged 0.14 mg/L. Both plant chemical tables list hydrofluorosilicic acid at 0.6 to 0.7 ppm as fluoride additive, so the Benton leg may reflect feed status or offline periods; final pass should confirm Benton feed status directly. The 2025 CCR reports fluoride amount detected 0.71, range 0.14 to 0.71. Round 10 follow-up 2026-12-30: searched Raleigh city pages, news and 2025 to 2026 reports for a Benton fluoride feed outage, pause or shortage notice and found none. The city Fluoridation page says fluoride is mixed at both E.M. Johnson and Dempsey E. Benton and the city feeds hydrofluorosilicic acid to a 0.7 ppm target, but no source explains the Benton 0.14 mg/L 2025 average, so partly stays until Raleigh Water or Claude supplies a Benton feed record.",
    "sources": [
     "https://raleighnc.gov/water-and-sewer/services/raleigh-water-reports",
     "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR25/water-consumer-confidence-report-2025.pdf",
-    "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR25/annual-water-quality-report-2025.pdf"
+    "https://cityofraleigh0drupal.blob.core.usgovcloudapi.net/drupal-prod/COR25/annual-water-quality-report-2025.pdf",
+    "https://raleighnc.gov/water-and-sewer/services/fluoridation"
    ]
   },
   "recycled_water_local": {
@@ -44361,14 +44370,14 @@
   },
   "local_knowledge": "Raleigh mostly drinks Neuse River water stored in Falls Lake, with Lake Benson as the second source.",
   "open_questions": [
-   "Final pass: confirm Dempsey E. Benton fluoride feed status in 2025; finished water averaged 0.14 mg/L there versus 0.71 mg/L at E.M. Johnson, while both chemical tables list hydrofluorosilicic acid."
+   "Final pass: confirm Dempsey E. Benton fluoride feed status in 2025; finished water averaged 0.14 mg/L there versus 0.71 mg/L at E.M. Johnson, both chemical tables list hydrofluorosilicic acid, the city Fluoridation page says both plants feed to 0.7 ppm, and no outage or pause notice was found 2026-12-30."
   ],
   "review": {
    "built_by": "Muse builder NC",
    "built_on": "2026-12-29",
    "checked_by": "Muse checker NC 2",
    "checked_on": "2026-12-30",
-   "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus 2025 CCR and 2025 finished water report. Fixed population note, added carbon, permanganate and silicate corrosion steps, and changed fluoride yes to partly because 2025 finished water shows Johnson at 0.71 mg/L and Benton at 0.14 mg/L. Remaining final blocker: confirm Benton fluoride feed status and any offline period, because both plant tables list hydrofluorosilicic acid dosage. Coordinates null, no estimates.",
+   "checker_notes": "Verified identity, EPA population and surface-water type against master row; opened all packet links plus 2025 CCR and 2025 finished water report. Fixed population note, added carbon, permanganate and silicate corrosion steps, and changed fluoride yes to partly because 2025 finished water shows Johnson at 0.71 mg/L and Benton at 0.14 mg/L. Remaining final blocker: confirm Benton fluoride feed status and any offline period, because both plant tables list hydrofluorosilicic acid dosage. Coordinates null, no estimates. Round 10 follow-up 2026-12-30: no Benton outage notice found, Fluoridation page added as source, partly kept.",
    "claude_check": "",
    "claude_checked_on": "",
    "status": "checked"
