@@ -143,5 +143,11 @@ check("wholesaler-only seller may leave population empty", "missing_field" in co
 p = packet("ZZ0000037", status="checked"); p["population_served"] = None; w = world(p)
 check("retail system still needs a population", "missing_field" in codes(p, w), True)
 
+sel = packet("ZZ0000038", fl="partly"); b = packet("ZZ0000039", fl="no", own=False, buys=[buy("ZZ0000038", "all")])
+b["buys_water_from"][0]["delivered"] = {"fluoride": "yes", "sources": SRC}; w = world(sel, b)
+check("a buyer fed only by the fluoridated plant of a partly seller gets yes", wyd.effective("ZZ0000039", w)["fluoride"], "yes")
+b["buys_water_from"][0]["delivered"] = {"fluoride": "yes"}; w = world(sel, b)
+check("a delivered override needs sources", "missing_source" in codes(b, w), True)
+
 print(f"\n{fails} failed")
 sys.exit(1 if fails else 0)
