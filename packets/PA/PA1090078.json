@@ -1,0 +1,123 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "PA1090001",
+      "name": "Aqua Pennsylvania Bristol Division",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Bensalem 2025 CCR: water supplied through connections with Aqua Bristol and Main divisions and BCWSA; sources are Delaware River and Neshaminy Creek. Share percent not published. Bristol packet not built yet.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+      ]
+    },
+    {
+      "pwsid": "PA1090079",
+      "name": "BCWSA Main Lower South",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Bensalem 2025 CCR names Bucks County Water and Sewer Authority as a supplying connection. Share percent not published.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+      ]
+    },
+    {
+      "pwsid": "PA1460073",
+      "name": "Aqua Pennsylvania Main Division",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "LOOP-AVOIDANCE PLACEHOLDER, not a finding that Main water is emergency-only: Bensalem 2025 CCR says supply comes through connections with Aqua Main in normal operation, but the checked Main packet PA1460073 already lists Bensalem as a normal blend seller, so listing Main as normal here creates a seller cycle error. Checker/Claude must confirm normal interconnect direction and keep only one normal direction, reclassifying this entry to blend if Main-to-Bensalem is the normal flow.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "PA1090078",
+  "system_name": "Aqua Pennsylvania Bensalem Division",
+  "state": "PA",
+  "city_or_area": "Bensalem, Bucks County, Pennsylvania",
+  "population_served": 59001,
+  "population_note": "EPA-derived count 59,001 via EWG tap water database summary of EPA records; Aqua CCR does not publish a population in pages opened.",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://www.aquawater.com",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Delaware River and Neshaminy Creek",
+      "what_happens_here": "Bensalem's two surface water sources per its 2025 CCR, treated by supplying divisions/authorities before entering Bensalem.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Supply connections from Aqua Bristol, Aqua Main and BCWSA",
+      "what_happens_here": "Treated water enters Bensalem through connections with Aqua Pennsylvania's Bristol and Main divisions and the Bucks County Water and Sewer Authority.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Bensalem taps",
+      "what_happens_here": "Aqua Bensalem Division distributes purchased treated water to Bensalem-area customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local treatment plant in sources opened; disinfection residual is chloramine in distribution"
+    ],
+    "filtered": "n/a",
+    "notes": "Bensalem passes through bought treated water; filtration belongs to Bristol, Main and BCWSA seller packets.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Bensalem does not add fluoride locally and its water is reported not fluoridated; Bristol customers receive unfluoridated supplies. Any fluoride in a given glass comes from a seller and is inherited through buys_water_from.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf",
+      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090001.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Local sources are purchased Delaware River/Neshaminy Creek surface water; no local potable reuse project. Upstream wastewater discharge to those rivers is de facto, not planned indirect reuse for Bensalem.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090078.pdf"
+    ]
+  },
+  "open_questions": [
+    "Seller direction loop with Aqua Main PA1460073 must be resolved at check/final: Main packet lists Bensalem as normal seller while Bensalem CCR shows Main supplying Bensalem. Main entry here is emergency only as a loop-avoidance placeholder with that conflict stated.",
+    "Bristol seller packet PA1090001 not built; missing seller blocks final.",
+    "Share percents among Bristol, Main and BCWSA not published in CCR opened."
+  ]
+}

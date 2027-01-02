@@ -1,0 +1,119 @@
+{
+  "pwsid": "NC0201010",
+  "system_name": "Burlington, City of",
+  "state": "NC",
+  "city_or_area": "Burlington, Alamance County",
+  "population_served": 61365,
+  "population_note": "61,365 is the EPA SDWIS population (October 2026 extract). The utility report opened does not give a different retail count.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://burlingtonnc.gov/994/Water-Resources-Department-Facts",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NC0241010",
+      "name": "Greensboro, City of",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Interconnection with Greensboro is emergency backup only, not the usual glass. In normal operation water flows the other way, with Greensboro buying blend water from Burlington, so this must not be read as a normal seller loop.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Lake Mackintosh and Stoney Creek Reservoir",
+      "what_happens_here": "The 2025 report names two surface sources: Lake Mackintosh in southwest Alamance and southeast Guilford counties, and Stoney Creek Reservoir near Hopedale.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000",
+        "https://burlingtonnc.gov/994/Water-Resources-Department-Facts"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "J.D. Mackintosh Jr. and Ed Thomas water treatment plants",
+      "what_happens_here": "Lake Mackintosh supplies the J.D. Mackintosh Jr. plant in southwest Alamance County. Stoney Creek Reservoir supplies the Ed Thomas plant in downtown Burlington. Treatment is coagulation, sedimentation, filtration and disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Burlington distribution system",
+      "what_happens_here": "Treated water is delivered through about 439.69 miles of lines. The city delivered an average of 12.922 million gallons a day in 2025.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Burlington taps",
+      "what_happens_here": "Retail taps in Burlington, with wholesale blend sales onward to Greensboro recorded in the buyer packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "coagulation",
+      "sedimentation",
+      "filtration",
+      "disinfection",
+      "fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "Both city plants filter their reservoir water by conventional treatment. The 2025 report describes coagulation, sedimentation, filtration and disinfection.",
+    "sources": [
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city adds fluoride at both plants. The 2025 report lists fluoride as added to promote strong teeth, with a 2025 annual average of 0.70 mg/L at both plants.",
+    "sources": [
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. The 2025 report names only the two surface reservoirs as sources.",
+    "sources": [
+      "https://www.greensboro-nc.gov/home/showpublisheddocument/48640/638779130025070000"
+    ]
+  },
+  "local_knowledge": "Two reservoirs, two city plants, then Burlington taps. Lake Mackintosh feeds the Mackintosh plant and Stoney Creek feeds the Ed Thomas plant.",
+  "open_questions": [
+    "Checker: confirm the Burlington to Greensboro interconnection direction and trigger from a Burlington utility source; coded emergency only here to avoid a normal seller loop.",
+    "Checker: the city also owns Lake Cammack, but the 2025 report lists only Lake Mackintosh and Stoney Creek as sources. Confirm whether Lake Cammack is a backup source.",
+    "Checker: add GNIS pins for Lake Mackintosh and Stoney Creek Reservoir if wanted; pins are null at build."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

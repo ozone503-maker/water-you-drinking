@@ -1,0 +1,106 @@
+{
+  "pwsid": "NH2111010",
+  "system_name": "Seabrook Water Dept",
+  "state": "NH",
+  "city_or_area": "Seabrook, Rockingham County",
+  "population_served": 14000,
+  "population_note": "14,000 is the EPA SDWIS population (October 2026 extract), through about 3,832 connections.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "http://www.seabrooknh.info/town-departments/water/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "Western Seabrook well field",
+      "what_happens_here": "Groundwater from five gravel-packed wells 50 to 125 feet deep and seven rock wells 400 to 500 feet deep in the western part of town. About 363.1 million gallons were supplied in 2025. Wells are grouped with no pin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells are grouped and not pinned.",
+      "sources": [
+        "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Seabrook Water Treatment Facility and direct wells",
+      "what_happens_here": "Nine wells, seven bedrock and two gravel-packed, pump raw water to the treatment facility for greensand and pressure filtration removing iron, manganese and arsenic, bubble aeration for radon, and disinfection. Gravel-packed wells 1, 3 and 7 pump directly into distribution with sodium hypochlorite chlorination only.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "storage",
+      "name": "Clearwell and distribution storage",
+      "what_happens_here": "Treated water passes through clearwell storage with final pH and corrosion control before distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Seabrook taps",
+      "what_happens_here": "Retail taps in Seabrook, with wholesale water onward to the Hampton Sun Valley area recorded in the buyer packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "greensand and pressure filtration for nine wells",
+      "bubble aeration for radon",
+      "sodium hypochlorite disinfection",
+      "pH and corrosion control",
+      "direct chlorination only for gravel-packed wells 1, 3 and 7"
+    ],
+    "filtered": "partly",
+    "notes": "Partly filtered. Nine of the twelve wells go through greensand and pressure filtration at the treatment facility. Gravel-packed wells 1, 3 and 7 go straight into distribution with chlorination only.",
+    "sources": [
+      "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Fluoride is not added. An older town report says so explicitly, and the 2025 report table shows fluoride below 0.2 mg/L.",
+    "sources": [
+      "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf",
+      "https://seabrooknh.info/wp-content/uploads/2011CCRfor2010.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. The supply is groundwater from town wells only.",
+    "sources": [
+      "https://seabrooknh.info/wp-content/uploads/2026/04/2026-CCR-for-2025-bifold_FINAL.pdf"
+    ]
+  },
+  "local_knowledge": "Western Seabrook wells split two ways: most water is filtered at the town plant, while three gravel-packed wells go straight in with chlorine only.",
+  "open_questions": [
+    "Checker: confirm a current explicit no-fluoride sentence from the town; the explicit sentence found is in the 2010 report, with the 2025 level below 0.2 mg/L."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

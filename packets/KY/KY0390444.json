@@ -1,0 +1,114 @@
+{
+  "pwsid": "KY0390444",
+  "system_name": "Warsaw Water Works",
+  "state": "KY",
+  "city_or_area": "Warsaw and wholesale supply to Gallatin County Water District, Kentucky",
+  "population_served": 1988,
+  "population_note": "EPA SDWIS population 1,988 residential as republished from EPA records and in the wellhead protection plan, which also lists 5,422 wholesale population. Checker to confirm in EPA ECHO.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://warsaw.ky.gov/departments/Documents/warsaw-water-quality-report.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Ohio River alluvial aquifer at Warsaw",
+      "what_happens_here": "Groundwater is drawn from wells drilled into the Ohio River alluvial aquifer, Quaternary alluvium deposits of the Ohio River Valley.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://warsaw.ky.gov/departments/Documents/warsaw-water-quality-report.pdf",
+        "https://assets.noviams.com/novi-file-uploads/krwa/whpp/warsaw.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Warsaw active well field, Wells 3 and 4",
+      "what_happens_here": "Two active wells, drilled more than 110 feet deep and in operation since 2009, supply the system; permitted withdrawal 0.600 to 1.0 million gallons a day, average about 0.261 million gallons a day in 2022. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://assets.noviams.com/novi-file-uploads/krwa/whpp/warsaw.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Warsaw Water Works treatment",
+      "what_happens_here": "Warsaw treats the groundwater and maintains a chlorine residual; the reports opened do not describe the full treatment train, so filtered is honest unknown. Fluoride was 0.74 ppm in November 2025 sampling.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://warsaw.ky.gov/departments/Documents/warsaw-water-quality-report.pdf",
+        "https://tapwaterinfo.com/warsaw.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Warsaw taps and Gallatin County wholesale delivery",
+      "what_happens_here": "Retail service in Warsaw, plus pretreated water sold to Gallatin County Water District, about 4 percent of that district's supply.",
+      "lat": 38.7833963,
+      "lon": -84.9016151,
+      "coords_quality": "gnis",
+      "coords_from": "GNIS populated place coordinates for Warsaw, Kentucky; pin is the public town, not a well or plant.",
+      "sources": [
+        "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf",
+        "https://warsaw.ky.gov/departments/Documents/warsaw-water-quality-report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "groundwater treatment, train not described in reports opened",
+      "chlorine disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Honest unknown: the 2023 and 2025 reports describe wells, treatment in general terms and chlorine, but no filtration, iron removal or softening step was found in sources opened.",
+    "sources": [
+      "https://warsaw.ky.gov/departments/Documents/warsaw-water-quality-report.pdf",
+      "https://tapwaterinfo.com/warsaw.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Yes on current evidence: 2025 fluoride 0.74 ppm with likely source listed as water additive which promotes strong teeth, and Gallatin County's 2025 report shows the Warsaw stream at 0.74 ppm. Checker should find an explicit utility sentence on fluoride addition, because older secondary tables are inconsistent.",
+    "sources": [
+      "https://tapwaterinfo.com/warsaw.pdf",
+      "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "None: Ohio River alluvial groundwater only, no potable reuse project found. De facto river interaction with the alluvium counts as none under the Dec 30 decision.",
+    "sources": [
+      "https://warsaw.ky.gov/departments/Documents/warsaw-water-quality-report.pdf",
+      "https://assets.noviams.com/novi-file-uploads/krwa/whpp/warsaw.pdf"
+    ]
+  },
+  "local_knowledge": "A small Ohio River town on alluvial wells, selling a slice of its treated groundwater to the surrounding county district.",
+  "open_questions": [
+    "Find the treatment train: filtration, iron removal or softening. Filtered is unknown until sourced.",
+    "Confirm explicit fluoride addition practice and current target; 2023 report tables show older high fluoride samples that do not match the 2025 0.74 ppm result.",
+    "Old well field wells have been inactive since 2012 and are not counted as backup; a Gallatin County emergency interconnection was recommended in the wellhead plan, not shown as built, so no buys_water_from entry is listed and no loop is created."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

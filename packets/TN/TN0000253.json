@@ -1,0 +1,125 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "TN0000253",
+  "system_name": "Gallatin Water Department (Gallatin Public Utilities)",
+  "state": "TN",
+  "city_or_area": "Gallatin, Sumner County, Tennessee",
+  "population_served": 65964,
+  "population_note": "EPA SDWIS page lists population served 65,964; other EPA-derived summaries opened list 51,688 to about 59,612, so checker should confirm current EPA count. Utility says about 16,000 customers.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.gallatinutilities.com/water/water",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Old Hickory Lake (Cumberland River)",
+      "what_happens_here": "Gallatin water comes from Old Hickory Lake, the Cumberland River reservoir, surface water.",
+      "lat": 36.317,
+      "lon": -86.483,
+      "coords_from": "Published Old Hickory Lake feature point 36.317, -86.483 via Wikipedia infobox as recorded in checked WHUD packet TN0000745; lake feature point, not the intake.",
+      "sources": [
+        "https://www.gallatinutilities.com/water/water"
+      ],
+      "coords_quality": "gnis"
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Cumberland River intake",
+      "what_happens_here": "Water is withdrawn through an intake on the Cumberland River (Old Hickory Lake) and pumped to the treatment plant. Intake not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.gallatinutilities.com/water/water",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:TN0000253"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Gallatin Water Treatment Plant",
+      "what_happens_here": "Average 6 to 8 MGD, capacity up to 16 MGD: powdered activated carbon, pre-chlorination, polyaluminum chloride coagulation/settling, filtration, fluoridation and disinfection per utility process description and EPA treatment table (coagulation, rapid sand filtration, fluoridation, gaseous chlorination, hexametaphosphate corrosion inhibitor).",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.gallatinutilities.com/water/water",
+        "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:TN0000253"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Storage tanks and pumping facilities",
+      "what_happens_here": "About 337 miles of mains, 5 storage tanks and 2 pumping facilities in the distribution system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.gallatinutilities.com/water/water"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Gallatin taps",
+      "what_happens_here": "Treated water pumped to approximately 16,000 customers; Gallatin also sells wholesale to neighboring districts.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.gallatinutilities.com/water/water"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Powdered activated carbon (taste and odor)",
+      "Pre-chlorination",
+      "Polyaluminum chloride coagulation and settling",
+      "Rapid sand filtration",
+      "Fluoridation",
+      "Chlorination",
+      "Hexametaphosphate corrosion control"
+    ],
+    "filtered": "yes",
+    "notes": "Gallatin itself filters Old Hickory Lake/Cumberland River water.",
+    "sources": [
+      "https://www.gallatinutilities.com/water/water",
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:TN0000253"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "EPA treatment table lists fluoridation; 2025 data average fluoride 0.40 mg/L, range 0.27-0.49, source listed as water additive for strong teeth.",
+    "sources": [
+      "https://ordspub.epa.gov/ords/sfdw/f?p=SDWIS_FED_REPORTS_PUBLIC:PWS_SEARCH:::::PWSID:TN0000253",
+      "https://tennesseedentalauthority.com/gallatin-tn-fluoride"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Old Hickory Lake/Cumberland River surface water only; no potable reuse project found. Upstream treated wastewater in the Cumberland basin is de facto, not planned indirect reuse for Gallatin.",
+    "sources": [
+      "https://www.gallatinutilities.com/water/water"
+    ]
+  },
+  "open_questions": [
+    "EPA population counts differ across summaries opened (65,964 on EPA SDWIS page vs 51,688-59,612 elsewhere); confirm at check.",
+    "White House UD buys from Gallatin seasonally; reciprocal EPA records list Gallatin buying from WHUD, but EPA facility list shows White House connections as emergency/inactive, so no normal WHUD seller entry here to avoid a loop."
+  ]
+}

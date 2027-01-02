@@ -1,0 +1,116 @@
+{
+  "pwsid": "MO1024276",
+  "system_name": "Jackson County Public Water Supply District #2",
+  "state": "MO",
+  "city_or_area": "Southern Raytown, Jackson County, Missouri",
+  "population_served": 16440,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 16,440 is the EPA SDWIS figure as republished; district says it distributes to 6,600 customers in southern Raytown. Sources: https://uswatersystemcompass.com/mo/systems/mo1024276/ and https://pwsd2.org/",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://pwsd2.org/",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "MO1010399",
+      "name": "Independence PWS (Independence Water)",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "One of two normal sources per district 2025 report: Independence Water draws from wells in the Missouri River Alluvial Aquifer. No share percent published. The other normal source, Kansas City Water, is recorded loop-safe in backup_sources, see there.",
+      "sources": [
+        "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Independence and Kansas City wholesale delivery points",
+      "what_happens_here": "District supply comes from two sources: Kansas City Water, Missouri River surface water plus deep wells in the Missouri Aquifer, and Independence Water, wells in the Missouri River Alluvial Aquifer. Combined they provide roughly 400 million gallons a year. Seller chains are in the Independence and Kansas City packets; Kansas City stream is recorded loop-safe in backup_sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "District distribution, southern Raytown",
+      "what_happens_here": "District distributes purchased potable water to about 6,600 customers in southern Raytown. No local treatment plant is described in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pwsd2.org/",
+        "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "District taps and small Kansas City consecutive delivery",
+      "what_happens_here": "Retail taps in southern Raytown, plus a very small amount supplied back to Kansas City through a consecutive connection, per Kansas City reports.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf",
+        "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Kansas City Water normal supply (MO1010415)",
+      "when_used": "Normal operation, not emergency: district 2025 report names Kansas City Water as one of its two sources, share percent unpublished. Recorded in backup_sources only to avoid a reciprocal seller loop, because the Kansas City packet already lists Jackson County PWSD 2 as a normal blend seller for a very small consecutive supply. Needs a Claude cycle-safe encoding decision; inherited fluoridated and filtered Kansas City stream is not represented in the at-the-tap answer until then.",
+      "sources": [
+        "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf",
+        "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Pass-through purchased water distribution. Filtration happens at Kansas City and Independence plants in seller packets. No local treatment step described in sources used; checker to confirm no booster disinfection or storage treatment.",
+    "sources": [
+      "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf",
+      "https://pwsd2.org/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition described; district passes through purchased water. Kansas City stream is fluoridated upstream and Independence stream is low fluoride, but the Kansas City stream is recorded loop-safe in backup_sources, so at-the-tap partly fluoridated awaits the cycle-safe decision.",
+    "sources": [
+      "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf",
+      "http://dnrservices.mo.gov/ccr/MO1010415.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source or reuse program: purchased water pass-through. Missouri River upstream wastewater is de facto reuse and counts as none under the Dec 30 decision.",
+    "sources": [
+      "https://pwsd2.org/wp-content/uploads/2026/05/CCR-2025.pdf"
+    ]
+  },
+  "local_knowledge": "Raytown-area distribution district buying finished water from both Kansas City and Independence, and selling a very small amount back into Kansas City lines.",
+  "open_questions": [
+    "Claude cycle-safe decision needed: Kansas City is a normal source here and Jackson is a normal blend seller in the Kansas City packet; encoding both as normal sellers loops. Independence is encoded as the normal blend seller meanwhile.",
+    "Find published share split between Kansas City and Independence supply, and any district storage or booster disinfection.",
+    "Final blocker: seller MO1010399 Independence must stay final, and Kansas City MO1010415 status affects the loop stream once encoded."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

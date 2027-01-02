@@ -1,0 +1,126 @@
+{
+  "pwsid": "NJ1432001",
+  "system_name": "Morris County Municipal Utilities Authority",
+  "state": "NJ",
+  "city_or_area": "Wholesale groundwater to 10 municipal and purveyor systems in Morris County",
+  "population_served": 0,
+  "population_note": "Wholesaler only: EPA SDWIS population is 0 because the authority is exclusively a bulk water wholesaler and does not serve residents directly; it delivers groundwater to 10 municipal and purveyor systems that retail it.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://mcmua.com/w.asp",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Upper and Lower Stratified Glacial Drift and Leithsville Limestone aquifers",
+      "what_happens_here": "Wells draw groundwater from glacial sand and gravel and limestone formations, described in buyer reports as Upper and Lower Stratified Glacier Drift and Upper and Lower Leithsville Limestone.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://www.randolphnj.org/DocumentCenter/View/1753/2025-Consumer-Confidence-Report?bidId=",
+        "https://mcmua.com/docs/2025_mcmuaccr.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Alamatong and Flanders Valley well fields",
+      "what_happens_here": "Eight wells in two well fields: six Alamatong wells in Randolph and Chester Townships and two Flanders Valley wells in Mount Olive and Roxbury Townships. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://www.randolphnj.org/DocumentCenter/View/1753/2025-Consumer-Confidence-Report?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Morris County MUA groundwater treatment",
+      "what_happens_here": "Groundwater is treated with sodium hypochlorite for disinfection and lime for pH adjustment; no filtration step is named in the authority report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://mcmua.com/docs/2025_mcmuaccr.pdf",
+        "https://www.randolphnj.org/DocumentCenter/View/1753/2025-Consumer-Confidence-Report?bidId="
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Wells, pumps, tanks and pipelines",
+      "what_happens_here": "The authority system of wells, pumps, tanks and pipelines delivers water from local underground aquifers to wholesale customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://mcmua.com/w.asp"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wholesale delivery to Morris County purveyors",
+      "what_happens_here": "Bulk water is supplied to municipalities and local water companies, which pipe and sell it directly to residents and businesses; the authority does not serve residents directly.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://mcmua.com/w.asp",
+        "https://www.nj.gov/cgi-bin/dep/watersupply/pwsdetail.pl?id=1432001"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "sodium hypochlorite disinfection",
+      "lime pH adjustment"
+    ],
+    "filtered": "no",
+    "notes": "No: the authority report names only sodium hypochlorite disinfection and lime pH adjustment for its groundwater, with no filtration step.",
+    "sources": [
+      "https://mcmua.com/docs/2025_mcmuaccr.pdf",
+      "https://www.randolphnj.org/DocumentCenter/View/1753/2025-Consumer-Confidence-Report?bidId="
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No: no fluoride addition step is named, and reported fluoride is low, highest detect 0.13 ppm, consistent with natural levels only. Checker should look for an explicit no-fluoridation sentence.",
+    "sources": [
+      "https://mcmua.com/docs/2025_mcmuaccr.pdf",
+      "https://mcmua.com/w.asp"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "None: local groundwater aquifers only, no potable reuse source listed.",
+    "sources": [
+      "https://mcmua.com/docs/2025_mcmuaccr.pdf",
+      "https://mcmua.com/w.asp"
+    ]
+  },
+  "local_knowledge": "Morris County's bulk groundwater wholesaler: eight wells in glacial drift and limestone, disinfected, pH adjusted, and sold to town systems.",
+  "open_questions": [
+    "Checker: find an explicit utility sentence that fluoride is not added and that no filtration is used; coded from the treatment description and low fluoride levels.",
+    "Confirm the current list of 10 wholesale customers; Southeast Morris County MUA is one buyer in this repo."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

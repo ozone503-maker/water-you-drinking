@@ -1,0 +1,126 @@
+{
+  "pwsid": "TX0940091",
+  "system_name": "CRWA Lake Dunlap Water Treatment Plant",
+  "state": "TX",
+  "city_or_area": "Wholesale customers around New Braunfels and Guadalupe County",
+  "population_served": 14,
+  "population_note": "EPA population served is 14, a plant scale count with wholesale connections. Retail people are counted in buyer packets such as SAWS and Cibolo.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.crwa.com/about-crwa/service-area-and-facilities/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Guadalupe River",
+      "what_happens_here": "River flow from Canyon Reservoir and Hill Country runoff feeds Lake Dunlap between New Braunfels and Seguin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://cms2.revize.com/revize/cibolo/Document%20Center/Services/Utility%20Services/Consumer%20Confidence%20Reports/2021%20Cibolo%20CCR.pdf?t=202306071118450&t=202306071118450"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Dunlap",
+      "what_happens_here": "Guadalupe River impoundment in Guadalupe County, CRWA surface water source for this plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://nanostone.com/knowledge-center/ceramic-uf-retrofit-saves-costs-power-labor-and-water"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Lake Dunlap Water Treatment Plant, New Braunfels",
+      "what_happens_here": "Ceramic ultrafiltration membranes replaced polymeric UF, raising output to 14.4 MGD, described as the largest potable plant in Texas using ceramic membranes.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://nanostone.com/knowledge-center/ceramic-uf-retrofit-saves-costs-power-labor-and-water",
+        "https://www.crwa.com/about-crwa/service-area-and-facilities/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "CRWA wholesale transmission",
+      "what_happens_here": "Treated water is transported to member cities, water supply corporations and districts, including SAWS and Cibolo.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crwa.com/about-crwa/",
+        "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wholesale customer taps",
+      "what_happens_here": "Retail systems deliver Lake Dunlap water to taps. CRWA is a wholesale provider to retail public utilities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crwa.com/wp-content/uploads/2025/04/Drought-Contingency-Plan-2024-Final.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "CRWA Wells Ranch and Hays Caldwell plants",
+      "when_used": "CRWA operates three plants, Lake Dunlap surface water, Wells Ranch groundwater and Hays Caldwell, so buyers with multiple CRWA connections can shift sources in drought or outage.",
+      "sources": [
+        "https://www.crwa.com/about-crwa/service-area-and-facilities/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ceramic ultrafiltration membrane filtration",
+      "Disinfection, chlorine residual reported by buyers"
+    ],
+    "filtered": "yes",
+    "notes": "Plant treats Guadalupe River surface water through ceramic UF membranes, permeate turbidity as low as 0.025 NTU in the retrofit case study.",
+    "sources": [
+      "https://nanostone.com/knowledge-center/ceramic-uf-retrofit-saves-costs-power-labor-and-water"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CDC My Water's Fluoride listing does not report this system as fluoridating. Cibolo 2025 report Lake Dunlap fluoride highest level under 0.5 ppm, natural level.",
+    "sources": [
+      "https://mytapwater.us/water-system/TX0940091",
+      "https://waterqualitylookup.com/water-systems/tx/tx0940018-city-of-cibolo/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Guadalupe River and Lake Dunlap surface water. No planned potable reuse project named in CRWA or buyer report sources opened. Upstream discharges are de facto only.",
+    "sources": [
+      "https://www.crwa.com/about-crwa/service-area-and-facilities/",
+      "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Guadalupe River water from Lake Dunlap, ceramic membrane filtered, sold wholesale. EPA buyer seller data listing Springs Hill SUD as a seller to this plant was left out, buyer reports show water flowing from CRWA to Springs Hill area systems, note for checker.",
+  "open_questions": [
+    "EPA derived listings say Lake Dunlap buys from Springs Hill SUD TX0940022. Left out per DECISIONS, reports show CRWA selling to retail systems. Checker confirm no normal reverse flow."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

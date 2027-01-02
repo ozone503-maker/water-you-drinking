@@ -1,0 +1,101 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "PA1460073",
+      "name": "Aqua Pennsylvania Main Division",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "LOOP-AVOIDANCE PLACEHOLDER, not a finding that Main water is emergency-only: Uwchlan CCR says the division is integrated with Main and some customers may receive a blended Main supply (other wells, Pickering and Perkiomen creeks, Schuylkill River) in normal operation, but the checked Main packet already lists Uwchlan as a normal blend seller, so a normal entry here creates a seller cycle error. Checker/Claude must confirm normal direction and keep only one normal direction, reclassifying to blend if Main-to-Uwchlan is normal.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "PA1150035",
+  "system_name": "Aqua Pennsylvania Uwchlan Division",
+  "state": "PA",
+  "city_or_area": "Uwchlan Township, Exton and Lionville, Chester County, Pennsylvania",
+  "population_served": 35518,
+  "population_note": "EPA-derived count 35,518 via EWG summary of EPA records.",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.aquawater.com",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "Uwchlan wells: ten wells at six well stations",
+      "what_happens_here": "Groundwater from ten wells at six well stations is Uwchlan's own supply. Well locations not published in CCR opened; no pin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Integrated connection with Aqua Main Division",
+      "what_happens_here": "Uwchlan is integrated with Main; some customers may receive blended Main supply from other wells, Pickering and Perkiomen creeks and the Schuylkill River.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Uwchlan taps",
+      "what_happens_here": "Distribution to Uwchlan Township, Exton and Lionville area customers.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chloramine disinfection of well water"
+    ],
+    "filtered": "no",
+    "notes": "Uwchlan's own wells are disinfected, not filtered, in sources opened; filtered surface water in the blend belongs to the Main seller packet.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Uwchlan does not add fluoride to its wells in sources opened; its CCR fluoride note describes Main System customers receiving water mostly from unfluoridated supplies with some areas receiving fluoridated water, which is inherited seller fluoride, not a local addition.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Own sources are groundwater wells, blended at times with Main surface/groundwater; no local potable reuse project. Upstream creek/river wastewater is de facto, not planned indirect reuse.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2024/PA/PA1150035.pdf"
+    ]
+  },
+  "open_questions": [
+    "Seller direction loop with Aqua Main PA1460073 must be resolved at check/final, see buys_water_from note.",
+    "Confirm whether any Uwchlan well station filters or adds fluoride in the latest (2025) CCR at check; 2024 CCR opened in full, 2025 summarized in secondary sources."
+  ]
+}

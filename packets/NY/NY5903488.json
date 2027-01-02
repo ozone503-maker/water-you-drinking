@@ -1,0 +1,129 @@
+{
+  "pwsid": "NY5903488",
+  "system_name": "Westchester County WD #1",
+  "state": "NY",
+  "city_or_area": "Westchester County member communities",
+  "population_served": 0,
+  "population_note": "Population is 0 on the state and EPA wholesale record because the district has no retail taps. It sells wholesale to White Plains, Yonkers, Mount Vernon and Scarsdale, whose populations are counted in their own systems.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://environment.westchestercountyny.gov",
+  "special": "wholesaler_only",
+  "buys_water_from": [
+    {
+      "pwsid": "NY7003493",
+      "name": "New York City System",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "All water originates in the New York City reservoir system, drawn from Kensico Reservoir for the northern Kensico-Bronx Pipeline and from Shaft 22 of the Delaware Aqueduct for the southern section. As delivered through this district it is unfiltered Catskill and Delaware water. Fluoride is partly: southern Shaft 22 water arrives already fluoridated by New York City, while northern Kensico water treated by the county gets no fluoride addition. That differs from the seller overall answer, so a delivered override is used.",
+      "sources": [
+        "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf",
+        "https://www.yonkersny.gov/DocumentCenter/View/9999"
+      ],
+      "delivered": {
+        "fluoride": "partly",
+        "filtered": "no",
+        "potable_reuse": "none",
+        "sources": [
+          "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf",
+          "https://www.yonkersny.gov/DocumentCenter/View/9999"
+        ]
+      }
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Kensico Reservoir and Delaware Aqueduct Shaft 22 (seller source)",
+      "what_happens_here": "Northern pipeline water is taken directly from Kensico Reservoir by gravity. The southern section is supplied from Shaft 22 of the Delaware Aqueduct. The seller packet traces the Catskill and Delaware watersheds behind Kensico.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Kensico-Bronx Pipeline",
+      "what_happens_here": "The district provides potable water through the Kensico-Bronx Pipeline to White Plains, Yonkers, Mount Vernon and Scarsdale.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "County chlorination, ultraviolet disinfection and corrosion control",
+      "what_happens_here": "Kensico water is disinfected with chlorine, with ultraviolet facilities at Central Avenue and Orchard Street for Cryptosporidium treatment, plus orthophosphate and pH corrosion control. The water is unfiltered surface water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice20190104.pdf",
+        "https://www.cityofwhiteplains.com/DocumentCenter/View/10584/2024-Water-Quality-Mailing?bidId="
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Member community taps",
+      "what_happens_here": "No retail taps of its own. The glass is finished at taps in White Plains, Yonkers, Mount Vernon and Scarsdale.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection",
+      "ultraviolet disinfection at Central Avenue and Orchard Street",
+      "orthophosphate and pH corrosion control"
+    ],
+    "filtered": "no",
+    "notes": "The district does not filter. Kensico and Delaware Aqueduct water is unfiltered surface water treated with chlorine, ultraviolet light and corrosion control.",
+    "sources": [
+      "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf",
+      "https://www.cityofwhiteplains.com/DocumentCenter/View/10584/2024-Water-Quality-Mailing?bidId="
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The county does not add fluoride to the northern Kensico water it treats. Yonkers 2025 report says upper pipeline water is treated similarly to New York City water except for the addition of fluoride, while southern Shaft 22 water arrives already fluoridated by New York City. That split is carried in the delivered override, so the district overall delivered fluoride is partly.",
+    "sources": [
+      "https://www.yonkersny.gov/DocumentCenter/View/9999",
+      "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. Water is New York City reservoir and aqueduct surface water only.",
+    "sources": [
+      "https://environment.westchestercountyny.gov/images/archive/stories/wd/Notice11.pdf"
+    ]
+  },
+  "local_knowledge": "Kensico Reservoir and Delaware Aqueduct water down the Kensico-Bronx Pipeline, chlorinated and ultraviolet treated by the county, unfiltered, and sold wholesale to four member communities.",
+  "open_questions": [
+    "Checker: reconcile Scarsdale report wording that lists fluoride addition in district treatment against the Yonkers 2025 report saying upper pipeline water gets no fluoride addition. Coded county fluoride no with delivered partly for the southern fluoridated share.",
+    "Checker: confirm the delivered override model and find a current district web page for utility_website; the county environment site root is used at build.",
+    "Checker: add a GNIS pin for Kensico Reservoir if wanted; pin is null at build."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

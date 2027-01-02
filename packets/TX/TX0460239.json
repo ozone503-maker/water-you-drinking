@@ -1,0 +1,137 @@
+{
+  "pwsid": "TX0460239",
+  "system_name": "GBRA Western Canyon Water Supply",
+  "state": "TX",
+  "city_or_area": "Wholesale customers in Comal and Kendall counties, plant at Canyon Lake",
+  "population_served": 0,
+  "population_note": "EPA retail population is 0 for this wholesale PWSID. The Western Canyon Division also serves about 1,800 retail customers in Comal Trace, Cordillera Ranch and Johnson Ranch under separate retail systems.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.gbra.org/operations/water-treatment/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Guadalupe River headwaters",
+      "what_happens_here": "Rain in the Hill Country feeds the Guadalupe River above Canyon Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.sunset.texas.gov/public/uploads/files/reports/Guadalupe-Blanco%20River%20Authority%20Self-Evaluation%20Report.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Canyon Reservoir (Canyon Lake)",
+      "what_happens_here": "Corps reservoir completed 1964. Western Canyon uses Canyon Reservoir water for a firm treated supply to area communities that also rely on Edwards and Trinity wells.",
+      "lat": 29.8867204,
+      "lon": -98.2504149,
+      "coords_from": "GNIS primary coordinates for Canyon Lake reservoir, Comal County, via hometownlocator GNIS feature page",
+      "sources": [
+        "https://www.sunset.texas.gov/public/uploads/files/reports/Guadalupe-Blanco%20River%20Authority%20Self-Evaluation%20Report.pdf"
+      ],
+      "coords_quality": "gnis"
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Raw water intake at Comal Park",
+      "what_happens_here": "Raw water intake on Canyon Lake at Comal Park. Intake pin not published here, name and GBRA description only.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gbra.org/operations/water-treatment/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Western Canyon Water Treatment Plant, Startz Hill",
+      "what_happens_here": "10 MGD microfiltration plant, delivering treated water since April 3, 2006, with two booster pump stations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gbra.org/operations/water-treatment/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "About 45 miles of raw and treated pipelines",
+      "what_happens_here": "Treated water pipelines carry finished water to wholesale customers including SAWS and area water systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.gbra.org/operations/water-treatment/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Wholesale customer taps",
+      "what_happens_here": "Retail systems deliver Western Canyon water to taps. This PWSID has no retail population in EPA records.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://uswatersystemcompass.com/tx/systems/tx0460239/",
+        "https://www.gbra.org/operations/water-treatment/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Customer groundwater wells",
+      "when_used": "Many wholesale customers supplement Western Canyon surface water with Edwards and Trinity aquifer wells, especially in drought. Backup sits with the buyers, noted for context.",
+      "sources": [
+        "https://www.gbra.org/operations/water-treatment/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Microfiltration",
+      "Chlorine disinfection, per GBRA retail CCR operator notes"
+    ],
+    "filtered": "yes",
+    "notes": "GBRA calls Western Canyon a 10 MGD micro-filtration water treatment plant. Johnson Ranch 2023 CCR, a Western Canyon retail customer, notes trained operators monitor treatment including addition of chlorine.",
+    "sources": [
+      "https://www.gbra.org/operations/water-treatment/",
+      "https://www.gbra.org/wp-content/uploads/2024/04/ccrs-2023-Johnson-Ranch.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CDC My Water's Fluoride listing does not report this system as fluoridating. Western Canyon plant table in the 2023 Johnson Ranch CCR: fluoride 0.2 ppm, natural level.",
+    "sources": [
+      "https://mytapwater.us/water-system/TX0460239",
+      "https://www.gbra.org/wp-content/uploads/2024/04/ccrs-2023-Johnson-Ranch.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Canyon Reservoir surface water. No potable reuse project named in GBRA plant page or CCR opened. Upstream discharges are de facto only.",
+    "sources": [
+      "https://www.gbra.org/operations/water-treatment/",
+      "https://www.gbra.org/wp-content/uploads/2024/04/ccrs-2023-Johnson-Ranch.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Guadalupe River water stored in Canyon Lake, microfiltered at Startz Hill, sold wholesale to Hill Country systems and SAWS.",
+  "open_questions": [],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

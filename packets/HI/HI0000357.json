@@ -1,0 +1,121 @@
+{
+  "pwsid": "HI0000357",
+  "system_name": "NCTAMS EASTPAC (Naval Computer and Telecommunications Area Master Station Pacific water system)",
+  "state": "HI",
+  "city_or_area": "Wahiawa, Oahu, Hawaii, military",
+  "population_served": 6470,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 6,470 is the EPA SDWIS inventory figure as republished from EPA records; checker to confirm in EPA ECHO. Source: https://uswatersystemcompass.com/hi/systems/hi0000357/",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d",
+  "special": "military",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Central Oahu aquifer",
+      "what_happens_here": "Groundwater is pumped from the aquifer; Navy reports describe natural filtration as water travels to the aquifer, which is not plant filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Navy Wahiawa Well, blended with Army Schofield Wells",
+      "what_happens_here": "Drinking water is a blend of the Navy Wahiawa Well and the Army Schofield Wells. The Schofield stream is air stripped for TCE and PCE before disinfection and fluoridation. Wells are not pinned. Schofield supply is recorded in backup_sources loop-safe, see there.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Disinfection and fluoridation after pumping",
+      "what_happens_here": "Water is disinfected and fluoridated, then piped into the NCTAMS distribution system. Navy policy targets about 0.2 ppm chlorine and 0.7 ppm fluoride.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "NCTAMS taps and Helemano delivery",
+      "what_happens_here": "Distribution serves NCTAMS at Wahiawa, and NCTAMS water is piped to Helemano Military Reservation, where Schofield Barracks blends it in normal operation.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d",
+        "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Army Schofield Wells normal blend supply (HI0000345)",
+      "when_used": "Normal operation, not emergency: Navy report says NCTAMS drinking water is a blend of the Navy Wahiawa Well and Army Schofield Wells, share percent unpublished. Recorded in backup_sources only to avoid a reciprocal seller loop, because the Schofield Barracks packet already lists NCTAMS as a normal blend seller for Helemano. Needs a Claude cycle-safe encoding decision; at-the-tap inheritance from Schofield is not represented until then.",
+      "sources": [
+        "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d",
+        "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection",
+      "fluoridation",
+      "air stripping of the Schofield stream upstream for TCE and PCE"
+    ],
+    "filtered": "no",
+    "notes": "Local treatment is disinfection and fluoridation only. Air stripping is not filtration, and natural aquifer filtration is not plant filtration.",
+    "sources": [
+      "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Navy policy adds chlorine and fluoride after pumping, target about 0.7 ppm fluoride; reported fluoride results about 0.88 and 0.99 ppm in the Navy report table. Army 2026 report also says NCTAMS water is disinfected and fluoridated before piping to Helemano.",
+    "sources": [
+      "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d",
+      "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources used describe aquifer wells only, with no potable reuse stream or project found.",
+    "sources": [
+      "https://pacific.navfac.navy.mil/Portals/72/Hawaii/Documents/Water%20Quality%20Reports/2024%20WQR%20NCTAMS%20Final.pdf?ver=ZqN4YF_LvP7CsmyMAUxqcg%3d%3d",
+      "https://home.army.mil/hawaii/5917/7983/0892/2026_CCR_345_Schofield_Barracks.pdf"
+    ]
+  },
+  "local_knowledge": "Navy well system at Wahiawa that blends with Army Schofield water and sends fluoridated water on to Helemano.",
+  "open_questions": [
+    "Claude cycle-safe decision needed: Schofield Wells are a normal blend source here and NCTAMS is a normal blend seller in the Schofield packet; encoding both as normal sellers loops.",
+    "Confirm current Navy water quality page URL for utility_website; builder used the Navy report PDF.",
+    "Confirm EPA population 6,470 in EPA ECHO and latest Navy report year; builder used the 2024 report for 2023 plus Army 2026 report for 2025."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

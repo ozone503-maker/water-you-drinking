@@ -1,0 +1,158 @@
+{
+  "pwsid": "TX0430044",
+  "system_name": "North Texas Municipal Water District Wylie Water Treatment Plants",
+  "state": "TX",
+  "city_or_area": "Wholesale member cities and customers in north Texas, plants at Wylie",
+  "population_served": 90,
+  "population_note": "EPA population served is 90, a plant scale retail count. NTMWD provides treated water to more than 2.3 million people in 70 plus communities through retail systems, counted in buyer packets.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://www.ntmwd.com/250/Drinking-Water-Treatment-Process",
+  "special": "wholesaler_only",
+  "buys_water_from": [
+    {
+      "pwsid": "TX0740055",
+      "name": "North Texas Municipal Water District Leonard Water Treatment Plant",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "EPA buyer seller records list Wylie WTP as buying from Leonard WTP, and Leonard treated water enters the NTMWD distribution system served under this PWSID. Split not published. Leonard also sells directly to some buyers, recorded in their packets.",
+      "sources": [
+        "https://www.checkclearwater.com/report/TX0430044",
+        "https://ntmwd.com/Archive/ViewFile/Item/611"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Lavon Lake",
+      "what_happens_here": "Main raw water source and terminal reservoir for transferred supplies. NTMWD 2025 sources also list Bois d'Arc Lake, Jim Chapman Lake, Lake Texoma, Lake Tawakoni by Sabine River Authority contract, and the East Fork reuse wetland.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ntmwd.com/Archive/ViewFile/Item/611"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reclaimed_water",
+      "name": "East Fork Water Reuse Project wetland",
+      "what_happens_here": "Effluent dominated East Fork Trinity River water is diverted through a 2,000 acre constructed wetland, polished for 7 to 10 days, then pumped about 43 miles to Lavon Lake to augment drinking supply. Planned indirect reuse, see recycled field.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.plummer.com/projects/east-fork-water-reuse-project",
+        "https://ntmwd.com/DocumentCenter/View/842/East-Fork-Water-Reuse-Project-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Texoma, Jim Chapman Lake and Lake Tawakoni transfers",
+      "what_happens_here": "Supplemental raw water is transferred into Lavon Lake and the Wylie system from Texoma, Jim Chapman (Cooper) and Tawakoni contract supplies.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ntmwd.com/Archive/ViewFile/Item/611",
+        "https://www.NTMWD.com/ArchiveCenter/ViewFile/Item/66"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Wylie Water Treatment Plants I to IV",
+      "what_happens_here": "Four plants at Wylie, among the largest fully ozonated facilities in the country. Every NTMWD member city and customer except Bonham was served by Wylie in 2025, with some areas also receiving Leonard water.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ntmwd.com/Archive/ViewFile/Item/611",
+        "http://www.ntmwd.com/250/Drinking-Water-Treatment-Process"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "NTMWD treated water transmission",
+      "what_happens_here": "Finished water is pumped through the regional transmission system to member cities and customers including Plano.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ntmwd.com/Archive/ViewFile/Item/611"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Wholesale customer taps",
+      "what_happens_here": "Retail systems deliver Wylie treated water to homes and businesses. This packet is the wholesale plant system, EPA retail count 90.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://ntmwd.com/Archive/ViewFile/Item/611"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Multiple lakes plus Leonard plant",
+      "when_used": "Texoma, Jim Chapman, Tawakoni, East Fork reuse and Leonard Bois d'Arc water back up Lavon Lake in drought or when one source is constrained.",
+      "sources": [
+        "https://ntmwd.com/Archive/ViewFile/Item/611"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ferric sulfate coagulation and flocculation",
+      "Sedimentation",
+      "Ozone primary disinfection",
+      "Chlorine, then ammonia for chloramines",
+      "Fluoridation",
+      "Dual media rapid gravity filtration, anthracite and sand",
+      "pH adjustment"
+    ],
+    "filtered": "yes",
+    "notes": "NTMWD treatment process page lists sedimentation, ozone and chlorine disinfection, fluoridation, filtration, ammoniation and pH adjustment. Annual spring switch drops ammonia for about a month.",
+    "sources": [
+      "http://www.ntmwd.com/250/Drinking-Water-Treatment-Process",
+      "https://ntmwd.com/Archive/ViewFile/Item/611"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "NTMWD adds fluoride, started May 1982, historically targeting 0.7 mg/L over background about 0.3. Wylie 2025 fluoride 0.492 ppm, range 0.352 to 0.492, and monthly 2025 treated ranges run above raw ranges. Mesquite FAQ also states additional fluoride is added by NTMWD.",
+    "sources": [
+      "https://www.ntmwd.com/AgendaCenter/ViewFile/Item/404?fileID=1064",
+      "https://www.cityofmesquite.com/FAQ/Topic?topic=17&mobile=ON",
+      "https://ntmwd.com/Archive/ViewFile/Item/611"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "East Fork Water Reuse Project is a planned indirect potable reuse project: treated wastewater return flows in the East Fork Trinity are wetland polished and pumped into Lavon Lake, the drinking source. Not de facto only.",
+    "sources": [
+      "https://www.plummer.com/projects/east-fork-water-reuse-project",
+      "https://ntmwd.com/Archive/ViewFile/Item/611"
+    ]
+  },
+  "local_knowledge": "Glass story: Lavon Lake plus transferred lake water and wetland polished Trinity return flows, ozonated and filtered at Wylie, fluoridated, then sold wholesale across north Texas.",
+  "open_questions": [
+    "Confirm Leonard to Wylie flow share and whether checker wants it as blend seller or internal transfer note. EPA records list the purchase, split unpublished."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "pwsid": "NY3304334",
+  "system_name": "Syracuse City",
+  "state": "NY",
+  "city_or_area": "Syracuse, Onondaga County",
+  "population_served": 192000,
+  "population_note": "192,000 is the EPA population on the master list, covering retail city service plus wholesale and service agreements with parts of nearby towns.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.syr.gov/Departments/Water/Water-FAQs",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NY3304336",
+      "name": "Onondaga County Water Authority (OCWA)",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Lake Ontario water bought from OCWA is a supplement used in drought, emergencies or high consumption, not the usual glass. In 2025 the city withdrew 14,649.74 million gallons from Skaneateles Lake and took 183.68 million gallons from Lake Ontario. OCWA also buys Skaneateles water from Syracuse in normal operation, so this must not be read as a normal seller loop.",
+      "sources": [
+        "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Skaneateles Lake",
+      "what_happens_here": "Primary supply is Skaneateles Lake, a Finger Lake about 20 miles southwest of Syracuse. Its high quality allows use without filtration under a filtration waiver.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf",
+        "https://www.syr.gov/Departments/Water/Water-FAQs"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Skaneateles intake and coarse screening",
+      "what_happens_here": "Lake water is coarsely screened. There is no filtration plant for the Skaneateles supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Intake is not pinned.",
+      "sources": [
+        "https://www.syr.gov/Departments/Water/Water-FAQs"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Chlorine disinfection and fluoridation",
+      "what_happens_here": "Treatment is chlorine disinfection plus hydrofluorosilicic acid added to hold fluoride at a 0.7 mg/L target.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf",
+        "https://www.syr.gov/Departments/Water/Water-FAQs"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Syracuse transmission and distribution",
+      "what_happens_here": "Over 500 miles of pipelines deliver Skaneateles water to the city and distribute it, with wholesale sales onward including to OCWA.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Syracuse taps",
+      "what_happens_here": "Retail taps across Syracuse, plus wholesale and service agreement customers in parts of Dewitt, Onondaga, Geddes, Camillus and Salina.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Lake Ontario water via Onondaga County Water Authority",
+      "when_used": "Drought limits on Skaneateles supply, emergencies, or high consumption. The north side of the city may receive Lake Ontario water at those times. That water is filtered, chlorinated and fluoridated upstream by OCWA.",
+      "sources": [
+        "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "coarse screening",
+      "chlorine disinfection",
+      "fluoride addition"
+    ],
+    "filtered": "no",
+    "notes": "Syracuse own Skaneateles Lake water is not filtered. It is screened, chlorinated and fluoridated under a filtration waiver. Emergency Lake Ontario water is filtered upstream by OCWA and is not the usual glass.",
+    "sources": [
+      "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf",
+      "https://www.syr.gov/Departments/Water/Water-FAQs"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "The city adds hydrofluorosilicic acid to maintain fluoride at a target of 0.7 mg/L.",
+    "sources": [
+      "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf",
+      "https://www.syr.gov/Departments/Water/Water-FAQs"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. Sources are Skaneateles Lake, with emergency Lake Ontario supplement.",
+    "sources": [
+      "https://www.syr.gov/files/sharedassets/public/v/1/departments/water/documents/reports/drinking-water-reports/newsletter-2025-final.pdf"
+    ]
+  },
+  "local_knowledge": "Skaneateles Lake water, screened, chlorinated and fluoridated but never filtered, piped about 20 miles into Syracuse.",
+  "open_questions": [
+    "Checker: add a GNIS pin for Skaneateles Lake if wanted; pin is null at build.",
+    "Checker: confirm whether any ultraviolet step has been added to Skaneateles treatment; city sources opened name screening, chlorine and fluoride only."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

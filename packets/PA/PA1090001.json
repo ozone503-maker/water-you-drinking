@@ -1,0 +1,134 @@
+{
+  "pwsid": "PA1090001",
+  "system_name": "Aqua Pennsylvania Bristol Division",
+  "state": "PA",
+  "city_or_area": "Bristol Borough and Bristol Township area, Bucks County, plus wholesale connections",
+  "population_served": 28727,
+  "population_note": "EPA SDWIS population 28,727 through 11,480 service connections, as republished from EPA records; checker to confirm in EPA ECHO.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://prod.aquawater.com/WaterQualityReports/2025/PA/PA1090001.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Delaware River",
+      "what_happens_here": "Bristol Division drinking water comes from the Delaware River and wells.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Bristol Water Treatment Plant",
+      "what_happens_here": "The Bristol plant treats Delaware River water; turbidity performance is reported as a filtration treatment technique, with disinfection by chloramination and chlorine dioxide entry point residuals in the 2022 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf",
+        "https://www.aquawater.com/news/aqua-pennsylvania-installs-pfas-treatment-protect-drinking-water-thousands-customers-bucks"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "well_field",
+      "name": "Edgely well field, nine groundwater wells",
+      "what_happens_here": "The Edgely facility treats water from nine groundwater wells in Bristol Township and Bristol Borough; wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://www.aquawater.com/news/aqua-pennsylvania-installs-pfas-treatment-protect-drinking-water-thousands-customers-bucks"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Edgely Water Treatment Facility",
+      "what_happens_here": "Six ion exchange resin filters remove PFAS from Edgely well water for nearly 11,000 customers in Bristol Township and Bristol Borough, completed with Pennsylvania DEP compliance in December 2024.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://www.aquawater.com/news/aqua-pennsylvania-installs-pfas-treatment-protect-drinking-water-thousands-customers-bucks"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Bristol Division taps and wholesale delivery",
+      "what_happens_here": "Retail taps in the Bristol area, with treated water also supplied through connections to Aqua Bensalem; EPA wholesale records also list a Lower Bucks interconnection in both directions, treated here as backup or interconnect, not a normal seller, to avoid a loop.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf",
+        "https://taprecordatlas.com/pennsylvania/aqua-pa-bristol-pa1090001/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Lower Bucks County Joint Municipal Authority interconnection",
+      "when_used": "EPA-derived wholesale records list Bristol buying from Lower Bucks and Lower Bucks buying from Bristol. Both utilities' own reports describe their own Delaware River and well sources and Bristol reports unfluoridated supplies while Lower Bucks adds fluoride, so no normal buys_water_from entry is listed in either packet; checker to confirm whether this interconnection is emergency, seasonal or a small normal flow in one direction only.",
+      "sources": [
+        "https://taprecordatlas.com/pennsylvania/aqua-pa-bristol-pa1090001/",
+        "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Delaware River surface water filtration at Bristol plant",
+      "chloramination and chlorine dioxide disinfection",
+      "ion exchange PFAS filtration at Edgely for well water"
+    ],
+    "filtered": "partly",
+    "notes": "Partly: Delaware River water is filtered at the Bristol plant and Edgely well water passes ion exchange filters, but the share of supply from each plant and any unfiltered well contribution are not published in sources opened.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf",
+      "https://www.aquawater.com/news/aqua-pennsylvania-installs-pfas-treatment-protect-drinking-water-thousands-customers-bucks"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No: Aqua states customers in the Bristol division receive water from unfluoridated supplies.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "None: Delaware River surface water and groundwater wells only; upstream wastewater in the river is de facto, not a planned indirect reuse project.",
+    "sources": [
+      "https://prod.aquawater.com/WaterQualityReports/2022/PA/PA1090001.pdf"
+    ]
+  },
+  "local_knowledge": "Delaware River water filtered at Bristol, blended in the same division with Edgely well water now run through PFAS ion exchange filters, and no fluoride added.",
+  "open_questions": [
+    "Confirm normal flow direction and use of the Bristol and Lower Bucks interconnection; listed as backup only here to avoid a seller loop, per the Dec 30 seller rule.",
+    "Confirm current split between Bristol river plant and Edgely wells, and whether all well water is filtered.",
+    "Checker: use the 2025 Bristol report for current treatment and fluoride wording; builder opened the 2022 report in full."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

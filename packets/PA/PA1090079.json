@@ -1,0 +1,115 @@
+{
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "PA1460048",
+      "name": "North Wales Water Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "BCWSA 2025 Main Lower South CCR: supplied by North Wales Water Authority and Lower Bucks County Joint Municipal Authority. North Wales supply is Delaware River/North Branch Neshaminy Creek water treated at Forest Park, plus its wells. Share percent not published. Seller packet not built yet.",
+      "sources": [
+        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+      ]
+    },
+    {
+      "pwsid": "PA1090026",
+      "name": "Lower Bucks County Joint Municipal Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "BCWSA 2025 CCR names Lower Bucks as a supplier; Lower Bucks contributes Delaware River water and groundwater from five wells per CCR summary. Share percent not published. Seller packet not built yet.",
+      "sources": [
+        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf",
+        "https://newtownwater.com/documents/2025%20NAWC%20CCR%20with%20Attachments%20(BCWSA%20%20PAWC).pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "PA1090079",
+  "system_name": "BCWSA Main Lower South",
+  "state": "PA",
+  "city_or_area": "Lower Southampton and lower Bucks County, Pennsylvania",
+  "population_served": 52621,
+  "population_note": "EPA-derived count 52,621 in EPA SDWIS summaries opened.",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://bcwsa.net",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Delaware River (via North Wales and Lower Bucks)",
+      "what_happens_here": "Ultimate surface source for both supplying authorities, treated by them before delivery to BCWSA.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Supply connections from North Wales and Lower Bucks",
+      "what_happens_here": "BCWSA Main Lower South receives treated water from North Wales Water Authority (PA1460048) and Lower Bucks County Joint Municipal Authority (PA1090026).",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf",
+        "https://newtownwater.com/documents/2025%20NAWC%20CCR%20with%20Attachments%20(BCWSA%20%20PAWC).pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Main Lower South taps",
+      "what_happens_here": "BCWSA distributes purchased treated water in lower Bucks County communities including Feasterville, Langhorne, Penndel and Trevose area.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No local treatment plant in sources opened; BCWSA distributes purchased treated water"
+    ],
+    "filtered": "n/a",
+    "notes": "Filtration belongs to North Wales and Lower Bucks seller packets.",
+    "sources": [
+      "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "BCWSA does not add fluoride locally in sources opened. Its 2025 data reproduced in a buyer CCR shows fluoride averaging about 0.57 with source listed as erosion of natural deposits and water additive to promote strong teeth, which is seller-added fluoride inherited through buys_water_from (North Wales states it does not add fluoride, so the additive stream is presumably Lower Bucks; confirm at check).",
+    "sources": [
+      "https://newtownwater.com/documents/2025%20NAWC%20CCR%20with%20Attachments%20(BCWSA%20%20PAWC).pdf",
+      "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Purchased Delaware River surface water and seller groundwater only; no local potable reuse project. Upstream river wastewater is de facto, not planned indirect reuse.",
+    "sources": [
+      "https://bcwsa.net/media/ccr/mainlowersouth/2025MainLowerSouthCCR.pdf"
+    ]
+  },
+  "open_questions": [
+    "Seller packets PA1460048 and PA1090026 not built; missing sellers block final.",
+    "Confirm which seller stream carries added fluoride (North Wales says it does not fluoridate) and share percents, not published in sources opened.",
+    "Aqua Main packet lists BCWSA as a seller to Main; BCWSA CCR names only North Wales and Lower Bucks as its suppliers, so no Main entry is listed here to avoid a loop."
+  ]
+}

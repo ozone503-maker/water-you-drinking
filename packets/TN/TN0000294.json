@@ -1,0 +1,109 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "TN0000294",
+  "system_name": "Hendersonville Utility District",
+  "state": "TN",
+  "city_or_area": "Hendersonville, Sumner County, Tennessee",
+  "population_served": 56826,
+  "population_note": "EPA-derived count 56,826 in summaries opened.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://hendutil.net",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "lake",
+      "name": "Old Hickory Lake (Cumberland River)",
+      "what_happens_here": "District draws surface water from Old Hickory Lake, fed by the Cumberland River.",
+      "lat": 36.317,
+      "lon": -86.483,
+      "coords_from": "Published Old Hickory Lake feature point 36.317, -86.483 via Wikipedia infobox as recorded in checked WHUD packet TN0000745; lake feature point, not the intake.",
+      "sources": [
+        "https://hendutil.net/Documents/CCR.pdf"
+      ],
+      "coords_quality": "gnis"
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Intake near Rockland Park",
+      "what_happens_here": "Water is drawn at an intake near Rockland Park and routed to the treatment plant. Intake not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://hendutil.net/Documents/CCR.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Hendersonville membrane filter plant",
+      "what_happens_here": "Membrane filter plant, 10 MGD capacity, about 4.5 MGD average production: dissolved air flotation, membrane filtration, granular activated carbon contactors, UV disinfection and onsite sodium hypochlorite generation per plant engineer description.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://hendutil.net/Documents/CCR.pdf",
+        "https://wmsengineers.com/wms-water-plant-projects/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Hendersonville taps",
+      "what_happens_here": "Distribution to Hendersonville Utility District customers; district also sells water periodically to White House Utility District.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://hendutil.net/Documents/CCR.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Dissolved air flotation",
+      "Membrane filtration",
+      "Granular activated carbon",
+      "UV disinfection",
+      "Sodium hypochlorite disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "Hendersonville itself membrane-filters Old Hickory Lake water.",
+    "sources": [
+      "https://hendutil.net/Documents/CCR.pdf",
+      "https://wmsengineers.com/wms-water-plant-projects/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "2025 fluoride 0.404 mg/L, range 0.267-0.404, listed as a water additive which promotes strong teeth; district adds fluoride below the 0.7 mg/L CDC target.",
+    "sources": [
+      "https://hendutil.net/Documents/CCR.pdf",
+      "https://tennesseedentalauthority.com/hendersonville-tn-fluoride"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Old Hickory Lake surface water only; no potable reuse project found. Upstream Cumberland basin wastewater is de facto, not planned indirect reuse.",
+    "sources": [
+      "https://hendutil.net/Documents/CCR.pdf"
+    ]
+  },
+  "open_questions": [
+    "White House UD buys from Hendersonville seasonally; no reciprocal normal seller entry here, to avoid a loop, unless utility confirms normal purchases from WHUD."
+  ]
+}

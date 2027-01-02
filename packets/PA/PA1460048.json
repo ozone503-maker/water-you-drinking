@@ -1,0 +1,140 @@
+{
+  "pwsid": "PA1460048",
+  "system_name": "North Wales Water Authority",
+  "state": "PA",
+  "city_or_area": "14 municipalities in Montgomery and Bucks Counties, plus wholesale customers",
+  "population_served": 72496,
+  "population_note": "EPA SDWIS population 72,496 as republished from EPA records. The authority 2025 report says it delivers about 13 million gallons a day to more than 100,000 customers across 14 municipalities, a broader customer count that includes wholesale service; EPA number is kept above.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.nwwater.com/about-nwwa",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Delaware River at Point Pleasant diversion",
+      "what_happens_here": "At times throughout the year, water is pumped from the Delaware River at Point Pleasant and diverted into the North Branch Neshaminy Creek near Gardenville to control Lake Galena level, ensure supply and maintain base flow. This is raw water diversion into the creek system, not a purchased finished water seller.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "North Branch Neshaminy Creek",
+      "what_happens_here": "The creek originates near Route 413 in central Bucks County and flows into Lake Galena; water released from the lake flows down the North Branch to the Forest Park intake in Chalfont. Intake is not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Lake Galena, Peace Valley Park",
+      "what_happens_here": "Lake Galena is the reservoir for Forest Park, created by damming the North Branch Neshaminy Creek.",
+      "lat": 40.3250986,
+      "lon": -75.1900269,
+      "coords_quality": "published",
+      "coords_from": "Published coordinates for Lake Galena, a public reservoir in Peace Valley Park; pin is the lake, not the intake.",
+      "sources": [
+        "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf",
+        "https://en.wikipedia.org/wiki/Lake_Galena_(Pennsylvania)"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Forest Park Water Treatment Plant, Chalfont",
+      "what_happens_here": "About 96 percent of 2025 delivered water was treated surface water from Forest Park, jointly developed with North Penn Water Authority. Treatment includes ozone, membrane microfiltration, granular activated carbon polishing and chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf",
+        "https://www.nwwater.com/treatment-process"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "well_field",
+      "name": "North Wales groundwater wells",
+      "what_happens_here": "The remaining about 4 percent came from 10 groundwater supply wells throughout the service territory; well water is chlorinated before delivery. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "North Wales retail and wholesale taps",
+      "what_happens_here": "Distribution to more than 100,000 customers across 14 municipalities in Montgomery and Bucks Counties, plus wholesale supply including Bucks County Water and Sewer Authority Main Lower South.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: public named place not pinned with a sourced published/GNIS coordinate in sources opened; intakes, wells and plants stay unpinned unless the utility publishes coordinates.",
+      "sources": [
+        "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "ozone disinfection at Forest Park",
+      "membrane microfiltration at Forest Park",
+      "granular activated carbon polishing",
+      "chlorine disinfection",
+      "chlorination of groundwater wells"
+    ],
+    "filtered": "partly",
+    "notes": "Partly: the roughly 96 percent Forest Park surface water is membrane filtered with carbon polishing, while the roughly 4 percent well water is described as chlorinated before delivery, with no filtration step named for the main system wells in the 2025 report.",
+    "sources": [
+      "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf",
+      "https://www.nwwater.com/treatment-process"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No: the 2025 report states NWWA does not add fluoride to the water during treatment, and the authority FAQ says it does not fluoridate; reported Forest Park fluoride was 0.109 ppm from natural deposits.",
+    "sources": [
+      "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf",
+      "https://www.nwwater.com/faq/do-you-fluoridate-your-water"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "None: North Branch Neshaminy Creek, Lake Galena, Delaware River diversion and groundwater wells. Wastewater treatment plants are listed only as potential contamination sources in the source water assessment, not a planned reuse supply.",
+    "sources": [
+      "https://newbritaintownship.org/media/3504/wqr-north-wales_main-pa.pdf"
+    ]
+  },
+  "local_knowledge": "Creek and lake water, topped up at times with Delaware River diversion, membrane filtered at Forest Park, with a small chlorinated well supply and no fluoride.",
+  "open_questions": [
+    "EPA-derived records list North Wales buying from several neighboring systems; the 2025 report accounts for supply as about 96 percent Forest Park and 4 percent wells, so no normal buys_water_from entry is listed. Checker to confirm whether those are emergency interconnects only.",
+    "Confirm whether any main system wells have filtration beyond chlorination, which would change filtered from partly to yes."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

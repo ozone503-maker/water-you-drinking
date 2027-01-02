@@ -1,0 +1,138 @@
+{
+  "pwsid": "FL4130645",
+  "system_name": "City of Homestead (Homestead Public Service)",
+  "state": "FL",
+  "city_or_area": "Homestead, Florida",
+  "population_served": 80000,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 80,000 is the EPA SDWIS inventory figure as republished from EPA records; checker to confirm in EPA ECHO. Source: https://plainenviro.com/water/florida/homestead-fl",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.homesteadfl.gov/744/Water-Quality-Report",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Biscayne Aquifer",
+      "what_happens_here": "Groundwater source extending from a few feet to about 200 feet below ground, per the city 2025 Water Quality Report as summarized from the published report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.homesteadfl.gov/744/Water-Quality-Report",
+        "https://flowwaterfl.com/post/homestead-fl-whole-house-water-filter"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Wittkop Park and Harris Field wellfields",
+      "what_happens_here": "Water is pumped from the aquifer at two wellfields located at the city's two water treatment plants, Wittkop Park and Harris Field. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://flowwaterfl.com/post/homestead-fl-whole-house-water-filter",
+        "https://www.waterwizards.ai/water-treatment-services-in-homestead-fl"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Wittkop Park and Harris Field plants",
+      "what_happens_here": "Chlorine is added for disinfection at the two plants. No lime softening, nanofiltration or membrane step is described in the 2025 report summary.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://flowwaterfl.com/post/homestead-fl-whole-house-water-filter",
+        "https://www.waterwizards.ai/water-treatment-services-in-homestead-fl"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Elevated storage tanks",
+      "what_happens_here": "Treated water goes up into elevated tanks before entering the mains.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.waterwizards.ai/water-treatment-services-in-homestead-fl"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Homestead taps and Miami-Dade Redavo delivery pocket",
+      "what_happens_here": "City distribution serves Homestead taps, and Miami-Dade WASD buys Homestead water in normal operation for the Redavo pocket, SW 288 Street to SW 296 Street between SW 184 Court and SW 189 Avenue, per the WASD 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf",
+        "https://www.homesteadfl.gov/744/Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Miami-Dade WASD interconnection (reciprocal)",
+      "when_used": "Unknown: a secondary summary of city and EPA records says Homestead can take Miami-Dade WASD water through a connection, while WASD buys Homestead water for the Redavo pocket in normal operation. Recorded as backup only, not a normal seller, to avoid a reciprocal seller loop until normal versus emergency use and share are sourced. Needs a Claude cycle-safe encoding decision if the flow is normal.",
+      "sources": [
+        "https://www.waterwizards.ai/water-treatment-services-in-homestead-fl",
+        "https://www.miamidade.gov/resources/water/documents/2025-water-quality-report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection at Wittkop Park and Harris Field plants",
+      "elevated storage"
+    ],
+    "filtered": "no",
+    "notes": "2025 report treatment narrative as summarized: chlorine disinfection only, no softening or membrane filtration step described. Checker to confirm against the official 2025 report PDF linked from the city page.",
+    "sources": [
+      "https://www.homesteadfl.gov/744/Water-Quality-Report",
+      "https://flowwaterfl.com/post/homestead-fl-whole-house-water-filter",
+      "https://www.waterwizards.ai/water-treatment-services-in-homestead-fl"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Fluoride was added until the city fluoridation program was discontinued in June 2025 under Florida requirements; the city announced phase-out effective July 1, 2025 under state law. The 2025 result includes months before the stop. Natural fluoride may remain.",
+    "sources": [
+      "https://www.homesteadfl.gov/m/newsflash/Home/Detail/4199",
+      "https://flowwaterfl.com/post/homestead-fl-whole-house-water-filter"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources used describe Biscayne Aquifer wells only, with no potable reuse stream or planned reuse project found. Checker to confirm no planned or indirect reuse statement in the official 2025 report.",
+    "sources": [
+      "https://www.homesteadfl.gov/744/Water-Quality-Report",
+      "https://flowwaterfl.com/post/homestead-fl-whole-house-water-filter"
+    ]
+  },
+  "local_knowledge": "South Miami-Dade city system on shallow Biscayne wells, chlorinating without softening, and a small normal seller into Miami-Dade WASD lines at the Redavo pocket.",
+  "open_questions": [
+    "Open the official 2025 report PDF from the city Water Quality Report page and confirm chlorine-only treatment, filtered no, and no reuse project; builder sources are the city page and news item plus secondary summaries of that report.",
+    "Confirm Miami-Dade interconnection direction, normal versus emergency use, and any published share; recorded loop-safe as backup because WASD already lists Homestead as a normal blend seller.",
+    "Confirm EPA population 80,000 in EPA ECHO and add published or GNIS pins for public named places only; wells stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
