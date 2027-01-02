@@ -1,0 +1,133 @@
+{
+  "pwsid": "NJ1613001",
+  "system_name": "North Jersey District Water Supply Commission, Wanaque North",
+  "state": "NJ",
+  "city_or_area": "Wanaque, Passaic County, and member communities",
+  "population_served": 150,
+  "population_note": "150 is the EPA retail population, through about 13 connections. Almost all water is wholesale to member and buyer systems, whose retail populations are counted in their own packets, so this is not coded wholesaler_only while a small retail count exists.",
+  "epa_source_type": "Surface water",
+  "utility_website": "http://www.njdwsc.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Monksville Reservoir and Wanaque Reservoir",
+      "what_happens_here": "The commission owns and operates the 7 billion gallon Monksville Reservoir and the 29.6 billion gallon Wanaque Reservoir and treatment plant.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf",
+        "https://www.bloomingdalenj.net/documents/bloomingdale2021ccr.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Pompton River and Ramapo River pump stations",
+      "what_happens_here": "Two pump stations can pump up to 250 million gallons a day from the Pompton River and 150 million gallons a day from the Ramapo River into Wanaque Reservoir as needed.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.bloomingdalenj.net/documents/bloomingdale2021ccr.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Wanaque Treatment Plant",
+      "what_happens_here": "Coagulation, sedimentation, anthracite and sand filtration, primary and secondary chlorine disinfection, and corrosion control treatment applied at the Passaic Valley interconnection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf",
+        "https://www.bloomingdalenj.net/documents/bloomingdale2021ccr.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Wholesale transmission to member and buyer systems",
+      "what_happens_here": "Treated water goes wholesale to member communities and buyers including Montclair, Newark and Passaic Valley Water Commission.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf",
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Member community taps and small Wanaque retail service",
+      "what_happens_here": "The glass is mostly finished at taps in buyer systems. EPA records a small retail population of 150 for this system itself.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.fairfieldtownshipnj.gov/DocumentCenter/View/2910/2026-CCR-ANNUAL-WATER-QUALITY-REPORT?bidId="
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Pompton River and Ramapo River augmentation pumping",
+      "when_used": "As needed to refill Wanaque Reservoir, up to 250 million gallons a day from the Pompton and 150 million gallons a day from the Ramapo.",
+      "sources": [
+        "https://www.bloomingdalenj.net/documents/bloomingdale2021ccr.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "coagulation",
+      "sedimentation",
+      "anthracite and sand filtration",
+      "primary and secondary chlorine disinfection",
+      "corrosion control treatment"
+    ],
+    "filtered": "yes",
+    "notes": "The Wanaque plant filters reservoir water through anthracite and sand after coagulation and sedimentation.",
+    "sources": [
+      "https://smcmua.org/2025WaterQualityReport.pdf",
+      "https://www.bloomingdalenj.net/documents/bloomingdale2021ccr.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride addition step is named in buyer reports describing Wanaque treatment, and reported fluoride is low natural level, about 0.08 ppm in the Fairfield report table for this plant.",
+    "sources": [
+      "https://smcmua.org/2025WaterQualityReport.pdf",
+      "https://www.fairfieldtownshipnj.gov/DocumentCenter/View/2910/2026-CCR-ANNUAL-WATER-QUALITY-REPORT?bidId="
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse project feeds this supply. Sources are the Wanaque and Monksville reservoirs with river augmentation pumping, which is raw surface water, not recycled water.",
+    "sources": [
+      "https://www.bloomingdalenj.net/documents/bloomingdale2021ccr.pdf",
+      "https://smcmua.org/2025WaterQualityReport.pdf"
+    ]
+  },
+  "local_knowledge": "Wanaque and Monksville reservoir water, topped up from the Pompton and Ramapo rivers when needed, filtered at Wanaque and sold wholesale.",
+  "open_questions": [
+    "Checker: find an explicit commission sentence that fluoride is not added; coded no from low natural levels and no addition step in buyer reports.",
+    "Checker: confirm the exact flow path from Monksville Reservoir into the Wanaque system and whether any treated-water interconnection purchase is normal supply rather than emergency only.",
+    "Checker: add GNIS pins for Wanaque and Monksville reservoirs if wanted; pins are null at build."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "pwsid": "VA2775300",
+  "system_name": "City of Salem",
+  "state": "VA",
+  "city_or_area": "Salem, Virginia, plus wholesale pocket sales to Western Virginia Water Authority areas",
+  "population_served": 24346,
+  "population_note": "EPA population served 24,346 in SDWIS via ECHO download refreshed October 2026. City serves about 9,400 customers. Another EPA derived listing shows 25,643, checker to confirm current EPA number.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://salemva.gov/439/Water-Sewer",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "VA2770900",
+      "name": "Western Virginia Water Authority",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "In emergencies Salem purchases or exchanges water with Western Virginia Water Authority. Not the usual glass, so emergency only. Salem also sells water to the Authority for a Roanoke County pocket, recorded in that buyer packet.",
+      "sources": [
+        "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Roanoke River",
+      "what_happens_here": "Main source. Virginia source water assessment rates Roanoke River contamination possibility high, so treatment matters.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Three groundwater wells",
+      "what_happens_here": "Three ground water wells supplement river supply. Well locations not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Salem Water Treatment Plant",
+      "what_happens_here": "10 MGD plant opened February 22, 2005, about 150 miles of distribution pipe. Coagulant, fluorosilicic acid and seasonal sodium permanganate rapid mix, flocculation, sedimentation, anthracite sand gravel filtration, gaseous chlorine disinfection.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://salemfair.com/466/Water-Operations",
+        "https://salemva.gov/439/Water-Sewer"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "City distribution storage and pipes",
+      "what_happens_here": "Treated water moves through city storage and about 150 miles of pipe to Salem taps and the wholesale pocket.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://salemfair.com/466/Water-Operations"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Salem taps",
+      "what_happens_here": "Homes and businesses in Salem, plus small wholesale sales. Gold Award for clarification, filtration and backwash every year since 2013 in city reports.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Western Virginia Water Authority emergency exchange",
+      "when_used": "Emergency purchase or exchange with WVWA when river or plant supply is constrained.",
+      "sources": [
+        "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Delpac coagulant rapid mix",
+      "Fluorosilicic acid addition",
+      "Seasonal sodium permanganate for algae",
+      "Flocculation",
+      "Sedimentation",
+      "Anthracite, sand and gravel filtration",
+      "Gaseous chlorine disinfection"
+    ],
+    "filtered": "yes",
+    "notes": "City water operations page describes the full conventional process ending in anthracite, sand and gravel filters and chlorine. Note the operations page was read on a city mirror domain, checker to confirm the salemva.gov version.",
+    "sources": [
+      "https://salemfair.com/466/Water-Operations",
+      "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "City FAQ: yes, we do add fluoride in accordance with Virginia Department of Health regulations, tested every four hours. 2024 report fluoride 0.58 ppm.",
+    "sources": [
+      "https://www.salemciviccenter.com/m/faq?cat=47",
+      "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId="
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources are Roanoke River and three wells, emergency WVWA exchange only. No potable reuse project named in city report or operations page. Upstream Roanoke discharges are de facto only.",
+    "sources": [
+      "https://www.salemva.gov/DocumentCenter/View/8861/2024-Water-Report?bidId=",
+      "https://salemfair.com/466/Water-Operations"
+    ]
+  },
+  "local_knowledge": "Glass story: Roanoke River water, conventional clarification and filtration, fluoridated, with wells and a WVWA emergency tie. Salem also sells a pocket of water back to WVWA.",
+  "open_questions": [
+    "Confirm EPA population, 24,346 versus 25,643 in EPA derived listings.",
+    "Confirm water operations page on salemva.gov, treatment detail was read on salemfair.com mirror."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

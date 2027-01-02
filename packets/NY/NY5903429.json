@@ -1,0 +1,133 @@
+{
+  "pwsid": "NY5903429",
+  "system_name": "Greenburgh Consolidated WD #1",
+  "state": "NY",
+  "city_or_area": "Greenburgh, Westchester County",
+  "population_served": 43312,
+  "population_note": "43,312 is the EPA SDWIS population (October 2026 extract). The district 2025 report says it serves approximately 43,000 people through about 10,500 connections.",
+  "epa_source_type": "Surface water purchased",
+  "utility_website": "https://www.greenburghny.com/440/How-To-Pay-Your-Water-Bill",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NY7003493",
+      "name": "New York City System",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "All water is purchased from New York City DEP Bureau of Water Supply through the Catskill and Delaware aqueducts. Delivered water is Catskill and Delaware supply, unfiltered under filtration avoidance with chlorine and ultraviolet disinfection and fluoride added by New York City, which differs from the seller overall partly filtered answer because the seller also runs the filtered Croton supply.",
+      "sources": [
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+      ],
+      "delivered": {
+        "fluoride": "yes",
+        "filtered": "no",
+        "potable_reuse": "none",
+        "sources": [
+          "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+        ]
+      }
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Catskill and Delaware watersheds (seller source)",
+      "what_happens_here": "Surface water originates in protected watershed land about 120 miles northwest in the Catskill Mountains and travels through the New York City owned system. The seller packet traces that supply.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Catskill and Delaware aqueducts and Eastview ultraviolet facility",
+      "what_happens_here": "Water arrives through the Catskill and Delaware aqueducts. Catskill and Delaware water is unfiltered, disinfected with chlorine and ultraviolet light at the Eastview facility in Mount Pleasant and Greenburgh, operating since 2012.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Greenburgh district treatment",
+      "what_happens_here": "The district adds additional chlorine disinfection and corrosion control with blended liquid zinc orthophosphate and sodium hydroxide. It does not filter the water or add fluoride itself.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "District storage and distribution",
+      "what_happens_here": "The district produced 2.709 billion gallons in 2025, sold 374.8 million gallons to other districts, and averaged 7.42 million gallons a day.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Greenburgh taps",
+      "what_happens_here": "Retail taps in the Greenburgh consolidated district, with sales onward to other districts including a small share to Yonkers recorded in the buyer packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "additional chlorine disinfection",
+      "zinc orthophosphate and sodium hydroxide corrosion control"
+    ],
+    "filtered": "n/a",
+    "notes": "The district does not filter. It passes through purchased Catskill and Delaware water, which is unfiltered upstream, adding only chlorine and corrosion control locally.",
+    "sources": [
+      "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "The district does not add fluoride. New York City adds fluoride upstream, picked up through the seller entry.",
+    "sources": [
+      "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local potable reuse source. All water is purchased New York City surface water.",
+    "sources": [
+      "https://greenburghny.com/DocumentCenter/View/16018/2025-Water-Quality-Report"
+    ]
+  },
+  "local_knowledge": "New York City Catskill and Delaware water, unfiltered but chlorinated, ultraviolet treated and fluoridated upstream, then boosted with chlorine and corrosion control in Greenburgh.",
+  "open_questions": [
+    "Checker: confirm the delivered override is the right model for Catskill and Delaware only water from a partly filtered seller."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

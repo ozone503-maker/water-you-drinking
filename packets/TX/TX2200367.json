@@ -1,0 +1,138 @@
+{
+  "pwsid": "TX2200367",
+  "system_name": "Tarrant Regional Water District",
+  "state": "TX",
+  "city_or_area": "Raw water wholesale to more than 50 customers in 11 North Texas counties",
+  "population_served": 0,
+  "population_note": "EPA retail population is 0, wholesaler of water. More than 2.5 million people live in the district service area, counted in retail buyer packets.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.trwd.com/water-supply/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "watershed",
+      "name": "Trinity River basin reservoirs",
+      "what_happens_here": "Rain and runoff fill district lakes. TRWD owns Bridgeport, Eagle Mountain, Cedar Creek and Richland-Chambers lakes, and supplies also draw on Benbrook, Arlington and Worth in the regional system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.trwd.com/water-supply/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Cedar Creek Reservoir",
+      "what_happens_here": "East Texas reservoir in Kaufman and Henderson counties, firm yield about 175,000 acre-feet a year, piped about 70 miles to Tarrant County.",
+      "lat": 32.2699,
+      "lon": -96.1032,
+      "coords_from": "TCEQ monitoring site Cedar Creek Reservoir coordinates 32.2699, -96.1032, Water Quality Portal",
+      "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/water-rights/pending/application/trinity-8-3391a-cityofarlington-constellationhandleypowerllc.pdf"
+      ],
+      "coords_quality": "published"
+    },
+    {
+      "step": 3,
+      "kind": "reservoir",
+      "name": "Richland-Chambers Reservoir",
+      "what_happens_here": "Reservoir in Navarro and Freestone counties, connected by 78 mile, 90 inch pipeline, capacity 225 MGD.",
+      "lat": 31.9736,
+      "lon": -96.2561,
+      "coords_from": "TCEQ monitoring site Richland-Chambers Reservoir coordinates 31.9736, -96.2561, Water Quality Portal",
+      "sources": [
+        "https://www.tceq.texas.gov/downloads/permitting/water-rights/pending/application/trinity-8-3391a-cityofarlington-constellationhandleypowerllc.pdf"
+      ],
+      "coords_quality": "published"
+    },
+    {
+      "step": 4,
+      "kind": "reclaimed_water",
+      "name": "George W. Shannon Wetlands Water Reuse Project",
+      "what_happens_here": "2,000 acre constructed wetland next to Richland-Chambers naturally filters Trinity River water dominated by treated wastewater return flows, then pumps it into the reservoir for reuse. Permitted indirect reuse supply 100,465 acre-feet a year.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.trwd.com/wetlands-wildlife-reuse/",
+        "https://www.plummer.com/projects/tarrant-regional-water-district-george-w-shannon-wetlands-water-reuse-project"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "More than 250 miles of raw water pipelines",
+      "what_happens_here": "Pipelines and pump stations move raw water from East Texas lakes back to Tarrant County and wholesale customers including Arlington, Fort Worth, Mansfield and Trinity River Authority.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.trwd.com/water-supply/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Wholesale customer taps after local treatment",
+      "what_happens_here": "TRWD provides raw water only. Customer cities treat it at their own plants, counted in buyer packets. No retail taps of its own.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.trwd.com/water-supply/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Four district lakes plus Shannon wetlands, Cedar Creek wetlands planned",
+      "when_used": "Reservoir system and wetland reuse back each other in drought. A second wetlands project at Cedar Creek would add 88,059 acre-feet a year when needed.",
+      "sources": [
+        "https://www.trwd.com/water-supply/",
+        "https://www.tceq.texas.gov/downloads/permitting/water-rights/pending/application/trinity-8-3391a-cityofarlington-constellationhandleypowerllc.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No drinking water treatment, raw water wholesale only",
+      "Wetland polishing of Trinity River return flows before reservoir storage, that is source augmentation, not finished water filtration"
+    ],
+    "filtered": "no",
+    "notes": "TRWD provides raw water to wholesale customers, who filter and disinfect locally. Shannon wetlands filter river water naturally before it re-enters Richland-Chambers, recorded under reuse, not as finished water filtration.",
+    "sources": [
+      "https://www.trwd.com/water-supply/",
+      "https://www.trwd.com/wetlands-wildlife-reuse/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "TRWD adds no fluoride, it sells untreated raw water. Fluoridation decisions belong to customer cities such as Fort Worth and Arlington, counted in their packets.",
+    "sources": [
+      "https://www.trwd.com/water-supply/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "indirect",
+    "notes": "George W. Shannon Wetlands is planned indirect potable reuse: treated wastewater return flows in the Trinity River are diverted, wetland polished, and pumped into Richland-Chambers Reservoir, a drinking water source.",
+    "sources": [
+      "https://www.plummer.com/projects/tarrant-regional-water-district-george-w-shannon-wetlands-water-reuse-project",
+      "https://www.trwd.com/wetlands-wildlife-reuse/"
+    ]
+  },
+  "local_knowledge": "Glass story: East Texas lake water, part of it Trinity River return flow polished in manmade wetlands, piped raw to Tarrant County cities that treat it.",
+  "open_questions": [],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

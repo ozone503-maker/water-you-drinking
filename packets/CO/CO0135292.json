@@ -1,0 +1,137 @@
+{
+  "pwsid": "CO0135292",
+  "system_name": "Fort Collins-Loveland Water District",
+  "state": "CO",
+  "city_or_area": "Retail and wholesale water between Fort Collins and Loveland, Larimer County",
+  "population_served": 63532,
+  "population_note": "EPA SDWIS population 63,532, purchased surface water, 19,367 service connections. Source: https://taprecordatlas.com/colorado/ft-collins-loveland-wd-co0135292/",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://fclwd.com/blog-where-does-my-water-come-from/",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Colorado River, Laramie River and Cache la Poudre basins",
+      "what_happens_here": "District water rights portfolio is about 90 percent Colorado River Basin, 5 percent Laramie and 5 percent Poudre, mostly through the Colorado-Big Thompson Project.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://fclwd.com/blog-where-does-my-water-come-from/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Horsetooth Reservoir",
+      "what_happens_here": "Key storage directly above Soldier Canyon plant, filled November to May through Colorado-Big Thompson Hansen Feeder Canal deliveries.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://www.usbr.gov/gp/ecao/nepa/tridistricts_draft_ea.pdf",
+        "https://fclwd.com/blog-where-does-my-water-come-from/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "river",
+      "name": "Cache la Poudre River",
+      "what_happens_here": "Raw Poudre water is delivered to Soldier Canyon through pipelines and canals operated by Northern Water, including the Pleasant Valley Pipeline.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://www.usbr.gov/gp/ecao/nepa/tridistricts_draft_ea.pdf",
+        "https://www.elcowater.org/source-of-elco-s-water"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Soldier Canyon Filter Plant",
+      "what_happens_here": "Jointly owned by East Larimer County, Fort Collins-Loveland and North Weld County districts (Tri-Districts). Conventional treatment: flocculation, sedimentation, filtration and disinfection, soda ash and lime corrosion control, chlorine and fluoride addition.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://www.usbr.gov/gp/ecao/nepa/tridistricts_draft_ea.pdf",
+        "https://fclwd.com/blog-where-does-my-water-come-from/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Fort Collins-Loveland taps and interconnected wholesale delivery",
+      "what_happens_here": "District distribution between Fort Collins and Loveland, interconnected with City of Fort Collins and neighboring systems; occasional blends flow both ways between the city and district systems.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://fclwd.com/blog-where-does-my-water-come-from/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "City of Fort Collins treated water interconnection",
+      "when_used": "District also receives treated water from the City of Fort Collins treatment facility through interconnections. Not listed in buys_water_from because Fort Collins packet lists this district as a seller and a normal-supply listing both ways would loop; share and frequency need checker confirmation.",
+      "sources": [
+        "https://fclwd.com/blog-where-does-my-water-come-from/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Flocculation",
+      "Sedimentation",
+      "Filtration at Soldier Canyon Filter Plant",
+      "Chlorine disinfection",
+      "Soda ash and lime corrosion control",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "District is a joint owner of Soldier Canyon Filter Plant, so its conventional filtration is counted as this system treatment, even though EPA source type is purchased surface water.",
+    "sources": [
+      "http://www.usbr.gov/gp/ecao/nepa/tridistricts_draft_ea.pdf",
+      "https://fclwd.com/blog-where-does-my-water-come-from/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride continues to be added at Soldier Canyon to a recommended total concentration of 0.7 mg/L, above about 0.2 mg/L natural fluoride, per district 2025 water quality report summary.",
+    "sources": [
+      "https://fclwd.com/blog-2025-water-quality-report/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources are Colorado-Big Thompson, Horsetooth and Cache la Poudre surface water; no potable reuse source is named in district or Tri-Districts sources opened.",
+    "sources": [
+      "https://fclwd.com/blog-where-does-my-water-come-from/",
+      "http://www.usbr.gov/gp/ecao/nepa/tridistricts_draft_ea.pdf"
+    ]
+  },
+  "local_knowledge": "Three districts built one filter plant under Horsetooth Dam in 1962 and still share it, fluoridating together with Fort Collins.",
+  "open_questions": [
+    "Mutual interconnection with City of Fort Collins: confirm share, frequency and whether it is emergency, seasonal or normal blend, without creating a seller loop with CO0135291.",
+    "EPA lists buys from Soldier Canyon, North Weld, Loveland and Fort Collins; checker to confirm which are normal supply versus interconnections."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

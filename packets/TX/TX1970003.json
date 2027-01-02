@@ -1,0 +1,139 @@
+{
+  "pwsid": "TX1970003",
+  "system_name": "Canadian River Municipal Water Authority",
+  "state": "TX",
+  "city_or_area": "Raw water wholesale to 11 member cities, Panhandle and South Plains",
+  "population_served": 0,
+  "population_note": "EPA retail population is 0, wholesaler. CRMWA provides water to about 558,000 people through 11 member cities, counted in retail packets.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.crmwa.com/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Canadian River",
+      "what_happens_here": "River flow from New Mexico into the Texas Panhandle, allocated under the Canadian River Compact, feeds Lake Meredith.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crmwa.com/history"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Meredith",
+      "what_happens_here": "Sanford Dam impoundment, completed 1965, operated by CRMWA. Authorized surface supply now about 22,000 acre-feet a year deliverable, well under original expectations in drought.",
+      "lat": 35.7208,
+      "lon": -101.575,
+      "coords_from": "TCEQ monitoring site Lake Meredith North Canyon Arm coordinates 35.7208, -101.575, Water Quality Portal",
+      "sources": [
+        "https://www.crmwa.com/_files/ugd/d30479_aff1b1b38342403083d3f8b7fbcaad8f.pdf"
+      ],
+      "coords_quality": "published"
+    },
+    {
+      "step": 3,
+      "kind": "aquifer",
+      "name": "Ogallala Aquifer, Roberts County",
+      "what_happens_here": "High quality groundwater blends with Lake Meredith water to improve quality and quantity.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crmwa.com/john-c-williams-aqueduct-wellfield"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "well_field",
+      "name": "John C. Williams Aqueduct and Wellfield",
+      "what_happens_here": "About 45 wells across Roberts and Hutchinson counties, up to 69,000 acre-feet a year, in operation since December 2001 with later phases. Well pins not published.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crmwa.com/john-c-williams-aqueduct-wellfield",
+        "https://www.crmwa.com/faq-s"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "358 mile raw water aqueduct",
+      "what_happens_here": "Blended raw water travels south through Amarillo and Lubbock toward Lamesa, with branches to Borger, Pampa and southern member cities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crmwa.com/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Member city taps after local treatment",
+      "what_happens_here": "CRMWA sells raw, untreated water. Member cities treat and distribute it, for example Lubbock at its North Water Treatment Plant. No retail taps of its own.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.fitchratings.com/research/us-public-finance/fitch-affirms-canadian-river-muni-water-auth-tx-revenue-bonds-at-aa-outlook-stable-14-07-2026",
+        "https://www.crmwa.com/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Groundwater wellfield backing Lake Meredith",
+      "when_used": "Wellfield groundwater carries supply when Lake Meredith is low or water quality limits blending. Priority is to maximize lake use while meeting standards. CRMWA II second groundwater pipeline is a future project.",
+      "sources": [
+        "https://www.crmwa.com/_files/ugd/d30479_aff1b1b38342403083d3f8b7fbcaad8f.pdf",
+        "https://www.fitchratings.com/research/us-public-finance/fitch-affirms-canadian-river-muni-water-auth-tx-revenue-bonds-at-aa-outlook-stable-14-07-2026"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "No drinking water treatment, raw water supply and delivery only",
+      "Blending of lake water and groundwater in the aqueduct"
+    ],
+    "filtered": "no",
+    "notes": "CRMWA is a supply and delivery system only. Member cities bear treatment, including filtration and disinfection, counted in buyer packets.",
+    "sources": [
+      "https://www.fitchratings.com/research/us-public-finance/fitch-affirms-canadian-river-muni-water-auth-tx-revenue-bonds-at-aa-outlook-stable-14-07-2026",
+      "https://www.crmwa.com/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CRMWA adds no fluoride, it delivers untreated water. Natural fluoride in Ogallala and lake water can be high, Plainview reported 2.5 ppm in 2024, that is source geology, not addition.",
+    "sources": [
+      "https://www.crmwa.com/",
+      "https://plainviewtx.org/Archive/ViewFile/Item/2909"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Sources are Lake Meredith and Ogallala groundwater. No planned potable reuse project named in CRMWA sources opened. Upstream Canadian River discharges are de facto only.",
+    "sources": [
+      "https://www.crmwa.com/",
+      "https://www.crmwa.com/faq-s"
+    ]
+  },
+  "local_knowledge": "Glass story: Canadian River water and Ogallala groundwater blended raw, aqueducted hundreds of miles, treated by each member city. The glass depends on the buyer plant.",
+  "open_questions": [],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

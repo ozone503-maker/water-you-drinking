@@ -1,0 +1,144 @@
+{
+  "pwsid": "FL6296139",
+  "system_name": "Tampa Bay Water Regional Surface Water Plant (Tampa Bay Water)",
+  "state": "FL",
+  "city_or_area": "Tampa Bay region wholesale only, Florida",
+  "population_served": 25,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 25 is the EPA SDWIS inventory figure for this wholesaler record as republished; Tampa Bay Water says its regional supply serves about 2.6 million people through member governments. Sources: https://mytapwater.org/pws/fl6296139/tampa-bay-water-reg-surface-water-plant/hillsborough-fl/ and https://www.tampabaywater.org/current-drinking-water-sources",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.tampabaywater.org/current-drinking-water-sources",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Floridan Aquifer wellfields",
+      "what_happens_here": "Groundwater was 63.1 percent of the 2025 regional blend, from Floridan Aquifer wellfields. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "river",
+      "name": "Alafia River, Hillsborough River and Tampa Bypass Canal",
+      "what_happens_here": "River water was 30.5 percent of the 2025 blend. Surplus river water is stored in the C.W. Bill Young Regional Reservoir and supplies the Regional Surface Water Treatment Plant in dry times.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "desalination",
+      "name": "Tampa Bay Seawater Desalination Plant",
+      "what_happens_here": "Desalinated seawater was 6.4 percent of the 2025 blend: screening, conventional pretreatment, progressively finer filters, reverse osmosis, stabilization and chloramines.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.tampabaywater.org/water-quality-report-2025/",
+        "https://www.tampabaywater.org/tampa-bay-region-drinking-water-quality"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Regional Surface Water Treatment Plant and groundwater disinfection",
+      "what_happens_here": "Surface water gets screening, conventional coagulation and settling, ozone disinfection, filtration and monochloramines. Groundwater is disinfected with chloramines, stabilized and blended, with no particle removal filtration described.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.tampabaywater.org/tampa-bay-region-drinking-water-quality",
+        "https://www.tampabaywater.org/water-quality-report-2025/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "pipeline",
+      "name": "Regional blending and transmission",
+      "what_happens_here": "Finished streams are blended and transmitted wholesale to member governments including Tampa, Hillsborough County, Pinellas County and St. Petersburg.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.tampabaywater.org/current-drinking-water-sources",
+        "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Member government wholesale delivery points",
+      "what_happens_here": "No retail taps of its own; water passes to member government distribution systems.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://www.tampabaywater.org/current-drinking-water-sources"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "groundwater chloramine disinfection and stabilization",
+      "surface water coagulation, settling, ozone and filtration",
+      "seawater pretreatment, filtration and reverse osmosis",
+      "regional blending"
+    ],
+    "filtered": "partly",
+    "notes": "Surface water and desalinated seawater streams are filtered. The groundwater stream, the largest share in 2025, is disinfected and stabilized with no plant filtration described, so local filtered is partly.",
+    "sources": [
+      "https://www.tampabaywater.org/tampa-bay-region-drinking-water-quality",
+      "https://www.tampabaywater.org/water-quality-report-2025/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride feed is listed in Tampa Bay Water treatment descriptions, which name chloramines and stabilization, and Florida law bars fluoride addition in public water systems from July 1, 2025; member governments that added fluoride stopped in 2025. Natural fluoride in source water may remain. Checker to find an explicit Tampa Bay Water no-addition sentence if one is published.",
+    "sources": [
+      "https://www.tampabaywater.org/tampa-bay-region-drinking-water-quality",
+      "https://www.tampa.gov/water/water-quality-report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Regional blend is groundwater, river water and desalinated seawater, with no potable reuse stream. Upstream treated wastewater in rivers is de facto reuse and counts as none under the Dec 30 decision.",
+    "sources": [
+      "https://www.tampabaywater.org/water-quality-report-2025/",
+      "https://www.tampabaywater.org/tampa-bay-regional-drinking-water-sources"
+    ]
+  },
+  "local_knowledge": "Regional wholesaler created so Tampa Bay governments share groundwater, river water stored in a regional reservoir, and desalinated seawater instead of competing for wells.",
+  "open_questions": [
+    "Find an explicit Tampa Bay Water statement that it does not add fluoride; local no rests on treatment descriptions plus the Florida July 1, 2025 bar and member government stops.",
+    "Confirm EPA population 25 and wholesaler record in EPA ECHO; regional count about 2.6 million is in the population note.",
+    "Add published or GNIS pins for public named places such as the Young Reservoir only; wellfields and intakes stay unpinned unless published."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

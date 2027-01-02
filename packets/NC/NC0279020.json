@@ -1,0 +1,119 @@
+{
+  "pwsid": "NC0279020",
+  "system_name": "Reidsville, City of",
+  "state": "NC",
+  "city_or_area": "Reidsville, Rockingham County",
+  "population_served": 15000,
+  "population_note": "15,000 is the EPA SDWIS population in the October 2026 extract. A September 2026 EPA export reading gave 14,585, so the checker should confirm the current EPA figure.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.reidsvillenc.gov/public-works",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NC0241010",
+      "name": "Greensboro, City of",
+      "share_type": "emergency",
+      "share_percent": null,
+      "notes": "Any Greensboro interconnection flow back toward Reidsville is emergency or approved occasional use only, not the usual glass. In normal operation Greensboro buys blend water from Reidsville, so this must not be read as a normal seller loop.",
+      "sources": [
+        "https://www.greensboro-nc.gov/departments/water-resources/water-system"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Lake Reidsville",
+      "what_happens_here": "The city takes its raw water from 720-acre Lake Reidsville, which is also a recreational lake.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "http://www.Reidsvillenc.gov/media/1886",
+        "https://www.reidsvillenc.gov/public-works"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Reidsville Water Treatment Plant, Reid Lake Road",
+      "what_happens_here": "The city plant on Reid Lake Road, capacity 9 million gallons a day, filters and disinfects the lake water. Compliance is measured on combined filtered effluent.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "http://www.Reidsvillenc.gov/media/1886",
+        "https://www.reidsvillenc.gov/public-works"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Reidsville distribution system",
+      "what_happens_here": "Treated water moves through the city distribution system, with wholesale blend sales onward to Greensboro recorded in the buyer packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "http://www.Reidsvillenc.gov/media/1886"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Reidsville taps",
+      "what_happens_here": "Retail taps in Reidsville.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "http://www.Reidsvillenc.gov/media/1886"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "filtration",
+      "chloramine disinfection",
+      "fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "The city plant filters Lake Reidsville water; the report uses combined filtered effluent for compliance and turbidity as the filtration indicator.",
+    "sources": [
+      "http://www.Reidsvillenc.gov/media/1886"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Fluoride is added at the plant. Finished water fluoride is about 0.74 ppm with the typical source given as a water additive which promotes strong teeth, far above the low raw lake level.",
+    "sources": [
+      "http://www.Reidsvillenc.gov/media/1886",
+      "https://rockinghamcounty-nc.municipalone.com/document/51120"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. The source named is Lake Reidsville surface water only.",
+    "sources": [
+      "http://www.Reidsvillenc.gov/media/1886"
+    ]
+  },
+  "local_knowledge": "Lake Reidsville water is filtered and fluoridated at the Reid Lake Road plant, then sent to Reidsville taps.",
+  "open_questions": [
+    "Checker: confirm the current EPA population, 15,000 in the October 2026 extract against 14,585 in a September 2026 export reading.",
+    "Checker: confirm the Greensboro interconnection terms from a Reidsville utility source; coded emergency only here to avoid a normal seller loop.",
+    "Checker: add a GNIS pin for Lake Reidsville if wanted; pin is null at build."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

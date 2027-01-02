@@ -1,0 +1,123 @@
+{
+  "pwsid": "KY0210066",
+  "system_name": "Carroll County Water District #1",
+  "state": "KY",
+  "city_or_area": "Carroll County and parts of Gallatin and Owen counties, Kentucky, office in Ghent",
+  "population_served": 5934,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 5,934 is the EPA SDWIS figure as republished from EPA records; checker to confirm in EPA ECHO. Source: https://checktapwater.com/zip/41045",
+  "epa_source_type": "Groundwater",
+  "utility_website": "http://tapwaterinfo.com/ccwd.pdf",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Ohio River alluvial aquifer",
+      "what_happens_here": "District treats groundwater drawn from a network of wells drilled into the Ohio River alluvial aquifer; susceptibility generally moderate per the 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://tapwaterinfo.com/ccwd.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "District well network",
+      "what_happens_here": "Wells feed district plants, labeled Ghent Plant and Gallatin Plant in report tables. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://tapwaterinfo.com/ccwd.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Ghent and Gallatin plants",
+      "what_happens_here": "Report says the district treats the groundwater and chlorine is the disinfectant in EPA summaries, but sources used do not describe the full treatment train. Filtration is honest unknown, see treatment notes.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://tapwaterinfo.com/ccwd.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Distribution storage tanks",
+      "what_happens_here": "District owns distribution reservoirs and standpipes and storage tanks serving Carroll, Gallatin and Owen county areas.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://psc.ky.gov/pscecf/2022-00351/gerald.wuetcher@skofirm.com/11212022020058/Complaint_Against_Gallatin_County_WD.pdf",
+        "http://tapwaterinfo.com/ccwd.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "District taps and Kentucky-American Wheatley delivery",
+      "what_happens_here": "Retail distribution in its service area, and Kentucky-American Water buys this water in normal operation for Wheatley area customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://tapwaterinfo.com/ccwd.pdf",
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Honest unknown: 2025 report source statement says treats groundwater from Ohio River alluvial wells but does not describe filtration, iron or manganese removal, or softening in sources used. Do not claim filtered yes or no until a plant process source is found.",
+    "sources": [
+      "http://tapwaterinfo.com/ccwd.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Report fluoride levels are near optimal, about 0.67 ppm at the Ghent plant and 0.96 ppm at the Gallatin plant in sampled years, and Kentucky regulation requires systems serving 3,000 or more people to adjust fluoride-deficient water toward optimal 0.7 ppm. Checker to prefer the official Kentucky regulation text.",
+    "sources": [
+      "http://tapwaterinfo.com/ccwd.pdf",
+      "https://www.law.cornell.edu/regulations/kentucky/902-KAR-115-010"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Ohio River alluvial wells only in sources used, no reuse project found. River and aquifer interaction is de facto reuse and counts as none under the Dec 30 decision.",
+    "sources": [
+      "http://tapwaterinfo.com/ccwd.pdf"
+    ]
+  },
+  "local_knowledge": "Ohio River alluvium well district based in Ghent, serving across Carroll, Gallatin and Owen counties and selling into Kentucky-American Wheatley.",
+  "open_questions": [
+    "Find plant treatment train: filtration, iron and manganese removal, softening, and storage details. Filtered is unknown until sourced.",
+    "Verify a secondary claim that the district buys from Carrollton Utilities: normal, emergency, or stale. Not encoded as a seller without a report or state purchase record.",
+    "Confirm district homepage URL; builder used the 2025 report PDF as utility_website. Confirm EPA population 5,934 in EPA ECHO."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

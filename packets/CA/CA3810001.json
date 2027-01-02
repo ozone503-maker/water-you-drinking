@@ -1,0 +1,175 @@
+{
+  "pwsid": "CA3810001",
+  "system_name": "San Francisco Regional Water System (SFPUC)",
+  "state": "CA",
+  "city_or_area": "Wholesale regional supply to San Francisco city distribution and Bay Area wholesale customers in San Mateo, Santa Clara and Alameda counties",
+  "population_served": null,
+  "population_note": "Wholesaler only: EPA SDWIS population 600, wholesaler of water. SFPUC regional system serves 2.7 million customers through retail and wholesale systems. Sources: https://mytapwater.org/pws/ca3810001/san-francisco-regional-water-system/san-francisco-ca/ and https://www.sfpuc.gov/water-treatment-process",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.sfpuc.gov/water-treatment-process",
+  "special": "wholesaler_only",
+  "buys_water_from": [
+    {
+      "pwsid": "CA4310027",
+      "name": "Santa Clara Valley Water District (Valley Water)",
+      "share_type": "blend",
+      "share_percent": 0.38,
+      "notes": "In 2025 the Regional System imported a small amount, 0.38 percent, of treated water from partner system Valley Water in April and May, per the 2025 regional report. Normal supply is its own surface water; reason for the import is not stated in the report text opened.",
+      "sources": [
+        "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "snowpack",
+      "name": "Tuolumne River watershed snowmelt, Sierra Nevada",
+      "what_happens_here": "About 85 percent of SFPUC drinking water comes from Hetch Hetchy Reservoir in a high elevation granite watershed, filled mostly by melting snow.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Hetch Hetchy Reservoir",
+      "what_happens_here": "Pristine Sierra storage; exceptional quality earned a federal filtration avoidance waiver, so this branch is disinfected without filtration.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process",
+        "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Hetch Hetchy Aqueduct",
+      "what_happens_here": "Carries Sierra water west across the Central Valley toward Bay Area reservoirs and customers.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "Tesla Treatment Facility",
+      "what_happens_here": "Hetch Hetchy water is conditioned with lime, disinfected with ultraviolet light and sodium hypochlorite, fluoridated and chloraminated. No filtration on this branch.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process",
+        "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "reservoir",
+      "name": "Alameda and Peninsula local reservoirs",
+      "what_happens_here": "Calaveras and San Antonio reservoirs in the East Bay and Crystal Springs, San Andreas and Pilarcitos on the Peninsula collect local rainfall and runoff, supplemented with Hetch Hetchy water.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "treatment_plant",
+      "name": "Sunol Valley and Harry Tracy Water Treatment Plants",
+      "what_happens_here": "Local reservoir water gets coagulation, flocculation, sedimentation at Sunol, filtration, disinfection, fluoridation, taste and odor removal and corrosion control.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process",
+        "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+      ]
+    },
+    {
+      "step": 7,
+      "kind": "service_area",
+      "name": "Wholesale delivery to San Francisco and Bay Area customers",
+      "what_happens_here": "Regional system delivers treated water to SFPUC City Distribution and wholesale customers in San Francisco, San Mateo, Santa Clara and Alameda counties.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.sfpuc.gov/water-treatment-process"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Upcountry non-Hetch Hetchy sources and local groundwater wells",
+      "when_used": "Available supplemental sources; neither was used in 2025 per the regional report.",
+      "sources": [
+        "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Ultraviolet and chlorine disinfection of unfiltered Hetch Hetchy water at Tesla",
+      "Lime pH and corrosion control",
+      "Coagulation, flocculation and sedimentation for local reservoir water",
+      "Filtration at Sunol Valley and Harry Tracy",
+      "Fluoridation at Tesla, Sunol Valley and Harry Tracy",
+      "Chloramination residual"
+    ],
+    "filtered": "partly",
+    "notes": "Partly: roughly 85 percent Hetch Hetchy water is unfiltered under a filtration avoidance waiver and disinfected at Tesla; local Alameda and Peninsula reservoir water is filtered at Sunol Valley and Harry Tracy.",
+    "sources": [
+      "https://www.sfpuc.gov/water-treatment-process",
+      "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Tesla, Sunol Valley and Harry Tracy all add fluoride before delivery, target 0.7 mg/L under California fluoridation law; 2025 treated water averaged 0.7 ppm.",
+    "sources": [
+      "https://www.sfpuc.gov/water-treatment-process",
+      "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Regional supply in 2025 was all surface water. PureWaterSF purified recycled water is a San Francisco retail project counted in the City Distribution packet, not a Regional Water System source in service or in the regional report.",
+    "sources": [
+      "https://www.sfpuc.gov/ru/sites/default/files/accounts-and-services/water-quality/water-quality-en-regional-2025.pdf",
+      "https://www.sfpuc.gov/draft-purewatersf"
+    ]
+  },
+  "local_knowledge": "Sierra snowmelt so clean it skips the filters, blended with filtered local reservoir water for 2.7 million Bay Area people.",
+  "open_questions": [
+    "Checker: decide whether PureWaterSF planning should make regional reuse planned or stay with the City Distribution packet only.",
+    "2025 Valley Water import reason and whether it recurs: confirm blend versus emergency share type."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "pwsid": "VA4041035",
+  "system_name": "Appomattox River Water Authority",
+  "state": "VA",
+  "city_or_area": "Wholesale to Chesterfield, Dinwiddie and Prince George counties, Colonial Heights and Petersburg",
+  "population_served": 0,
+  "population_note": "EPA retail population is 0, wholesaler of water. Member localities serve the retail population, counted in buyer packets such as Chesterfield County.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://arwava.org/water-treatment/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Appomattox River",
+      "what_happens_here": "River flow impounded by Brasfield Dam forms Chesdin Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://arwava.org/water-treatment/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "reservoir",
+      "name": "Lake Chesdin (Chesdin Reservoir)",
+      "what_happens_here": "3,100 acre reservoir on the Appomattox River between Chesterfield and Dinwiddie counties, drinking source for five member localities.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "intake",
+      "name": "Raw water pumping stations 1 and 2",
+      "what_happens_here": "Bar and traveling screens, multi-depth intakes, five pumps each station, 42 and 54 inch lines to the plant, potassium permanganate pre-oxidant as needed. Intake pins not published.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://arwava.org/water-treatment/"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "treatment_plant",
+      "name": "ARWA water treatment plant, Chesdin Road",
+      "what_happens_here": "Chlorine dioxide pre-disinfection, lime and alum rapid mix, flocculators, twelve settling basins, 32 filters with granular activated carbon caps, post chemicals including fluoride, chloramines.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://arwava.org/virtual-tour/",
+        "https://arwava.org/water-treatment/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Three clearwells",
+      "what_happens_here": "Underground clearwell storage about 5.5 plus 5.5 plus 1.0 million gallons before wholesale delivery.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://arwava.org/virtual-tour/"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Wholesale customer taps",
+      "what_happens_here": "Member counties and cities deliver ARWA finished water to taps. Wholesale customers report distribution results directly to Virginia Department of Health.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://arwava.org/wp-content/uploads/2026/02/2025-ARWA-CCR-FINAL.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Multi-depth intakes and two raw water pump stations",
+      "when_used": "Four intake depths at station 1 and two screened depths at station 2 let operators pick better raw water and keep pumping if one station is down.",
+      "sources": [
+        "https://arwava.org/water-treatment/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Potassium permanganate pre-oxidation as needed",
+      "Chlorine dioxide pre-disinfection",
+      "Lime and alum coagulation",
+      "Flocculation with polymer",
+      "Sedimentation in twelve basins",
+      "Granular activated carbon, sand and gravel filtration, 32 filters",
+      "Sodium hypochlorite, then ammonia for chloramines",
+      "Caustic soda and phosphate corrosion control",
+      "Fluoride addition"
+    ],
+    "filtered": "yes",
+    "notes": "ARWA virtual tour describes the full conventional plant with GAC capped filters and chloramine finish. 2025 CCR turbidity maximum 0.103 NTU.",
+    "sources": [
+      "https://arwava.org/virtual-tour/",
+      "https://arwava.org/wp-content/uploads/2026/02/2025-ARWA-CCR-FINAL.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Post chemical addition includes fluoride for dental decay protection per ARWA tour. Dinwiddie 2025 CCR: fluoride is added to finished drinking water for dental protection. ARWA 2025 CCR fluoride average 0.69 ppm, range 0.11 to 0.94, three daily plant analyses.",
+    "sources": [
+      "https://arwava.org/virtual-tour/",
+      "https://www.dcwa.org/hubfs/DCWA%20Central.pdf?hsLang=en",
+      "https://arwava.org/wp-content/uploads/2026/02/2025-ARWA-CCR-FINAL.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Lake Chesdin surface water only. No potable reuse project named in ARWA treatment, tour or CCR sources opened. Upstream discharges are de facto only.",
+    "sources": [
+      "https://arwava.org/water-treatment/",
+      "https://arwava.org/wp-content/uploads/2026/02/2025-ARWA-CCR-FINAL.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Appomattox River stored in Lake Chesdin, conventional GAC filtration, fluoridated and chloraminated, sold wholesale to five localities south of Richmond.",
+  "open_questions": [],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

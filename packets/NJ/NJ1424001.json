@@ -1,0 +1,140 @@
+{
+  "pwsid": "NJ1424001",
+  "system_name": "Southeast Morris County MUA",
+  "state": "NJ",
+  "city_or_area": "Morristown, Morris Township, Hanover Township and Morris Plains, Morris County",
+  "population_served": 62349,
+  "population_note": "62,349 is the EPA SDWIS population (October 2026 extract). The authority 2025 report says it provides water to approximately 65,000 residents.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://smcmua.org",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NJ1605002",
+      "name": "Passaic Valley Water Commission",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Finished water bought through interconnection and blended with authority own reservoir and groundwater. Passaic Valley water is a blend of Little Falls plant surface water and commission Wanaque plant water. No share percent is published in the report opened.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    },
+    {
+      "pwsid": "NJ1432001",
+      "name": "Morris County Municipal Utilities Authority",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Finished groundwater bought through interconnection and blended with authority own sources. No share percent is published in the report opened. This seller has no packet yet.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Clyde Potts Reservoir",
+      "what_happens_here": "The authority treats and distributes surface water from Clyde Potts Reservoir.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "aquifer",
+      "name": "Glacial sand and gravel aquifer and Brunswick aquifer",
+      "what_happens_here": "The authority also uses groundwater from the glacial sand and gravel aquifer and the Brunswick aquifer. Wells are grouped with no pin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells are grouped and not pinned.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "SMCMUA treatment",
+      "what_happens_here": "Clyde Potts water gets membrane filtration, granular activated carbon adsorption, corrosion control and chlorine disinfection. Groundwater gets chlorine disinfection and corrosion control, with some sources also treated for volatile organic compounds or manganese.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Interconnections, storage and distribution",
+      "what_happens_here": "Own treated water blends with finished water bought from Passaic Valley Water Commission and Morris County MUA, then moves through distribution at about 8.8 million gallons a day average.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "SMCMUA taps",
+      "what_happens_here": "Retail taps in Morristown, Morris Township, Hanover Township and Morris Plains, plus certain customers in Chatham, Mendham, Harding, Randolph, Parsippany-Troy Hills and Florham Park, and wholesale supply to Wharton.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://smcmua.org/2025WaterQualityReport.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "membrane filtration and granular activated carbon for Clyde Potts Reservoir water",
+      "chlorine disinfection",
+      "corrosion control",
+      "volatile organic compound treatment at two groundwater sources",
+      "manganese removal at two groundwater sources"
+    ],
+    "filtered": "partly",
+    "notes": "Partly filtered locally. Clyde Potts Reservoir water is membrane filtered with granular activated carbon. Own groundwater is disinfected with corrosion control and targeted treatment at some sources, not filtered the same way. Purchased finished water is filtered upstream and counted in seller packets.",
+    "sources": [
+      "https://smcmua.org/2025WaterQualityReport.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride addition step is named in the authority treatment description, and reported fluoride ranges from not detected to about 0.13 ppm across sources, consistent with natural levels only.",
+    "sources": [
+      "https://smcmua.org/2025WaterQualityReport.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. Sources are Clyde Potts Reservoir, two aquifers, and purchased finished water.",
+    "sources": [
+      "https://smcmua.org/2025WaterQualityReport.pdf"
+    ]
+  },
+  "local_knowledge": "Clyde Potts reservoir water and local groundwater, blended with finished water bought from Passaic Valley and Morris County.",
+  "open_questions": [
+    "Final blocker: seller NJ1432001 Morris County MUA has no packet yet. It is a bulk groundwater wholesaler and needs its own seller packet in a later batch.",
+    "Checker: find an explicit utility sentence that fluoride is not added; coded no from low reported levels and no addition step in the 2025 report.",
+    "Checker: add a GNIS pin for Clyde Potts Reservoir if wanted; pin is null at build."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

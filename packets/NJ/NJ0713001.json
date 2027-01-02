@@ -1,0 +1,114 @@
+{
+  "pwsid": "NJ0713001",
+  "system_name": "Montclair Water Bureau",
+  "state": "NJ",
+  "city_or_area": "Montclair, Essex County",
+  "population_served": 40150,
+  "population_note": "40,150 is the EPA SDWIS population (October 2026 extract), through about 10,635 connections.",
+  "epa_source_type": "Surface water purchased",
+  "utility_website": "https://www.montclairnjusa.org/Government/Departments/Water-Bureau-and-Sewer-Utility",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "NJ1613001",
+      "name": "North Jersey District Water Supply Commission, Wanaque North",
+      "share_type": "blend",
+      "share_percent": null,
+      "notes": "Main normal supply. Montclair is a partner in the commission and receives Wanaque and Monksville reservoir water through the Grove Street pumping station, blended with its own municipal well water when the wells run. No share percent is published in the report opened.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Wanaque and Monksville reservoirs (seller source)",
+      "what_happens_here": "Purchased water comes from the commission 29.6 billion gallon Wanaque Reservoir and treatment plant and 7 billion gallon Monksville Reservoir. The seller packet traces that treatment.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Montclair municipal wells",
+      "what_happens_here": "The system also includes three municipal wells, one in each pressure zone: Glenfield, Lorraine and Rand. Glenfield and Lorraine run with carbon absorbers in spring and summer; Rand awaits PFAS treatment. No well operates without carbon treatment. Wells are grouped with no pin.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells are grouped and not pinned.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Grove Street pumping station and Montclair distribution",
+      "what_happens_here": "Purchased water is received through the Grove Street pumping station and pumped throughout Montclair, blending with well water in the pressure zones.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Montclair taps",
+      "what_happens_here": "Retail taps in Montclair.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "carbon absorber treatment on municipal wells when they run",
+      "pumping and distribution of purchased water"
+    ],
+    "filtered": "partly",
+    "notes": "Partly filtered locally. Montclair own well water runs through carbon absorbers. Purchased reservoir water is filtered upstream by the commission and is not filtered again locally; that share is counted in the seller packet.",
+    "sources": [
+      "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "Montclair does not add fluoride. Its report table shows fluoride not detected, and the seller adds none either.",
+    "sources": [
+      "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. Sources are purchased reservoir surface water and municipal groundwater wells.",
+    "sources": [
+      "https://www.montclairnjusa.org/files/sharedassets/public/v/1/government/departments/water-bureau/documents/consumer-confidence-report-2025-water-bureau.pdf"
+    ]
+  },
+  "local_knowledge": "Mostly Wanaque reservoir water bought from the commission, blended in season with carbon-treated township well water.",
+  "open_questions": [
+    "Checker: confirm 2025 well runtime and any published purchased-versus-well share. The 2025 report says Glenfield and Lorraine will run in spring and summer 2026, so blend coding rests on the wells being a normal seasonal part of supply.",
+    "Checker: confirm whether carbon absorber well treatment should count as filtered partly or whether local filtered should be n/a with wells treated as seasonal only."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

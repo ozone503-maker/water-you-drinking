@@ -1,0 +1,133 @@
+{
+  "pwsid": "KY0390130",
+  "system_name": "Gallatin County Water District",
+  "state": "KY",
+  "city_or_area": "Gallatin County, Kentucky, office in Sparta",
+  "population_served": 5860,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 5,860 is the EPA SDWIS figure as republished from EPA records; checker to confirm in EPA ECHO. Source: https://plainenviro.com/counties/gallatin-ky",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf",
+  "special": "",
+  "buys_water_from": [
+    {
+      "pwsid": "KY0390444",
+      "name": "Warsaw Water Works (City of Warsaw)",
+      "share_type": "blend",
+      "share_percent": 4,
+      "notes": "District purchases about 4 percent of its water pretreated from the City of Warsaw; the other 96 percent is produced and treated by the district, per the 2025 report. Warsaw packet does not exist yet and blocks final.",
+      "sources": [
+        "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Ohio River Alluvium, Gallatin County",
+      "what_happens_here": "Raw water source is the Ohio River Alluvium in Gallatin County, moderate susceptibility, per the 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Well A and Well B",
+      "what_happens_here": "Northeast of Tapering Pointe Road is served by Well B. Southwest is served by Well A plus a small amount of purchased Warsaw water. Wells are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "District treatment and chlorination",
+      "what_happens_here": "District produces and treats 96 percent of supply; 2025 chlorine highest average 0.99 ppm. Report does not describe filtration in sources used, so filtered is honest unknown.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Storage tanks and booster stations",
+      "what_happens_here": "Distribution includes 5 water storage tanks and 5 booster pump stations per a district water loss plan filed with the Kentucky PSC.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://psc.ky.gov/pscecf/2021-00396/avilines%40gmail.com/01052022120019/Gallatin_1.3_-_Water_Loss_Reduction_Plan.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Gallatin County taps and Kentucky-American Glencoe delivery",
+      "what_happens_here": "Retail distribution in Gallatin County, and Kentucky-American Water buys this water in normal operation for Glencoe area customers, who may also receive Warsaw water through Gallatin.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf",
+        "https://amwater.com/ccr/centralandnorthern.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Honest unknown: 2025 report describes wells, purchased Warsaw water and chlorine, but not a filtration, iron removal or softening step in sources used.",
+    "sources": [
+      "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Own-well fluoride about 0.79 ppm at Well A and 0.8 ppm at Well B, likely source water additive which promotes strong teeth, and Kentucky regulation requires systems serving 3,000 or more to adjust fluoride-deficient water toward optimal. Warsaw stream about 0.74 ppm is also fluoridated, but local yes stands on district wells.",
+    "sources": [
+      "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf",
+      "https://www.law.cornell.edu/regulations/kentucky/902-KAR-115-010"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Ohio River Alluvium wells plus purchased Warsaw groundwater, no reuse project found. De facto river interaction counts as none under the Dec 30 decision.",
+    "sources": [
+      "https://gallatinwater.com/wp-content/uploads/sites/104/2026/03/2025-gallatin.pdf"
+    ]
+  },
+  "local_knowledge": "Small Ohio River alluvium district split by Tapering Pointe Road, mostly its own two wells with a small Warsaw purchase blended in the southwest.",
+  "open_questions": [
+    "Find plant treatment train for Well A and Well B: filtration, iron removal, softening. Filtered is unknown until sourced.",
+    "Final blocker: seller KY0390444 Warsaw has no packet yet; build it as an extra seller before final.",
+    "Confirm district homepage URL; builder used the 2025 report PDF. Confirm EPA population 5,860 in EPA ECHO."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "pwsid": "TX0940096",
+  "system_name": "CRWA Wells Ranch",
+  "state": "TX",
+  "city_or_area": "Wholesale groundwater customers, well field in Guadalupe and Gonzales counties",
+  "population_served": 0,
+  "population_note": "EPA retail population is 0, wholesaler of water. Retail people are counted in buyer packets such as SAWS and Cibolo.",
+  "epa_source_type": "Ground water",
+  "utility_website": "https://www.crwa.com/about-crwa/service-area-and-facilities/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Carrizo and Wilcox aquifers",
+      "what_happens_here": "Groundwater from Carrizo and Wilcox formations in Guadalupe and Gonzales counties, per Cibolo and Converse buyer reports.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://cms2.revize.com/revize/cibolo/Document%20Center/Services/Utility%20Services/Consumer%20Confidence%20Reports/2021%20Cibolo%20CCR.pdf?t=202306071118450&t=202306071118450"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "Wells Ranch well field",
+      "what_happens_here": "CRWA groundwater well field. SAWS contract is up to 6,300 acre-feet a year of Carrizo water. Well pins not published.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf",
+        "https://www.crwa.com/about-crwa/service-area-and-facilities/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Wells Ranch Water Treatment Plant",
+      "what_happens_here": "One of three CRWA treatment plants, listed by CRWA at Seguin area operations. Buyer reports show free chlorine residual averaging 2.32 ppm in 2025 under the Wells Ranch heading. Filtration step not confirmed, see open questions.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crwa.com/about-crwa/service-area-and-facilities/",
+        "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "CRWA wholesale transmission",
+      "what_happens_here": "Treated groundwater is transported to member systems including SAWS, Cibolo and East Central SUD.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.crwa.com/about-crwa/",
+        "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wholesale customer taps",
+      "what_happens_here": "Retail systems deliver Wells Ranch water to taps. No retail taps of its own.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://uswatersystemcompass.com/tx/systems/tx0940096/"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "CRWA Lake Dunlap and Hays Caldwell plants",
+      "when_used": "Buyers with multiple CRWA connections can shift between Wells Ranch groundwater and CRWA surface water plants in drought or outage.",
+      "sources": [
+        "https://www.crwa.com/about-crwa/service-area-and-facilities/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chlorine disinfection, free chlorine residual reported",
+      "Groundwater treatment at Wells Ranch plant, filtration not confirmed"
+    ],
+    "filtered": "unknown",
+    "notes": "Unknown, honest: CRWA lists a Wells Ranch water treatment plant and SAWS reports chlorine residual, but sources opened do not name filtration, iron removal or disinfection only. Checker to confirm from CRWA CCR or TCEQ plant record.",
+    "sources": [
+      "https://www.crwa.com/about-crwa/service-area-and-facilities/",
+      "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "CDC My Water's Fluoride listing does not report this system as fluoridating. Buyer reports show natural Carrizo fluoride levels, for example La Vernia 0.34 ppm in 2021.",
+    "sources": [
+      "https://mytapwater.us/water-system/TX0940096",
+      "https://www.lavernia-tx.gov/upload/page/0075/2021%20Consumer%20Confidence%20Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Carrizo and Wilcox groundwater only. No potable reuse project named in CRWA or buyer sources opened.",
+    "sources": [
+      "https://www.crwa.com/about-crwa/service-area-and-facilities/",
+      "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: Carrizo and Wilcox groundwater from the Wells Ranch field, chlorinated and sold wholesale across the San Antonio northeast side.",
+  "open_questions": [
+    "Confirm Wells Ranch treatment steps and whether water is filtered. Filtered is unknown until a plant source is opened."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

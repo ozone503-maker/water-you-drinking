@@ -1,0 +1,126 @@
+{
+  "pwsid": "AL0001782",
+  "system_name": "Governmental Utility Service Corporation of the City of Bessemer (Bessemer GUSC)",
+  "state": "AL",
+  "city_or_area": "Wholesale treated water to Bessemer Water Service, Bessemer, Jefferson County",
+  "population_served": null,
+  "population_note": "Wholesaler only, no retail taps: EPA SDWIS lists population 32 with 1 service connection for AL0001782, selling to Bessemer Water Service (86,091 retail). Sources: https://tapwatermap.com/al/bessemer/ and https://www.ewg.org/tapwater/system.php?pws=AL0001782",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.bessemerchamber.com/bessemerinformation",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Black Warrior River, Mulberry Fork",
+      "what_happens_here": "ADEM facility record names the intake source BLACK%20WARRIOR%20RIVER%20(MULBERRY%20FORK), primary source surface water, Jefferson County.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://dww.adem.alabama.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=1163&tinwsys_st_code=AL&tinwsf_is_number=5560&tinwsf_st_code=AL&wsf_id=IN001&wsf_name=BLACK%20WARRIOR%20RIVER%20(MULBERRY%20FORK)"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Bessemer GUSC raw water intake",
+      "what_happens_here": "Raw river water intake recorded by ADEM as facility IN001 with raw sampling point RT01. No pin for the intake.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://dww.adem.alabama.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=1163&tinwsys_st_code=AL&tinwsf_is_number=5560&tinwsf_st_code=AL&wsf_id=IN001&wsf_name=BLACK%20WARRIOR%20RIVER%20(MULBERRY%20FORK)"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Bessemer Water Treatment Plant (GUSC)",
+      "what_happens_here": "A 25 million gallon per day potable water treatment facility built to supply Bessemer, with transmission and pumping to the city distribution system. ADEM records a FILTER facility and clearwell at the Bessemer WTP.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://pdf.secdatabase.com/2527/0000912057-00-018176.pdf",
+        "http://dww.adem.alabama.gov/DWW/JSP/FANLList.jsp?wsf_id=CF101003&wsf_name=FILTER&tinwsys_is_number=1163&tinwsys_st_code=AL&tinwsf_is_number=11260&tinwsf_st_code=AL&counter=0"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Bessemer WTP clearwell",
+      "what_happens_here": "Treated water clearwell storage at the plant before wholesale delivery.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "http://dww.adem.alabama.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=1163&tinwsys_st_code=AL&tinwsf_is_number=11710&tinwsf_st_code=AL&wsf_id=CW001&wsf_name=BESSEMER%20WTP%20CW"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Wholesale delivery to Bessemer Water Service",
+      "what_happens_here": "EPA records list GUSC as selling water to Bessemer Water Service, which runs the retail taps; GUSC itself has essentially no retail population.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://tapwatermap.com/al/bessemer/",
+        "https://www.ewg.org/tapwater/system.php?pws=AL0001782"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "Filtration (ADEM FILTER facility at Bessemer WTP)",
+      "Chlorine dioxide disinfection (chlorite byproduct reported in buyer CCR)",
+      "Chlorine residual"
+    ],
+    "filtered": "yes",
+    "notes": "GUSC treats Mulberry Fork surface water at its own plant; ADEM lists filter and clearwell facilities, and Alabaster buyer CCR reports GUSC turbidity, chlorine, chlorine dioxide and chlorite values.",
+    "sources": [
+      "http://dww.adem.alabama.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=1163&tinwsys_st_code=AL&tinwsf_is_number=5560&tinwsf_st_code=AL&wsf_id=IN001&wsf_name=BLACK%20WARRIOR%20RIVER%20(MULBERRY%20FORK)",
+      "https://www.alabasterwater.com/wp-content/uploads/2023/06/2023-Water-Quality-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Bessemer (G.U.S.C) appears on Alabama Public Health list of systems receiving water fluoridation quality awards, and Alabaster 2023 report lists Bessemer GUSC fluoride at 1.08 ppm in 2022 with water additive as a likely source.",
+    "sources": [
+      "https://www.alabamapublichealth.gov/oralhealth/assets/2017QualityAwardWinners.pdf",
+      "https://www.alabasterwater.com/wp-content/uploads/2023/06/2023-Water-Quality-Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Mulberry Fork surface water; no potable reuse source is named in ADEM, EWG or buyer CCR sources opened.",
+    "sources": [
+      "http://dww.adem.alabama.gov/DWW/JSP/WaterSystemFacility.jsp?tinwsys_is_number=1163&tinwsys_st_code=AL&tinwsf_is_number=5560&tinwsf_st_code=AL&wsf_id=IN001&wsf_name=BLACK%20WARRIOR%20RIVER%20(MULBERRY%20FORK)",
+      "https://www.ewg.org/tapwater/system.php?pws=AL0001782"
+    ]
+  },
+  "local_knowledge": "Bessemer built its own river plant in 2000 instead of buying Birmingham water: Mulberry Fork in, treated water wholesale to the city system.",
+  "open_questions": [
+    "No GUSC website or CCR was found; utility_website is the Bessemer chamber page describing GUSC. Checker: find the current GUSC CCR and confirm fluoride target and full treatment train.",
+    "Current fluoride level needs a recent CCR: award list is 2017 and buyer CCR value is 2022."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

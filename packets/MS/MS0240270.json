@@ -1,0 +1,108 @@
+{
+  "pwsid": "MS0240270",
+  "system_name": "Harrison County Utility Authority - West (HCUA-West)",
+  "state": "MS",
+  "city_or_area": "Western Harrison County and Gulfport wholesale area, Mississippi",
+  "population_served": 172,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 172 is the EPA SDWIS figure as republished; EPA primary service area is wholesaler and the system sells to Gulfport and other systems, but report customer and tap language leaves retail extent unclear. Sources: https://uswatersystemcompass.com/ms/systems/ms0240270/ and https://hcua-ms.us/documents/614/HCUA_West_25.pdf",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://hcua-ms.us/documents/614/HCUA_West_25.pdf",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Miocene and Graham Ferry Aquifers",
+      "what_happens_here": "Groundwater wells drawing from the Miocene and Graham Ferry Aquifers, lower to moderate susceptibility, per the 2025 report.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "HCUA-West wells",
+      "what_happens_here": "Well supply for the west system. Wells are not pinned, and well count is not stated in sources used.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Chlorine disinfection",
+      "what_happens_here": "2025 chlorine about 2.1 ppm, range 1.27 to 3.68. Report does not describe filtration or softening in sources used, so filtered is honest unknown.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Wholesale delivery to Gulfport and other buyers",
+      "what_happens_here": "Gulfport buys HCUA-West water in normal operation and blends it with its own Pascagoula and Graham Ferry well water. Any direct taps behind the EPA 172 figure are unclear, see open questions.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://msdh.ms.gov/resources/media/ccr-2025-285172.pdf",
+        "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "chlorine disinfection"
+    ],
+    "filtered": "unknown",
+    "notes": "Honest unknown: 2025 report describes wells and chlorine residual only, with no filtration or softening step named in sources used.",
+    "sources": [
+      "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "unknown",
+    "notes": "Honest unknown: 2025 fluoride 0.59 ppm, range 0.0482 to 0.59, likely source erosion of natural deposits, water additive, and discharge. That level could be natural or added, and the report does not say the authority adds fluoride. Do not infer yes.",
+    "sources": [
+      "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Miocene and Graham Ferry wells only in sources used, no potable reuse stream or project found.",
+    "sources": [
+      "https://hcua-ms.us/documents/614/HCUA_West_25.pdf"
+    ]
+  },
+  "local_knowledge": "County utility authority west well system feeding Gulfport and neighboring buyers from deep coastal aquifers.",
+  "open_questions": [
+    "Find explicit fluoridation feed yes or no and plant treatment train; fluoride and filtered are both unknown and fluoride unknown blocks final.",
+    "Confirm retail versus wholesale status: EPA wholesaler with population 172, marked wholesaler_only here, but report tap language suggests possible direct service.",
+    "Confirm authority homepage URL; builder used the 2025 report PDF. List all buyer systems with sources."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

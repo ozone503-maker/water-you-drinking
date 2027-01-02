@@ -1,0 +1,133 @@
+{
+  "special": "",
+  "buys_water_from": [],
+  "backup_sources": [
+    {
+      "name": "Emergency interconnection with Aqua Pennsylvania",
+      "when_used": "Emergency interconnection only per DRBC docket; two regular interconnections are with Pennsylvania American Water as a buyer, not a supply source in normal operation.",
+      "sources": [
+        "https://nj.gov/drbc/library/documents/dockets/120512/1967-123CP-2.pdf"
+      ]
+    }
+  ],
+  "local_knowledge": "",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "PA1150077",
+  "system_name": "Phoenixville Water Department",
+  "state": "PA",
+  "city_or_area": "Phoenixville, Chester County, Pennsylvania",
+  "population_served": 16599,
+  "population_note": "EPA SDWIS count 16,599 in EPA-derived summaries opened.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.phoenixville.org",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "river",
+      "name": "Schuylkill River",
+      "what_happens_here": "Sole raw water source; river flows from Schuylkill County southeast to the Delaware River at Philadelphia.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "intake",
+      "name": "Two Schuylkill River intakes",
+      "what_happens_here": "Phoenixville obtains water through two intakes on the Schuylkill River upstream from the mouth of French Creek. Intakes not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026",
+        "https://nj.gov/drbc/library/documents/dockets/120512/1967-123CP-2.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Phoenixville Water Treatment Plant",
+      "what_happens_here": "About 4.5 MGD design capacity filtration plant beside the Schuylkill River: pre/post chlorination, rapid mix coagulation, flocculation, sedimentation, rapid-rate dual-media gravity filters, clearwell, chloramine disinfection in distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://nj.gov/drbc/library/documents/dockets/120512/1967-123CP-2.pdf",
+        "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "storage",
+      "name": "Covered ground-level storage reservoirs and Lane Avenue standpipe",
+      "what_happens_here": "Finished water is pumped from the clearwell to two covered ground-level reservoirs (with standpipe, about 10.4 million gallons total storage) then to distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://nj.gov/drbc/library/documents/dockets/120512/1967-123CP-2.pdf"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "service_area",
+      "name": "Phoenixville taps",
+      "what_happens_here": "Borough distribution system; Phoenixville also sells treated water to Pennsylvania American Water's Phoenixville system.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026",
+        "http://amwater.com/paaw/resources/PDF/phoenixville_twq.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Pre- and post-chlorination",
+      "Rapid mix coagulation",
+      "Flocculation",
+      "Sedimentation",
+      "Rapid-rate dual-media gravity filtration",
+      "Chloramine disinfection",
+      "Corrosion inhibitor"
+    ],
+    "filtered": "yes",
+    "notes": "Phoenixville itself filters Schuylkill River water.",
+    "sources": [
+      "https://nj.gov/drbc/library/documents/dockets/120512/1967-123CP-2.pdf",
+      "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Phoenixville Water Authority adds fluoride to about 0.5 ppm per Pennsylvania American Water typical-quality sheet for purchased Phoenixville water; 2025 CCR fluoride highest 0.53 ppm, though the CCR table lists likely source as erosion of natural deposits. Confirm current feed status at check.",
+    "sources": [
+      "http://amwater.com/paaw/resources/PDF/phoenixville_twq.pdf",
+      "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Schuylkill River surface water only; no potable reuse project. Upstream treated wastewater in the Schuylkill basin is de facto, not planned indirect reuse for Phoenixville.",
+    "sources": [
+      "https://www.phoenixville.org/DocumentCenter/View/7398/Phx-CCR-2025-2026"
+    ]
+  },
+  "open_questions": [
+    "Fluoride: buyer typical-quality sheet says Phoenixville adds fluoride near 0.5 ppm, 2025 CCR lists fluoride source as erosion of natural deposits; checker should confirm current fluoridation feed with borough/PA DEP list.",
+    "Aqua Main packet lists Phoenixville as a seller to Main; Phoenixville CCR does not state that sale, direction/share to confirm at Main final, no reciprocal entry here."
+  ]
+}

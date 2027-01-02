@@ -1,0 +1,104 @@
+{
+  "pwsid": "NV0000168",
+  "system_name": "Town of Minden",
+  "state": "NV",
+  "city_or_area": "Minden, Douglas County",
+  "population_served": 3500,
+  "population_note": "3,500 is the EPA SDWIS population (October 2026 extract).",
+  "epa_source_type": "Groundwater",
+  "utility_website": "https://www.townofminden.com",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "Minden town wells",
+      "what_happens_here": "Groundwater from town wells listed in the 2025 report, including wells on Buckeye Road, Water Street, Heybourne Road, Ironwood Drive, County Road, Bougainvillea and U Orbit Way. Wells are grouped with no pin even though the town publishes addresses.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "Wells are grouped and not pinned.",
+      "sources": [
+        "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Town disinfection",
+      "what_happens_here": "The town adds disinfectant to protect the water, including wholesale water, against microbial contaminants. No filtration step is named in the report opened.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Minden distribution and wholesale delivery north",
+      "what_happens_here": "Water moves through town distribution and wholesale delivery toward East Valley, Indian Hills, north Douglas County and Carson City, recorded in the Carson City buyer packet.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Minden taps",
+      "what_happens_here": "Retail taps in Minden, plus wholesale delivery onward.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No sourced public pin gathered at build; null pin, checker may add a GNIS pin for a named public place.",
+      "sources": [
+        "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [
+      "disinfection"
+    ],
+    "filtered": "no",
+    "notes": "No filtration step is named in the 2025 report. Treatment described is disinfection of groundwater.",
+    "sources": [
+      "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No fluoride addition is described, and state sample results for this system show fluoride at or below 0.1 mg/L, far below a fluoridation target. The 2025 report also lists fluoride monitoring violations, so levels should be confirmed.",
+    "sources": [
+      "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025",
+      "https://ndwis.ndep.nv.gov/DWW/JSP/NonTcrSampleResults.jsp?sample_number=EN2019-00003029&collection_date=07-01-2019&tinwsys_is_number=295969&tinwsys_st_code=NV&tsasampl_is_number=358367&tsasampl_st_code=NV&history=1&counter=0"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No potable reuse source is listed. The supply is groundwater from town wells only.",
+    "sources": [
+      "https://www.townofminden.com/DocumentCenter/View/1136/Consumer-Confidence-Report-2025"
+    ]
+  },
+  "local_knowledge": "Carson Valley groundwater from town wells, disinfected, then to Minden taps and wholesale north toward Carson City.",
+  "open_questions": [
+    "Checker: find an explicit town sentence on fluoride. Coded no from state samples at or below 0.1 mg/L and no addition step, but the 2025 report lists fluoride monitoring violations and gives no fluoride result table.",
+    "Checker: confirm there is no filtration or arsenic treatment step beyond disinfection in a current town source.",
+    "Checker: confirm the Heybourne booster wholesale route from a Minden or Douglas County source."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

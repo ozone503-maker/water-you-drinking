@@ -1,0 +1,132 @@
+{
+  "pwsid": "IL0435400",
+  "system_name": "DuPage Water Commission",
+  "state": "IL",
+  "city_or_area": "DuPage County wholesale only, Illinois",
+  "population_served": 1,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 1 is the EPA and Illinois EPA residential figure for this wholesaler; Illinois EPA lists wholesale population 850,000, and the commission provides Lake Michigan water to nearly 750,000 people through local utilities with no residential billing. Sources: https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400 and https://www.dpwc.org/contact_us/related_sites.php",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://www.dpwc.org/contact_us/related_sites.php",
+  "special": "wholesaler_only",
+  "buys_water_from": [
+    {
+      "pwsid": "IL0316000",
+      "name": "Chicago Department of Water Management",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "All normal supply is treated Lake Michigan water purchased from Chicago, through the Jardine Water Purification Plant; seller chain is in the Chicago packet. Illinois EPA lists the purchase by master meter. Share percent not published as a number, so null.",
+      "sources": [
+        "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400",
+        "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Chicago wholesale delivery, Central Park to Lexington",
+      "what_happens_here": "Treated Jardine Plant water flows to Chicago Central Park Pumping Station, then through a 12-foot diameter tunnel 2.4 miles long and 150 feet deep to the Lexington Pump Station at the western edge of Chicago.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "Transmission main to DuPage Pumping Station, Elmhurst",
+      "what_happens_here": "Water travels 9.3 miles through 90-inch and 72-inch transmission main to the DuPage Pumping Station in Elmhurst, which houses commission offices and nine distribution pumps with 185 million gallons a day capacity.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Wholesale transmission to DuPage municipalities",
+      "what_happens_here": "Pretreated finished water is pumped from the DuPage Pumping Station to Lombard and other DuPage County municipalities.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF",
+        "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Municipal wholesale delivery points",
+      "what_happens_here": "No residential billing and no retail taps of its own; local utilities distribute to homes. Naperville is one buyer taking all its water through the commission.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400",
+        "https://www.dpwc.org/contact_us/related_sites.php"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Schaumburg emergency interconnection (IL0314890)",
+      "when_used": "Emergency interconnection only per Illinois EPA purchase records; not normal supply and not listed as a normal seller.",
+      "sources": [
+        "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "wholesale pumping and transmission only"
+    ],
+    "filtered": "n/a",
+    "notes": "Pass-through wholesaler. Filtration and treatment happen at Chicago Jardine Plant in the seller packet.",
+    "sources": [
+      "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF",
+      "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No local fluoride addition documented; commission water is finished Chicago water, and fluoride in commission reports is inherited from Chicago. Checker to confirm an explicit does-not-add sentence if published.",
+    "sources": [
+      "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF",
+      "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "No local source or reuse program: purchased Lake Michigan pass-through only. Glass answer is inherited from Chicago.",
+    "sources": [
+      "https://water.epa.state.il.us/dww/JSP/WaterSystemDetail.jsp?tinwsys_is_number=716407&tinwsys_st_code=IL&wsnumber=IL0435400",
+      "http://www.villageoflombard.org/DocumentCenter/View/9212/2023-Water-Quality-Report-PDF"
+    ]
+  },
+  "local_knowledge": "County wholesaler that ended DuPage reliance on local wells by piping finished Chicago lake water west through a deep tunnel and the Elmhurst pumping station.",
+  "open_questions": [
+    "Confirm explicit DuPage does-not-add fluoride wording and current commission facilities page; builder used Illinois EPA, a member village report carrying commission text, and the commission related sites page.",
+    "Final blocker: seller IL0316000 Chicago must stay final; Chicago packet was final when built.",
+    "Add published or GNIS pins for public named pumping stations only if published; tunnel and mains are lines and stay unpinned."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

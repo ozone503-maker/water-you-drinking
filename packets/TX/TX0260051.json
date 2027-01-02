@@ -1,0 +1,140 @@
+{
+  "pwsid": "TX0260051",
+  "system_name": "Central Texas Regional Water Supply Corporation (Vista Ridge)",
+  "state": "TX",
+  "city_or_area": "Wholesale delivery to San Antonio Water System, wells in Burleson County",
+  "population_served": 0,
+  "population_note": "EPA retail population is 0, wholesaler of water. Vista Ridge supplies up to 50,000 acre-feet a year to SAWS, about 20 percent of San Antonio supply; retail people are counted in the SAWS packet.",
+  "epa_source_type": "Ground water",
+  "utility_website": "https://www.saws.org/your-water/management-sources/vista-ridge-pipeline/",
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "aquifer",
+      "name": "Carrizo and Simsboro aquifers, Burleson County",
+      "what_happens_here": "Rain recharges the Carrizo-Wilcox system. Vista Ridge holds Post Oak Savannah permits and leases over about 50,000 acres for up to 50,000 acre-feet a year.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.twdb.texas.gov/financial/programs/SWIFT/doc/abridged-applications/2016/Central_Texas_Regional_WSC.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "well_field",
+      "name": "18 Vista Ridge production wells",
+      "what_happens_here": "Wells drilled 1,600 to 2,600 feet into the Carrizo and Simsboro formations. Deep groundwater arrives hotter than 100 degrees Fahrenheit. Well locations are not pinned.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://watercollaborativedelivery.org/project/vista-ridge-water-supply-project-tx/",
+        "https://files.constantcontact.com/ac7bb2f8001/fa020e41-1912-4e8c-9bda-667ce9252522.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "treatment_plant",
+      "name": "Burleson County treatment and cooling",
+      "what_happens_here": "Collected water is treated at the high service pump station in Burleson County, with an NSF61 cooling tower cooling water from about 110 to 83 degrees before pumping. The filtration step at this plant was not confirmed in sources opened, see open questions.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://files.constantcontact.com/ac7bb2f8001/fa020e41-1912-4e8c-9bda-667ce9252522.pdf",
+        "https://apps.saws.org/your_water/waterresources/reports/docs/Water-Supply-Fee-Semiannual-Report_Jan-June-2019_email.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "pipeline",
+      "name": "Vista Ridge pipeline, 142 miles",
+      "what_happens_here": "54 and 60 inch transmission pipeline crosses Burleson, Lee, Bastrop, Caldwell, Guadalupe and Comal counties to northern Bexar County, with intermediate pump stations.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://watercollaborativedelivery.org/project/vista-ridge-water-supply-project-tx/"
+      ]
+    },
+    {
+      "step": 5,
+      "kind": "storage",
+      "name": "Terminus storage, north Bexar County",
+      "what_happens_here": "A 10 million gallon Vista Ridge storage tank receives the water at the delivery point, next to SAWS tanks, pump station and SAWS Agua Vista treatment. SAWS side treatment is counted in the SAWS packet, not here.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://files.constantcontact.com/ac7bb2f8001/fa020e41-1912-4e8c-9bda-667ce9252522.pdf"
+      ]
+    },
+    {
+      "step": 6,
+      "kind": "service_area",
+      "name": "Wholesale customer taps via SAWS",
+      "what_happens_here": "No retail taps of its own. SAWS blends Vista Ridge water into San Antonio distribution.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "no pin sourced in this build; lat/lon left null",
+      "sources": [
+        "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "SAWS other supplies at the buyer",
+      "when_used": "Vista Ridge is one of several SAWS sources, so SAWS can lean on Edwards, Carrizo, Trinity and Canyon Lake supplies if Vista Ridge is constrained. Recorded here as context, the backup belongs to the buyer.",
+      "sources": [
+        "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Cooling tower",
+      "Treatment at Burleson County pump station, process details not confirmed",
+      "Disinfection by-product and residual results reported under Vista Ridge LLC in the SAWS report"
+    ],
+    "filtered": "unknown",
+    "notes": "Unknown, honest: sources opened confirm a treatment plant and cooling, and SAWS Agua Vista pressure filtration on the buyer side, but do not name a filtration step operated by this seller. Checker to confirm from the Vista Ridge CCR or TCEQ plant record before checked.",
+    "sources": [
+      "https://watercollaborativedelivery.org/project/vista-ridge-water-supply-project-tx/",
+      "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "No addition found. SAWS 2026 report Vista Ridge LLC table: fluoride 0.21 ppm in 2023, a natural groundwater level well under fluoridation targets. SAWS adds fluoride on its own side, counted in the SAWS packet.",
+    "sources": [
+      "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is deep Carrizo and Simsboro groundwater only. No potable reuse project named in project or SAWS report sources opened.",
+    "sources": [
+      "https://watercollaborativedelivery.org/project/vista-ridge-water-supply-project-tx/",
+      "https://www.saws.org/wp-content/uploads/2026/06/2026-SAWS-Water-Quality-Report.pdf"
+    ]
+  },
+  "local_knowledge": "Glass story: hot deep groundwater from Burleson County farm leases, cooled, then piped 142 miles to San Antonio. The PWSID is Central Texas Regional WSC, the contract seller to SAWS is Vista Ridge LLC, mapping flagged in the SAWS packet for Claude to confirm.",
+  "open_questions": [
+    "Confirm TX0260051 to Vista Ridge LLC mapping with TCEQ or EPA buyer seller table at check.",
+    "Confirm seller side filtration and disinfection process from Vista Ridge CCR; filtered is unknown until then."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

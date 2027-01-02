@@ -1,0 +1,113 @@
+{
+  "special": "wholesaler_only",
+  "buys_water_from": [],
+  "backup_sources": [],
+  "local_knowledge": "Wholesaler only: Youngstown packet OH5002303 buys all its water from MVSD.",
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  },
+  "pwsid": "OH7801811",
+  "system_name": "Mahoning Valley Sanitary District",
+  "state": "OH",
+  "city_or_area": "Wholesale supplier to Youngstown, Niles and McDonald, Ohio",
+  "population_served": 55,
+  "population_note": "EPA record lists 55 people and 7 service connections; MVSD is a wholesale treated-water supplier with no direct retail customers, serving roughly 220,000 people through Youngstown, Niles, McDonald and their customers per secondary EPA-derived summary.",
+  "epa_source_type": "Surface water",
+  "utility_website": "https://www.meanderwater.org",
+  "chain": [
+    {
+      "step": 1,
+      "kind": "reservoir",
+      "name": "Meander Creek Reservoir",
+      "what_happens_here": "Surface water source for MVSD; about 2,010 acres, roughly 11 billion gallons capacity, protected by district-owned watershed land.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://canfield.gov/wp-content/uploads/2026/07/Canfield-WR.pdf",
+        "https://www.co.trumbull.oh.us/Sanitary-Engineer/pdfs/Trumbull%20Co%20Stillwagon%20Rd%20EA%20%20Prelim%20FNSI.pdf",
+        "https://crackedbuckeye.com/water/OH7801811/"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Meander Water Treatment Plant",
+      "what_happens_here": "Lime-soda softening plant near Mineral Ridge, design capacity about 60 MGD, treating roughly 21 to 26 MGD: chemical softening, disinfection, fluoridation, taste and odor control, mixing, settling, filtration and pumping.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.co.trumbull.oh.us/Sanitary-Engineer/pdfs/Trumbull%20Co%20Stillwagon%20Rd%20EA%20%20Prelim%20FNSI.pdf",
+        "https://crackedbuckeye.com/water/OH7801811/"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Wholesale transmission to Youngstown, Niles and McDonald",
+      "what_happens_here": "Treated water is pumped to Youngstown, Niles and McDonald, which distribute it to residents and surrounding areas.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://www.co.trumbull.oh.us/Sanitary-Engineer/pdfs/Trumbull%20Co%20Stillwagon%20Rd%20EA%20%20Prelim%20FNSI.pdf"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Wholesale delivery points (Youngstown, Niles, McDonald taps via member cities)",
+      "what_happens_here": "MVSD has no direct retail taps; the glass reaches people through the member-city distribution systems.",
+      "lat": null,
+      "lon": null,
+      "coords_from": "No pin: named place not pinned with a sourced published/GNIS coordinate in sources opened; intake/well locations not published in sources opened.",
+      "sources": [
+        "https://crackedbuckeye.com/water/OH7801811/"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "Chemical addition for softening (lime-soda)",
+      "Disinfection",
+      "Fluoridation",
+      "Taste and odor control (powdered activated carbon in EPA treatment table)",
+      "Mixing and settling",
+      "Sand/media filtration"
+    ],
+    "filtered": "yes",
+    "notes": "MVSD itself filters Meander Creek Reservoir surface water.",
+    "sources": [
+      "https://www.co.trumbull.oh.us/Sanitary-Engineer/pdfs/Trumbull%20Co%20Stillwagon%20Rd%20EA%20%20Prelim%20FNSI.pdf",
+      "https://crackedbuckeye.com/water/OH7801811/"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Treatment includes fluoridation; 2025 fluoride averaged 1.00 ppm (range 0.85-1.10) in the MVSD data reproduced in a customer CCR, listed as a water additive which promotes strong teeth. Ohio/CDC My Water's Fluoride summary says MVSD adjusts fluoride to the recommended level.",
+    "sources": [
+      "https://canfield.gov/wp-content/uploads/2026/07/Canfield-WR.pdf",
+      "https://crackedbuckeye.com/water/OH7801811/"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Source is Meander Creek Reservoir surface water only in sources opened; no planned potable reuse project found. Any upstream wastewater influence in the watershed is de facto, not a reuse project aimed at this supply.",
+    "sources": [
+      "https://canfield.gov/wp-content/uploads/2026/07/Canfield-WR.pdf",
+      "https://www.co.trumbull.oh.us/Sanitary-Engineer/pdfs/Trumbull%20Co%20Stillwagon%20Rd%20EA%20%20Prelim%20FNSI.pdf"
+    ]
+  },
+  "open_questions": [
+    "Berlin Reservoir appears as a raw intake in EPA-derived secondary records but customer CCRs opened name Meander Creek Reservoir only; confirm whether Berlin is an active/emergency source before final.",
+    "No GNIS/published pin sourced for Meander Creek Reservoir in this build; pins left null rather than estimated."
+  ]
+}

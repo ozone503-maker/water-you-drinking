@@ -1,0 +1,118 @@
+{
+  "pwsid": "MA2134000",
+  "system_name": "Town of Holden Water and Sewer Division",
+  "state": "MA",
+  "city_or_area": "Holden, Massachusetts",
+  "population_served": 18016,
+  "population_note": "Extra seller packet, not in the 500 core list. Population 18,016 is the latest EPA SDWIS figure as republished from EPA records, with 6,504 service connections matching the town 2025 report; older EPA figure was 17,369. Checker to confirm in EPA ECHO. Sources: https://uswatersystemcompass.com/ma/systems/ma2134000/ and https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://www.holdenma.gov/waterandsewerdivision",
+  "special": "",
+  "buys_water_from": [],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "well_field",
+      "name": "Holden town wells",
+      "what_happens_here": "Supply from five wells: Quinapoxet Wells, two gravel-packed wells on Wachusett Street; Mill Street and Mason Road tubular well fields; Spring Street gravel-packed well. Wells are not pinned. EPA lists primary source as purchased surface water because of the Worcester interconnections, recorded loop-safe in backup_sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "treatment_plant",
+      "name": "Town well treatment",
+      "what_happens_here": "Town well water is treated with potassium hydroxide for pH adjustment and sodium fluoride for dental health. No filtration step is described for town wells.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "pipeline",
+      "name": "Brattle Street and Salisbury Street interconnections with Worcester",
+      "what_happens_here": "Two interconnections with Worcester. Worcester water is treated at the Worcester filtration plant and chlorinated; the high service area may occasionally receive chlorinated Worcester water. Holden adds sodium fluoride at each interconnection because Worcester does not fluoridate. Recorded loop-safe in backup_sources.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report"
+      ]
+    },
+    {
+      "step": 4,
+      "kind": "service_area",
+      "name": "Holden taps and Worcester West Mountain Street delivery pocket",
+      "what_happens_here": "About 6,504 homes and services connected in Holden, and Worcester buys Holden water in normal operation for a small West Mountain Street area.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin in this build: coordinates were not published in the sources used, or the feature is a line or area. Checker to add GNIS or published pins; intakes and wells stay unpinned unless the utility publishes them.",
+      "sources": [
+        "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report",
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [
+    {
+      "name": "Worcester interconnection supply (MA2348000)",
+      "when_used": "Real supply interconnections, not emergency only: high service area may occasionally receive Worcester filtration plant water through Brattle Street and Salisbury Street interconnections, share percent unpublished, and Holden fluoridates that stream at entry. Recorded in backup_sources only to avoid a reciprocal seller loop, because the Worcester packet already lists Holden as a normal blend seller. Needs a Claude cycle-safe encoding decision; at-the-tap filtered partly from the Worcester stream is not represented until then.",
+      "sources": [
+        "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report",
+        "https://www.worcesterma.gov/water-sewer/document-center/water-quality-report.pdf"
+      ]
+    }
+  ],
+  "treatment_local": {
+    "steps": [
+      "potassium hydroxide pH adjustment",
+      "sodium fluoride addition at wells and interconnections"
+    ],
+    "filtered": "no",
+    "notes": "Local town well treatment has no filtration step described. The Worcester interconnection stream is filtered at the Worcester plant upstream, but that seller stream is recorded loop-safe in backup_sources, so local filtered stays no and the at-the-tap partly answer awaits the cycle-safe decision.",
+    "sources": [
+      "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report"
+    ]
+  },
+  "fluoride_local": {
+    "added": "yes",
+    "notes": "Explicit in 2025 report: sodium fluoride added to town well water, and Holden adds sodium fluoride at each Worcester interconnection because Worcester does not fluoridate.",
+    "sources": [
+      "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "Town wells plus Worcester reservoir supply upstream, no reuse project found in sources used.",
+    "sources": [
+      "https://ma-holden.civicplus.com/DocumentCenter/View/6971/Holden-2025-CCR-Report"
+    ]
+  },
+  "local_knowledge": "Worcester suburb on its own wells that fluoridates both its well water and any Worcester water entering town, then sells fluoridated water back into a small Worcester pocket.",
+  "open_questions": [
+    "Claude cycle-safe decision needed: Worcester is a real interconnection source here and Holden is a normal blend seller in the Worcester packet; encoding both as normal sellers loops.",
+    "Confirm EPA source type and population 18,016 in EPA ECHO; EPA purchased surface water label sits oddly beside five town wells in the CCR.",
+    "Add published or GNIS pins for public named places only; wells and interconnections stay unpinned unless published."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}

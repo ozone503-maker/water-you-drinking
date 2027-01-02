@@ -1,0 +1,104 @@
+{
+  "pwsid": "CA3010007",
+  "system_name": "Municipal Water District of Orange County (MWDOC)",
+  "state": "CA",
+  "city_or_area": "Wholesale imported water to 27 member agencies across Orange County except Anaheim, Fullerton and Santa Ana",
+  "population_served": null,
+  "population_note": "Wholesaler only, no retail taps: EPA SDWIS population 0, wholesaler of water. MWDOC member agencies provide retail service; with Anaheim, Fullerton and Santa Ana the county total is about 3.1 million. Sources: https://mytapwater.org/pws/ca3010007/municipal-water-district-oc/orange-ca/ and https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf",
+  "epa_source_type": "Purchased surface water",
+  "utility_website": "https://www.mwdoc.com/your-water/overview/",
+  "special": "wholesaler_only",
+  "buys_water_from": [
+    {
+      "pwsid": "CA1910087",
+      "name": "Metropolitan Water District of Southern California",
+      "share_type": "all",
+      "share_percent": null,
+      "notes": "MWDOC is a Metropolitan member agency and purchases imported water, from Northern California and the Colorado River through Metropolitan, delivering it to 27 member agencies and untreated imported water to Orange County Water District for groundwater replenishment. All of MWDOC wholesale supply is bought imported water.",
+      "sources": [
+        "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf"
+      ]
+    }
+  ],
+  "chain": [
+    {
+      "step": 1,
+      "kind": "pipeline",
+      "name": "Metropolitan imported water (State Water Project and Colorado River)",
+      "what_happens_here": "MWDOC receives treated imported water from Metropolitan, filtered at Metropolitan Diemer and Weymouth plants, plus untreated imported water for groundwater replenishment and raw-water buyers such as the Baker plant supply.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf",
+        "https://www.mesawater.org/sites/default/files/2026-06/final2026consumerconfidencereport.pdf"
+      ]
+    },
+    {
+      "step": 2,
+      "kind": "pipeline",
+      "name": "MWDOC wholesale pipelines and turnouts",
+      "what_happens_here": "MWDOC forwards Metropolitan water and wholesale water quality data tables to its consecutive retail member agencies; it runs no treatment plant of its own in sources opened.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf"
+      ]
+    },
+    {
+      "step": 3,
+      "kind": "service_area",
+      "name": "Wholesale delivery to Orange County member agencies",
+      "what_happens_here": "27 member agencies, local water agencies and city water departments, provide retail service to the public. MWDOC itself has no retail taps.",
+      "lat": null,
+      "lon": null,
+      "coords_quality": null,
+      "coords_from": "No pin: no sourced published or GNIS coordinates added; unpublished intakes and wells stay unpinned.",
+      "sources": [
+        "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf"
+      ]
+    }
+  ],
+  "backup_sources": [],
+  "treatment_local": {
+    "steps": [],
+    "filtered": "n/a",
+    "notes": "Pass-through wholesaler: treatment and filtration happen at Metropolitan plants or at member agency plants such as Baker. No MWDOC treatment step was found in sources opened.",
+    "sources": [
+      "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf"
+    ]
+  },
+  "fluoride_local": {
+    "added": "no",
+    "notes": "MWDOC does not add fluoride itself; fluoride in treated imported water is added by Metropolitan at Diemer and Weymouth, about 0.7 ppm, and is picked up from the seller packet.",
+    "sources": [
+      "https://www.mesawater.org/sites/default/files/2026-06/final2026consumerconfidencereport.pdf",
+      "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf"
+    ]
+  },
+  "recycled_water_local": {
+    "potable_reuse": "none",
+    "notes": "MWDOC own supply is imported Metropolitan water. Orange County groundwater basin indirect reuse through OCWD Groundwater Replenishment System belongs to the basin and retail pumpers, not to MWDOC imported supply; seller Metropolitan reuse is planned and propagates from its packet.",
+    "sources": [
+      "https://www.mwdoc.com/wp-content/uploads/2025/11/RFP-OC-Water-Agencies_Consumer-Confidence-Report_2025.11.18.pdf"
+    ]
+  },
+  "local_knowledge": "Orange County middleman wholesaler: buys Metropolitan imported water and hands it, treated or raw, to 27 local agencies.",
+  "open_questions": [
+    "Checker: confirm MWDOC has no booster chlorination or treatment facility that would change filtered n/a.",
+    "Untreated deliveries to OCWD and Baker raw allocation shares are not published in sources opened."
+  ],
+  "review": {
+    "built_by": "Muse",
+    "built_on": "2027-01-01",
+    "checked_by": "",
+    "checked_on": "",
+    "checker_notes": "",
+    "claude_check": "",
+    "claude_checked_on": "",
+    "status": "built"
+  }
+}
